@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:18:57.275Z",
+  "generatedAt": "2026-11-29T13:58:17.791Z",
   "windowDays": 14,
   "ports": {
     "coverage": "red",
@@ -21,71 +21,78 @@
     "coverageContracts": true
   },
   "coverage": {
-    "openGaps": 8,
+    "openGaps": 9,
     "bySeverity": {
       "high": 5,
-      "medium": 1,
+      "medium": 2,
       "low": 2
     },
-    "oldestGapAgeDays": 33.08,
+    "oldestGapAgeDays": 33.19,
     "escalatable": 8,
     "catalogMatched": 7,
-    "auditedAt": "2026-11-28T13:00:00Z",
+    "auditedAt": "2026-11-29T13:30:00Z",
     "gaps": [
       {
-        "interest": "Langrenn — FIS verdenscup Ruka/Nordic Opening 27.–29. nov mangler HELT fra tavla (SPRINT I DAG, FELLESSTART I MORGEN)",
+        "interest": "Langrenn — FIS verdenscup: Ruka-åpningen (27.–29. nov) gikk HELT utenom tavla, og desember-fortsettelsen (Trondheim/Granåsen + Davos) er heller ikke boardet",
         "severity": "high",
-        "ageDays": 32.07,
-        "recurrences": 29,
-        "catalogMatched": true
-      },
-      {
-        "interest": "Alpint — Verdenscup Copper Mountain (menn) + Killington (kvinner) 28.–29. nov mangler HELT fra tavla (I DAG–I MORGEN)",
-        "severity": "high",
-        "ageDays": 33.08,
+        "ageDays": 32.18,
         "recurrences": 30,
         "catalogMatched": false
       },
       {
-        "interest": "Håndball — domestisk toppserie (Elkjøp-ligaen menn + kvinner) HELT fraværende fra tavla; ny runde spilt 27.–28. nov (I DAG siste dag) før EHF EURO-pausen",
+        "interest": "Alpint — Verdenscup Copper Mountain (menn) + Killington (kvinner) 28.–29. nov gikk utenom tavla; desember (Beaver Creek + Val d'Isère) heller ikke boardet",
         "severity": "high",
-        "ageDays": 13.99,
-        "recurrences": 13,
+        "ageDays": 33.19,
+        "recurrences": 31,
+        "catalogMatched": false
+      },
+      {
+        "interest": "Hopp — FIS verdenscup: Ruka 28.–29. nov gikk utenom tavla; neste VC-stopp i desember heller ikke boardet",
+        "severity": "high",
+        "ageDays": 7.12,
+        "recurrences": 7,
         "catalogMatched": true
       },
       {
-        "interest": "Hopp — FIS verdenscup Ruka/Rukatunturi 28.–29. nov mangler HELT fra tavla (I DAG–I MORGEN)",
+        "interest": "CS2 — PGL Major Singapore 2026 pågår (Stage 2 + sluttspill 2.–13. des) med tracked katalog-lag, mens tavla er tom OG fetcheren er død (FORVERRET til 37 retains)",
         "severity": "high",
-        "ageDays": 7.01,
+        "ageDays": 6.07,
         "recurrences": 6,
         "catalogMatched": true
       },
       {
-        "interest": "CS2 — PGL Major Singapore 2026 Stage 2 ÅPNER I DAG (28. nov) med tracked esports-lag, mens tavla er tom OG fetcheren er død (FORVERRET til 33 retains)",
+        "interest": "Håndball — domestisk toppserie (Elkjøp-ligaen menn + kvinner) HELT fraværende; strukturelt tom tavle mellom hver research-kadence",
         "severity": "high",
-        "ageDays": 5.96,
-        "recurrences": 5,
+        "ageDays": 14.1,
+        "recurrences": 14,
+        "catalogMatched": true
+      },
+      {
+        "interest": "Sjakk-VM — Gukesh–Sindarov PÅGÅR i Genève, men kun parti 1 (24. nov) er boardet; daglige partier gjennom desember mangler",
+        "severity": "medium",
+        "ageDays": 0.02,
+        "recurrences": 0,
         "catalogMatched": true
       },
       {
         "interest": "Sjakk — Magnus Carlsen (tracked athlete) uten kommende event på tavla; neste bekreftede fixture London Chess Classic SUPER RAPID 5.–6. des",
         "severity": "medium",
-        "ageDays": 8.01,
-        "recurrences": 7,
+        "ageDays": 8.12,
+        "recurrences": 8,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — EHF EURO 2026 kvinner: mellomrunden (Norge) ~10.–16. des mangler bak tavlas horisont-kant",
         "severity": "low",
-        "ageDays": 10.91,
-        "recurrences": 10,
+        "ageDays": 11.02,
+        "recurrences": 11,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — NM-cupen menn FINALE (Bergen vs Elverum, Oslo Spektrum ~28. des)",
         "severity": "low",
-        "ageDays": 17.01,
-        "recurrences": 15,
+        "ageDays": 17.12,
+        "recurrences": 16,
         "catalogMatched": true
       }
     ]
@@ -96,17 +103,10 @@
     "nearTermAmended": 1,
     "verifyRunAt": "2026-11-28T14:25:30.000Z",
     "windowRate": 0.01,
-    "windowChecks": 78,
+    "windowChecks": 73,
     "windowAmendments": 1,
     "windowCorrections": 7,
     "byDay": [
-      {
-        "date": "2026-11-15",
-        "checks": 5,
-        "amendments": 0,
-        "corrections": 0,
-        "rate": 0
-      },
       {
         "date": "2026-11-16",
         "checks": 7,
@@ -202,26 +202,26 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-11-29T11:18:52.947Z",
+    "buildCheckedAt": "2026-11-29T13:58:14.359Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-11-29T02:46:20.052Z",
-    "manifestAgeHours": 8.54,
+    "manifestGeneratedAt": "2026-11-29T11:18:58.631Z",
+    "manifestAgeHours": 2.66,
     "staleFiles": [
       {
         "file": "esports.json",
         "sourceLastUpdated": "2026-11-19T10:58:12.239Z",
-        "ageHours": 240.35
+        "ageHours": 243
       },
       {
         "file": "tracked.json",
         "sourceLastUpdated": "2026-11-17T23:40:00Z",
-        "ageHours": 275.65
+        "ageHours": 278.3
       }
     ]
   },
   "participantStatus": {
     "checkedAt": "2026-11-28T14:25:30.000Z",
-    "verifyAgeHours": 20.89,
+    "verifyAgeHours": 23.55,
     "corrections": 1,
     "unresolved": 0,
     "signals": [
@@ -232,6 +232,6 @@
     "total": 9,
     "inSeason": 6,
     "breached": [],
-    "generatedAt": "2026-11-29T11:18:57.275Z"
+    "generatedAt": "2026-11-29T13:58:17.790Z"
   }
 }
