@@ -1,16 +1,15 @@
 {
-  "checkedAt": "2026-11-28T16:36:22Z",
+  "checkedAt": "2026-11-29T16:41:42Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "Header (wordmark, date 'LØRDAG 28. NOVEMBER'), the 'Kveldsbriefen' editorial line, Uka/Nyheter toggle, 'Direkte nå' section, day groupings and footer all intact and correctly aligned at all three widths (375/393/900).",
-    "Channels shown are all Norwegian (TV 2 Play, Viaplay, TV3, incl. '+1' simulcast tags) or an honest faint '–' when unknown (e.g. several same-time Bundesliga kickoffs) — no foreign broadcasters (FOX/ESPN/Sky) seen anywhere in the agenda.",
-    "No truncated match names: long fixtures (e.g. 'VfB Stuttgart – Eintracht Frankfurt', 'Ipswich Town – Aston Villa') wrap across two lines at 375/393px instead of being cut with an ellipsis, so neither side of a fixture is hidden.",
-    "Club crests, national flags (Norway) and the F1 chequered-flag icon all render as real images, not broken-image glyphs or empty boxes.",
-    "No horizontal overflow or clipped content at the 375px width (checked hardest per the checklist) — single quiet column, generous spacing, nothing touching the screen edge.",
-    "Must-see accent dots appear sparingly (a handful of rows: Kontiolahti biathlon, Arsenal–Man City, Viking–Vålerenga, Molde–Viking, Norge–Romania), not on every row.",
-    "Floating 'Assistent' button rests over a mid-agenda row at some scroll positions at 375/900px — sanctioned per DESIGN.md, not flagged. Confirmed it does NOT cover the last agenda row or the footer: at the true bottom of the page at both 375px and 900px, the footer ('Oppdatert 28.11.2026', 'Abonner i kalender', ops links, AI-budsjett line) is fully visible and unobstructed.",
-    "Footer AI-budsjett line reads 'AI-budsjett: uke 43% · økt ?%' — the literal '?%' looks like a missing/unavailable data value rather than a layout defect (text renders fine, just an unresolved figure); flagging as a note rather than a finding since it reads as a data-availability issue, not something visual-qa can confirm is wrong without checking the usage data."
+    "Header (SPORTIVISTA wordmark, date 'SØNDAG 29. NOVEMBER', theme toggle), the live-now line ('Qatar Airways Qatar Grand Prix' / Kristiansand biathlon sprint shown as in-progress), the 'I DAG' quick list, and day-grouped agenda through early December all render and are correctly aligned at 375/393/900px.",
+    "No match-name truncation observed: fixtures like 'SC Freiburg - RB Leipzig', 'Borussia Dortmund - Bayer Leverkusen', 'Brighton & Hove Albion - Newcastle United' read in full at all widths, both sides of each fixture visible — the 'Brazil - Nor…' failure mode this checklist calls out was not seen.",
+    "Channels shown are Norwegian where present (TV 2 Play, Viaplay) with an honest faint '–' on rows without a resolved channel (several same-time Bundesliga/LaLiga kickoffs); no foreign broadcaster (FOX/ESPN/Sky) seen.",
+    "Club crests, country/competition icons render as real small images, not broken-image glyphs or empty boxes, across all three widths.",
+    "No horizontal overflow or edge-clipped content at 375px (checked hardest per the checklist) — single quiet column, day headings ('I MORGEN', 'TIRSDAG 1. DESEMBER', etc.) and footer intact.",
+    "Floating 'Assistent' button is visible resting over a mid-agenda row in the 900px full-page capture; per DESIGN.md this is by-design (fixed bottom-trailing button, agenda scrolls under it) and not flagged. Checked the true end of the page at all three widths — the last agenda/news row and the footer are NOT covered, satisfying the one hard guarantee (DESIGN.md: never occludes the last row or footer).",
+    "Screenshots are very tall full-page captures (one day spans Nov 29 - Dec 7) rendered at high compression for review; fine-grained detail (e.g. whether a specific crest asset is pixel-correct, or sub-pixel alignment) is harder to verify at this scale than a single-viewport shot, though nothing wrong was visible at the resolution available."
   ]
 }
