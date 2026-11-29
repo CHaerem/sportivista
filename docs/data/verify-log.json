@@ -1,14 +1,13 @@
 {
-	"runAt": "2026-11-28T14:25:30.000Z",
-	"checked": 6,
-	"confirmed": 5,
-	"amended": 1,
-	"removed": 0,
-	"notes": [
-		"Håndball EM 2026 (kvinner), Norge–Romania 4.12 (id 55486346f984): AMENDED. Dette var den eneste ikke-verifiserte kandidaten i vinduet. Tid bekreftet 20:00 norsk tid (21:00 EET Cluj-Napoca = 20:00 CET = 19:00 UTC) mot EHF offisielle avsparkstider + VG sendeskjema + tvkampen. Streaming innsnevret fra den tentative to-kanals-lista (TV 2 Play + Viaplay) til Viaplay (lineær TV3): VG sendeskjema og tvkampen enige om at akkurat denne åpningskampen går på Viaplay, ikke TV 2 (Norge–Sveits 6.12 går derimot på TV 2). Provenance.streaming oppgradert til basis official; summary oppdatert.",
-		"Lagt til Handball-seksjon i norwegian-rights-skillen: EHF EURO/IHF VM deles per kamp mellom TV 2/TV 2 Play og Viaplay/TV3 fra des. 2026 (NRK kun radio), med den kjente kampsplitten for Norges gruppe B. Varig rettighetsfaktum, derfor skrevet til skillen i samme commit.",
-		"De øvrige 5 kandidatene (Kontiolahti skiskyting mix 28.11 + sprinter 29.11, F1 Qatar kvalik 28.11) ble fullverifisert med full provenance 27.11 (< 24 t siden) og står uendret confirmed — ingen rettighets- eller tidsendringer funnet siden.",
-		"Ingen in-progress fleredagers golf/tennis/sykkel-turneringer å sjekke deltakelse på (WP-95). Håndballkampen er gruppespill med kjente lag (homeTeam/awayTeam satt) — ikke en tom-men-avgjort knockout (WP-116), participants forblir [] korrekt.",
-		"3 kalibreringslinjer lagt til: eurohandball.com (time, agreed, boardWasProvisional), vg.no + tvkampen.com (streaming, source korrigerte provisorisk board → boardWasProvisional true)."
-	]
+  "runAt": "2026-11-29T14:30:00Z",
+  "checked": 2,
+  "confirmed": 2,
+  "amended": 0,
+  "removed": 0,
+  "notes": [
+    "2 kandidater i neste 7 dager (begge ai-research, confidence medium): biathlon Kontiolahti sprint kvinner (i dag 29.11) og håndball EM Norge–Romania (4.12). Ingen tentative kanaler, ingen tomme beslutta knockouts, ingen pågående fleredagersturnering med norske utøvere å status-sjekke (WP-95).",
+    "Biathlon Kontiolahti sprint 7,5 km kvinner 29.11: CONFIRMED. Starttid 17.55 lokal (EET) = 15.55 UTC bekreftet mot arrangørens offisielle program (kontiolahtibiathlon.com, primary/klokkesetter) på selve løpsdagen — matcher boardet eksakt. Søskentider (menn sprint 14.00) bekrefter EET. Streaming TV 2 Play står (NTB-pressemelding 21.11: verdenscupen deles kun TV 2/NRK). Oppdaterte summary (fjernet 'provisorisk'-formulering, nå bekreftet nær rennet). Pre-event, ikke pågående, så ingen utøver-status å verifisere.",
+    "Håndball EHF EURO 2026 (kvinner) Norge–Romania 4.12: CONFIRMED (re-bekreftelse av gårsdagens amendment). Kamp fredag 4.12 kl 20.00 norsk tid (19.00 UTC), BTarena Cluj-Napoca, på TV3/Viaplay — bekreftet mot tvkampen (matcher boardet eksakt). Ingen endring; bumpet verifiedAt + provenance retrievedAt.",
+    "Kalibrering: 4 linjer lagt til (2 biathlon time, 2 håndball streaming/time), alle agreed:true mot solide verdier (boardWasProvisional:false — boardet var allerede korrekt)."
+  ]
 }
