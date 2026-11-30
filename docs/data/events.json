@@ -3798,12 +3798,7 @@
     "participants": [],
     "streaming": [
       {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
-      },
-      {
-        "platform": "TV 2 Play",
+        "platform": "TV 2 / TV 2 Play",
         "url": "https://play.tv2.no/sport",
         "urlKind": "landing"
       }
@@ -3816,25 +3811,32 @@
       "catalog.json#tier2.tournaments",
       "https://ehfeuro.eurohandball.com/news/en/ehf-confirms-throw-off-times-for-women-s-ehf-euro-2026/",
       "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
-      "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/"
+      "https://www.vg.no/sport/i/jvR5wL/haandball-em-2026-kvinner-program-og-sendeskjema"
     ],
     "provenance": {
       "time": {
         "sourceId": "eurohandball",
         "url": "https://ehfeuro.eurohandball.com/news/en/ehf-confirms-throw-off-times-for-women-s-ehf-euro-2026/",
         "basis": "secondary",
-        "retrievedAt": "2026-11-04T00:55:00Z",
-        "note": "EHF (eurohandball.com) arrangerer EM og bekrefter avsparkstidene: gruppe B i Cluj-Napoca spiller 18:30/21:00 lokal (EET, UTC+2 i des.) = 17:30/20:00 CET. Norge ligger i 21:00-EET/20:00-CET-slotten hver kampdag (EHF + Wikipedia enige, uavhengig write-time fact-check CONFIRMED). 20:00 CET = 19:00 UTC."
+        "retrievedAt": "2026-11-30T17:14:00Z",
+        "note": "EHF (eurohandball.com) bekrefter avsparkstidene for Women's EHF EURO 2026: gruppe B i Cluj-Napoca spiller 18:30/21:00 lokal (EET, UTC+2 des.). Norge-Sveits ligger i 21:00 EET = 20:00 CET = 19:00 UTC. Re-bekreftet (verify 30.11) mot VG sendeskjema + Allente (begge 20:00 norsk tid)."
       },
       "streaming": {
-        "sourceId": "viaplay",
-        "url": "https://viaplay.no",
+        "sourceId": "tv2",
+        "url": "https://www.vg.no/sport/i/jvR5wL/haandball-em-2026-kvinner-program-og-sendeskjema",
         "basis": "secondary",
-        "retrievedAt": "2026-11-04T00:55:00Z",
-        "note": "handball.no + allente.no: EM/VM deles fra des. 2026 mellom TV3/Viaplay og TV 2/TV 2 Play i Norge; eksakt kamp-for-kamp-split ikke publisert ennå → list begge, verify firmer per kamp."
+        "retrievedAt": "2026-11-30T17:14:00Z",
+        "note": "Bekreftet (verify 30.11): Norge-Sveits 6.12 sendes på TV 2 (Direkte + TV 2 Play), IKKE Viaplay - VG sendeskjema + Allente + Strim enige (Strim: Norges kamper på TV 2 Direkte på TV 2-dagene, TV3 på Viaplay-dagene). TV2/Viaplay-delingen av EM/VM er per kamp; denne kampen ligger på TV 2-halvdelen (Norge-Romania 4.12 gikk på Viaplay/TV3). Innsnevret fra den tentative 'begge kanaler'-lista."
       }
     },
-    "summary": "Norge er regjerende europamester (gull i 2024) og toppseedet i gruppe B, som spilles i BTarena i Cluj-Napoca, Romania.\n\nAndre gruppespillkamp mot Sveits søndag 6. desember kl. 20.00 (norsk tid), BTarena Cluj-Napoca.\n\nNorsk visning delt TV3/Viaplay + TV 2/TV 2 Play (handball.no) — kanal per kamp bekreftes av verify.",
+    "summary": "Norge er regjerende europamester (gull i 2024) og toppseedet i gruppe B, som spilles i BTarena i Cluj-Napoca, Romania.\n\nAndre gruppespillkamp mot Sveits søndag 6. desember kl. 20.00 (norsk tid), BTarena Cluj-Napoca.\n\nNorsk visning: TV 2 (Direkte + TV 2 Play) - bekreftet mot VGs sendeskjema. TV2/Viaplay deler EM per kamp; denne ligger på TV 2-dagen.",
+    "verifiedAt": "2026-11-30T17:14:00Z",
+    "verificationStatus": "amended",
+    "verificationSources": [
+      "https://www.vg.no/sport/i/jvR5wL/haandball-em-2026-kvinner-program-og-sendeskjema",
+      "https://www.allente.no/sport/handball/em/",
+      "https://ehfeuro.eurohandball.com/news/en/ehf-confirms-throw-off-times-for-women-s-ehf-euro-2026/"
+    ],
     "id": "e6a214228898",
     "awayTeamEntityId": "sveits-herrelandslag-i-handball"
   },

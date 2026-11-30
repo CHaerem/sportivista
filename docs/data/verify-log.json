@@ -1,13 +1,14 @@
 {
-  "runAt": "2026-11-29T14:30:00Z",
+  "runAt": "2026-11-30T17:14:00Z",
   "checked": 2,
-  "confirmed": 2,
-  "amended": 0,
+  "confirmed": 1,
+  "amended": 1,
   "removed": 0,
   "notes": [
-    "2 kandidater i neste 7 dager (begge ai-research, confidence medium): biathlon Kontiolahti sprint kvinner (i dag 29.11) og håndball EM Norge–Romania (4.12). Ingen tentative kanaler, ingen tomme beslutta knockouts, ingen pågående fleredagersturnering med norske utøvere å status-sjekke (WP-95).",
-    "Biathlon Kontiolahti sprint 7,5 km kvinner 29.11: CONFIRMED. Starttid 17.55 lokal (EET) = 15.55 UTC bekreftet mot arrangørens offisielle program (kontiolahtibiathlon.com, primary/klokkesetter) på selve løpsdagen — matcher boardet eksakt. Søskentider (menn sprint 14.00) bekrefter EET. Streaming TV 2 Play står (NTB-pressemelding 21.11: verdenscupen deles kun TV 2/NRK). Oppdaterte summary (fjernet 'provisorisk'-formulering, nå bekreftet nær rennet). Pre-event, ikke pågående, så ingen utøver-status å verifisere.",
-    "Håndball EHF EURO 2026 (kvinner) Norge–Romania 4.12: CONFIRMED (re-bekreftelse av gårsdagens amendment). Kamp fredag 4.12 kl 20.00 norsk tid (19.00 UTC), BTarena Cluj-Napoca, på TV3/Viaplay — bekreftet mot tvkampen (matcher boardet eksakt). Ingen endring; bumpet verifiedAt + provenance retrievedAt.",
-    "Kalibrering: 4 linjer lagt til (2 biathlon time, 2 håndball streaming/time), alle agreed:true mot solide verdier (boardWasProvisional:false — boardet var allerede korrekt)."
+    "2 kandidater i neste 7 dager (begge ai-research, confidence medium): håndball EHF EURO 2026 (kvinner) Norge–Romania (4.12) og Norge–Sveits (6.12), begge BTarena Cluj-Napoca. Ingen pågående fleredagersturnering med norske utøvere å status-sjekke (WP-95), ingen tomme beslutta knockouts (gruppespill, lagene allerede satt via homeTeam/awayTeam).",
+    "Håndball Norge–Sveits 6.12: AMENDED. Streaming var den tentative 'Viaplay + TV 2 Play'-lista; VGs offisielle sendeskjema (nyeste kilde) + Allente + Strim er enige om at kampen går på TV 2 (Direkte + TV 2 Play), IKKE Viaplay — TV2/Viaplay deler EM per kamp og denne ligger på TV 2-dagen (Norge–Romania 4.12 gikk derimot på Viaplay/TV3). Innsnevret streaming til én TV 2-oppføring, stamplet provenance.streaming (sourceId tv2, basis secondary mot VG), oppdaterte summary (fjernet 'kanal per kamp bekreftes av verify'). Samsvarer med norwegian-rights-skillens split (verifisert 28.11, allerede korrekt — ingen skill-endring nødvendig).",
+    "Håndball Norge–Romania 4.12: CONFIRMED (re-bekreftelse). VGs sendeskjema bekrefter Viaplay (TV3) kl 20.00 norsk tid = 19.00 UTC — boardet (innsnevret 28–29.11) matcher eksakt. Ingen endring.",
+    "Tid bekreftet for begge: EHF-avsparkstidene (gruppe B Cluj-Napoca, Norge-slotten 21:00 EET = 20:00 CET = 19:00 UTC) stemmer med boardet og VGs 20.00 norsk tid.",
+    "Kalibrering: 5 linjer lagt til. 3 streaming (vg.no/allente.no agreed:false boardWasProvisional:true — kildene korrigerte en tentativ gjetning til TV 2, dvs. kildene var riktige; vg.no Romania agreed:true boardWasProvisional:false). 2 time (vg.no + eurohandball.com, begge agreed:true)."
   ]
 }
