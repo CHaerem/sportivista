@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:04:30.062Z",
+  "generatedAt": "2026-11-30T16:33:18.710Z",
   "windowDays": 14,
   "ports": {
     "coverage": "red",
@@ -21,78 +21,85 @@
     "coverageContracts": true
   },
   "coverage": {
-    "openGaps": 9,
+    "openGaps": 10,
     "bySeverity": {
-      "high": 5,
+      "high": 6,
       "medium": 2,
       "low": 2
     },
-    "oldestGapAgeDays": 33.73,
+    "oldestGapAgeDays": 34.29,
     "escalatable": 8,
-    "catalogMatched": 7,
-    "auditedAt": "2026-11-29T13:30:00Z",
+    "catalogMatched": 6,
+    "auditedAt": "2026-11-30T14:56:00Z",
     "gaps": [
       {
-        "interest": "Langrenn — FIS verdenscup: Ruka-åpningen (27.–29. nov) gikk HELT utenom tavla, og desember-fortsettelsen (Trondheim/Granåsen + Davos) er heller ikke boardet",
+        "interest": "Skiskyting — IBU verdenscup: Kontiolahti-åpningen er forbi og tavla har NULL kommende skiskyting; neste stopp Hochfilzen 4.–6. des (+ Annecy–Le Grand Bornand 10.–13.) mangler",
         "severity": "high",
-        "ageDays": 32.72,
-        "recurrences": 30,
+        "ageDays": 0.07,
+        "recurrences": 0,
         "catalogMatched": false
       },
       {
-        "interest": "Alpint — Verdenscup Copper Mountain (menn) + Killington (kvinner) 28.–29. nov gikk utenom tavla; desember (Beaver Creek + Val d'Isère) heller ikke boardet",
+        "interest": "Langrenn — FIS verdenscup: tavla har NULL kommende langrenn; Trondheim/Granåsen (~1.–6. des) + Davos 11.–13. des mangler",
         "severity": "high",
-        "ageDays": 33.73,
+        "ageDays": 33.28,
         "recurrences": 31,
         "catalogMatched": false
       },
       {
-        "interest": "Hopp — FIS verdenscup: Ruka 28.–29. nov gikk utenom tavla; neste VC-stopp i desember heller ikke boardet",
+        "interest": "Alpint — FIS verdenscup: tavla har NULL kommende alpint; Beaver Creek menn 3.–6. des + kvinner 11.–13. + Val d'Isère menn 12.–13. mangler",
         "severity": "high",
-        "ageDays": 7.66,
+        "ageDays": 34.29,
+        "recurrences": 32,
+        "catalogMatched": false
+      },
+      {
+        "interest": "Hopp — FIS verdenscup: tavla har NULL kommende hopp; neste VC-stopp(er) i desember mangler (hopp har INGEN kontrakt-floor)",
+        "severity": "high",
+        "ageDays": 8.22,
+        "recurrences": 8,
+        "catalogMatched": false
+      },
+      {
+        "interest": "CS2 — PGL Major Singapore 2026 i sluttspill-fasen (Stage 3 2.–7. des, sluttspill 10.–13. des) med tracked katalog-lag, mens tavla er tom OG fetcheren er død (FORVERRET til 40 retains)",
+        "severity": "high",
+        "ageDays": 7.18,
         "recurrences": 7,
         "catalogMatched": true
       },
       {
-        "interest": "CS2 — PGL Major Singapore 2026 pågår (Stage 2 + sluttspill 2.–13. des) med tracked katalog-lag, mens tavla er tom OG fetcheren er død (FORVERRET til 37 retains)",
+        "interest": "Håndball — domestisk toppserie (Elkjøp-ligaen menn + kvinner) + EHF CL HELT fraværende; strukturelt tom tavle mellom hver research-kadence",
         "severity": "high",
-        "ageDays": 6.62,
-        "recurrences": 6,
-        "catalogMatched": true
-      },
-      {
-        "interest": "Håndball — domestisk toppserie (Elkjøp-ligaen menn + kvinner) HELT fraværende; strukturelt tom tavle mellom hver research-kadence",
-        "severity": "high",
-        "ageDays": 14.64,
-        "recurrences": 14,
+        "ageDays": 15.2,
+        "recurrences": 15,
         "catalogMatched": true
       },
       {
         "interest": "Sjakk-VM — Gukesh–Sindarov PÅGÅR i Genève, men kun parti 1 (24. nov) er boardet; daglige partier gjennom desember mangler",
         "severity": "medium",
-        "ageDays": 0.57,
-        "recurrences": 0,
+        "ageDays": 1.13,
+        "recurrences": 1,
         "catalogMatched": true
       },
       {
         "interest": "Sjakk — Magnus Carlsen (tracked athlete) uten kommende event på tavla; neste bekreftede fixture London Chess Classic SUPER RAPID 5.–6. des",
         "severity": "medium",
-        "ageDays": 8.67,
-        "recurrences": 8,
+        "ageDays": 9.23,
+        "recurrences": 9,
+        "catalogMatched": true
+      },
+      {
+        "interest": "Håndball — NM-cupen menn FINALE (Bergen vs Elverum, Oslo Spektrum ~28. des) nå akkurat innenfor horisonten",
+        "severity": "low",
+        "ageDays": 18.23,
+        "recurrences": 17,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — EHF EURO 2026 kvinner: mellomrunden (Norge) ~10.–16. des mangler bak tavlas horisont-kant",
         "severity": "low",
-        "ageDays": 11.57,
-        "recurrences": 11,
-        "catalogMatched": true
-      },
-      {
-        "interest": "Håndball — NM-cupen menn FINALE (Bergen vs Elverum, Oslo Spektrum ~28. des)",
-        "severity": "low",
-        "ageDays": 17.67,
-        "recurrences": 16,
+        "ageDays": 12.13,
+        "recurrences": 12,
         "catalogMatched": true
       }
     ]
@@ -103,17 +110,10 @@
     "nearTermAmended": 0,
     "verifyRunAt": "2026-11-29T14:30:00Z",
     "windowRate": 0.01,
-    "windowChecks": 77,
+    "windowChecks": 70,
     "windowAmendments": 1,
     "windowCorrections": 7,
     "byDay": [
-      {
-        "date": "2026-11-16",
-        "checks": 7,
-        "amendments": 0,
-        "corrections": 0,
-        "rate": 0
-      },
       {
         "date": "2026-11-17",
         "checks": 7,
@@ -209,26 +209,26 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-11-30T03:04:27.160Z",
+    "buildCheckedAt": "2026-11-30T16:33:14.982Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-11-29T21:35:47.527Z",
-    "manifestAgeHours": 5.48,
+    "manifestGeneratedAt": "2026-11-30T03:04:31.711Z",
+    "manifestAgeHours": 13.48,
     "staleFiles": [
       {
         "file": "esports.json",
         "sourceLastUpdated": "2026-11-19T10:58:12.239Z",
-        "ageHours": 256.1
+        "ageHours": 269.59
       },
       {
         "file": "tracked.json",
         "sourceLastUpdated": "2026-11-17T23:40:00Z",
-        "ageHours": 291.41
+        "ageHours": 304.89
       }
     ]
   },
   "participantStatus": {
     "checkedAt": "2026-11-29T14:30:00Z",
-    "verifyAgeHours": 12.58,
+    "verifyAgeHours": 26.06,
     "corrections": 1,
     "unresolved": 0,
     "signals": [
@@ -239,6 +239,6 @@
     "total": 9,
     "inSeason": 6,
     "breached": [],
-    "generatedAt": "2026-11-30T03:04:30.061Z"
+    "generatedAt": "2026-11-30T16:33:18.709Z"
   }
 }
