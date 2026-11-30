@@ -1,14 +1,14 @@
 {
-  "runAt": "2026-11-29T16:45:00Z",
+  "runAt": "2026-11-30T20:50:00Z",
   "action": "none",
   "pr": null,
   "fixed": [],
   "notes": [
-    "visual-qa-log.json verdict is \"pass\" with an empty findings[] array (checked 2026-11-29T16:41:42Z) — no high/medium rendering issues to fix.",
-    "Reviewer confirmed at 375/393/900: header (SPORTIVISTA wordmark, 'SØNDAG 29. NOVEMBER', theme toggle), the 'Direkte nå' live line (Qatar GP / Kristiansand biathlon sprint), the 'I DAG' quick list and the day-grouped agenda through early December all render and align correctly.",
-    "No match-name truncation: 'SC Freiburg - RB Leipzig', 'Borussia Dortmund - Bayer Leverkusen', 'Brighton & Hove Albion - Newcastle United' read in full at all widths — the 'Brazil - Nor…' failure mode was not seen.",
-    "Only Norwegian channels shown where present (TV 2 Play, Viaplay) with an honest faint '–' on rows without a resolved channel; no foreign broadcaster seen. Crests/competition icons render as real images, not broken-image glyphs.",
-    "No horizontal overflow or edge-clipped content at 375px; single quiet column, day headings and footer intact. Floating 'Assistent' button does not occlude the last row or footer (DESIGN.md hard guarantee satisfied).",
+    "visual-qa-log.json verdict is \"pass\" with an empty findings[] array (checked 2026-11-30T20:44:33Z) — no high/medium rendering issues to fix.",
+    "Reviewer confirmed at 375/393/900: header (SPORTIVISTA wordmark, 'SØNDAG 30. NOVEMBER', Følg/Nyheter toggle), the live-now line (Cagliari - AC Milan / Espanyol - Getafe in-progress), the 'I DAG' quick list and the day-grouped agenda through 6. desember all render and stay aligned.",
+    "No match-name truncation: 'Nottingham Forest - Brighton & Hove Albion', 'Newcastle United - Manchester United', 'Athletic Club - Real Madrid' read in full at every width, both sides visible.",
+    "Only Norwegian channels shown where present (TV 2 Play, Viaplay) with an honest faint '-' on rows without a resolved channel; no foreign broadcaster seen. No broken-image glyphs visible.",
+    "No horizontal overflow or edge-clipped content at 375px; single quiet column, day headings and footer intact. Floating 'Assistent' button does not occlude the last agenda row ('Atlético Madrid - Real Betis') or the footer (DESIGN.md hard guarantee satisfied).",
     "Exiting cleanly per ui-fix 'When to act' step 1; no branch or PR opened."
   ]
 }
