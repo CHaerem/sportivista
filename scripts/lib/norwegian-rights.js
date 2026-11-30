@@ -255,10 +255,22 @@ export function norwegianRights(ev) {
 	// research/verify value survive, the same guess-no-more principle as the
 	// UEFA-qualifier and golf carve-outs above.
 	if (/biathlon|skiskyting|alpine|alpint/.test(`${sport} ${hay}`)) return [];
-	// Cross-country, ski jumping and nordic combined at the Norwegian-venue season
-	// openers remain NRK (web-verified 2026-11: Beitostølen 20.–22. + Ruka langrenn,
-	// Lillehammer hopp 20.–22., all NRK). Keep the confident NRK default for these.
-	if (/cross-country|langrenn|nordic|ski jump|hopp/.test(`${sport} ${hay}`)) return [CH.nrk];
+	// Cross-country, ski jumping and nordic combined — ALSO split for 2026/27, so no
+	// longer a confident NRK default. Through 2025/26 these were wholesale NRK, which
+	// justified the old flat `return [CH.nrk]` for the Norwegian-venue season openers
+	// (Beitostølen cross-country + Lillehammer ski-jump, 20.–23. nov, NRK). But from
+	// 2026/27 TV 2 + Viaplay share the FIS World Cup: the OVERSEAS rounds go to TV 2
+	// Play / Viaplay (split per weekend) while races IN NORWAY stay NRK (NTB press
+	// release kommunikasjon.ntb.no/pressemelding/18377092 + TV 2's own 2026/27 winter
+	// release 19113452; see the "Winter sports" section of the norwegian-rights skill).
+	// With the Norwegian-venue openers now past, the rest of the season is venue-split
+	// and WHICH channel is not knowable from the sport alone — exactly the biathlon/
+	// alpine case above. The flat NRK default silently clobbered the researched TV 2
+	// Play/Viaplay channel on every static rebuild for an overseas round (the
+	// "venue-blind vinter→NRK-klobb" flagged across research-log/coverage-audit). So
+	// DECLINE to guess here too and let the research/verify per-weekend value survive,
+	// the same guess-no-more principle as the biathlon/alpine carve-out above.
+	if (/cross-country|langrenn|nordic|ski jump|hopp/.test(`${sport} ${hay}`)) return [];
 	// chess has no Norwegian TV rights — Sjakk-NM streams on Direktesport/Lichess,
 	// international chess (EWC etc.) on Chess.com/Twitch/YouTube. Keep the event's
 	// own free streams (handled in normalizeStreaming) rather than guessing a channel.

@@ -59,10 +59,21 @@ describe("norwegianRights", () => {
 		expect(norwegianRights({ sport: "alpine", title: "FIS verdenscup alpint — Gurgl slalåm" })).toEqual([]);
 		expect(norwegianRights({ sport: "alpine", tournament: "Levi slalom" })).toEqual([]);
 	});
-	it("cross-country / ski jumping / nordic combined → still NRK (Norwegian-venue openers web-verified 2026-11)", () => {
-		expect(norwegianRights({ sport: "cross-country", title: "Beitostølen 10 km klassisk" })[0].platform).toBe("NRK");
-		expect(norwegianRights({ sport: "ski jump", title: "Lillehammer HS140" })[0].platform).toBe("NRK");
-		expect(norwegianRights({ sport: "nordic combined", title: "Ruka" })[0].platform).toBe("NRK");
+	it("cross-country / ski jumping / nordic combined → decline to guess (2026/27 TV 2 + Viaplay share overseas rounds, per weekend)", () => {
+		// Through 2025/26 these were wholesale NRK, but from 2026/27 TV 2 + Viaplay share
+		// the FIS World Cup: overseas rounds → TV 2 Play / Viaplay (per weekend), races in
+		// Norway → NRK. With the Norwegian-venue openers (Beitostølen, Lillehammer) past,
+		// WHICH channel is not knowable from the sport alone — like biathlon/alpine — so a
+		// flat NRK default would clobber the researched overseas channel. Stand down.
+		expect(norwegianRights({ sport: "cross-country", title: "Ruka 10 km klassisk" })).toEqual([]);
+		expect(norwegianRights({ sport: "ski jump", title: "Engelberg HS140" })).toEqual([]);
+		expect(norwegianRights({ sport: "nordic combined", title: "Lillehammer" })).toEqual([]);
+	});
+	it("winter sports keep their researched overseas channel through normalizeStreaming (no NRK clobber)", () => {
+		// End-to-end: a researched Viaplay value for an overseas cross-country round
+		// survives instead of being forced to NRK by the old flat default.
+		const s = normalizeStreaming({ sport: "cross-country", title: "FIS VC Davos", streaming: [{ platform: "Viaplay" }] });
+		expect(s.map((c) => c.platform)).toEqual(["Viaplay"]);
 	});
 	it("biathlon keeps its researched TV 2 Play channel through normalizeStreaming (no NRK clobber)", () => {
 		// The end-to-end fix: a researched TV 2 Play survives instead of being forced to NRK.
