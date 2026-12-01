@@ -1,0 +1,11 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["local>CHaerem/Homelab//renovate/default"],
+  "packageRules": [
+    {
+      "description": "Workflows are a protected path here (scripts/merge-gate.js): never auto-merged",
+      "matchManagers": ["github-actions"],
+      "automerge": false
+    }
+  ]
+}
