@@ -1,84 +1,84 @@
 {
-  "auditedAt": "2026-11-30T14:56:00Z",
+  "auditedAt": "2026-12-01T11:05:00Z",
   "horizonDays": 28,
   "gaps": [
     {
-      "interest": "Skiskyting — IBU verdenscup: Kontiolahti-åpningen er forbi og tavla har NULL kommende skiskyting; neste stopp Hochfilzen 4.–6. des (+ Annecy–Le Grand Bornand 10.–13.) mangler",
-      "whatsMissing": "Tavlas siste skiskyting var Kontiolahti-sprintene 29. nov (nå forbi). Ingen kommende IBU-renn boardet. Neste stopp Hochfilzen (AUT) 4.–6. des (sprinter fre, jaktstarter lør, stafetter søn) — innen horisont, ~4–6 d ut — og deretter Annecy–Le Grand Bornand (FRA) 10.–13. des før julepausen. Ingen av dem er på tavla.",
-      "why": "Pass A (imminent) + B. Skiskyting er catalog-tier1 (wholesale) UTEN statisk fetcher; biathlon:world-cup-kontrakten aktiveres mekanisk 1. des (I MORGEN) — fanget IKKE denne 30.-nov-stillingen → research-avhengig kadens-fyll. Kontiolahti-åpningen ble boardet (research traff kadensen DEN helgen), men fortsettelsen falt gjennom så snart åpningshelgen var over — samme svikt som de andre vintergrenene. NY som eksplisitt gap denne kjøringen (sto som 'covered well' forrige run da Kontiolahti-sprintene fortsatt var kommende). Web-bekreftet mot proxcskiing + snowtrex: Hochfilzen 4.–6. des, Annecy 10.–13.",
+      "interest": "Skiskyting — IBU verdenscup: KONTRAKT-BRUDD. Tavla har NULL kommende skiskyting; Hochfilzen 4.–6. des (+ Le Grand-Bornand 8.–13.) mangler",
+      "whatsMissing": "Tavlas siste skiskyting var Kontiolahti-åpningen (nå forbi). Ingen kommende IBU-renn boardet. Neste stopp Hochfilzen (AUT) 4.–6. des — ~3–5 d ut, innen imminent: kvinne-/mannssprint fre 4., jaktstarter lør 5., stafetter søn 6. (start-tider ~11:25/14:15 CET). Deretter Le Grand-Bornand (FRA) 8.–13. des før julepausen. Ingen av dem er på tavla.",
+      "why": "Pass A (imminent) + kontrakt-brudd. Skiskyting er catalog-tier1 (wholesale) UTEN statisk fetcher; biathlon:world-cup-kontrakten aktiverte seg mekanisk 1. des (I DAG) og rapporterer nå status 'breached' (0 av min 1 innen 28 d) → coverage-gaps fyrer kind:contract-breach (high) — det predikerte bruddet fra gårsdagens audit inntraff presist. Web re-bekreftet mot proxcskiing (full program/start-tider Hochfilzen 4.–6. des) + allsportdb + Eurovision Sport.",
       "corroboration": [
         "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-        "https://www.snowtrex.co.uk/magazine/event/biathlon-world-cup/"
+        "https://allsportdb.com/Events/2027-Biathlon-World-Cup-20608"
       ],
       "suggestedSource": "https://www.biathlonworld.com/en/calendar",
       "severity": "high",
       "firstSeen": "2026-11-30T14:56:00Z",
-      "recurrences": 0,
-      "note": "NYTT gap. Fra 1. des aktiveres biathlon:world-cup-kontrakten mekanisk → hvis tavla fortsatt er tom i morgen fyrer coverage-gaps et kind:contract-breach (high) for skiskyting. Research bør boarde Hochfilzen 4.–6. des NÅ (ikke vente på kontrakt-bruddet). Kanal: NRK har tradisjonelt skiskyting-VC i Norge; verify bekrefter NRK vs Viaplay/Vsport under ny 2026/27-rettighetsdeling."
+      "recurrences": 1,
+      "note": "Carry-forward 30.11→01.12 (recurrences 0→1). NÅ ET MEKANISK KONTRAKT-BRUDD (biathlon:world-cup aktivert 1. des, status 'breached') — går rett inn som high per WP-243. Verifiser mot den navngitte autoriteten (ibu, skiskytterforbundet). Research bør boarde Hochfilzen 4.–6. des NÅ. Kanal: NRK har tradisjonelt skiskyting-VC i Norge; verify bekrefter NRK vs Viaplay/Vsport under 2026/27-rettighetsdelingen."
     },
     {
-      "interest": "Langrenn — FIS verdenscup: tavla har NULL kommende langrenn; Trondheim/Granåsen (~1.–6. des) + Davos 11.–13. des mangler",
-      "whatsMissing": "Tavlas siste langrenn er fortsatt Beitostølen (nasjonal åpning 20.–22. nov); Ruka-åpningen (27.–29.) gikk utenom og er nå forbi. Desember-stoppene innen horisont mangler alle: Trondheim/Granåsen (kildespik: FasterSkier 1.–3. des vs FIS-utkast/VisitNorway/snowtrex 4.–6. des) + Davos 11.–13. des.",
-      "why": "Pass A/B. Langrenn er catalog-tier1 (wholesale) UTEN statisk fetcher; cross-country:world-cup-kontrakten aktiveres mekanisk 1. des (I MORGEN) — fanget IKKE 30.-nov-stillingen → research-avhengig kadens-fyll. SYV deep-eskaleringer på rad (recurrences 30→31) har ikke boardet dette hullet. Web re-bekreftet mot proxcskiing (Davos 11.–13.) + FasterSkier/VisitNorway (Trondheim-datoen spriker 1.–3. vs 4.–6.).",
+      "interest": "Langrenn — FIS verdenscup: KONTRAKT-BRUDD. Tavla har NULL kommende langrenn; Trondheim/Granåsen 4.–6. des + Davos 11.–13. des mangler",
+      "whatsMissing": "Tavlas siste langrenn er fortsatt Beitostølen (nasjonal åpning 20.–22. nov); Ruka-åpningen gikk utenom og er nå forbi. Desember-stoppene innen horisont mangler: Trondheim/Granåsen 4.–6. des (skiforbundet.no bekrefter 20km skiathlon søn 6. des) + Davos (SUI) 11.–13. des.",
+      "why": "Pass A (imminent) + kontrakt-brudd. Langrenn er catalog-tier1 (wholesale) UTEN statisk fetcher; cross-country:world-cup-kontrakten aktiverte seg mekanisk 1. des (I DAG) og rapporterer status 'breached' → coverage-gaps fyrer kind:contract-breach (high). NRK-RSS i dag bekrefter at Trondheim-helgen pågår (Heidi Weng friskmeldt 'stiller i Trondheim', Slind usikker 'om hun går i Granåsen', Bolsjunov utestengt fra VC). Web re-bekreftet mot skiforbundet.no + VisitNorway (Trondheim 4.–6.) + proxcskiing (Davos 11.–13.).",
       "corroboration": [
-        "https://www.proxcskiing.com/traditional-skiing/cross-country-world-cup-complete-program-for-davos-2/",
+        "https://www.skiforbundet.no/globalassets/04-gren---medier/langrenn/04-resultater/2025-2026/12-wc-trondheim/20261206-wc-trheim-k20km-skiathlon.pdf",
         "https://www.visitnorway.com/events//fis-world-cup-trondheim-cross-country-skiing-and-combined/505888/"
       ],
       "suggestedSource": "https://www.fis-ski.com/cross-country/",
       "severity": "high",
       "firstSeen": "2026-10-28T09:45:00Z",
-      "recurrences": 31,
-      "severityBumpedFor": "recall-exhaustion (recurrences 31): tier1-wholesale-sport med HELT tom tavle for kommende langrenn midt i verdenscup-sesongen. SYV deep-eskaleringer på rad boardet ikke hullet. Holdes high.",
-      "note": "Carry-forward 28.10–30.11 (recurrences 30→31). Ruka over → det actionable nå er desember: Trondheim/Granåsen (verify firmer 1.–3. vs 4.–6. des mot FIS) + Davos 11.–13. Fra 1. des aktiveres cross-country-kontrakten → contract-breach-floor fyrer hvis tavla er tom i morgen. KANAL: ny 2026/27-avtale gir Viaplay utlands-VC; Trondheim trolig NRK, Davos Viaplay/Vsport → verify bekrefter per stopp. Nordic combined (katalog-tier1 'nordic') på samme Trondheim-helg og også fraværende — se sourceIssue."
+      "recurrences": 32,
+      "severityBumpedFor": "recall-exhaustion (recurrences 32) + NÅ mekanisk kontrakt-brudd (cross-country:world-cup aktivert 1. des, 'breached'): tier1-wholesale-sport med HELT tom tavle for kommende langrenn midt i verdenscup-sesongen. ÅTTE deep-eskaleringer på rad boardet ikke hullet. Holdes high.",
+      "note": "Carry-forward 28.10→01.12 (recurrences 31→32). Det actionable nå: Trondheim/Granåsen 4.–6. des (skiforbundet bekrefter søn 6. 20km skiathlon) + Davos 11.–13. KANAL: ny 2026/27-avtale gir Viaplay utlands-VC; Trondheim trolig NRK (hjemmerenn), Davos Viaplay/Vsport → verify bekrefter per stopp. Nordic combined (katalog-tier1 'nordic') på samme Trondheim-helg og også fraværende — se sourceIssue (ingen kontrakt-floor for kombinert)."
     },
     {
-      "interest": "Alpint — FIS verdenscup: tavla har NULL kommende alpint; Beaver Creek menn 3.–6. des + kvinner 11.–13. + Val d'Isère menn 12.–13. mangler",
-      "whatsMissing": "Tavlas siste alpint er fortsatt Gurgl (21.–22. nov); Copper Mountain/Killington (28.–29.) gikk utenom og er nå forbi. Desember innen horisont mangler alt: Beaver Creek menn 3.–6. des (DH 3.+4., super-G 5., storslalåm 6.), Beaver Creek kvinner 11.–13. des (DH/DH/super-G), Val d'Isère menn 12.–13. des (storslalåm + slalåm).",
-      "why": "Pass A/B. Alpint er catalog-tier1 (wholesale) UTEN statisk fetcher; alpine:world-cup-kontrakten aktiveres mekanisk 1. des (I MORGEN) — fanget IKKE 30.-nov-stillingen → research-avhengig kadens-fyll. SYV deep-eskaleringer på rad (recurrences 31→32) uten boarding. Web re-bekreftet mot NBC Sports + bcworldcup.com (Beaver Creek 3.–6. menn, 11.–13. kvinner) + PlanetSKI/FIS (Val d'Isère 12.–13.).",
+      "interest": "Alpint — FIS verdenscup: KONTRAKT-BRUDD. Tavla har NULL kommende alpint; Beaver Creek menn 3.–6. des + kvinner 11.–13. + Val d'Isère menn 12.–13. mangler",
+      "whatsMissing": "Tavlas siste alpint er fortsatt Gurgl (21.–22. nov); Copper/Killington gikk utenom og er nå forbi. Desember innen horisont mangler alt: Beaver Creek (Birds of Prey) menn 3.–6. des (utfor 3., utfor 4., super-G 5., storslalåm 6.), Beaver Creek kvinner 11.–13. des (utfor/utfor/super-G), Val d'Isère menn 12.–13. des.",
+      "why": "Pass A (imminent) + kontrakt-brudd. Alpint er catalog-tier1 (wholesale) UTEN statisk fetcher; alpine:world-cup-kontrakten aktiverte seg mekanisk 1. des (I DAG) og rapporterer status 'breached' → coverage-gaps fyrer kind:contract-breach (high). Beaver Creek menn starter OM 2 DAGER (utfor tor 3. des). Web re-bekreftet mot bcworldcup.com (organisatør) + NBC Sports (Beaver Creek menn 3.–6., kvinner 11.–13.).",
       "corroboration": [
-        "https://www.nbcsports.com/olympics/news/alpine-skiing-world-cup-2026-27-schedule-calendar",
-        "https://bcworldcup.com/events/"
+        "https://bcworldcup.com/events/",
+        "https://www.nbcsports.com/olympics/news/alpine-skiing-world-cup-2026-27-schedule-calendar"
       ],
       "suggestedSource": "https://www.fis-ski.com/alpine/",
       "severity": "high",
       "firstSeen": "2026-10-27T09:30:00Z",
-      "recurrences": 32,
-      "severityBumpedFor": "recall-exhaustion (recurrences 32): tier1-wholesale-sport med HELT tom tavle for kommende alpint midt i verdenscup-sesongen. SYV deep-eskaleringer på rad boardet ikke hullet. Holdes high.",
-      "note": "Carry-forward 27.10–30.11 (recurrences 31→32). Copper/Killington over → research bør boarde Beaver Creek menn 3.–6. des NÅ (~3–6 d ut), så Beaver Creek kvinner 11.–13. + Val d'Isère 12.–13. (+ Val Gardena 18.–19. utenfor horisont-kant). Kalenderen fortsatt preliminær (FIS Council) → verify firmer dag-for-dag. Fra 1. des aktiveres alpine-kontrakten → contract-breach-floor fyrer hvis tom i morgen. Kanal: NRK/TV 2/Viaplay-delingen 2026/27 — verify bekrefter."
+      "recurrences": 33,
+      "severityBumpedFor": "recall-exhaustion (recurrences 33) + NÅ mekanisk kontrakt-brudd (alpine:world-cup aktivert 1. des, 'breached'): tier1-wholesale-sport med HELT tom tavle for kommende alpint midt i verdenscup-sesongen, mens Beaver Creek menn starter om 2 dager. ÅTTE deep-eskaleringer på rad boardet ikke hullet. Holdes high.",
+      "note": "Carry-forward 27.10→01.12 (recurrences 32→33). Research bør boarde Beaver Creek menn 3.–6. des NÅ (~2–5 d ut), så kvinner 11.–13. + Val d'Isère 12.–13. (+ Val Gardena 18.–19. på horisont-kant). Kalenderen fortsatt preliminær (FIS Council) → verify firmer dag-for-dag. Kanal: NRK/TV 2/Viaplay-delingen 2026/27 — verify bekrefter."
     },
     {
-      "interest": "Hopp — FIS verdenscup: tavla har NULL kommende hopp; neste VC-stopp(er) i desember mangler (hopp har INGEN kontrakt-floor)",
-      "whatsMissing": "Tavlas siste hopp er fortsatt Lillehammer (20.–22. nov); Ruka (28.–29.) gikk utenom og er nå forbi. Neste VC-stopp(er) i desember innen horisont mangler — søk pinner ikke de tidlige-des-stoppene firmt (Engelberg 19.–20. des bekreftet, men utenfor imminent); research/verify må firme dag-for-dag mot FIS-kalenderen.",
-      "why": "Pass A/B. Hopp er catalog-tier1 (wholesale) UTEN statisk fetcher OG uten authority.json contract-blokk → helt research-avhengig, UTEN noen mekanisk floor (heller ikke 1.-des-aktiveringen de tre andre vintergrenene får). SYV deep-eskaleringer på rad (recurrences 7→8). Søket bekreftet Engelberg 19.–20. des; de tidlige-des-stoppene (som i fjor lå i Wisła/Klingenthal-vinduet) må firmes mot FIS.",
+      "interest": "Hopp — FIS verdenscup: tavla har NULL kommende hopp; Wisła 6. des (imminent) + Titisee-Neustadt 12.–13. + Engelberg 18.–20. mangler (INGEN kontrakt-floor)",
+      "whatsMissing": "Tavlas siste hopp er fortsatt Lillehammer (20.–22. nov); Ruka gikk utenom og er nå forbi. Neste VC-stopp Wisła (POL, Malinka HS134) 6. des er nå innen imminent (~5 d ut), så Titisee-Neustadt (GER, HS142) 12.–13. des og Engelberg (SUI) 18.–20. des. Ingen er på tavla.",
+      "why": "Pass A (imminent) + B. Hopp er catalog-tier1 (wholesale) UTEN statisk fetcher OG uten authority.json contract-blokk → helt research-avhengig, UTEN noen mekanisk floor (fikk IKKE 1.-des-aktiveringen de tre andre vintergrenene nettopp fikk). NIENDE deep-run-vinduet uten boarding (recurrences 8→9). Web bekreftet Wisła 6. des + Titisee 12.–13. (Wikipedia 2026–27-sesongside) + Engelberg 18.–20. (organisatør/Switzerland Tourism).",
       "corroboration": [
-        "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html",
-        "https://www.myswitzerland.com/en/experiences/events/viessmann-fis-world-cup-skijumping-engelberg/"
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup",
+        "https://www.weltcup-engelberg.ch/en/tickets-event/programme/"
       ],
       "suggestedSource": "https://www.fis-ski.com/ski-jumping/",
       "severity": "high",
       "firstSeen": "2026-11-22T11:10:00Z",
-      "recurrences": 8,
-      "severityBumpedFor": "recall-exhaustion (recurrences 8) + tier1-wholesale-sport med HELT tom tavle for kommende hopp midt i verdenscup-sesongen; hopp har INGEN kontrakt-floor i det hele tatt. Holdes high.",
-      "note": "Carry-forward 22.–30.11 (recurrences 7→8). Research bør firme + boarde neste VC-stopp fra FIS-kalenderen (tidlig-des + Engelberg 19.–20.). HOPP + NORDIC COMBINED mangler kontrakt-blokk HELT → ingen mekanisk floor, selv etter 1. des → strukturell self-repair/improve-sak (se sourceIssue). Kanal: NRK vs Viaplay/Vsport (ny 2026/27-deling, utlandsrenn trolig Viaplay) — verify bekrefter."
+      "recurrences": 9,
+      "severityBumpedFor": "recall-exhaustion (recurrences 9) + tier1-wholesale-sport med HELT tom tavle for kommende hopp midt i verdenscup-sesongen; hopp har INGEN kontrakt-floor i det hele tatt (de tre andre vintergrenene fikk mekanisk brudd-signal 1. des, hopp fikk ingenting). Holdes high.",
+      "note": "Carry-forward 22.11→01.12 (recurrences 8→9). Wisła 6. des nå imminent → research bør boarde den NÅ, så Titisee 12.–13. + Engelberg 18.–20. HOPP + NORDIC COMBINED mangler kontrakt-blokk HELT → ingen mekanisk floor selv etter 1. des → strukturell self-repair/improve-sak (se sourceIssue). Kanal: NRK vs Viaplay/Vsport (ny 2026/27-deling, utlandsrenn trolig Viaplay) — verify bekrefter."
     },
     {
-      "interest": "CS2 — PGL Major Singapore 2026 i sluttspill-fasen (Stage 3 2.–7. des, sluttspill 10.–13. des) med tracked katalog-lag, mens tavla er tom OG fetcheren er død (FORVERRET til 40 retains)",
-      "whatsMissing": "Tavla har NULL kommende CS2-event. PGL Major Singapore pågår 24. nov–13. des: Stage 3 (legends/challengers) 2.–7. des, sluttspill (single-elim topp 8, inkl. første 3.-plass-kamp i Major-historien) 10.–13. des med BO5-finale søn 13. des. Flere tracked katalog-esports-lag deltar (NAVI, FaZe, Vitality, G2, Spirit, MOUZ, Falcons m.fl.), men esports-fetcheren (Liquipedia) er FROSSET → ingen kamper dukker opp mekanisk.",
-      "why": "Pass A — imminent, tracked lag i et Major i sluttspill-vinduet. Den strukturelle svikten er at fetcheren er DØD: stale-retained NÅ 40 kjøringer / 10 dager (opp fra 37), så selv kjente kamper kommer ikke på tavla mekanisk. Web re-bekreftet mot Insider Gaming + The Kallang + Strafe: sluttspill 10.–13. des, finale 13. des.",
+      "interest": "CS2 — PGL Major Singapore 2026 i sluttspill-vinduet (10.–13. des) med tracked katalog-lag, mens tavla er tom OG fetcheren er død (FORVERRET til 43 retains / 11 dager)",
+      "whatsMissing": "Tavla har NULL kommende CS2-event. PGL Major Singapore pågår 24. nov–13. des: Stage 3 (legends/challengers) pågår nå, sluttspill (single-elim, BO3 kvart/semi, BO5-finale, inkl. første 3.-plass-decider i Major-historien) 10.–13. des på Singapore Indoor Stadium. Flere tracked katalog-esports-lag (NAVI, FaZe, Vitality, G2, Spirit, MOUZ, Falcons m.fl.) deltar, men esports-fetcheren (Liquipedia) er FROSSET → ingen kamper dukker opp mekanisk.",
+      "why": "Pass A — imminent, tracked lag i et Major i sluttspill-vinduet. Den strukturelle svikten er at fetcheren er DØD: stale-retained NÅ 43 kjøringer / 11 dager (opp fra 40), så selv kjente kamper kommer ikke på tavla mekanisk. Web re-bekreftet mot Insider Gaming + Strafe + The Kallang: sluttspill 10.–13. des, finale 13. des.",
       "corroboration": [
         "https://insider-gaming.com/pgl-singapore-major-2026-tournament-guide/",
-        "https://www.thekallang.com.sg/events/pgl-major-singapore-2026"
+        "https://www.strafe.com/news/read/cs2-singapore-major-2026-format-teams-schedule-and-opening-matches/"
       ],
       "suggestedSource": "https://liquipedia.net/counterstrike/PGL/2026/Major/Singapore",
       "severity": "high",
       "firstSeen": "2026-11-23T12:15:00Z",
-      "recurrences": 7,
-      "severityBumpedFor": "imminent-pass: Major i sluttspill-fasen (10.–13. des) med tracked katalog-lag, tavla HELT tom for kommende CS2, og fetcheren er død og FORVERRET (37→40 retains). Holdes high.",
-      "note": "Carry-forward 23.–30.11 (recurrences 6→7). To separate jobber: (1) research boarder neste kjente Major-sluttspillkamp for et katalog-lag (Liquipedia/HLTV, begge reliabilitet 1.0); (2) self-repair gjenoppliver den døde Liquipedia-fetcheren (se sourceIssue — HIGH, forverret til 40 retains). Kanal: PGLs egne kanaler (YouTube/Twitch), gratis."
+      "recurrences": 8,
+      "severityBumpedFor": "imminent-pass: Major i sluttspill-vinduet (10.–13. des) med tracked katalog-lag, tavla HELT tom for kommende CS2, og fetcheren er død og FORVERRET (40→43 retains). Holdes high.",
+      "note": "Carry-forward 23.11→01.12 (recurrences 7→8). To separate jobber: (1) research boarder neste kjente Major-sluttspillkamp for et katalog-lag (Liquipedia/HLTV, begge reliabilitet 1.0); (2) self-repair gjenoppliver den døde Liquipedia-fetcheren (se sourceIssue — HIGH, forverret til 43 retains). Kanal: PGLs egne kanaler (YouTube/Twitch), gratis."
     },
     {
       "interest": "Håndball — domestisk toppserie (Elkjøp-ligaen menn + kvinner) + EHF CL HELT fraværende; strukturelt tom tavle mellom hver research-kadence",
-      "whatsMissing": "Tavla har NULL kommende domestisk/klubb-håndball — kun kvinnelandslagets EHF EURO 2026-gruppekamper (4.–8. des). Ingen Elkjøp-liga (menn/kvinner, inkl. tracked-laget Kolstad), ingen EHF Champions League (Nora Mørk/Esbjerg). EHF EURO-pausen 4.–20. des legger beslag på landslagskalenderen, men EHF CL-runder spilles fortsatt i vinduet.",
+      "whatsMissing": "Tavla har NULL kommende domestisk/klubb-håndball — kun kvinnelandslagets EHF EURO 2026-gruppekamper (Norge–Romania 4., Norge–Sveits 6., Nord-Makedonia–Norge 8. des). Ingen Elkjøp-liga (menn/kvinner, inkl. tracked-laget Kolstad), ingen EHF Champions League (Nora Mørk/Esbjerg). EHF EURO-pausen 4.–20. des legger beslag på landslagskalenderen, men EHF CL-runder spilles fortsatt i vinduet.",
       "why": "Pass A/B. Håndball er catalog-tier1 (WHOLESALE) men har INGEN statisk fetcher og ingen authority.json contract-blokk → ALL håndball håndboardes runde-for-runde av research, og mellomrundene faller gjennom når research ikke treffer kadensen. At en wholesale-sport har NULL domestisk/klubb-event på tavla er en reell recall-svikt — eskalert mange runs på rad → climbing, not calcifying. handball.no reliabilitet 1.0 (22 sjekker).",
       "corroboration": [
         "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/",
@@ -87,14 +87,14 @@
       "suggestedSource": "https://www.handball.no/",
       "severity": "high",
       "firstSeen": "2026-11-15T11:40:00Z",
-      "recurrences": 15,
-      "severityBumpedFor": "recall-exhaustion (recurrences 15, langt over terskelen): wholesale-sport med HELT tom tavle for domestisk/klubb-håndball. SYV deep-eskaleringer på rad boardet ikke hullet.",
-      "note": "Carry-forward 15.–30.11 (recurrences 14→15), holdes high. Den strukturelle svikten (tom tavle for en wholesale-sport mellom hver research-cadence) består, og EHF EURO-pausen 4.–20. des gjør domestisk håndball til et tilbakevendende hull. Research bør boarde (1) EHF Champions League-runder i vinduet (Nora Mørk/Esbjerg), (2) neste domestiske runde når ligaen gjenopptas etter EM. Kanal: TV 2 Play / EHF CL ofte Viaplay/DAZN. STRUKTURELT: se sourceIssue om manglende håndball-fetcher."
+      "recurrences": 16,
+      "severityBumpedFor": "recall-exhaustion (recurrences 16, langt over terskelen): wholesale-sport med HELT tom tavle for domestisk/klubb-håndball. Holdes high.",
+      "note": "Carry-forward 15.11→01.12 (recurrences 15→16), holdes high. EHF EURO-pausen 4.–20. des gjør domestisk håndball til et tilbakevendende hull. Research bør boarde (1) EHF Champions League-runder i vinduet (Nora Mørk/Esbjerg), (2) neste domestiske runde når ligaen gjenopptas etter EM. Kanal: TV 2 Play / EHF CL ofte Viaplay/DAZN. STRUKTURELT: se sourceIssue om manglende håndball-fetcher."
     },
     {
-      "interest": "Sjakk-VM — Gukesh–Sindarov PÅGÅR i Genève, men kun parti 1 (24. nov) er boardet; daglige partier gjennom desember mangler",
-      "whatsMissing": "VM-kampen (klassisk, inntil 14 partier, hviledag etter hver 3.) går 24. nov–~12./13. des i Cologny/Genève. Kun parti 1 (24. nov) er på tavla. De gjenværende partiene innen horisont (fra ~2. des og utover til parti 14 ~11. des + evt. tiebreak 12.) mangler. En marquee katalog-turnering (World Chess Championship, tier2) PÅGÅR, men tavla viser ingen kommende runder.",
-      "why": "Pass A (imminent) + B. Chess er entity-gated, men World Chess Championship er i catalog.tier2.tournaments og Gukesh er tracked athlete → dekket. Web-bekreftet aktiv mot FIDE + chess.com + Wikipedia: 22. nov–13. des-regelverk, parti 1 24. nov, parti 14 ~11. des, tiebreak 12. des. Research/verify bør boarde de gjenværende klassiske partiene innen horisont (hviledager tatt i betraktning); parti 1 allerede boardet som ai-research → mal finnes.",
+      "interest": "Sjakk-VM — Gukesh–Sindarov PÅGÅR i Genève; kun parti 1 (24. nov) er boardet; de resterende partiene gjennom ~13. des mangler",
+      "whatsMissing": "VM-kampen (klassisk, inntil 14 partier, hviledag etter hver ~3.) går 22. nov–~13. des i Cologny/Genève. Kun parti 1 (24. nov) er på tavla. De gjenværende partiene innen horisont (resten av desember fram til parti 14 ~11. des + evt. tiebreak 12.) mangler. En marquee katalog-turnering (World Chess Championship, tier2; Gukesh tracked athlete) PÅGÅR, men tavla viser ingen kommende runder.",
+      "why": "Pass A (imminent) + B. Chess er entity-gated, men World Chess Championship er i catalog.tier2.tournaments og Gukesh er tracked athlete → dekket. Tidligere web-bekreftet aktiv mot FIDE + chess.com + Wikipedia. Research/verify bør boarde de gjenværende klassiske partiene innen horisont (hviledager tatt i betraktning); parti 1 allerede boardet → mal finnes.",
       "corroboration": [
         "https://www.fide.com/?p=49582",
         "https://www.chess.com/news/view/geneva-gukesh-sindarov-2026-fide-world-championship"
@@ -102,13 +102,13 @@
       "suggestedSource": "https://worldchess.com/",
       "severity": "medium",
       "firstSeen": "2026-11-29T13:30:00Z",
-      "recurrences": 1,
-      "note": "Carry-forward 29.–30.11 (recurrences 0→1). BEVISST IKKE bumpet (recurrences<3): part-for-parti klassisk kamp med hviledager, parti 1 allerede boardet (delvis dekning), ~2 uker igjen → tid til å fylle. Ikke bumpet til high for å unngå eskaleringsstøy (vinter-highene trigger allerede eskalering). Kanal: ingen norsk TV; gratis FIDE/World Chess YouTube + chess.com."
+      "recurrences": 2,
+      "note": "Carry-forward 29.11→01.12 (recurrences 1→2). BEVISST IKKE bumpet (recurrences<3): part-for-parti klassisk kamp med hviledager, parti 1 allerede boardet (delvis dekning), ~12 dager igjen → tid til å fylle. Ikke bumpet til high for å unngå eskaleringsstøy (vinter-highene trigger allerede eskalering). Kanal: ingen norsk TV; gratis FIDE/World Chess YouTube + chess.com."
     },
     {
-      "interest": "Sjakk — Magnus Carlsen (tracked athlete) uten kommende event på tavla; neste bekreftede fixture London Chess Classic SUPER RAPID 5.–6. des",
-      "whatsMissing": "Carlsens boardede Total Chess-finaler sluttet 20.–21. nov → tavla har ingen kommende Carlsen-event. Hans faktiske neste konkurranse er XTX Markets London Chess Classic SUPER RAPID 5.–6. des (Novotel London West, Hammersmith). Innen 28-d-horisont, ~5–6 d ut.",
-      "why": "Pass B / next-fixture-mandat. Chess er entity-gated; Carlsen er en marquee tracked.athlete. coverage-gaps' tracked-claim Carlsen (claimedDate 2027-06-29, imminent:false) er foreldet (mekanikken har rullet forbi). Tidligere web-bekreftet mot ChessBase + londonchessclassic.com: Super Rapid 5.–6. des. Research bør (a) rette den foreldede tracked.json-claimen, (b) boarde Super Rapid-datoen; verify firmer kanal.",
+      "interest": "Sjakk — Magnus Carlsen (tracked athlete) uten kommende event på tavla; neste bekreftede fixture London Chess Classic SUPER RAPID 5.–6. des (nå imminent)",
+      "whatsMissing": "Carlsens boardede Total Chess-finaler sluttet 20.–21. nov → tavla har ingen kommende Carlsen-event. Hans faktiske neste konkurranse er XTX Markets London Chess Classic SUPER RAPID 5.–6. des (Novotel London West, Hammersmith). Nå ~4–5 d ut, innen imminent.",
+      "why": "Pass A/B + next-fixture-mandat. Chess er entity-gated; Carlsen er en marquee tracked.athlete. coverage-gaps' tracked-claim Carlsen (claimedDate 2027-06-29, imminent:false) er foreldet (mekanikken har rullet forbi). Tidligere web-bekreftet mot ChessBase + londonchessclassic.com: Super Rapid 5.–6. des. Research bør (a) rette den foreldede tracked.json-claimen, (b) boarde Super Rapid-datoen; verify firmer kanal.",
       "corroboration": [
         "https://en.chessbase.com/post/like-to-play-magnus-in-london",
         "https://londonchessclassic.com"
@@ -116,21 +116,21 @@
       "suggestedSource": "https://londonchessclassic.com",
       "severity": "medium",
       "firstSeen": "2026-11-21T11:05:00Z",
-      "recurrences": 9,
-      "note": "Carry-forward 21.–30.11 (recurrences 8→9). BEVISST IKKE bumpet trass recurrences>=3: chess entity-gated og nå ~5–6 d ut (research har tid). Research bør boarde Super Rapid 5.–6. des NÅ. VM rapid/blitz (Carlsen forsvarer, trolig senere i des) kan ligge utenfor horisont — verify pinner når datoen nærmer seg."
+      "recurrences": 10,
+      "note": "Carry-forward 21.11→01.12 (recurrences 9→10). BEVISST IKKE bumpet trass recurrences>=3: chess entity-gated og nå ~4–5 d ut (research har tid, men bør boarde NÅ). VM rapid/blitz (Carlsen forsvarer, trolig senere i des) kan ligge utenfor horisont — verify pinner når datoen nærmer seg."
     },
     {
-      "interest": "Håndball — NM-cupen menn FINALE (Bergen vs Elverum, Oslo Spektrum ~28. des) nå akkurat innenfor horisonten",
-      "whatsMissing": "Begge finalistene klare (Bergen slo Kolstad, Elverum slo Sandefjord). Cupfinalen Bergen–Elverum i Oslo Spektrum ~28. des står ikke på tavla; ~28 d ut, nå akkurat INNENFOR 28-d-horisonten.",
-      "why": "Pass B / sesong-oppfølger. En navngitt finale med begge lag klare er et reelt, dekket event som nå har krysset inn i horisonten. NHF har bekreftet NM-finalene til Oslo Spektrum 28. des på TV 2. Research bør boarde den nå.",
+      "interest": "Håndball — NM-cupen menn FINALE (Bergen vs Elverum, Oslo Spektrum ~28. des) innenfor horisonten",
+      "whatsMissing": "Begge finalistene klare (Bergen slo Kolstad, Elverum slo Sandefjord). Cupfinalen Bergen–Elverum i Oslo Spektrum ~28. des står ikke på tavla; ~27 d ut, innenfor 28-d-horisonten.",
+      "why": "Pass B / sesong-oppfølger. En navngitt finale med begge lag klare er et reelt, dekket event innenfor horisonten. NHF har bekreftet NM-finalene til Oslo Spektrum 28. des på TV 2. Research bør boarde den nå.",
       "corroboration": [
         "https://www.handball.no/nyheter/2026/10/nm-finalene-returnerer-til-oslo-spektrum/"
       ],
       "suggestedSource": "https://www.handball.no/",
       "severity": "low",
       "firstSeen": "2026-11-12T11:05:00Z",
-      "recurrences": 17,
-      "note": "Carry-forward 12.–30.11 (recurrences 16→17). BEVISST IKKE bumpet trass recurrences>=3: datoen (~28. des) ligger helt på horisont-kanten og paringen er kjent men ikke tidfestet til klokkeslett ennå; low til datoen festes firmt. Research bør boarde nå som den er innenfor horisonten. Kanal: TV 2 Direkte / play.tv2.no."
+      "recurrences": 18,
+      "note": "Carry-forward 12.11→01.12 (recurrences 17→18). BEVISST IKKE bumpet trass recurrences>=3: datoen (~28. des) ligger på horisont-kanten og klokkeslettet er ikke festet ennå; low til det festes firmt. Research bør boarde nå som den er innenfor horisonten. Kanal: TV 2 Direkte / play.tv2.no."
     },
     {
       "interest": "Håndball — EHF EURO 2026 kvinner: mellomrunden (Norge) ~10.–16. des mangler bak tavlas horisont-kant",
@@ -142,21 +142,21 @@
       "suggestedSource": "https://ehfeuro.eurohandball.com/",
       "severity": "low",
       "firstSeen": "2026-11-18T13:30:00Z",
-      "recurrences": 12,
-      "note": "Carry-forward 18.–30.11 (recurrences 11→12). BEVISST IKKE bumpet trass recurrences>=3: paringene ikke fastsatt før 8. des → et mekanisk fyllbart hull finnes ikke ennå. Kanal: delt TV3/Viaplay + TV 2/TV 2 Play."
+      "recurrences": 13,
+      "note": "Carry-forward 18.11→01.12 (recurrences 12→13). BEVISST IKKE bumpet trass recurrences>=3: paringene ikke fastsatt før 8. des → et mekanisk fyllbart hull finnes ikke ennå. Kanal: delt TV3/Viaplay + TV 2/TV 2 Play."
     }
   ],
   "sourceIssues": [
     {
-      "source": "esports.json (Liquipedia CS2-fetcher) — DØD/FROSSET (stale-retained NÅ 40 kjøringer / 10 dager, FORVERRET fra 37, coverage-gaps anomali HIGH)",
-      "issue": "esports.json har blitt servert fra retainLastGood i 40 kjøringer på rad (opp fra 37; ingen fersk fetch på 10 dager). Fetcheren produserer ingenting; filen ser bare aktuell ut fordi retainLastGood re-skriver siste gode kopi, og tavla er helt tom for kommende CS2. Biter NÅ fordi PGL Major Singapore pågår (24. nov–13. des, sluttspill 10.–13. des) med flere tracked katalog-lag. Forverringen (37→40 retains) viser at ingen reparasjon har skjedd.",
-      "impact": "Argument (HIGH) for self-repair: gjenopplive Liquipedia CS2-fetcheren (sjekk om Liquipedia-endepunktet/Accept-Encoding gzip-dekompresjonen har brutt, eller om Major-sidenavnet/queryen har endret seg). stale-retained-anomalien er designet nettopp for å avsløre denne klassen. self-repair-sak.",
+      "source": "Statisk pipeline — INGEN wholesale vintersport-fetcher (STRUKTURELT, ROT-ÅRSAK for alle fire vintergren-hullene)",
+      "issue": "Skiskyting, langrenn, alpint, hopp OG nordic combined er alle catalog-tier1 (wholesale) men har INGEN statisk fetcher. alpine/biathlon/cross-country-kontraktene aktiverte seg mekanisk 1. des og rapporterer NÅ status 'breached' (det predikerte bruddet inntraff), MEN hopp + nordic combined har ingen contract-blokk i det hele tatt → ingen floor selv etter 1. des. AVSLØRENDE: ALLE FIRE grenene (skiskyting, langrenn, alpint, hopp) har NULL kommende event på tavla samtidig mens verdenscupene kjører innen 2–6 dager. ÅTTE deep-eskaleringer på rad lukket ikke hullet.",
+      "impact": "Argument (HIGH, stigende gjennom des–mars) for en FIS/IBU-fetcher ELLER utvidede authority.json contract-blokker: (a) NYE hopp- og nordic-combined-blokker (begge mangler floor helt), (b) evt. utvide eksisterende blokker til å dekke de ragged sesongkantene (åpningene). De tre eksisterende kontraktene fanger nå desember mekanisk for alpint/skiskyting/langrenn (contract-breach-floor), men IKKE for hopp/kombinert. Self-repair/improve-sak.",
       "severity": "high"
     },
     {
-      "source": "Statisk pipeline — INGEN wholesale vintersport-fetcher (STRUKTURELT, ROT-ÅRSAK for alle fire vintergren-hullene)",
-      "issue": "Skiskyting, langrenn, alpint, hopp OG nordic combined/kombinert er alle catalog-tier1 (wholesale) men har INGEN statisk fetcher. alpine/biathlon/cross-country-kontraktene aktiveres mekanisk 1. des (I MORGEN) → fanget IKKE 30.-nov-stillingen, OG hopp + nordic combined har ingen contract-blokk i det hele tatt → HELE vintersesongen håndboardes renn-for-renn av research. AVSLØRENDE denne kjøringen: ALLE FIRE grenene (skiskyting, langrenn, alpint, hopp) har NULL kommende event på tavla samtidig — Kontiolahti/Ruka/Copper/Killington-åpningene ble boardet hver for seg men fortsettelsen falt gjennom så snart åpningshelgen var over. SYV deep-eskaleringer på rad lukket ikke hullet.",
-      "impact": "Argument (HIGH, stigende gjennom des–mars) for en FIS/IBU-fetcher ELLER utvidede authority.json contract-blokker: (a) NYE hopp- og nordic-combined-blokker (begge mangler floor helt), (b) evt. utvide eksisterende blokker til å dekke de ragged sesongkantene (åpningene) i stedet for kun des–feb-kjernen. NB: fra 1. des aktiveres de tre eksisterende kontraktene → desember fanges da mekanisk for alpint/skiskyting/langrenn (contract-breach-floor), men IKKE for hopp/kombinert. Self-repair/improve-sak.",
+      "source": "esports.json (Liquipedia CS2-fetcher) — DØD/FROSSET (stale-retained NÅ 43 kjøringer / 11 dager, FORVERRET fra 40, coverage-gaps anomali HIGH)",
+      "issue": "esports.json har blitt servert fra retainLastGood i 43 kjøringer på rad (opp fra 40; ingen fersk fetch på 11 dager). Fetcheren produserer ingenting; filen ser bare aktuell ut fordi retainLastGood re-skriver siste gode kopi, og tavla er helt tom for kommende CS2. Biter NÅ fordi PGL Major Singapore pågår (sluttspill 10.–13. des) med flere tracked katalog-lag. Forverringen (40→43 retains) viser at ingen reparasjon har skjedd.",
+      "impact": "Argument (HIGH) for self-repair: gjenopplive Liquipedia CS2-fetcheren (sjekk om Liquipedia-endepunktet/Accept-Encoding gzip-dekompresjonen har brutt, eller om Major-sidenavnet/queryen har endret seg). stale-retained-anomalien er designet nettopp for å avsløre denne klassen. self-repair-sak.",
       "severity": "high"
     },
     {
@@ -166,12 +166,6 @@
       "severity": "high"
     },
     {
-      "source": "rss-digest.json — tynn digest i dag (kun cyclingnews + guardian-football + bbc-football, ingen NRK/norske vintersport-feeds)",
-      "issue": "rss-digest.json inneholder i dag kun 23 saker fra tre engelskspråklige feeds (cyclingnews, guardian-football, bbc-football) — ingen NRK, VG eller andre norske feeds som normalt bærer vintersport-/håndball-overskrifter. Forrige kjøring (29.11) kunne lene seg på NRK-RSS for live-bekreftelse av at vinteråpningene pågikk; i dag var det ikke mulig → imminent-pass ble i stedet korrobert mot offisielle/web-kalendere direkte. Kan være en forbigående RSS-fetch-svikt eller en permanent feed-endring.",
-      "impact": "Argument (MEDIUM) for self-repair å sjekke fetch-rss.js: er NRK/VG-feedene droppet, tidsavbrutt eller endret URL? entity-gap-deteksjonen i coverage-gaps (som leser rss-digest) blir blind for norske vintersport-/håndball-nyheter når digesten mangler de norske feedene. Verifiser om dette gjentar seg neste kjøring før det behandles som strukturelt.",
-      "severity": "medium"
-    },
-    {
       "source": "ESPN-fetcheren — INGEN Europa League / Conference League-endepunkt (STRUKTURELT, carry-forward — CL-halvdelen LØST)",
       "issue": "ESPN-fetcheren leverer NÅ Champions League wholesale som static, men uefa.europa + uefa.conference hentes fortsatt IKKE → alle EL/ECL-runder håndboardes av research.",
       "impact": "Argument (MEDIUM, CL-halvdelen løst) for at ESPN-fetcheren får uefa.europa + uefa.conference-endepunktene, ELLER authority.json contract-blokker for EL/ECL. Self-repair/improve-sak.",
@@ -179,32 +173,32 @@
     },
     {
       "source": "ESPN-golf-fetcher (golf.json) — INGEN look-ahead (STRUKTURELT, carry-forward)",
-      "issue": "golf.json inneholder i praksis kun INNEVÆRENDE/neste ukes turnering(er). Hver DP World/PGA-turnering med en tracked golfer (Hovland/Ventura/Reitan) risikerer å mangle til research manuelt boarder den. Dekning god nå: Hero World Challenge + Australian Open + Nedbank 3. des + Q-School/Mauritius Open 10. des boardet. golf-kontraktene 'met'.",
-      "impact": "Argument (MEDIUM, kontraktene fanger floor-bruddet mekanisk) for at golf-fetcheren henter neste 2–3 ukers DP World Tour + PGA Tour-kalender. Self-repair/improve-sak.",
+      "issue": "golf.json inneholder i praksis kun INNEVÆRENDE/neste ukes turnering(er). Hver DP World/PGA-turnering med en tracked golfer (Hovland/Ventura/Reitan) risikerer å mangle til research manuelt boarder den. Dekning god nå: Australian Open + Nedbank 3. des + Q-School/Mauritius Open 10. des boardet. golf-kontraktene 'off-season' (DP World/PGA sesonghvile — korrekt, ikke brudd).",
+      "impact": "Argument (MEDIUM) for at golf-fetcheren henter neste 2–3 ukers DP World Tour + PGA Tour-kalender. Self-repair/improve-sak.",
       "severity": "medium"
     },
     {
       "source": "Sykkel-fetcher (cycling.json) — tom (coverage-gaps file-empty-anomali, low) — OFF-SEASON, KORREKT",
-      "issue": "cycling.json er tom (coverage-gaps file-empty-anomali, low) — KORREKT: WorldTour-sesongen er slutt. Ingen WorldTour-løp før vårsesongen 2027 → dormant, IKKE en død fetcher. (RSS-nyhetene i dag handler om cyclocross + Black Friday + 2027-rykter, ikke om kommende WorldTour-løp.)",
+      "issue": "cycling.json er tom (coverage-gaps file-empty-anomali, low) — KORREKT: WorldTour-sesongen er slutt. Ingen WorldTour-løp før vårsesongen 2027 → dormant, IKKE en død fetcher.",
       "impact": "Argument (LAV, nedgradert pga. off-season) for en sykkel-fetcher ELLER authority.json contract-blokk for WorldTour-sesongen. Ikke haster før 2027.",
       "severity": "low"
     }
   ],
   "coveredWell": [
-    "FOTBALL — IMMINENT KOMPLETT: 88 fotball-events innen horisont. Serie A + La Liga + Copa del Rey-runden 30. nov–3. des, PL midtukerunde 2.–3. des (inkl. Sunderland–Liverpool, Leeds–Man City, Arsenal–Brentford, Atlético–Barcelona), Eliteserien sesongavslutning 4.–6. des (Molde–Viking, Vålerenga–Rosenborg, Sarpsborg–Brann), Bundesliga + helgerunde 5.–6. des. Static.",
-    "F1 — KOMPLETT (sesongslutt): Abu Dhabi sesongfinale 6. des boardet (static). ESPN-blindsonen biter ikke (formula1.com + racingnews365 reliabilitet 1.0). Qatar GP (28.–29. nov) nå spilt.",
-    "GOLF — Hero World Challenge + Capital.com Australian Open + Nedbank Golf Challenge 3. des + PGA Q-School + AfrAsia Bank Mauritius Open 10. des boardet (static). golf-kontraktene 'met'.",
-    "HÅNDBALL (landslag) — KVINNENES EHF EURO 2026 Norge-gruppekamper boardet (Norge–Romania 4., Norge–Sveits 6., Nord-Makedonia–Norge 8. des). MEN domestisk toppserie + EHF CL mangler HELT fremover + mellomrunden bak horisont-kant (se gaps).",
-    "TENNIS — KORREKT TOMT: regulær ATP/WTA-tour sesong-slutt (ATP Finals 22. nov), tennis:tour-kontrakt 'break' → ingen falskt brudd.",
+    "FOTBALL — IMMINENT KOMPLETT: 87 fotball-events innen horisont. La Liga + Serie A + Copa del Rey-runden, PL midtukerunde 2.–3. des, Eliteserien sesongavslutning 4.–6. des, Bundesliga + helgerunder. Static (ESPN wholesale + CL).",
+    "F1 — KOMPLETT (sesongslutt): Abu Dhabi sesongfinale 6. des boardet (static). f1:world-championship-kontrakt 'met'. ESPN-blindsonen biter ikke (formula1.com + racingnews365 reliabilitet 1.0).",
+    "GOLF — Capital.com Australian Open + Nedbank Golf Challenge 3. des + PGA Q-School + AfrAsia Bank Mauritius Open 10. des boardet (static). DP World/PGA-kontraktene 'off-season' (sesonghvile, korrekt).",
+    "HÅNDBALL (landslag) — KVINNENES EHF EURO 2026 Norge-gruppekamper boardet (Norge–Romania 4., Norge–Sveits 6., Nord-Makedonia–Norge 8. des, ai-research). MEN domestisk toppserie + EHF CL mangler HELT fremover + mellomrunden bak horisont-kant (se gaps).",
+    "TENNIS — KORREKT TOMT: regulær ATP/WTA-tour sesong-slutt (ATP Finals 22. nov), tennis:tour-kontrakt 'off-season' → ingen falskt brudd.",
     "SJAKK-VM — parti 1 (Gukesh–Sindarov, 24. nov) boardet og verifisert; men kampen pågår og de gjenværende partiene mangler (se medium-gap)."
   ],
   "escalated": true,
   "notes": [
-    "Kjøring 2026-11-30 (recall-audit). SEKS HIGH imminent/strukturelle recall-gaps → ESKALERT (escalate.request skrevet med 'deep', max 1/kjøring brukt): (1) SKISKYTING (NYTT — Kontiolahti forbi, Hochfilzen 4.–6. des mangler); (2) LANGRENN (Trondheim ~1.–6. + Davos 11.–13. des); (3) ALPINT (Beaver Creek 3.–6. + 11.–13. + Val d'Isère 12.–13. des); (4) HOPP (neste VC-stopp des, ingen kontrakt-floor); (5) CS2 PGL Major sluttspill 10.–13. des (død fetcher, FORVERRET 37→40 retains); (6) HÅNDBALL domestisk (tom tavle, recurrences 15). ALLE FIRE vintergrenene har nå NULL kommende event samtidig — den klareste bekreftelsen hittil på at kadens-fyll uten mekanisk floor svikter for wholesale-vintersport. Driver de strukturelle self-repair/improve-sakene (vintersport-fetcher + håndball-fetcher + gjenoppliving av CS2-fetcheren).",
-    "IMMINENT-PASS (30. nov–6. des, trust-no-single-source): fotball (Serie A/La Liga/Copa 30.11–3.12 + PL midtuke 2.–3. + Eliteserien-avslutning 4.–6., static), F1 Abu Dhabi 6. des (static), golf fra 3. des (static), håndball EHF EURO Norge-kamper 4.–8. des (ai-research) — ALLE boardet. RECALL-SVIKTENE: alle fire vintergrenene (skiskyting/langrenn/alpint/hopp) har tom tavle mens desember-verdenscupene starter innen dager; CS2 Major sluttspill (død fetcher, 40 retains); domestisk håndball (tom tavle).",
-    "WEB-VERIFISERT denne kjøringen (RSS var tynn — ingen norske feeds i dag → korrobert mot offisielle/web-kalendere i stedet): (a) Skiskyting Hochfilzen 4.–6. des + Annecy 10.–13. (proxcskiing/snowtrex). (b) Langrenn Trondheim 1.–3. ELLER 4.–6. des (kildespik FasterSkier vs FIS/VisitNorway) + Davos 11.–13. (proxcskiing). (c) Alpint Beaver Creek menn 3.–6. des + kvinner 11.–13. + Val d'Isère menn 12.–13. (NBC Sports/bcworldcup/PlanetSKI/FIS). (d) Hopp: Engelberg 19.–20. des bekreftet (utenfor imminent); tidlige-des-stopp må firmes mot FIS. (e) Sjakk-VM Gukesh–Sindarov 24. nov–13. des, parti 14 ~11. des, tiebreak 12. (FIDE/chess.com/Wikipedia). (f) CS2 PGL Major sluttspill 10.–13. des, finale 13. (Insider Gaming/The Kallang/Strafe).",
-    "KONTRAKT-STATUS (WP-243): coverage-contracts rapporterer INGEN breached-kontrakter denne kjøringen (alpine/biathlon/cross-country 'off-season' — aktiveres mekanisk 1. des, I MORGEN; fra da fyrer de contract-breach-floor for de tre vintergrenene hvis tavla fortsatt er tom). tennis:tour 'break' (korrekt, finale-halen). Alle in-season fotball/F1/golf-kontrakter 'met'. hopp + nordic combined mangler kontrakt-blokk HELT → ingen floor selv etter 1. des.",
-    "KORREKTE FRAVÆR / FEIL-FLAGG (ikke gap): coverage-gaps tracked-claim Ruud (jan 2027 AO) = utenfor horisont, sesong-slutt. tracked-claim Carlsen (claimedDate 2027-06-29) = foreldet → reell neste fixture London Chess Classic Super Rapid 5.–6. des (medium-gap). tracked-claim World Chess Championship 2026 (Gukesh–Sindarov, 11. des) = kampen PÅGÅR; nå medium-gap (kun parti 1 boardet). tracked-claim Elkjøp-ligaen/NM-sluttspill/alpint = sesong/horisont-forhold (alpint nå aktivt medium/high-gap). cycling/chess file-empty = off-season/entity-gated-dormant (korrekt). RSS entity-treff (Paris-Roubaix 2027, Champions League, cyclocross) = nyhets-/rykte-treff, ikke schedule-krav.",
-    "ROT-ÅRSAKER (HIGH): (1) ingen wholesale vintersport-fetcher → alle fire vintergrener tomme samtidig; hopp + nordic combined mangler kontrakt-blokk helt. (2) ingen wholesale håndball-fetcher → tom tavle for klubbhåndball (eskalert mange runs). (3) esports.json-fetcheren er DØD (stale-retained FORVERRET 37→40 kjøringer) midt i et Major med tracked lag. En FIS/IBU-fetcher (eller nye hopp+kombinert-contract-blokker) + en handball.no-fetcher + gjenoppliving av CS2-fetcheren ville lukket tre recall-klasser mekanisk. At SYV deep-eskaleringer på rad ikke boardet highene underbygger at kadens-fyll uten mekanisk floor ikke er pålitelig nok for wholesale-sporter. MEDIUM-observasjon denne kjøringen: rss-digest manglet alle norske feeds → entity-gap-deteksjonen var blind for norske vintersport-/håndball-nyheter; verifiser om det gjentar seg. Self-repair/improve-saker."
+    "Kjøring 2026-12-01 (recall-audit). FEM HIGH imminent/strukturelle recall-gaps → ESKALERT (escalate.request skrevet med 'deep', max 1/kjøring brukt): (1) SKISKYTING (Hochfilzen 4.–6. des, NÅ mekanisk kontrakt-brudd); (2) LANGRENN (Trondheim/Granåsen 4.–6. + Davos 11.–13., kontrakt-brudd); (3) ALPINT (Beaver Creek menn 3.–6. + kvinner 11.–13. + Val d'Isère 12.–13., kontrakt-brudd, starter om 2 dager); (4) HOPP (Wisła 6. des imminent, INGEN kontrakt-floor); (5) CS2 PGL Major sluttspill 10.–13. des (død fetcher, FORVERRET 40→43 retains). PLUSS håndball domestisk (high, recurrences 16). ALLE FIRE vintergrenene har NULL kommende event samtidig mens verdenscupene kjører innen 2–6 dager — og tre av dem (alpint/skiskyting/langrenn) utløste i dag de PREDIKERTE mekaniske kontrakt-bruddene (1.-des-aktiveringen). Driver de strukturelle self-repair/improve-sakene (vintersport-fetcher + håndball-fetcher + gjenoppliving av CS2-fetcheren).",
+    "IMMINENT-PASS (1.–8. des, trust-no-single-source): fotball (La Liga/Serie A/Copa + PL midtuke 2.–3. + Eliteserien-avslutning 4.–6., static), F1 Abu Dhabi 6. des (static), golf fra 3. des (static), håndball EHF EURO Norge-kamper 4.–8. des (ai-research) — ALLE boardet. RECALL-SVIKTENE: alle fire vintergrenene (skiskyting/langrenn/alpint/hopp) har tom tavle mens desember-verdenscupene starter innen dager; CS2 Major sluttspill (død fetcher, 43 retains); domestisk håndball (tom tavle).",
+    "WEB-VERIFISERT denne kjøringen: (a) Skiskyting Hochfilzen 4.–6. des (sprint fre, jaktstart lør, stafett søn) + Le Grand-Bornand 8.–13. (proxcskiing/allsportdb). (b) Langrenn Trondheim/Granåsen 4.–6. des (skiforbundet.no bekrefter 20km skiathlon søn 6.) + Davos 11.–13. (proxcskiing/VisitNorway); NRK-RSS bekrefter Trondheim-helgen pågår (Weng/Slind/Bolsjunov-saker). (c) Alpint Beaver Creek menn 3.–6. des + kvinner 11.–13. + Val d'Isère 12.–13. (bcworldcup.com/NBC Sports). (d) Hopp Wisła 6. des + Titisee 12.–13. + Engelberg 18.–20. (Wikipedia 2026–27-sesongside/organisatør). (e) CS2 PGL Major sluttspill 10.–13. des, finale 13. (Insider Gaming/Strafe).",
+    "KONTRAKT-STATUS (WP-243): coverage-contracts rapporterer TRE breached-kontrakter denne kjøringen — alpine:world-cup, biathlon:world-cup, cross-country:world-cup (alle aktivert mekanisk 1. des, status 'breached', 0 av min 1 innen 28 d). Dette er akkurat det gårsdagens audit predikerte ('fra 1. des aktiveres kontraktene → contract-breach-floor fyrer hvis tavla er tom i morgen'). Verifisert reelt mot de navngitte autoritetene (fis/ibu). f1/PL-kontrakter 'met'; Eliteserien/golf/tennis 'off-season' (korrekt sesonghvile). hopp + nordic combined mangler kontrakt-blokk HELT → ingen floor selv etter 1. des (sourceIssue).",
+    "KORREKTE FRAVÆR / FEIL-FLAGG (ikke gap): coverage-gaps tracked-claim Ruud (jan 2027 AO) = utenfor horisont, sesong-slutt. tracked-claim Carlsen (claimedDate 2027-06-29) = foreldet → reell neste fixture London Chess Classic Super Rapid 5.–6. des (medium-gap). tracked-claim World Chess Championship 2026 (Gukesh–Sindarov, 11. des) = kampen PÅGÅR; nå medium-gap (kun parti 1 boardet). tracked-claim Elkjøp-ligaen/NM-sluttspill/alpint/biathlon/langrenn/hopp = sesong/horisont-forhold (de tre med kontrakt nå aktive high contract-breach-gaps). cycling/chess file-empty = off-season/entity-gated-dormant (korrekt). RSS entity-treff (RBK-trenersak, Håndball-EM-kommentator) = nyhets-/kommentartreff, ikke schedule-krav.",
+    "ROT-ÅRSAKER (HIGH): (1) ingen wholesale vintersport-fetcher → alle fire vintergrener tomme samtidig; hopp + nordic combined mangler kontrakt-blokk helt (ingen floor selv etter 1.-des-aktiveringen). (2) esports.json-fetcheren er DØD (stale-retained FORVERRET 40→43 kjøringer) midt i et Major med tracked lag. (3) ingen wholesale håndball-fetcher → tom tavle for klubbhåndball (eskalert mange runs). En FIS/IBU-fetcher (eller nye hopp+kombinert-contract-blokker) + en handball.no-fetcher + gjenoppliving av CS2-fetcheren ville lukket tre recall-klasser mekanisk. At ÅTTE deep-eskaleringer på rad ikke boardet highene underbygger at kadens-fyll uten mekanisk floor ikke er pålitelig nok for wholesale-sporter. Positivt denne kjøringen: rss-digest har igjen NRK-feeds (20 saker) → entity-gap-deteksjonen er ikke lenger blind for norsk vintersport/håndball (gårsdagens medium-observasjon om manglende norske feeds reproduserer IKKE)."
   ]
 }
