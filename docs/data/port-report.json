@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T16:33:18.710Z",
+  "generatedAt": "2026-12-01T07:30:21.338Z",
   "windowDays": 14,
   "ports": {
     "coverage": "red",
-    "amendRate": "green",
+    "amendRate": "red",
     "silentStops": "yellow",
     "participantStatus": "green",
-    "contracts": "green"
+    "contracts": "red"
   },
   "basis": {
     "coverageAudit": true,
@@ -27,7 +27,7 @@
       "medium": 2,
       "low": 2
     },
-    "oldestGapAgeDays": 34.29,
+    "oldestGapAgeDays": 34.92,
     "escalatable": 8,
     "catalogMatched": 6,
     "auditedAt": "2026-11-30T14:56:00Z",
@@ -35,84 +35,84 @@
       {
         "interest": "Skiskyting — IBU verdenscup: Kontiolahti-åpningen er forbi og tavla har NULL kommende skiskyting; neste stopp Hochfilzen 4.–6. des (+ Annecy–Le Grand Bornand 10.–13.) mangler",
         "severity": "high",
-        "ageDays": 0.07,
+        "ageDays": 0.69,
         "recurrences": 0,
         "catalogMatched": false
       },
       {
         "interest": "Langrenn — FIS verdenscup: tavla har NULL kommende langrenn; Trondheim/Granåsen (~1.–6. des) + Davos 11.–13. des mangler",
         "severity": "high",
-        "ageDays": 33.28,
+        "ageDays": 33.91,
         "recurrences": 31,
         "catalogMatched": false
       },
       {
         "interest": "Alpint — FIS verdenscup: tavla har NULL kommende alpint; Beaver Creek menn 3.–6. des + kvinner 11.–13. + Val d'Isère menn 12.–13. mangler",
         "severity": "high",
-        "ageDays": 34.29,
+        "ageDays": 34.92,
         "recurrences": 32,
         "catalogMatched": false
       },
       {
         "interest": "Hopp — FIS verdenscup: tavla har NULL kommende hopp; neste VC-stopp(er) i desember mangler (hopp har INGEN kontrakt-floor)",
         "severity": "high",
-        "ageDays": 8.22,
+        "ageDays": 8.85,
         "recurrences": 8,
         "catalogMatched": false
       },
       {
         "interest": "CS2 — PGL Major Singapore 2026 i sluttspill-fasen (Stage 3 2.–7. des, sluttspill 10.–13. des) med tracked katalog-lag, mens tavla er tom OG fetcheren er død (FORVERRET til 40 retains)",
         "severity": "high",
-        "ageDays": 7.18,
+        "ageDays": 7.8,
         "recurrences": 7,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — domestisk toppserie (Elkjøp-ligaen menn + kvinner) + EHF CL HELT fraværende; strukturelt tom tavle mellom hver research-kadence",
         "severity": "high",
-        "ageDays": 15.2,
+        "ageDays": 15.83,
         "recurrences": 15,
         "catalogMatched": true
       },
       {
         "interest": "Sjakk-VM — Gukesh–Sindarov PÅGÅR i Genève, men kun parti 1 (24. nov) er boardet; daglige partier gjennom desember mangler",
         "severity": "medium",
-        "ageDays": 1.13,
+        "ageDays": 1.75,
         "recurrences": 1,
         "catalogMatched": true
       },
       {
         "interest": "Sjakk — Magnus Carlsen (tracked athlete) uten kommende event på tavla; neste bekreftede fixture London Chess Classic SUPER RAPID 5.–6. des",
         "severity": "medium",
-        "ageDays": 9.23,
+        "ageDays": 9.85,
         "recurrences": 9,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — NM-cupen menn FINALE (Bergen vs Elverum, Oslo Spektrum ~28. des) nå akkurat innenfor horisonten",
         "severity": "low",
-        "ageDays": 18.23,
+        "ageDays": 18.85,
         "recurrences": 17,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — EHF EURO 2026 kvinner: mellomrunden (Norge) ~10.–16. des mangler bak tavlas horisont-kant",
         "severity": "low",
-        "ageDays": 12.13,
+        "ageDays": 12.75,
         "recurrences": 12,
         "catalogMatched": true
       }
     ]
   },
   "amendRate": {
-    "nearTermRate": 0,
+    "nearTermRate": 0.5,
     "nearTermChecked": 2,
-    "nearTermAmended": 0,
-    "verifyRunAt": "2026-11-29T14:30:00Z",
+    "nearTermAmended": 1,
+    "verifyRunAt": "2026-11-30T17:14:00Z",
     "windowRate": 0.01,
-    "windowChecks": 70,
+    "windowChecks": 75,
     "windowAmendments": 1,
-    "windowCorrections": 7,
+    "windowCorrections": 9,
     "byDay": [
       {
         "date": "2026-11-17",
@@ -204,41 +204,75 @@
         "amendments": 0,
         "corrections": 0,
         "rate": 0
+      },
+      {
+        "date": "2026-11-30",
+        "checks": 5,
+        "amendments": 0,
+        "corrections": 2,
+        "rate": 0
       }
     ]
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-11-30T16:33:14.982Z",
+    "buildCheckedAt": "2026-12-01T07:30:19.060Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-11-30T03:04:31.711Z",
-    "manifestAgeHours": 13.48,
+    "manifestGeneratedAt": "2026-11-30T16:33:20.786Z",
+    "manifestAgeHours": 14.95,
     "staleFiles": [
       {
         "file": "esports.json",
         "sourceLastUpdated": "2026-11-19T10:58:12.239Z",
-        "ageHours": 269.59
+        "ageHours": 284.54
+      },
+      {
+        "file": "meta.json",
+        "sourceLastUpdated": "2026-11-30T03:04:31Z",
+        "ageHours": 28.43
       },
       {
         "file": "tracked.json",
         "sourceLastUpdated": "2026-11-17T23:40:00Z",
-        "ageHours": 304.89
+        "ageHours": 319.84
       }
     ]
   },
   "participantStatus": {
-    "checkedAt": "2026-11-29T14:30:00Z",
-    "verifyAgeHours": 26.06,
+    "checkedAt": "2026-11-30T17:14:00Z",
+    "verifyAgeHours": 14.27,
     "corrections": 1,
     "unresolved": 0,
     "signals": [
-      "2 kandidater i neste 7 dager (begge ai-research, confidence medium): biathlon Kontiolahti sprint kvinner (i dag 29.11) og håndball EM Norge–Romania (4.12). I…"
+      "2 kandidater i neste 7 dager (begge ai-research, confidence medium): håndball EHF EURO 2026 (kvinner) Norge–Romania (4.12) og Norge–Sveits (6.12), begge BTar…"
     ]
   },
   "contracts": {
     "total": 9,
-    "inSeason": 6,
-    "breached": [],
-    "generatedAt": "2026-11-30T16:33:18.709Z"
+    "inSeason": 5,
+    "breached": [
+      {
+        "id": "alpine:world-cup",
+        "name": "FIS verdenscup alpint",
+        "upcoming": 0,
+        "minUpcoming": 1,
+        "horizonDays": 28
+      },
+      {
+        "id": "biathlon:world-cup",
+        "name": "IBU verdenscup skiskyting",
+        "upcoming": 0,
+        "minUpcoming": 1,
+        "horizonDays": 28
+      },
+      {
+        "id": "cross-country:world-cup",
+        "name": "FIS verdenscup langrenn",
+        "upcoming": 0,
+        "minUpcoming": 1,
+        "horizonDays": 28
+      }
+    ],
+    "generatedAt": "2026-12-01T07:30:21.338Z"
   }
 }

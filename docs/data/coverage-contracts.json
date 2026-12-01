@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:33:18.709Z",
+  "generatedAt": "2026-12-01T07:30:21.338Z",
   "contracts": [
     {
       "id": "alpine:world-cup",
@@ -14,9 +14,9 @@
         2
       ],
       "note": "Dekningskontrakt KUN for den tette kjernesesongen des–feb, der verdenscupen reelt kjører (nær) hver helg i alle grener (teknisk + fart). horizonDays 28 + min 1 tåler jule-/nyttårspausen (~1–2 uker) og måler bare at tavla IKKE er stille i hele 4 uker midt på vinteren — en reell, taus svikt (ingen statisk fetcher fanger alpint, så floor-garantien er kontraktens jobb). Sesongåpningen (Sölden okt / Levi nov) og mars-finalen er BEVISST utenfor months: de ragged sesongkantene har flere ukers hull og fylles på kadens av research + coverage-gaps/coverage-critic (harde frister), ikke av kontrakten — konservativt per skjemaets advarsel om at et falskt brudd koster agent-triage og G2-støy.",
-      "inSeason": false,
+      "inSeason": true,
       "upcoming": 0,
-      "status": "off-season"
+      "status": "breached"
     },
     {
       "id": "biathlon:world-cup",
@@ -31,9 +31,9 @@
         2
       ],
       "note": "Samme konservative kjernesesong-floor som alpint: des–feb kjører IBU-verdenscupen (nær) hver helg. horizonDays 28 tåler skiskytingens lengste in-season-hull (julepausen ~3 uker mellom siste des-stopp og Oberhof i tidlig januar) og måler bare at tavla ikke er stille i 4 uker midtvinters. Åpningen (Kontiolahti ~26. nov) og mars-halen er utenfor months — ragged kanter, fylles på kadens av research/coverage-gaps, ikke kontrakten.",
-      "inSeason": false,
+      "inSeason": true,
       "upcoming": 0,
-      "status": "off-season"
+      "status": "breached"
     },
     {
       "id": "cross-country:world-cup",
@@ -48,9 +48,9 @@
         2
       ],
       "note": "Samme konservative kjernesesong-floor som alpint/skiskyting: des–feb kjører langrennsverdenscupen (nær) hver helg, Tour de Ski bygger bro over jul/nyttår. horizonDays 28 tåler enhver in-season-pause og måler bare at tavla ikke er stille i 4 uker midtvinters. Ruka-åpningen (~27. nov) + Beitostølen (~20.–22. nov) og mars-halen er utenfor months — ragged kanter, fylles på kadens av research/coverage-gaps, ikke kontrakten.",
-      "inSeason": false,
+      "inSeason": true,
       "upcoming": 0,
-      "status": "off-season"
+      "status": "breached"
     },
     {
       "id": "f1:world-championship",
@@ -94,9 +94,9 @@
         11
       ],
       "note": "Ukentlige runder (8 kamper) april–november. horizonDays 14 spenner landslagspausen (~10 d) så neste runde LIGGER i horisonten når den fylles. minUpcoming SENKET 4→2 (improve, 07.09.2026): ESPN nor.1-fetcheren fyller kun ~5–6 dager fram om gangen, så under en landslagspause er neste rundes fjerne halvdel (7–9 d ut) ennå ikke boardet, og et krav om nesten-hel runde (4) innen horisonten er uoppfyllelig gjennom pausevinduet. Det ga et falskt HIGH-brudd hele landslagspause-helgen (8 brudd på 05.–06.09, upcoming 2–3) som to agenter uavhengig triagerte som falskpositivt — akkurat den agent-triage/G2-støyen schemaet ber oss unngå med KONSERVATIVE tall. 2 beviser fortsatt at ligaen LEVER på tavla og en død fetcher (upcoming 0–1) bryter fremdeles; completeness (hel runde boardet) er coverage-critic/coverage-gaps' jobb, ikke kontraktens. breaks TILFØYD (improve, 09.11.2026): en MIDT-I-MÅNEDEN FIFA-landslagspause presset upcoming helt ned til 1 (kun dagens straggler-kamp før pausen), under 2, så kontrakten meldte falskt HIGH-brudd hver kjøring gjennom novembervinduet 2026 — months (hele måneder) kan ikke fange en pause inni november, og å slakke minUpcoming videre hjelper ikke når upcoming treffer 0. breaks modellerer den dokumenterte årsaken (FIFAs landslagskalender 2026/27: 21.09–06.10, 09.–17.11 2026, 07.–15.06 2027) → status «break», aldri brudd, i disse vinduene. Mars-vinduet utelatt (Eliteserien off-season i mars).",
-      "inSeason": true,
-      "upcoming": 9,
-      "status": "met"
+      "inSeason": false,
+      "upcoming": 8,
+      "status": "off-season"
     },
     {
       "id": "football:premier-league",
@@ -143,9 +143,9 @@
         11
       ],
       "note": "Tilnærmet ukentlige turneringer januar–november; min 1 innen 14 d.",
-      "inSeason": true,
+      "inSeason": false,
       "upcoming": 3,
-      "status": "met"
+      "status": "off-season"
     },
     {
       "id": "golf:pga-tour",
@@ -168,9 +168,9 @@
         11
       ],
       "note": "Tilnærmet ukentlige turneringer januar–november (FedExCup + høstserien); min 1 innen 21 d. Horisonten er 21 (ikke 14 som DP World Tour) fordi PGA Tour har ÉN legitim ~2,5-ukers sesongpause mellom TOUR Championship (~30. aug) og FedExCup Fall-åpningen (2026: Biltmore Championship 17.–20. sep, etter at Procore falt bort) — med 14 d fyrte kontrakten et falskt brudd hver kjøring gjennom hele det vinduet mens golf-dekningen faktisk var komplett (Biltmore boardet). 21 d tåler pausen; resten av sesongen er ukentlig så løftet er uendret i praksis.",
-      "inSeason": true,
-      "upcoming": 2,
-      "status": "met"
+      "inSeason": false,
+      "upcoming": 1,
+      "status": "off-season"
     },
     {
       "id": "tennis:tour",
@@ -193,12 +193,15 @@
         11
       ],
       "note": "ATP/WTA-touren går januar–november; min 1 turnering innen 14 d (touren dekkes via majors + navn, tier2). breaks TILFØYD (improve, 23.11.2026): den regulære touren TAR SLUTT med sesongfinalene midt i november, men months (hele kalendermåneder) holder hele november in-season → den døde novemberhalen etter finalene fyrte et falskt HIGH-brudd (upcoming 0) hver kjøring, selv om dekningen er korrekt og komplett (ingenting å boarde). Akkurat som PGA-pausen (21 d horisont) og FIFA-breakene (Eliteserien/PL): en dokumentert legitim pause months ikke kan fange. 2026: WTA Finals (Riyadh) avsluttet 14.11, ATP Finals (Torino) 22.11 (Alcaraz vant, bekreftet i RSS) → neste reelle tour-event ~sent des (United Cup/Brisbane/AO-opptakt); desember er allerede off-season (utenfor months). Davis Cup Finals (lagtennis, 24.–29.11) er tier2, ikke den regulære touren, og hadde uansett ingen norsk deltakelse. breaks modellerer finale-halen → status «break», aldri brudd. 2027-vinduet er en forward-projeksjon (ATP Finals Torino ~medio nov 2027); juster når 2027-kalenderen festes.",
-      "inSeason": true,
-      "inBreak": true,
+      "inSeason": false,
       "upcoming": 0,
-      "status": "break"
+      "status": "off-season"
     }
   ],
-  "breached": [],
+  "breached": [
+    "alpine:world-cup",
+    "biathlon:world-cup",
+    "cross-country:world-cup"
+  ],
   "note": "WP-243: dekningskontrakten per konkurranse — mekanisk måling av løftet i authority.json (contract-blokkene) mot tavla. Brudd triageres av coverage-critic/research via coverage-gaps.json; contracts-porten i port-report.json ruller dommen inn i G2-målingen."
 }
