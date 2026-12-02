@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:22:57.757Z",
+  "generatedAt": "2026-12-02T17:10:21.918Z",
   "windowDays": 14,
   "ports": {
     "coverage": "red",
@@ -27,7 +27,7 @@
       "medium": 2,
       "low": 2
     },
-    "oldestGapAgeDays": 35.83,
+    "oldestGapAgeDays": 36.32,
     "escalatable": 8,
     "catalogMatched": 6,
     "auditedAt": "2026-12-01T11:05:00Z",
@@ -35,70 +35,70 @@
       {
         "interest": "Skiskyting — IBU verdenscup: KONTRAKT-BRUDD. Tavla har NULL kommende skiskyting; Hochfilzen 4.–6. des (+ Le Grand-Bornand 8.–13.) mangler",
         "severity": "high",
-        "ageDays": 1.6,
+        "ageDays": 2.09,
         "recurrences": 1,
         "catalogMatched": false
       },
       {
         "interest": "Langrenn — FIS verdenscup: KONTRAKT-BRUDD. Tavla har NULL kommende langrenn; Trondheim/Granåsen 4.–6. des + Davos 11.–13. des mangler",
         "severity": "high",
-        "ageDays": 34.82,
+        "ageDays": 35.31,
         "recurrences": 32,
         "catalogMatched": false
       },
       {
         "interest": "Alpint — FIS verdenscup: KONTRAKT-BRUDD. Tavla har NULL kommende alpint; Beaver Creek menn 3.–6. des + kvinner 11.–13. + Val d'Isère menn 12.–13. mangler",
         "severity": "high",
-        "ageDays": 35.83,
+        "ageDays": 36.32,
         "recurrences": 33,
         "catalogMatched": false
       },
       {
         "interest": "Hopp — FIS verdenscup: tavla har NULL kommende hopp; Wisła 6. des (imminent) + Titisee-Neustadt 12.–13. + Engelberg 18.–20. mangler (INGEN kontrakt-floor)",
         "severity": "high",
-        "ageDays": 9.76,
+        "ageDays": 10.25,
         "recurrences": 9,
         "catalogMatched": false
       },
       {
         "interest": "CS2 — PGL Major Singapore 2026 i sluttspill-vinduet (10.–13. des) med tracked katalog-lag, mens tavla er tom OG fetcheren er død (FORVERRET til 43 retains / 11 dager)",
         "severity": "high",
-        "ageDays": 8.71,
+        "ageDays": 9.21,
         "recurrences": 8,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — domestisk toppserie (Elkjøp-ligaen menn + kvinner) + EHF CL HELT fraværende; strukturelt tom tavle mellom hver research-kadence",
         "severity": "high",
-        "ageDays": 16.74,
+        "ageDays": 17.23,
         "recurrences": 16,
         "catalogMatched": true
       },
       {
         "interest": "Sjakk-VM — Gukesh–Sindarov PÅGÅR i Genève; kun parti 1 (24. nov) er boardet; de resterende partiene gjennom ~13. des mangler",
         "severity": "medium",
-        "ageDays": 2.66,
+        "ageDays": 3.15,
         "recurrences": 2,
         "catalogMatched": true
       },
       {
         "interest": "Sjakk — Magnus Carlsen (tracked athlete) uten kommende event på tavla; neste bekreftede fixture London Chess Classic SUPER RAPID 5.–6. des (nå imminent)",
         "severity": "medium",
-        "ageDays": 10.76,
+        "ageDays": 11.25,
         "recurrences": 10,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — NM-cupen menn FINALE (Bergen vs Elverum, Oslo Spektrum ~28. des) innenfor horisonten",
         "severity": "low",
-        "ageDays": 19.76,
+        "ageDays": 20.25,
         "recurrences": 18,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — EHF EURO 2026 kvinner: mellomrunden (Norge) ~10.–16. des mangler bak tavlas horisont-kant",
         "severity": "low",
-        "ageDays": 13.66,
+        "ageDays": 14.15,
         "recurrences": 13,
         "catalogMatched": true
       }
@@ -110,17 +110,10 @@
     "nearTermAmended": 1,
     "verifyRunAt": "2026-12-02T00:10:00Z",
     "windowRate": 0.01,
-    "windowChecks": 74,
+    "windowChecks": 67,
     "windowAmendments": 1,
     "windowCorrections": 9,
     "byDay": [
-      {
-        "date": "2026-11-18",
-        "checks": 7,
-        "amendments": 0,
-        "corrections": 0,
-        "rate": 0
-      },
       {
         "date": "2026-11-19",
         "checks": 4,
@@ -216,26 +209,31 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-02T05:22:53.996Z",
+    "buildCheckedAt": "2026-12-02T17:10:17.734Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-01T10:19:34.050Z",
-    "manifestAgeHours": 19.06,
+    "manifestGeneratedAt": "2026-12-02T05:23:01.061Z",
+    "manifestAgeHours": 11.79,
     "staleFiles": [
       {
         "file": "esports.json",
         "sourceLastUpdated": "2026-11-19T10:58:12.239Z",
-        "ageHours": 306.41
+        "ageHours": 318.2
+      },
+      {
+        "file": "meta.json",
+        "sourceLastUpdated": "2026-12-01T10:19:34Z",
+        "ageHours": 30.85
       },
       {
         "file": "tracked.json",
         "sourceLastUpdated": "2026-11-17T23:40:00Z",
-        "ageHours": 341.72
+        "ageHours": 353.51
       }
     ]
   },
   "participantStatus": {
     "checkedAt": "2026-12-02T00:10:00Z",
-    "verifyAgeHours": 5.22,
+    "verifyAgeHours": 17.01,
     "corrections": 1,
     "unresolved": 0,
     "signals": [
@@ -268,6 +266,6 @@
         "horizonDays": 28
       }
     ],
-    "generatedAt": "2026-12-02T05:22:57.756Z"
+    "generatedAt": "2026-12-02T17:10:21.918Z"
   }
 }
