@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:19:32.368Z",
+  "generatedAt": "2026-12-02T05:22:57.756Z",
   "contracts": [
     {
       "id": "alpine:world-cup",
@@ -119,7 +119,7 @@
       ],
       "note": "Ukentlige runder (10 kamper) august–mai; 14 d + min 6 tåler cuphelger. breaks TILFØYD (improve, 09.11.2026): en FIFA-landslagspause tåles IKKE av min 6 — under en pause spiller PL ikke, upcoming faller til 0, og ingen minUpcoming > 0 kan oppfylles. months (hele måneder) kan ikke fange en midt-i-måneden-pause (novembervinduet 09.–17.11 ligger inni måned 11). breaks modellerer den dokumenterte årsaken (FIFAs landslagskalender 2026/27: 21.09–06.10, 09.–17.11 2026, 22.–30.03 2027) → status «break», aldri brudd, i disse vinduene. Juni-vinduet utelatt (PL off-season).",
       "inSeason": true,
-      "upcoming": 20,
+      "upcoming": 19,
       "status": "met"
     },
     {
@@ -144,7 +144,7 @@
       ],
       "note": "Tilnærmet ukentlige turneringer januar–november; min 1 innen 14 d.",
       "inSeason": false,
-      "upcoming": 3,
+      "upcoming": 2,
       "status": "off-season"
     },
     {
@@ -194,7 +194,7 @@
       ],
       "note": "ATP/WTA-touren går januar–november; min 1 turnering innen 14 d (touren dekkes via majors + navn, tier2). breaks TILFØYD (improve, 23.11.2026): den regulære touren TAR SLUTT med sesongfinalene midt i november, men months (hele kalendermåneder) holder hele november in-season → den døde novemberhalen etter finalene fyrte et falskt HIGH-brudd (upcoming 0) hver kjøring, selv om dekningen er korrekt og komplett (ingenting å boarde). Akkurat som PGA-pausen (21 d horisont) og FIFA-breakene (Eliteserien/PL): en dokumentert legitim pause months ikke kan fange. 2026: WTA Finals (Riyadh) avsluttet 14.11, ATP Finals (Torino) 22.11 (Alcaraz vant, bekreftet i RSS) → neste reelle tour-event ~sent des (United Cup/Brisbane/AO-opptakt); desember er allerede off-season (utenfor months). Davis Cup Finals (lagtennis, 24.–29.11) er tier2, ikke den regulære touren, og hadde uansett ingen norsk deltakelse. breaks modellerer finale-halen → status «break», aldri brudd. 2027-vinduet er en forward-projeksjon (ATP Finals Torino ~medio nov 2027); juster når 2027-kalenderen festes.",
       "inSeason": false,
-      "upcoming": 0,
+      "upcoming": 1,
       "status": "off-season"
     }
   ],
