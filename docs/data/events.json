@@ -1,121 +1,5 @@
 [
   {
-    "sport": "chess",
-    "tournament": "Total Chess World Championship Tour 2026",
-    "title": "Utslagsspill dag 1 (Carlsen)",
-    "time": "2026-11-17T14:00:00Z",
-    "endTime": "2026-11-17T19:30:00Z",
-    "venue": "Anantara New York Palace, Budapest",
-    "norwegian": false,
-    "norwegianPlayers": [
-      {
-        "name": "Magnus Carlsen",
-        "entityId": "magnus-carlsen"
-      }
-    ],
-    "participants": [],
-    "streaming": [
-      {
-        "platform": "DAZN (gratis)",
-        "url": "https://www.dazn.com/",
-        "urlKind": "landing"
-      },
-      {
-        "platform": "worldchess.com",
-        "url": "https://worldchess.com/",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-11-14T11:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://worldchess.com/news/total-chess-2026-everything-you-need-to-know",
-      "https://en.wikipedia.org/wiki/Total_Chess_World_Championship_2026",
-      "https://www.fide.com/?p=51252"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "world-chess",
-        "url": "https://worldchess.com/news/total-chess-2026-everything-you-need-to-know",
-        "basis": "primary",
-        "retrievedAt": "2026-11-16T13:55:00Z",
-        "note": "Bekreftet (verify 16.11): worldchess.com (arrangoer) lister utslagsspillet start 17. nov, dag 1 av semifinalene. Foerste parti (blitz) 15.00 CET (= 14.00 UTC) -> samsvarer med boardtiden; rapid 16.15, fast classic 18.45 CET foelger. Finaler avsluttes 20. nov."
-      },
-      "streaming": {
-        "sourceId": "world-chess",
-        "url": "https://www.fide.com/?p=51252",
-        "basis": "secondary",
-        "retrievedAt": "2026-11-16T13:55:00Z",
-        "note": "Bekreftet (verify 16.11): worldchess.com peker paa The World Chess sin egen YouTube-kanal som gratis direktesending (ny highlight-show + sendeteam annonsert av FIDE). Ingen norsk TV-rettighet; DAZN har dokumentert gratis-visningsguide, og worldchess.com-huben er gratis online. Konkret kanal-URL ikke dyp-lenket (YouTube-kanalen var ikke direkte naadd)."
-      }
-    },
-    "id": "1fe6f865e3dc",
-    "verifiedAt": "2026-11-16T13:55:00Z",
-    "verificationStatus": "confirmed",
-    "verificationSources": [
-      "https://worldchess.com/news/total-chess-2026-everything-you-need-to-know",
-      "https://en.wikipedia.org/wiki/2026_in_chess"
-    ],
-    "summary": "Magnus Carlsen starter utslagsspillet i Total Chess-pilotens hovedturnering i Budapest med dag 1 av en to-dagers utslagskamp (17.–18. nov), parti fra kl. 15.00 norsk tid.\n\nFormatet gjør oppmøtet sikkert selv om Carlsen har slitt i gruppespillet: etter Fast Classic-gruppespillet (runde 1–5, 11.–15. nov) ryker INGEN ut – alle 24 spillerne går videre til et utslagsspill-bracket etter gruppeplassering (gruppevinner → bracket 1, nr. 2 → bracket 2, osv.). Hvilket bracket og hvilken motstander Carlsen møter avgjøres når gruppespillet er ferdig 15. nov; semifinaledagene er 17.–18. nov, finalen 19.–20. nov.\n\nIngen norsk TV-rettighet funnet – følg gratis online (DAZN har en dokumentert gratis-visning; arrangøren World Chess/chess.com sannsynlig gratis). Sendedetaljer er ennå ikke endelig bekreftet av arrangøren."
-  },
-  {
-    "sport": "football",
-    "tournament": "UEFA Nations League",
-    "title": "Danmark – Norge",
-    "time": "2026-11-17T19:45:00Z",
-    "endTime": null,
-    "venue": "Parken, København",
-    "norwegian": true,
-    "homeTeam": "Danmark",
-    "awayTeam": "Norge",
-    "norwegianPlayers": [],
-    "participants": [],
-    "streaming": [
-      {
-        "platform": "TV 2 / TV 2 Play",
-        "url": "https://play.tv2.no/sport/fotball",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-10-19T05:50:00Z",
-    "confidence": "high",
-    "evidence": [
-      "catalog.json#tier1",
-      "https://www.fotball.no/landslag/norge-a-herrer/",
-      "https://www.uefa.com/uefanationsleague/news/02a2-1fea18abbcbc-456e846509e7-1000--2026-27-uefa-nations-league-all-the-league-phase-fixtures-a/"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fotball-no",
-        "url": "https://www.fotball.no/landslag/norge-a-herrer/",
-        "basis": "primary",
-        "retrievedAt": "2026-10-19T05:50:00Z",
-        "note": "fotball.no (NFF, primaer, lest direkte): «tirsdag 17.11.26», 20:45, Parken, Koebenhavn = 19:45 UTC (CET). Re-bekreftet (verify 16.11): Oddscalendar + Sofascore + TechRadar enige paa 20.45-slotten og Parken. (En enkelt listing nevnte Odense, men flertallet + stedets kapasitet peker paa Parken.)"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport/fotball",
-        "basis": "official",
-        "retrievedAt": "2026-11-16T13:55:00Z",
-        "note": "TV 2 har de norske Nations League-rettighetene; TechRadar lister norsk visning paa TV 2 Direkte + TV 2 Play for kampen. Eksakt lineaer kanal-slot settes av TV 2 naermere kampdag."
-      }
-    },
-    "summary": "Norge avslutter Nations League-gruppespillet borte mot Danmark i Parken tirsdag 17. november kl. 20.45 (gruppe A4-finalerunden, MD6).\n\nAvspark per fotball.no (primær, 20:45) i UEFAs standardslot; verify re-bekrefter nær kampdag. Troppen tas ut i november.\n\nNorsk visning TV 2 / TV 2 Play.",
-    "id": "1ef2166b04cb",
-    "homeTeamEntityId": "danmark",
-    "awayTeamEntityId": "norge",
-    "verifiedAt": "2026-11-16T13:55:00Z",
-    "verificationStatus": "confirmed",
-    "verificationSources": [
-      "https://www.oddscalendar.com/football/europe/nations-league/denmark-vs-norway/1528993",
-      "https://www.sofascore.com/denmark-norway/AObsBOb",
-      "https://www.techradar.com/how-to-watch/football/norway-vs-denmark-nations-league-free"
-    ]
-  },
-  {
     "sport": "cross-country",
     "tournament": "Beitostølen sesongåpning 2026",
     "title": "10 km klassisk intervallstart (kvinner + menn)",
@@ -3821,11 +3705,6 @@
         "platform": "Viaplay",
         "url": "https://viaplay.no/no-no/sport",
         "urlKind": "landing"
-      },
-      {
-        "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
       }
     ],
     "source": "ai-research",
@@ -3836,26 +3715,34 @@
       "catalog.json#tier2.tournaments",
       "https://ehfeuro.eurohandball.com/news/en/ehf-confirms-throw-off-times-for-women-s-ehf-euro-2026/",
       "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
-      "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/"
+      "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/",
+      "https://www.vg.no/sport/i/jvR5wL/haandball-em-2026-kvinner-program-og-sendeskjema"
     ],
     "provenance": {
       "time": {
         "sourceId": "eurohandball",
         "url": "https://ehfeuro.eurohandball.com/news/en/ehf-confirms-throw-off-times-for-women-s-ehf-euro-2026/",
         "basis": "secondary",
-        "retrievedAt": "2026-11-04T00:55:00Z",
-        "note": "EHF (eurohandball.com) arrangerer EM og bekrefter avsparkstidene: gruppe B i Cluj-Napoca spiller 18:30/21:00 lokal (EET, UTC+2 i des.) = 17:30/20:00 CET. Norge ligger i 21:00-EET/20:00-CET-slotten hver kampdag (EHF + Wikipedia enige, uavhengig write-time fact-check CONFIRMED). 20:00 CET = 19:00 UTC."
+        "retrievedAt": "2026-12-02T00:10:00Z",
+        "note": "EHF (eurohandball.com) bekrefter avsparkstidene for Women's EHF EURO 2026: gruppe B i Cluj-Napoca spiller 18:30/21:00 lokal (EET, UTC+2 des.). Norge ligger i 21:00 EET = 20:00 CET = 19:00 UTC. Re-bekreftet (verify 02.12) mot VG sendeskjema + Allente (begge 20:00 norsk tid)."
       },
       "streaming": {
         "sourceId": "viaplay",
-        "url": "https://viaplay.no",
+        "url": "https://www.vg.no/sport/i/jvR5wL/haandball-em-2026-kvinner-program-og-sendeskjema",
         "basis": "secondary",
-        "retrievedAt": "2026-11-04T00:55:00Z",
-        "note": "handball.no + allente.no: EM/VM deles fra des. 2026 mellom TV3/Viaplay og TV 2/TV 2 Play i Norge; eksakt kamp-for-kamp-split ikke publisert ennå → list begge, verify firmer per kamp."
+        "retrievedAt": "2026-12-02T00:10:00Z",
+        "note": "Bekreftet (verify 02.12): Nord-Makedonia-Norge 8.12 sendes på Viaplay (lineær TV3), IKKE TV 2 - VG sendeskjema + Allente enige (begge Viaplay, avspark 20:00 norsk tid). TV2/Viaplay-delingen av EM er per kamp; denne siste gruppespillkampen ligger på Viaplay-halvdelen (Norge-Sveits 6.12 gikk på TV 2, Norge-Romania 4.12 på Viaplay). Innsnevret fra den tentative dobbelt-kanal-lista."
       }
     },
-    "summary": "Norge er regjerende europamester (gull i 2024) og toppseedet i gruppe B, som spilles i BTarena i Cluj-Napoca, Romania.\n\nSiste gruppespillkamp mot Nord-Makedonia tirsdag 8. desember kl. 20.00 (norsk tid), BTarena Cluj-Napoca. De tre beste i hver gruppe går videre til mellomrunden.\n\nNorsk visning delt TV3/Viaplay + TV 2/TV 2 Play (handball.no) — kanal per kamp bekreftes av verify.",
-    "id": "cd512c3720a9"
+    "summary": "Norge er regjerende europamester (gull i 2024) og toppseedet i gruppe B, som spilles i BTarena i Cluj-Napoca, Romania.\n\nSiste gruppespillkamp mot Nord-Makedonia tirsdag 8. desember kl. 20.00 (norsk tid), BTarena Cluj-Napoca. De tre beste i hver gruppe går videre til mellomrunden.\n\nNorsk visning: Viaplay (lineær TV3) - bekreftet mot VG sendeskjema og Allente. EM deles per kamp mellom TV 2/TV 2 Play og Viaplay/TV3; denne kampen ligger på Viaplay-halvdelen (Norge-Sveits 6.12 gikk på TV 2).",
+    "id": "cd512c3720a9",
+    "verifiedAt": "2026-12-02T00:10:00Z",
+    "verificationStatus": "amended",
+    "verificationSources": [
+      "https://www.vg.no/sport/i/jvR5wL/haandball-em-2026-kvinner-program-og-sendeskjema",
+      "https://www.allente.no/sport/handball/em/",
+      "https://ehfeuro.eurohandball.com/news/en/ehf-confirms-throw-off-times-for-women-s-ehf-euro-2026/"
+    ]
   },
   {
     "sport": "golf",
