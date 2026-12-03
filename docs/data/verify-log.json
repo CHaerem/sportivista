@@ -1,15 +1,14 @@
 {
-  "runAt": "2026-12-02T00:10:00Z",
+  "runAt": "2026-12-03T05:22:00Z",
   "checked": 3,
-  "confirmed": 2,
-  "amended": 1,
+  "confirmed": 3,
+  "amended": 0,
   "removed": 0,
   "notes": [
-    "Kun 3 kandidater i 7-dagersvinduet, alle Women EHF EURO 2026 (kvinner), gruppe B i Cluj-Napoca — alle Norges gruppespillkamper 20:00 norsk tid (19:00 UTC).",
-    "AMENDED: Nord-Makedonia-Norge 8.12 (cd512c3720a9) — innsnevret den tentative dobbelt-kanal-lista (Viaplay+TV2Play) til Viaplay (lineær TV3). To uavhengige kilder enige: VG sendeskjema + Allente. Tid 19:00 UTC bekreftet mot EHF + VG.",
-    "CONFIRMED (re-verify): Norge-Romania 4.12 (55486346f984) på Viaplay og Norge-Sveits 6.12 (e6a214228898) på TV 2 — begge allerede amended 29.-30.11, nå re-bekreftet mot VG + Allente, uendret.",
-    "TV2/Viaplay-delingen av EM er per kamp: 4.12 Viaplay, 6.12 TV 2, 8.12 Viaplay. NRK dekker turneringen kun på radio.",
-    "Ingen in-progress-turnering (WP-95) eller ubesatt-men-avgjort knockout (WP-116) i vinduet — alt gruppespill med satte lag i homeTeam/awayTeam.",
-    "Opprydning: fjernet 2 foreldede fortidshendelser utenfor 14-dagers oppbevaringsvinduet (chess \"Utslagsspill dag 1 (Carlsen)\" 17.11 og fotball \"Danmark – Norge\" 17.11) som fikk validate-events til å feile; build-events dropper dem uansett ved neste kjøring (cutoff = now-14d)."
+    "EHF EURO 2026 (kvinner) gruppe B, Cluj-Napoca — Norges tre gruppespillkamper verifisert mot VG sendeskjema + Allente + EHFs offisielle avsparkstider (alle imminent, første Norge–Romania 4.12).",
+    "Tid bekreftet uendret: alle tre kl. 20:00 norsk tid (21:00 lokal EET = 19:00 UTC). EHF bekrefter 18:30/21:00 lokal for gruppe B; VG + Allente enige om 20:00 norsk.",
+    "Kanal bekreftet uendret per kamp (TV2/Viaplay-delingen er per kamp): Norge–Romania 4.12 Viaplay, Norge–Sveits 6.12 TV 2, Nord-Makedonia–Norge 8.12 Viaplay — VG + Allente samstemte på alle tre.",
+    "Ingen endringer nødvendige; alle tre gikk fra 'amended' (fra tidligere innsnevring av tentativ dobbelkanal) til 'confirmed'. Provenance retrievedAt oppdatert; verificationSources satt til VG + Allente + EHF.",
+    "Merknad (utenfor verify-kontrakt, ikke endret): Norge–Sveits-eventet (id e6a214228898) bærer awayTeamEntityId 'sveits-herrelandslag-i-handball' (herre) på en kvinnekamp — mulig feil entity-stamp fra entities.json/build-events; bør ses på av research/build-entities."
   ]
 }
