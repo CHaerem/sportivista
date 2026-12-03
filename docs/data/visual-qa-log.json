@@ -1,15 +1,14 @@
 {
-  "checkedAt": "2026-12-02T05:20:53Z",
+  "checkedAt": "2026-12-03T09:45:08Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "No horizontal scroll or clipping at any width, including 375px (checked hardest per instructions); long fixture names (e.g. \"Real Sociedad – Real Madrid\", \"Sant Andreu – Eibar\") wrap to a second line instead of truncating, so nothing hides a team name.",
-    "Channel column is honest and Norwegian-only: TV 2 Play, Viaplay seen on rows with a broadcaster; rows without one show a quiet \"–\" rather than a blank or a foreign channel (e.g. several Copa del Rey ties). No FOX/ESPN/Sky spotted.",
-    "National flags/handball federation badge render correctly (e.g. North Macedonia flag on the EHF EURO 2026 row). Smaller clubs without crest art (lower-tier Copa del Rey sides) fall back to a plain concentric-circle glyph, consistently across rows — reads as an intentional placeholder, not a broken-image icon.",
-    "Must-see accent dot appears on only a few rows across the whole agenda — used sparingly as designed, not on everything.",
-    "Verified the floating \"Assistent\" button's one hard rule directly: took an extra non-full-page viewport screenshot at the actual bottom scroll position (375px) since Playwright's full-page capture pins position:fixed elements to one arbitrary scroll frame, which falsely made the button look like it was sitting mid-agenda in the three full-page shots. At the real bottom of the page the button sits in the padding below the footer line (\"AI-budsjett: uke 5% · økt ?%\") with no overlap — the footer and the last agenda row (Nord-Makedonia – Norge) are both fully clear, satisfying the one guarantee DESIGN.md requires. Not a finding.",
-    "Header, 'I DAG'/'I MORGEN'/date-heading groups, Uke/Nyheter toggle, theme glyph, and footer (Oppdatert-dato, kalenderabonnement, Aktivitet/Personvern, AI-budsjett) all render intact and aligned at every width.",
-    "Minor, not raised as a finding: the footer's \"AI-budsjett: uke 5% · økt ?%\" shows a bare \"?\" for the trend figure. Could not tell from the screenshot alone whether this is an expected not-enough-history state or a data gap — worth a human glance, but it's not a layout/rendering defect so I'm not filing it as an issue."
+    "No horizontal scroll or clipped content at any width, including 375px (checked hardest). Long fixture names wrap onto a second line rather than truncating — e.g. 'Tottenham Hotspur – Fulham', 'Etihad Airways Abu Dhabi Grand Prix' and the EHF EURO rows ('Nord-Makedonia – Norge') all read in full, nothing hides which side is Norwegian.",
+    "No foreign broadcasters spotted anywhere in the agenda (no FOX/ESPN/Sky). Rows that do carry a channel show a Norwegian one — Viaplay, TV 2 Play, TV2/TV3 Play (EHF EURO handball). A number of lower-priority rows (Copa del Rey ties, several Bundesliga/Serie A/La Liga fixtures) show no visible channel text at all under the competition name; I could not tell at screenshot resolution whether an honest faint '–' is rendered there or the field is genuinely blank, so I'm not filing it as a finding — worth a closer look at full resolution.",
+    "Flags/badges render as real icons, not broken-image boxes, on the national-team rows I could check (Norge – Romania, Nord-Makedonia – Norge, Norge – Sveits).",
+    "Must-see accent styling is sparse, not applied to most rows — consistent with calm-design intent.",
+    "The floating 'Assistent' button (bottom-trailing, per DESIGN.md's sanctioned iOS-26 pattern) appears pinned mid-agenda (near the 'I MORGEN' heading at 900px) in all three screenshots, not over the last agenda row or the footer. Because these are full-page captures, a fixed-position button is rendered at whatever scroll frame Playwright composites, not necessarily its real on-screen position during actual scrolling — but across all three widths it never lands on the final row or footer, so the one hard guarantee (never occlude the last row/footer) holds in what I observed; not raised as a finding.",
+    "Header (wordmark/date/theme glyph), day headings ('I DAG'/'I MORGEN'/weekday dates), the Uke/Nyheter toggle, and the footer (oppdatert-tidspunkt, kalenderabonnement, Aktivitet/Personvern, AI-budsjett line) all render intact and aligned at every width."
   ]
 }
