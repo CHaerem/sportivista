@@ -1,10 +1,11 @@
 {
-  "runAt": "2026-12-03T11:05:15Z",
+  "runAt": "2026-12-04T16:45:00Z",
   "action": "none",
   "pr": null,
   "fixed": [],
   "notes": [
-    "visual-qa-log.json verdict is 'pass' with zero findings (checkedAt 2026-12-03T09:45:08Z). No high/medium rendering issues to fix, so no branch/PR opened.",
-    "visual-qa's non-blocking observations were explicitly not filed as findings (possible blank-vs-faint-'–' channel cells, floating Assistent button position in full-page captures) and are not code-fixable from this log."
+    "visual-qa-log.json verdict is 'pass' with zero findings (checkedAt 2026-12-04T16:36:48Z). No high/medium rendering issues to fix, so no branch/PR opened.",
+    "visual-qa's non-blocking observations were explicitly NOT filed as findings: one row (AfrAsia Bank Mauritius Open) could not be confirmed as honest faint '–' vs truly blank channel at 375px, and the floating 'Assistent' button sits over a mid-agenda row per the DESIGN.md-sanctioned iOS-26 floating-button idiom. Neither is a code-fixable finding from this log.",
+    "No open PR with head starting 'ui-autofix' existed (open PRs were renovate branches only)."
   ]
 }
