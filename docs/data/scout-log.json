@@ -313,5 +313,15 @@
     "verdict": "quiet",
     "reason": "RSS (27 items, 15:39 UTC Dec 4): winter sports results (Granåsen cross-country races Nov 27–29 results live today—Klæbo/Lowstrom Nov 27, Nyenget 10km, Hedegart skishooting return, Ida Marie Hagen ski jumping win, biathlon sprint Vittozzi/Hjelmeset Kirkeeide close), Beaver Creek downhill cancelled (weather Nov 3)—all past results, live coverage happening now, personnel updates, training/organizational news; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (14 gaps, 3 anomalies, 15:39 UTC): High-severity contract-breaches (Alpine/Biathlon/Cross-country world cups, imminent=true) remain unfilled but already escalated Nov 25 00:35 UTC & Nov 28 14:30 UTC—research agent notified, same situation as 06:53 UTC this morning. No NEW escalation-worthy signal. Escalation cap today (Dec 4 UTC): 0/2 before this run.",
     "signals": []
+  },
+  {
+    "runAt": "2026-12-04T23:00:00Z",
+    "verdict": "escalate",
+    "reason": "High-severity contract breach: IBU World Cup biathlon imminent (2026-12-06, 2 days). Live cross-country race results today (Granåsen Dec 4 races—Klæbo/Lowstrom/Kirkeeide) confirms imminently-tracked winter sports are actively happening but board has 0 upcoming events for these wholesale-covered competitions. Already escalated Nov 25/28; gap persists into final 48 hours—critical urgency.",
+    "signals": [
+      "contract-breach: IBU biathlon imminent (2026-12-06, 2 days away)",
+      "live cross-country races active (Granåsen results Dec 4) but no upcoming events on board",
+      "tracked.json asserts board coverage but 0 events within 7 days for in-season tournament"
+    ]
   }
 ]
