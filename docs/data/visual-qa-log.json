@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-03T09:45:08Z",
+  "checkedAt": "2026-12-04T16:36:48Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "No horizontal scroll or clipped content at any width, including 375px (checked hardest). Long fixture names wrap onto a second line rather than truncating — e.g. 'Tottenham Hotspur – Fulham', 'Etihad Airways Abu Dhabi Grand Prix' and the EHF EURO rows ('Nord-Makedonia – Norge') all read in full, nothing hides which side is Norwegian.",
-    "No foreign broadcasters spotted anywhere in the agenda (no FOX/ESPN/Sky). Rows that do carry a channel show a Norwegian one — Viaplay, TV 2 Play, TV2/TV3 Play (EHF EURO handball). A number of lower-priority rows (Copa del Rey ties, several Bundesliga/Serie A/La Liga fixtures) show no visible channel text at all under the competition name; I could not tell at screenshot resolution whether an honest faint '–' is rendered there or the field is genuinely blank, so I'm not filing it as a finding — worth a closer look at full resolution.",
-    "Flags/badges render as real icons, not broken-image boxes, on the national-team rows I could check (Norge – Romania, Nord-Makedonia – Norge, Norge – Sveits).",
-    "Must-see accent styling is sparse, not applied to most rows — consistent with calm-design intent.",
-    "The floating 'Assistent' button (bottom-trailing, per DESIGN.md's sanctioned iOS-26 pattern) appears pinned mid-agenda (near the 'I MORGEN' heading at 900px) in all three screenshots, not over the last agenda row or the footer. Because these are full-page captures, a fixed-position button is rendered at whatever scroll frame Playwright composites, not necessarily its real on-screen position during actual scrolling — but across all three widths it never lands on the final row or footer, so the one hard guarantee (never occlude the last row/footer) holds in what I observed; not raised as a finding.",
-    "Header (wordmark/date/theme glyph), day headings ('I DAG'/'I MORGEN'/weekday dates), the Uke/Nyheter toggle, and the footer (oppdatert-tidspunkt, kalenderabonnement, Aktivitet/Personvern, AI-budsjett line) all render intact and aligned at every width."
+    "No horizontal scroll or clipped content at any width, including 375px (checked hardest). Long fixture names wrap or fit in full rather than truncating — e.g. '1. FC Union Berlin – Hamburg SV', 'Bayer Leverkusen – Borussia Mönchengladbach', 'Nottingham Forest – Brighton & Hove Albion', 'Tottenham Hotspur – Arsenal' all read in full; Norwegian sides in handball/football rows ('Norge – Romania', 'Aalesund – Bodø/Glimt', 'KFUM Oslo – Fredrikstad', 'Norge – Sveits') are never hidden by truncation.",
+    "Channels shown are consistently Norwegian — Viaplay, TV 2 Play, TV3 (EHF EURO handball), HBO Max (Sport) for the PGA TOUR Q-School row — no FOX/ESPN/Sky spotted anywhere in the agenda. A few rows (e.g. the AfrAsia Bank Mauritius Open at the bottom) show no visible channel text; could not confirm at this resolution whether that renders as an honest faint '–' or truly blank, so not filed as a finding.",
+    "Flags/crests render as real icons (not broken-image boxes) on the national-team and club rows checked (Norge – Romania, Molde – Viking, Bayern Munich – SC Paderborn 07, Chelsea – Liverpool).",
+    "Must-see accent styling is sparse, applied to only a few rows — consistent with calm single-column, scannable design.",
+    "The floating 'Assistent' button (bottom-trailing sparkles button) sits over a mid-agenda row ('Racing Santander – Deportivo' in the 900px capture) at all three widths, not over the last agenda row or the footer — matches the DESIGN.md-sanctioned iOS-26 floating-button idiom; not raised as a finding per that exception.",
+    "Header (wordmark, date, kveldsbrev line, theme glyph), day headings ('I DAG'/'I MORGEN'/weekday dates), the Uke/Nyheter toggle, 'Dette dekker vi' disclosure, and the footer (oppdatert-tidspunkt, kalenderabonnement, Aktivitet/Personvern, AI-budsjett line) all render intact and aligned at every width."
   ]
 }
