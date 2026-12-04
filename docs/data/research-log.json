@@ -1,22 +1,27 @@
 {
- "runAt": "2026-11-17T23:40:00Z",
- "tier": "standard",
- "eventsAdded": 0,
- "eventsRemoved": 0,
- "trackedDelta": "Ingen entries lagt til/fjernet (10 leagues / 13 athletes / 25 tournaments uendret). Oppdaterte lastUpdated + prependet én run-note (verifisert hold); trimmet eldste note (10.11 Gurgl-boarding) for å holde ~15.",
- "quality": {
-  "pass": true,
-  "score": 90,
-  "failures": [],
-  "method": "Ingen nye events boardet denne kjøringen → ingen write-time fact-check / grader-subagent (uproporsjonalt for en ren verifisert-hold-kjøring ~11 t etter grundig coverage-critic-audit). Kvalitet = recall-dekningen RE-VERIFISERT: imminent-vindu komplett mot events.json (97 events, 85 kommende), de to medium vintersport-hullene (Ruka langrenn 27.–29., alpint Copper/Killington 28.–29.) web-re-bekreftet på dato men bevisst ikke boardet fordi eksakte 2026/27-starttider fortsatt er upublisert (~10–11 d ut, hard frist ~24.–26. nov) — en gjettet starttid er verre enn en manglende. Håndball-dekningshullet forsøkt web-pinnet men ikke boardbart forsvarlig (Sofascore 403, kun stale 2025/26-data i søk, ingen autoritets-bekreftet terminliste)."
- },
- "notes": [
-  "VERIFISERT HOLD, ingen nye board-events. ~21 t etter forrige kjøring (03:05Z, Beitostølen-åpningen boardet) + ~11 t etter coverage-critic-audit (13:00Z, escalated=false, INGEN HIGH imminent recall-gap). Scout stille. coverage-contracts breached=[], PL+Eliteserien status='break' (FIFA-landslagspause 09.–17.11, INGEN falskt brudd). Ingen imminent miss: fotball (Danmark–Norge 17., PL/Eliteserien/Serie A/Bundesliga/La Liga gjenopptas 20.–22., spanske cupkamper 18.), F1 Las Vegas kval 21.+løp 22., golf RSM Classic 19.+BMW Australian PGA 26., sjakk Carlsen Total Chess 17.+Sjakk-VM parti 1 24., hopp Lillehammer 20.–22., langrenn Beitostølen 20.–22., alpint Gurgl 21.–22., skiskyting Kontiolahti 26.–29., Brann–Aarhus ECL 26., håndball EHF EURO kvinner 4.+6.+8.12 — alle på tavla.",
-  "BEVISST IKKE boardet (coverage-audit medium, ~10–12 d ut, hard frist ~24.–26. nov): (a) LANGRENN Ruka/Nordic Opening 27.–29. nov — dato re-bekreftet, men eksakte 2026/27-STARTTIDER upublisert (søk blandet 2025/26 inn + Finland-tidssone-tvetydighet), kanal VIAPLAY (per-venue utland, IKKE NRK — audit-notatets «NRK» utdatert). (b) ALPINT Copper Mountain menn (super-G 28.+storslalåm 29.) + Killington kvinner (storslalåm 28.+slalåm 29.) — dato/disiplin SOLID fler-kilde (US Ski & Snowboard offisiell + SnowBrains + tysk kalender + Killington Cup), men starttider upublisert (FIS 2026/27-PDF ikke ute; Killington airer Peacock/NBC i USA), kanal TV 2 Play per Gurgl-utlandssplitten. Begge boardes på cadence ~22.–26. nov når FIS/arrangør fester starttider.",
-  "HÅNDBALL (coverage-audit medium + tracked-claim-gaps): domestisk klubbhåndball fortsatt tom på tavla fremover (kun EHF EURO kvinner landslag). FORSØKT web-pinne neste REMA 1000-ligaen menn-runde + Kolstad (Sagosen) + Nora Mørks Esbjerg EHF CL, men IKKE boardbar forsvarlig: Sofascore 403-blokkert, web-søk ga kun stale 2025/26-tabeller + fotball-støy, ingen handball.no-autoritets-bekreftet neste-runde-terminliste med avspark. Strukturell svikt (ingen wholesale håndball-fetcher) — self-repair/improve-sak, ikke renn-for-renn-håndboarding.",
-  "KORREKTE FRAVÆR (ikke boardet): tracked-claim Ruud (AO ~18. jan 2027, utenfor horisont, ute av sesongen) + handball Elkjøp/REMA 1000-ligaen + NM-sluttspill menn (des, strukturelt/utenfor horisont). cycling.json file-empty (low anomali) = off-season (WorldTour slutt etter Tour of Guangxi 18. okt), ikke død fetcher.",
-  "Step 2.6 horisont-scan: ingen demand[] i coverage-gaps, ingen ny in-scope katalog-/demand-kandidat (horisont t.o.m. ~8. des alt sporet/boardet — vintersesong + EHF EURO + F1-finale + sjakk-VM/Total Chess dekket). Step 2.8 registry-sveip IKKE kjørt (standard-tier tirsdag; kun DEEP mandagssveip). Ingen fan-out-sveip / grader (0 nye events, uproporsjonalt).",
-  "STRUKTURELLE HIGH-FLAGG STÅR (carry-forward, self-repair/improve): ingen wholesale vintersport-/håndball-fetcher + authority.json contract-blokk for nov-åpningene; golf-fetcher ingen look-ahead; esports.js 100T-only-filter; snevert eng.1-fetchervindu; ESPN mangler EL/ECL-endepunkt; norwegian-rights.js L242 venue-blind vinter→NRK-klobb.",
-  "validate-events: 0 errors (97 events). Gjenstående warnings pre-eksisterende på eldre events (landing-page-URLer WP-246 + weak-time-basis WP-242) — ingen nye."
- ]
+  "runAt": "2026-12-04T23:45:00Z",
+  "tier": "deep",
+  "eventsAdded": 43,
+  "eventsRemoved": 1,
+  "trackedDelta": "Oppdaterte 8 oppføringer (biathlon/langrenn/alpint/hopp-VC, Carlsen, Sjakk-VM, CS2 Major, NM-cupfinale) med denne kjøringens boarding; verifiserte korrekte håndball-fravær (EHF CL kvinner/Kolstad/EHF EURO-mellomrunde). Housekeeping: droppet 3 ferdigspilte utløpte editions (Total Chess-pilot, Nitto ATP Finals 2026, WTA Finals 2026) og forlenget 4 pågående/katalog-oppføringer med plassholder (Serie A, Nations League Norge, Håvard 'rain' Nygaard, PGA Tour Fall). Ingen utløpte oppføringer igjen. 10 leagues / 13 athletes / 22 tournaments.",
+  "quality": {
+    "pass": true,
+    "score": 66,
+    "failures": [
+      "Ingen hard-feil: alle high-confidence ai-research-events har 2+ evidens-URLer, imminente tider er tidssone-eksplisitte (Z), ingen sport|title|time-dubletter, ingen summary/streaming-selvmotsigelse, ingen deltaker/status-motsigelse (graderens verdikt).",
+      "FIKSET etter grader: 7 utløpte tracked.json-oppføringer var ikke ryddet — nå droppet 3 ferdigspilte + forlenget 4 pågående med plassholder (0 utløpte igjen).",
+      "FIKSET etter grader: research-log.json var ikke skrevet — denne fila er nå den kontraktfestede loggen for kjøringen.",
+      "Gjenstår (akseptert, medium): Sjakk-VM parti 10–14 siterer effektivt worldchess.com + Wikipedia (medium-confidence, betinget på at kampen fortsetter — verify firmer); Davos-langrenn har tom streaming (kanal uavklart i 2026/27 TV 2/Viaplay-utlandssplitt, ærlig notert)."
+    ]
+  },
+  "notes": [
+    "DEEP-tier research-kjøring utløst av coverage-audit 2026-12-04 med 8 HIGH-eskaleringer (fire vintergren-kontraktbrudd + sjakk + CS2 + håndball). Fan-out med 4 parallelle scout-subagenter (biathlon+langrenn / alpint+hopp / CS2+sjakk / håndball) + 1 uavhengig write-time fact-check + 1 uavhengig grader.",
+    "BOARDET 43 ai-research-events (fjernet 1 malformert London Chess 'Round 1' uten source/evidence/streaming): biathlon 10 (Hochfilzen 5.–6. des high NRK + Le Grand-Bornand 10.–13. medium TV 2), langrenn 10 (Trondheim/Granåsen hjemmerenn 5.–6. medium NRK + Davos 11.–13. medium, kanal uavklart), alpint 7 (Beaver Creek menn 5.–6. high Viaplay + kvinner 11.–13. medium TV 2 + Val d'Isère 12.–13. high TV 2), hopp 5 (Wisła 5.–6. high Viaplay + Titisee 12.–13. medium TV 2), sjakk 7 (London Chess Classic Super Rapid Carlsen 5.–6. medium + Sjakk-VM Gukesh–Sindarov parti 10–14 6.–11. medium betinget), CS2 4 (PGL Major Singapore sluttspill 10.–13. medium).",
+    "Write-time fact-check (uavhengig, fresh context) bekreftet ALLE imminente 5.–6.-des-events: Hochfilzen jaktstart/stafett + NRK; Trondheim sprint/skiathlon + NRK (norsk hjemmerenn); Beaver Creek menn super-G/GS + Viaplay (Skiforbundets lagkunngjøring); Wisła tider (kanal Viaplay plausibel men ubekreftet); London Super Rapid Carlsen i feltet (R1-starttid selv-konsistent, ikke uavhengig bekreftet → demotert high→medium); Sjakk-VM PÅGÅR (Sindarov leder 5½–3½ etter parti 9, parti 10 på 6. des står).",
+    "KANAL-REGEL (norwegian-rights 14.11): skiskyting NRK/TV 2 delt per helg (Hochfilzen NRK, Le Grand-Bornand/Annecy TV 2); FIS-ski utland TV 2 Play/Viaplay delt per helg (Beaver Creek menn Viaplay, kvinner + Val d'Isère TV 2, Wisła Viaplay, Titisee TV 2). NB: norwegian-rights.js L242 venue-blind-klobben er FIKSET — resolveStreaming returnerer nå [] for vintersport og klobber ikke lenger research-kanalen til NRK. Davos-kanal uavklart → streaming tom med ærlig note.",
+    "HÅNDBALL: ingen boardbare events — korrekte fravær verifisert: kvinnenes EHF CL (Team Esbjerg / Nora Mørk) pauset for Women's EHF EURO (neste CL-kamp 9. jan 2027); Kolstad UTE av herrenes EHF CL (tapte alle 6 gruppekamper, ned til European League); EHF EURO-mellomrunde-paringer for Norge ikke fastsatt før gruppespillet er ferdig 8. des. NM-cupfinale menn 28. des (Oslo Spektrum, TV 2) SPORET men IKKE boardet (avspark-tid + finalister + arena ubekreftet — en gjettet tid er verre enn en manglende).",
+    "Step 2.6 horisont-scan: ingen demand[] i coverage-gaps; ingen ny in-scope katalog-/demand-kandidat (vintersesong + Sjakk-VM + CS2 Major alt dekket/sporet innen horisont). Step 2.8 registry-sveip IKKE kjørt (deep-tier, men ikke mandagssveip).",
+    "validate-events: 0 errors (134 events). Gjenstående warnings er carry-forward (landing-page-URLer WP-246, 1 weak-time-basis WP-242, 2 near-term tom streaming = Davos, ærlig notert).",
+    "STRUKTURELLE HIGH-FLAGG STÅR (self-repair/improve): (1) ingen wholesale vintersport-fetcher — fire grener tomme samtidig midt i sesong; hopp + nordic combined mangler authority.json contract-blokk HELT (fikk ikke 1.-des-floor-aktiveringen). (2) ingen wholesale håndball-fetcher + contract-blokk → tom tavle for klubbhåndball mellom research-kadenser. (3) esports.js parset 0 kamper fra Liquipedia under et levende Major (sannsynlig parse-feil, IKKE stale-retained som forrige audit hevdet). (4) golf-fetcher ingen look-ahead. (5) ESPN mangler EL/ECL-endepunkt."
+  ]
 }
