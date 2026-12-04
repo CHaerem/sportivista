@@ -1,70 +1,5 @@
 [
   {
-    "sport": "ski jumping",
-    "tournament": "FIS verdenscup hopp 2026/27",
-    "title": "Lillehammer: Lagkonkurranse HS140",
-    "time": "2026-11-20T15:00:00Z",
-    "endTime": "2026-11-20T16:45:00Z",
-    "venue": "Lysgårdsbakken, Lillehammer",
-    "norwegian": true,
-    "norwegianPlayers": [
-      {
-        "name": "Marius Lindvik"
-      },
-      {
-        "name": "Johann André Forfang"
-      },
-      {
-        "name": "Eirin Maria Kvandal"
-      },
-      {
-        "name": "Anna Odine Strøm"
-      }
-    ],
-    "streaming": [
-      {
-        "platform": "NRK",
-        "url": "https://tv.nrk.no/direkte",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-11-11T16:15:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier1",
-      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup",
-      "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63024&seasoncode=2027",
-      "https://www.nrk.no/sport/program-for-vintersport-i-2026_2027_-full-oversikt-over-langrenn_-skiskyting_-alpint_-skoyter_-hopp-1.18033873"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63024&seasoncode=2027",
-        "basis": "primary",
-        "retrievedAt": "2026-11-20T14:15:00Z",
-        "note": "FIS event-details (federasjonen, primær) publiserte offisielle starttider etter TCM 19.11: Team Large Hill (mixed) 16.00 CET = 15.00 UTC. Samsvarer med boardtiden og NRK-vintersportplanens slot. Basis oppgradert secondary→primary (tidligere ventet på denne PDF-en). [verify 20.11]"
-      },
-      "streaming": {
-        "sourceId": "nrk",
-        "url": "https://kommunikasjon.ntb.no/pressemelding/19113452/slik-blir-vinteren-pa-tv-2-tidenes-satsing?publisherId=13318709",
-        "basis": "official",
-        "retrievedAt": "2026-11-21T13:38:50.629Z",
-        "note": "NTB-pressemelding (TV 2s vintersatsing 2026/27) bekrefter at hopp fra Lillehammer og sesongåpning langrenn fra Beitostølen sendes på NRK."
-      }
-    },
-    "summary": "Hoppsesongens verdenscupåpning i Lillehammer sparkes i gang med lagkonkurranse i den store bakken (HS140) i Lysgårdsbakken.\n\nNorsk visning: NRK. Renn på norsk jord er unntatt fra den nye TV 2/Viaplay-avtalen og går til NRK.\n\nStarttid 16.00 (15.00 UTC) bekreftet mot NRKs sendeplan og etusuora-kalenderen; FIS' offisielle starttids-PDF kommer etter TD-møtet 19. nov.",
-    "id": "bfed31a3422e",
-    "participants": [],
-    "verifiedAt": "2026-11-21T13:38:50.629Z",
-    "verificationStatus": "confirmed",
-    "verificationSources": [
-      "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63024&seasoncode=2027",
-      "https://www.nrk.no/sport/program-for-vintersport-i-2026_2027_-full-oversikt-over-langrenn_-skiskyting_-alpint_-skoyter_-hopp-1.18033873",
-      "https://kommunikasjon.ntb.no/pressemelding/19113452/slik-blir-vinteren-pa-tv-2-tidenes-satsing?publisherId=13318709"
-    ]
-  },
-  {
     "sport": "f1",
     "tournament": "Formula 1 World Championship 2026",
     "title": "Las Vegas Grand Prix – kvalifisering",
@@ -1138,41 +1073,6 @@
     "id": "8154c590890d"
   },
   {
-    "sport": "football",
-    "tournament": "Eliteserien",
-    "title": "Molde – Viking",
-    "time": "2026-12-04T18:00:00.000Z",
-    "endTime": null,
-    "venue": "Aker Stadion",
-    "meta": "Eliteserien",
-    "norwegian": false,
-    "streaming": [
-      {
-        "platform": "TV 2 Play",
-        "url": "https://www.tvkampen.com/kamp/molde-viking-1964000",
-        "urlKind": "deep"
-      },
-      {
-        "platform": "Viaplay",
-        "url": "https://www.tvkampen.com/kamp/molde-viking-1964000",
-        "urlKind": "deep"
-      }
-    ],
-    "participants": [],
-    "norwegianPlayers": [],
-    "totalPlayers": null,
-    "link": null,
-    "status": null,
-    "featuredGroups": [],
-    "homeTeam": "Molde",
-    "awayTeam": "Viking",
-    "isFavorite": true,
-    "round": null,
-    "id": "68e49a2eff31",
-    "homeTeamEntityId": "molde",
-    "awayTeamEntityId": "viking-fk"
-  },
-  {
     "sport": "handball",
     "tournament": "EHF EURO 2026 (kvinner)",
     "title": "Gruppespill: Norge – Romania",
@@ -1315,6 +1215,32 @@
     "id": "6435e1c81ce1",
     "homeTeamEntityId": "alaves",
     "awayTeamEntityId": "espanyol"
+  },
+  {
+    "sport": "chess",
+    "tournament": "London Chess Classic 2026: Super Rapidplay",
+    "title": "Round 1 – London Chess Classic 2026: Super Rapidplay",
+    "time": "2026-12-05T12:00:00.000Z",
+    "endTime": null,
+    "venue": "London",
+    "meta": "London Chess Classic 2026: Super Rapidplay",
+    "norwegian": true,
+    "streaming": [],
+    "participants": [
+      {
+        "name": "Magnus Carlsen"
+      }
+    ],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": null,
+    "awayTeam": null,
+    "isFavorite": false,
+    "round": null,
+    "id": "d2b88e1f1ee8"
   },
   {
     "sport": "football",
@@ -3296,7 +3222,7 @@
   {
     "sport": "golf",
     "tournament": "PGA Tour",
-    "title": "PGA TOUR Q-School presented by Korn Ferry",
+    "title": "PGA Tour Q-School presented by Korn Ferry",
     "time": "2026-12-10T05:00:00.000Z",
     "endTime": "2026-12-13T20:00:00.000Z",
     "venue": "TBD",
@@ -3324,7 +3250,7 @@
     "awayTeam": null,
     "isFavorite": false,
     "round": null,
-    "id": "bdc4f68b7bf1"
+    "id": "9c533014d097"
   },
   {
     "sport": "golf",
