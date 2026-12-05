@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-04T16:36:48Z",
+  "checkedAt": "2026-12-05T16:48:45Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "No horizontal scroll or clipped content at any width, including 375px (checked hardest). Long fixture names wrap or fit in full rather than truncating — e.g. '1. FC Union Berlin – Hamburg SV', 'Bayer Leverkusen – Borussia Mönchengladbach', 'Nottingham Forest – Brighton & Hove Albion', 'Tottenham Hotspur – Arsenal' all read in full; Norwegian sides in handball/football rows ('Norge – Romania', 'Aalesund – Bodø/Glimt', 'KFUM Oslo – Fredrikstad', 'Norge – Sveits') are never hidden by truncation.",
-    "Channels shown are consistently Norwegian — Viaplay, TV 2 Play, TV3 (EHF EURO handball), HBO Max (Sport) for the PGA TOUR Q-School row — no FOX/ESPN/Sky spotted anywhere in the agenda. A few rows (e.g. the AfrAsia Bank Mauritius Open at the bottom) show no visible channel text; could not confirm at this resolution whether that renders as an honest faint '–' or truly blank, so not filed as a finding.",
-    "Flags/crests render as real icons (not broken-image boxes) on the national-team and club rows checked (Norge – Romania, Molde – Viking, Bayern Munich – SC Paderborn 07, Chelsea – Liverpool).",
-    "Must-see accent styling is sparse, applied to only a few rows — consistent with calm single-column, scannable design.",
-    "The floating 'Assistent' button (bottom-trailing sparkles button) sits over a mid-agenda row ('Racing Santander – Deportivo' in the 900px capture) at all three widths, not over the last agenda row or the footer — matches the DESIGN.md-sanctioned iOS-26 floating-button idiom; not raised as a finding per that exception.",
-    "Header (wordmark, date, kveldsbrev line, theme glyph), day headings ('I DAG'/'I MORGEN'/weekday dates), the Uke/Nyheter toggle, 'Dette dekker vi' disclosure, and the footer (oppdatert-tidspunkt, kalenderabonnement, Aktivitet/Personvern, AI-budsjett line) all render intact and aligned at every width."
+    "No horizontal scroll or overflow at any width (confirmed both visually and mechanically — scrollWidth === clientWidth at 375px). Long fixture names wrap onto a second line rather than truncating — e.g. 'Manchester United – Coventry City', '1. FC Union Berlin – Hamburg SV' read in full at 375px; Norwegian sides (Aalesund – Bodø/Glimt, KFUM Oslo – Fredrikstad, Norge – Sveits) are never hidden.",
+    "Every channel spotted is Norwegian — Viaplay, Viaplay +1, TV 2 Play, TV 2 / TV 2 Play, lichess (free/direct) for the chess round. Searched the full rendered page text for ESPN/FOX/Sky/BT Sport/beIN — no matches anywhere.",
+    "Flags/crests render as real icons on every row checked in the live viewport (Norway flag for Nedbank Golf Challenge, club crests for Monza–Como, Union Berlin–Hamburg). Crest <img>s further down the page report naturalWidth 0 only because they're native lazy-loaded and not yet scrolled into view — not broken images (full-page screenshots show them rendering fine once visible).",
+    "The floating 'Assistent' button sits over a mid-agenda row at 900px and glyph-collapses correctly at ≤460px; verified by bounding-rect at 375px after scrolling to the true page bottom that it sits BELOW the last agenda/footer content ('AI-budsjett' line), never occluding it — matches the DESIGN.md-sanctioned floating-button idiom.",
+    "Footer's 'AI-budsjett: uke 14% · økt ?%' — the '?' for the session figure is the documented fallback (chrome.js) for a null session reading in usage-state.json, not a rendering bug.",
+    "Header (wordmark, date, kveldsbriefen line, theme glyph), day headings ('I DAG'/'I MORGEN'), the Uke/Nyheter toggle, 'Dette dekker vi' disclosure, 'Neste opp' (Magnus Carlsen / Gukesh Dommaraju), and the footer all render intact and aligned at 375/393/900px."
   ]
 }
