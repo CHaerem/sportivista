@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:59:25.706Z",
+  "generatedAt": "2026-12-05T03:15:47.087Z",
   "contracts": [
     {
       "id": "alpine:world-cup",
@@ -15,8 +15,8 @@
       ],
       "note": "Dekningskontrakt KUN for den tette kjernesesongen des–feb, der verdenscupen reelt kjører (nær) hver helg i alle grener (teknisk + fart). horizonDays 28 + min 1 tåler jule-/nyttårspausen (~1–2 uker) og måler bare at tavla IKKE er stille i hele 4 uker midt på vinteren — en reell, taus svikt (ingen statisk fetcher fanger alpint, så floor-garantien er kontraktens jobb). Sesongåpningen (Sölden okt / Levi nov) og mars-finalen er BEVISST utenfor months: de ragged sesongkantene har flere ukers hull og fylles på kadens av research + coverage-gaps/coverage-critic (harde frister), ikke av kontrakten — konservativt per skjemaets advarsel om at et falskt brudd koster agent-triage og G2-støy.",
       "inSeason": true,
-      "upcoming": 0,
-      "status": "breached"
+      "upcoming": 7,
+      "status": "met"
     },
     {
       "id": "biathlon:world-cup",
@@ -32,8 +32,8 @@
       ],
       "note": "Samme konservative kjernesesong-floor som alpint: des–feb kjører IBU-verdenscupen (nær) hver helg. horizonDays 28 tåler skiskytingens lengste in-season-hull (julepausen ~3 uker mellom siste des-stopp og Oberhof i tidlig januar) og måler bare at tavla ikke er stille i 4 uker midtvinters. Åpningen (Kontiolahti ~26. nov) og mars-halen er utenfor months — ragged kanter, fylles på kadens av research/coverage-gaps, ikke kontrakten.",
       "inSeason": true,
-      "upcoming": 0,
-      "status": "breached"
+      "upcoming": 10,
+      "status": "met"
     },
     {
       "id": "cross-country:world-cup",
@@ -49,8 +49,8 @@
       ],
       "note": "Samme konservative kjernesesong-floor som alpint/skiskyting: des–feb kjører langrennsverdenscupen (nær) hver helg, Tour de Ski bygger bro over jul/nyttår. horizonDays 28 tåler enhver in-season-pause og måler bare at tavla ikke er stille i 4 uker midtvinters. Ruka-åpningen (~27. nov) + Beitostølen (~20.–22. nov) og mars-halen er utenfor months — ragged kanter, fylles på kadens av research/coverage-gaps, ikke kontrakten.",
       "inSeason": true,
-      "upcoming": 0,
-      "status": "breached"
+      "upcoming": 10,
+      "status": "met"
     },
     {
       "id": "f1:world-championship",
@@ -198,10 +198,6 @@
       "status": "off-season"
     }
   ],
-  "breached": [
-    "alpine:world-cup",
-    "biathlon:world-cup",
-    "cross-country:world-cup"
-  ],
+  "breached": [],
   "note": "WP-243: dekningskontrakten per konkurranse — mekanisk måling av løftet i authority.json (contract-blokkene) mot tavla. Brudd triageres av coverage-critic/research via coverage-gaps.json; contracts-porten i port-report.json ruller dommen inn i G2-målingen."
 }

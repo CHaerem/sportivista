@@ -1128,93 +1128,209 @@
     ]
   },
   {
-    "sport": "football",
-    "tournament": "Bundesliga",
-    "title": "SC Paderborn 07 at Bayern Munich",
-    "time": "2026-12-04T19:30:00.000Z",
-    "endTime": null,
-    "venue": "Allianz Arena",
-    "meta": "Bundesliga",
-    "norwegian": false,
-    "streaming": [],
-    "participants": [],
-    "norwegianPlayers": [],
-    "totalPlayers": null,
-    "link": null,
-    "status": null,
-    "featuredGroups": [],
-    "homeTeam": "Bayern Munich",
-    "awayTeam": "SC Paderborn 07",
-    "isFavorite": false,
-    "round": null,
-    "id": "d6168931f03d",
-    "homeTeamEntityId": "bayern-munich",
-    "awayTeamEntityId": "sc-paderborn-07"
-  },
-  {
-    "sport": "football",
-    "tournament": "Serie A",
-    "title": "AS Roma at Bologna",
-    "time": "2026-12-04T19:45:00.000Z",
-    "endTime": null,
-    "venue": "Renato Dall'Ara",
-    "meta": "Serie A",
-    "norwegian": false,
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://www.tvkampen.com/kamp/bologna-roma-1899152",
-        "urlKind": "deep"
-      },
-      {
-        "platform": "Eurosport Norge",
-        "url": "https://www.tvkampen.com/kamp/bologna-roma-1899152",
-        "urlKind": "deep"
-      }
+    "sport": "cross-country",
+    "tournament": "FIS verdenscup langrenn – Trondheim/Granåsen",
+    "title": "Sprint fri teknikk kvinner",
+    "time": "2026-12-05T09:15:00Z",
+    "venue": "Granåsen, Trondheim, Norge",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://etusuora.com/sv/langdskidor/varldscupen/trondheim",
+      "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
+      "https://kommunikasjon.ntb.no/pressemelding/19152554/world-cup-trondheim-4-6-desember"
     ],
-    "participants": [],
-    "norwegianPlayers": [],
-    "totalPlayers": null,
-    "link": null,
-    "status": null,
-    "featuredGroups": [],
-    "homeTeam": "Bologna",
-    "awayTeam": "AS Roma",
-    "isFavorite": false,
-    "round": null,
-    "id": "f62c2933f70d",
-    "homeTeamEntityId": "bologna",
-    "awayTeamEntityId": "as-roma"
-  },
-  {
-    "sport": "football",
-    "tournament": "La Liga",
-    "title": "Espanyol at Alavés",
-    "time": "2026-12-04T20:00:00.000Z",
-    "endTime": null,
-    "venue": "Mendizorrotza",
-    "meta": "La Liga",
-    "norwegian": false,
     "streaming": [
       {
-        "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/sport",
+        "platform": "NRK",
+        "url": "https://tv.nrk.no/direkte",
         "urlKind": "landing"
       }
     ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "nrk",
+        "url": "https://tv.nrk.no/direkte",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Hjemmerenn i Norge – sterkt NRK-prior, men FIS-VC deles TV 2/Viaplay for utlandsrenn i 2026/27; verify bekrefter at Granåsen er NRK."
+      }
+    },
+    "summary": "FIS verdenscup langrenn på Granåsen i Trondheim – norsk hjemmerenn. Sprint fri teknikk kvinner, ca. kl. kval 10.15, finale 12.45 (norsk tid).\n\nTidene er foreløpige (kalenderkilde + FIS-terminliste) – verify fester. Norsk visning: NRK (hjemmerenn); verify bekrefter mot 2026/27-rettighetsdelingen.",
+    "id": "f46dc2e85df4",
     "participants": [],
-    "norwegianPlayers": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "cross-country",
+    "tournament": "FIS verdenscup langrenn – Trondheim/Granåsen",
+    "title": "Sprint fri teknikk menn",
+    "time": "2026-12-05T09:45:00Z",
+    "venue": "Granåsen, Trondheim, Norge",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://etusuora.com/sv/langdskidor/varldscupen/trondheim",
+      "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
+      "https://kommunikasjon.ntb.no/pressemelding/19152554/world-cup-trondheim-4-6-desember"
+    ],
+    "streaming": [
+      {
+        "platform": "NRK",
+        "url": "https://tv.nrk.no/direkte",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "nrk",
+        "url": "https://tv.nrk.no/direkte",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Hjemmerenn i Norge – sterkt NRK-prior, men FIS-VC deles TV 2/Viaplay for utlandsrenn i 2026/27; verify bekrefter at Granåsen er NRK."
+      }
+    },
+    "summary": "FIS verdenscup langrenn på Granåsen i Trondheim – norsk hjemmerenn. Sprint fri teknikk menn, ca. kl. kval 10.45, finale 13.15 (norsk tid).\n\nTidene er foreløpige (kalenderkilde + FIS-terminliste) – verify fester. Norsk visning: NRK (hjemmerenn); verify bekrefter mot 2026/27-rettighetsdelingen.",
+    "id": "b529be5a16a7",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "biathlon",
+    "tournament": "IBU verdenscup skiskyting – Hochfilzen",
+    "title": "Jaktstart kvinner 10 km",
+    "time": "2026-12-05T11:15:00Z",
+    "venue": "Hochfilzen, Østerrike",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "high",
+    "evidence": [
+      "https://www.biathlonworld.com/venue/HOC",
+      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+      "https://www.svt.se/sport/skidskytte/varldscupen-i-skidskytte-20262027"
+    ],
+    "streaming": [
+      {
+        "platform": "NRK",
+        "url": "https://tv.nrk.no/direkte",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "ibu",
+        "url": "https://www.biathlonworld.com/venue/HOC",
+        "basis": "primary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "nrk",
+        "url": "https://tv.nrk.no/direkte",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Skiskyting i Norge deles NRK/TV 2 per helg t.o.m. 2030; Hochfilzen ligger på NRK (norwegian-rights 14.11). Verify fester lineær slot."
+      }
+    },
+    "summary": "IBU verdenscup skiskyting i Hochfilzen, Østerrike. Jaktstart kvinner 10 km starter kl. 12.15 (norsk tid).\n\nNorsk visning: NRK. Verify bekrefter lineær kanal.",
+    "id": "4bcfc5f75aff",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "ski jumping",
+    "tournament": "FIS verdenscup hopp – Wisła",
+    "title": "Hopprenn HS134 kvinner",
+    "time": "2026-12-05T11:45:00Z",
+    "venue": "Wisła (Malinka HS134), Polen",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "high",
+    "evidence": [
+      "https://www.fis-ski.com/ski-jumping/news/2026-27/twardosz-eyes-historic-result-on-home-snow-as-world-s-best-ski-jumpers-compete-in-wisla",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup"
+    ],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://www.fis-ski.com/ski-jumping/news/2026-27/twardosz-eyes-historic-result-on-home-snow-as-world-s-best-ski-jumpers-compete-in-wisla",
+        "basis": "primary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Wisła på Viaplay per norske TV-guider; hopp-VC deles TV 2/Viaplay i 2026/27 – verify fester."
+      }
+    },
+    "summary": "FIS verdenscup hopp i Wisła (Malinka HS134), Polen. Hopprenn HS134 kvinner kl. 12.45 (norsk tid).\n\nNorsk visning: Viaplay (verify fester 2026/27-delingen).",
+    "id": "965a52103fe0",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "chess",
+    "tournament": "London Chess Classic 2026: Super Rapidplay",
+    "title": "Round 1 – London Chess Classic 2026: Super Rapidplay",
+    "time": "2026-12-05T12:00:00.000Z",
+    "endTime": null,
+    "venue": "London",
+    "meta": "London Chess Classic 2026: Super Rapidplay",
+    "norwegian": true,
+    "streaming": [
+      {
+        "platform": "Gratis direkte (lichess)",
+        "url": "https://lichess.org/broadcast",
+        "urlKind": "deep"
+      }
+    ],
+    "participants": [
+      {
+        "name": "Magnus Carlsen"
+      }
+    ],
+    "norwegianPlayers": [
+      {
+        "name": "Magnus Carlsen",
+        "entityId": "magnus-carlsen"
+      }
+    ],
     "totalPlayers": null,
     "link": null,
     "status": null,
     "featuredGroups": [],
-    "homeTeam": "Alavés",
-    "awayTeam": "Espanyol",
+    "homeTeam": null,
+    "awayTeam": null,
     "isFavorite": false,
     "round": null,
-    "id": "6435e1c81ce1",
-    "homeTeamEntityId": "alaves",
-    "awayTeamEntityId": "espanyol"
+    "id": "d2b88e1f1ee8",
+    "summary": "XTX Markets London Chess Classic 2026 – Super Rapidplay (10-runders sveitser, 15 min + 10 sek). Magnus Carlsen er toppseed i feltet, sammen med bl.a. MVL, Anish Giri, Levon Aronian og Nihal Sarin.\n\nDag 1 (lørdag): runde 1 kl. 13.00 norsk tid, deretter runde 2–5 (13.00/14.30/16.00/17.30/19.00 norsk tid).\n\nIngen norsk TV-rettighet – gratis direkte online (lichess-sending, trolig også chess.com/YouTube)."
   },
   {
     "sport": "football",
@@ -1228,8 +1344,13 @@
     "streaming": [
       {
         "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
+        "url": "https://www.tvkampen.com/kamp/chelsea-liverpool-1914851",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Eurosport Norge",
+        "url": "https://www.tvkampen.com/kamp/chelsea-liverpool-1914851",
+        "urlKind": "deep"
       }
     ],
     "participants": [],
@@ -1277,6 +1398,48 @@
     "awayTeamEntityId": "deportivo-la-coruna"
   },
   {
+    "sport": "biathlon",
+    "tournament": "IBU verdenscup skiskyting – Hochfilzen",
+    "title": "Jaktstart menn 12,5 km",
+    "time": "2026-12-05T13:30:00Z",
+    "venue": "Hochfilzen, Østerrike",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "high",
+    "evidence": [
+      "https://www.biathlonworld.com/venue/HOC",
+      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+      "https://www.svt.se/sport/skidskytte/varldscupen-i-skidskytte-20262027"
+    ],
+    "streaming": [
+      {
+        "platform": "NRK",
+        "url": "https://tv.nrk.no/direkte",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "ibu",
+        "url": "https://www.biathlonworld.com/venue/HOC",
+        "basis": "primary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "nrk",
+        "url": "https://tv.nrk.no/direkte",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Skiskyting i Norge deles NRK/TV 2 per helg t.o.m. 2030; Hochfilzen ligger på NRK (norwegian-rights 14.11). Verify fester lineær slot."
+      }
+    },
+    "summary": "IBU verdenscup skiskyting i Hochfilzen, Østerrike. Jaktstart menn 12,5 km starter kl. 14.30 (norsk tid).\n\nNorsk visning: NRK. Verify bekrefter lineær kanal.",
+    "id": "5baebc754616",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
     "sport": "football",
     "tournament": "Serie A",
     "title": "Como at Monza",
@@ -1285,7 +1448,18 @@
     "venue": "U-Power Stadium",
     "meta": "Serie A",
     "norwegian": false,
-    "streaming": [],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://www.tvkampen.com/kamp/monza-como-1899158",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Eurosport Norge",
+        "url": "https://www.tvkampen.com/kamp/monza-como-1899158",
+        "urlKind": "deep"
+      }
+    ],
     "participants": [],
     "norwegianPlayers": [],
     "totalPlayers": null,
@@ -1333,7 +1507,18 @@
     "venue": "BayArena",
     "meta": "Bundesliga",
     "norwegian": false,
-    "streaming": [],
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://www.tvkampen.com/kamp/bayer-leverkusen-borussia-monchengladbach-1919674",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Viaplay",
+        "url": "https://www.tvkampen.com/kamp/bayer-leverkusen-borussia-monchengladbach-1919674",
+        "urlKind": "deep"
+      }
+    ],
     "participants": [],
     "norwegianPlayers": [],
     "totalPlayers": null,
@@ -1381,7 +1566,18 @@
     "venue": "Red Bull Arena",
     "meta": "Bundesliga",
     "norwegian": false,
-    "streaming": [],
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://www.tvkampen.com/kamp/leipzig-mainz-1919679",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Viaplay",
+        "url": "https://www.tvkampen.com/kamp/leipzig-mainz-1919679",
+        "urlKind": "deep"
+      }
+    ],
     "participants": [],
     "norwegianPlayers": [],
     "totalPlayers": null,
@@ -1405,7 +1601,18 @@
     "venue": "Europa-Park Stadion",
     "meta": "Bundesliga",
     "norwegian": false,
-    "streaming": [],
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://www.tvkampen.com/kamp/freiburg-hoffenheim-1919678",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Viaplay",
+        "url": "https://www.tvkampen.com/kamp/freiburg-hoffenheim-1919678",
+        "urlKind": "deep"
+      }
+    ],
     "participants": [],
     "norwegianPlayers": [],
     "totalPlayers": null,
@@ -1432,8 +1639,13 @@
     "streaming": [
       {
         "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
+        "url": "https://www.tvkampen.com/kamp/aalesund-bodglimt-1963998",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Viaplay",
+        "url": "https://www.tvkampen.com/kamp/aalesund-bodglimt-1963998",
+        "urlKind": "deep"
       }
     ],
     "participants": [],
@@ -1462,8 +1674,13 @@
     "streaming": [
       {
         "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
+        "url": "https://www.tvkampen.com/kamp/bournemouth-hull-1914848",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Eurosport Norge",
+        "url": "https://www.tvkampen.com/kamp/bournemouth-hull-1914848",
+        "urlKind": "deep"
       }
     ],
     "participants": [],
@@ -1492,8 +1709,13 @@
     "streaming": [
       {
         "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
+        "url": "https://www.tvkampen.com/kamp/aston-villa-crystal-palace-1914849",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Eurosport Norge",
+        "url": "https://www.tvkampen.com/kamp/aston-villa-crystal-palace-1914849",
+        "urlKind": "deep"
       }
     ],
     "participants": [],
@@ -1522,8 +1744,13 @@
     "streaming": [
       {
         "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
+        "url": "https://www.tvkampen.com/kamp/leeds-ipswich-1914853",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Eurosport Norge",
+        "url": "https://www.tvkampen.com/kamp/leeds-ipswich-1914853",
+        "urlKind": "deep"
       }
     ],
     "participants": [],
@@ -1552,8 +1779,13 @@
     "streaming": [
       {
         "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
+        "url": "https://www.tvkampen.com/kamp/manchester-united-coventry-1914854",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Eurosport Norge",
+        "url": "https://www.tvkampen.com/kamp/manchester-united-coventry-1914854",
+        "urlKind": "deep"
       }
     ],
     "participants": [],
@@ -1571,6 +1803,47 @@
     "awayTeamEntityId": "coventry-city"
   },
   {
+    "sport": "ski jumping",
+    "tournament": "FIS verdenscup hopp – Wisła",
+    "title": "Hopprenn HS134 menn",
+    "time": "2026-12-05T15:00:00Z",
+    "venue": "Wisła (Malinka HS134), Polen",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "high",
+    "evidence": [
+      "https://www.fis-ski.com/ski-jumping/news/2026-27/twardosz-eyes-historic-result-on-home-snow-as-world-s-best-ski-jumpers-compete-in-wisla",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup"
+    ],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://www.fis-ski.com/ski-jumping/news/2026-27/twardosz-eyes-historic-result-on-home-snow-as-world-s-best-ski-jumpers-compete-in-wisla",
+        "basis": "primary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Wisła på Viaplay per norske TV-guider; hopp-VC deles TV 2/Viaplay i 2026/27 – verify fester."
+      }
+    },
+    "summary": "FIS verdenscup hopp i Wisła (Malinka HS134), Polen. Hopprenn HS134 menn kl. 16.00 (norsk tid).\n\nNorsk visning: Viaplay (verify fester 2026/27-delingen).",
+    "id": "6358c113d5da",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
     "sport": "football",
     "tournament": "La Liga",
     "title": "Levante at Rayo Vallecano",
@@ -1582,8 +1855,13 @@
     "streaming": [
       {
         "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
+        "url": "https://www.tvkampen.com/kamp/rayo-vallecano-levante-1922707",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Viaplay",
+        "url": "https://www.tvkampen.com/kamp/rayo-vallecano-levante-1922707",
+        "urlKind": "deep"
       }
     ],
     "participants": [],
@@ -1612,8 +1890,13 @@
     "streaming": [
       {
         "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
+        "url": "https://www.tvkampen.com/kamp/valerenga-rosenborg-1964002",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Viaplay",
+        "url": "https://www.tvkampen.com/kamp/valerenga-rosenborg-1964002",
+        "urlKind": "deep"
       }
     ],
     "participants": [],
@@ -1639,7 +1922,18 @@
     "venue": "Stadio Benito Stirpe",
     "meta": "Serie A",
     "norwegian": false,
-    "streaming": [],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://www.tvkampen.com/kamp/frosinone-inter-1899154",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Eurosport Norge",
+        "url": "https://www.tvkampen.com/kamp/frosinone-inter-1899154",
+        "urlKind": "deep"
+      }
+    ],
     "participants": [],
     "norwegianPlayers": [],
     "totalPlayers": null,
@@ -1666,8 +1960,13 @@
     "streaming": [
       {
         "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
+        "url": "https://www.tvkampen.com/kamp/nottingham-forest-brighton-1914856",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Eurosport Norge",
+        "url": "https://www.tvkampen.com/kamp/nottingham-forest-brighton-1914856",
+        "urlKind": "deep"
       }
     ],
     "participants": [],
@@ -1696,8 +1995,13 @@
     "streaming": [
       {
         "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
+        "url": "https://www.tvkampen.com/kamp/villarreal-real-sociedad-1922709",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Viaplay",
+        "url": "https://www.tvkampen.com/kamp/villarreal-real-sociedad-1922709",
+        "urlKind": "deep"
       }
     ],
     "participants": [],
@@ -1723,7 +2027,18 @@
     "venue": "Deutsche Bank Park",
     "meta": "Bundesliga",
     "norwegian": false,
-    "streaming": [],
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://www.tvkampen.com/kamp/eintracht-frankfurt-werder-bremen-1919676",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Viaplay",
+        "url": "https://www.tvkampen.com/kamp/eintracht-frankfurt-werder-bremen-1919676",
+        "urlKind": "deep"
+      }
+    ],
     "participants": [],
     "norwegianPlayers": [],
     "totalPlayers": null,
@@ -1739,6 +2054,48 @@
     "awayTeamEntityId": "werder-bremen"
   },
   {
+    "sport": "alpine",
+    "tournament": "FIS verdenscup alpint – Beaver Creek (Birds of Prey)",
+    "title": "Super-G menn",
+    "time": "2026-12-05T17:30:00Z",
+    "venue": "Beaver Creek, Colorado, USA",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "high",
+    "evidence": [
+      "https://bcworldcup.com/birds-of-prey",
+      "https://unofficialnetworks.com/2026/11/30/birds-of-prey-confirmed-beaver-creek/",
+      "https://tvguide.vg.no/sport/fis-alpine-ski-world-cup"
+    ],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://bcworldcup.com/birds-of-prey",
+        "basis": "primary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Beaver Creek menn (uke 49) på Viaplay per norske TV-guider; 2026/27 deler TV 2/Viaplay utlandsrenn per renn – verify fester."
+      }
+    },
+    "summary": "FIS verdenscup alpint, Birds of Prey i Beaver Creek, Colorado. Super-G menn kl. 18.30 (norsk tid).\n\nUtfor torsdag/fredag ble delvis værrammet (minst ett renn avlyst); super-G og storslalåm går som normalt. Norsk visning: Viaplay (verify fester 2026/27-delingen).",
+    "id": "fe641a5839e2",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
     "sport": "football",
     "tournament": "Serie A",
     "title": "Lecce at Napoli",
@@ -1747,7 +2104,18 @@
     "venue": "Stadio Diego Armando Maradona",
     "meta": "Serie A",
     "norwegian": false,
-    "streaming": [],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://www.tvkampen.com/kamp/napoli-lecce-1899159",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Eurosport Norge",
+        "url": "https://www.tvkampen.com/kamp/napoli-lecce-1899159",
+        "urlKind": "deep"
+      }
+    ],
     "participants": [],
     "norwegianPlayers": [],
     "totalPlayers": null,
@@ -1774,8 +2142,13 @@
     "streaming": [
       {
         "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
+        "url": "https://www.tvkampen.com/kamp/brentford-manchester-city-1914850",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Eurosport Norge",
+        "url": "https://www.tvkampen.com/kamp/brentford-manchester-city-1914850",
+        "urlKind": "deep"
       }
     ],
     "participants": [],
@@ -1804,8 +2177,13 @@
     "streaming": [
       {
         "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
+        "url": "https://www.tvkampen.com/kamp/barcelona-celta-vigo-1922703",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "Viaplay",
+        "url": "https://www.tvkampen.com/kamp/barcelona-celta-vigo-1922703",
+        "urlKind": "deep"
       }
     ],
     "participants": [],
@@ -1821,6 +2199,135 @@
     "id": "d234c8f3b689",
     "homeTeamEntityId": "barcelona",
     "awayTeamEntityId": "celta-vigo"
+  },
+  {
+    "sport": "cross-country",
+    "tournament": "FIS verdenscup langrenn – Trondheim/Granåsen",
+    "title": "20 km skiathlon menn",
+    "time": "2026-12-06T09:30:00Z",
+    "venue": "Granåsen, Trondheim, Norge",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://etusuora.com/sv/langdskidor/varldscupen/trondheim",
+      "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
+      "https://www.visitnorway.com/events/fis-world-cup-trondheim-cross-country-skiing-and-combined/505888/"
+    ],
+    "streaming": [
+      {
+        "platform": "NRK",
+        "url": "https://tv.nrk.no/direkte",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "nrk",
+        "url": "https://tv.nrk.no/direkte",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Hjemmerenn i Norge – sterkt NRK-prior, men FIS-VC deles TV 2/Viaplay for utlandsrenn i 2026/27; verify bekrefter at Granåsen er NRK."
+      }
+    },
+    "summary": "FIS verdenscup langrenn på Granåsen i Trondheim – norsk hjemmerenn. 20 km skiathlon menn, ca. kl. 10.30 (norsk tid).\n\nTidene er foreløpige (kalenderkilde + FIS-terminliste) – verify fester. Norsk visning: NRK (hjemmerenn); verify bekrefter mot 2026/27-rettighetsdelingen.",
+    "id": "2506b3c40500",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "biathlon",
+    "tournament": "IBU verdenscup skiskyting – Hochfilzen",
+    "title": "Stafett kvinner 4×6 km",
+    "time": "2026-12-06T10:30:00Z",
+    "venue": "Hochfilzen, Østerrike",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "high",
+    "evidence": [
+      "https://www.biathlonworld.com/venue/HOC",
+      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+      "https://www.svt.se/sport/skidskytte/varldscupen-i-skidskytte-20262027"
+    ],
+    "streaming": [
+      {
+        "platform": "NRK",
+        "url": "https://tv.nrk.no/direkte",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "ibu",
+        "url": "https://www.biathlonworld.com/venue/HOC",
+        "basis": "primary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "nrk",
+        "url": "https://tv.nrk.no/direkte",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Skiskyting i Norge deles NRK/TV 2 per helg t.o.m. 2030; Hochfilzen ligger på NRK (norwegian-rights 14.11). Verify fester lineær slot."
+      }
+    },
+    "summary": "IBU verdenscup skiskyting i Hochfilzen, Østerrike. Stafett kvinner 4×6 km starter kl. 11.30 (norsk tid).\n\nNorsk visning: NRK. Verify bekrefter lineær kanal.",
+    "id": "f9e168c7e5ab",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "chess",
+    "tournament": "XTX Markets London Chess Classic 2026 – Super Rapidplay",
+    "title": "Super Rapidplay dag 2 (runde 6–10)",
+    "time": "2026-12-06T10:30:00Z",
+    "venue": "Novotel London West, Hammersmith, London",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://www.londonchessclassic.com/lcc2026-super-rapid",
+      "https://en.chessbase.com/post/like-to-play-magnus-in-london"
+    ],
+    "norwegianPlayers": [
+      {
+        "name": "Magnus Carlsen",
+        "entityId": "magnus-carlsen"
+      }
+    ],
+    "streaming": [
+      {
+        "platform": "Gratis direkte (lichess)",
+        "url": "https://lichess.org/broadcast",
+        "urlKind": "deep"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "london-chess-classic",
+        "url": "https://www.londonchessclassic.com/lcc2026-super-rapid",
+        "basis": "primary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "lichess",
+        "url": "https://lichess.org/broadcast",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      }
+    },
+    "summary": "XTX Markets London Chess Classic 2026 – Super Rapidplay, dag 2 (søndag). Magnus Carlsen i feltet.\n\nRunde 6–10 fra kl. 11.30 norsk tid (11.30/13.00/14.30/16.00/17.30), premieutdeling etterpå.\n\nIngen norsk TV-rettighet – gratis direkte online (lichess-sending).",
+    "id": "102b71fb1d49",
+    "participants": []
   },
   {
     "sport": "football",
@@ -1845,6 +2352,48 @@
     "id": "06b3b0129245",
     "homeTeamEntityId": "genoa",
     "awayTeamEntityId": "torino"
+  },
+  {
+    "sport": "cross-country",
+    "tournament": "FIS verdenscup langrenn – Trondheim/Granåsen",
+    "title": "20 km skiathlon kvinner",
+    "time": "2026-12-06T11:30:00Z",
+    "venue": "Granåsen, Trondheim, Norge",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://etusuora.com/sv/langdskidor/varldscupen/trondheim",
+      "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
+      "https://www.visitnorway.com/events/fis-world-cup-trondheim-cross-country-skiing-and-combined/505888/"
+    ],
+    "streaming": [
+      {
+        "platform": "NRK",
+        "url": "https://tv.nrk.no/direkte",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "nrk",
+        "url": "https://tv.nrk.no/direkte",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Hjemmerenn i Norge – sterkt NRK-prior, men FIS-VC deles TV 2/Viaplay for utlandsrenn i 2026/27; verify bekrefter at Granåsen er NRK."
+      }
+    },
+    "summary": "FIS verdenscup langrenn på Granåsen i Trondheim – norsk hjemmerenn. 20 km skiathlon kvinner, ca. kl. 12.30 (norsk tid).\n\nTidene er foreløpige (kalenderkilde + FIS-terminliste) – verify fester. Norsk visning: NRK (hjemmerenn); verify bekrefter mot 2026/27-rettighetsdelingen.",
+    "id": "509e6368aff3",
+    "participants": [],
+    "norwegianPlayers": []
   },
   {
     "sport": "f1",
@@ -1972,6 +2521,48 @@
     "awayTeamEntityId": "elche"
   },
   {
+    "sport": "biathlon",
+    "tournament": "IBU verdenscup skiskyting – Hochfilzen",
+    "title": "Stafett menn 4×7,5 km",
+    "time": "2026-12-06T13:15:00Z",
+    "venue": "Hochfilzen, Østerrike",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "high",
+    "evidence": [
+      "https://www.biathlonworld.com/venue/HOC",
+      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+      "https://www.svt.se/sport/skidskytte/varldscupen-i-skidskytte-20262027"
+    ],
+    "streaming": [
+      {
+        "platform": "NRK",
+        "url": "https://tv.nrk.no/direkte",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "ibu",
+        "url": "https://www.biathlonworld.com/venue/HOC",
+        "basis": "primary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "nrk",
+        "url": "https://tv.nrk.no/direkte",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Skiskyting i Norge deles NRK/TV 2 per helg t.o.m. 2030; Hochfilzen ligger på NRK (norwegian-rights 14.11). Verify fester lineær slot."
+      }
+    },
+    "summary": "IBU verdenscup skiskyting i Hochfilzen, Østerrike. Stafett menn 4×7,5 km starter kl. 14.15 (norsk tid).\n\nNorsk visning: NRK. Verify bekrefter lineær kanal.",
+    "id": "2955d0e86392",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
     "sport": "football",
     "tournament": "Eliteserien",
     "title": "Sarpsborg 08 – Brann",
@@ -2086,6 +2677,60 @@
     "awayTeamEntityId": "atalanta"
   },
   {
+    "sport": "chess",
+    "tournament": "World Chess Championship 2026",
+    "title": "VM-kamp Gukesh – Sindarov: parti 10",
+    "time": "2026-12-06T14:00:00Z",
+    "venue": "Fondation Martin Bodmer, Cologny, Genève",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
+      "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+    ],
+    "participants": [
+      {
+        "name": "Gukesh Dommaraju"
+      },
+      {
+        "name": "Javokhir Sindarov"
+      }
+    ],
+    "streaming": [
+      {
+        "platform": "World Chess / FIDE (YouTube)",
+        "url": "https://worldchess.com",
+        "urlKind": "landing"
+      },
+      {
+        "platform": "chess.com",
+        "url": "https://www.chess.com/tv",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fide",
+        "url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
+        "basis": "primary",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Klassisk parti kl. 15.00 CET = 14.00 UTC. Plan: hviledag 5. + 9. des; parti 10–12 på 6.–8. des, parti 13–14 på 10.–11. des."
+      },
+      "streaming": {
+        "sourceId": "world-chess",
+        "url": "https://worldchess.com",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      }
+    },
+    "summary": "Sjakk-VM 2026: regjerende verdensmester Gukesh Dommaraju møter utfordrer Javokhir Sindarov over inntil 14 klassiske partier i Genève.\n\nParti 10 kl. 15.00 (norsk tid). Spilles kun hvis kampen ikke allerede er avgjort (en spiller på 7,5 poeng) – verify fjerner gjenstående partier om tittelen er avgjort.\n\nIngen norsk TV-rettighet – gratis direkte på FIDE/World Chess (YouTube) + chess.com.",
+    "id": "8516a1d8c913",
+    "norwegianPlayers": []
+  },
+  {
     "sport": "football",
     "tournament": "Bundesliga",
     "title": "Borussia Dortmund at Schalke 04",
@@ -2108,6 +2753,47 @@
     "id": "c5c550168f63",
     "homeTeamEntityId": "schalke-04",
     "awayTeamEntityId": "borussia-dortmund"
+  },
+  {
+    "sport": "ski jumping",
+    "tournament": "FIS verdenscup hopp – Wisła",
+    "title": "Hopprenn HS134 menn",
+    "time": "2026-12-06T14:40:00Z",
+    "venue": "Wisła (Malinka HS134), Polen",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "high",
+    "evidence": [
+      "https://www.fis-ski.com/ski-jumping/news/2026-27/twardosz-eyes-historic-result-on-home-snow-as-world-s-best-ski-jumpers-compete-in-wisla",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup"
+    ],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://www.fis-ski.com/ski-jumping/news/2026-27/twardosz-eyes-historic-result-on-home-snow-as-world-s-best-ski-jumpers-compete-in-wisla",
+        "basis": "primary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Wisła på Viaplay per norske TV-guider; hopp-VC deles TV 2/Viaplay i 2026/27 – verify fester."
+      }
+    },
+    "summary": "FIS verdenscup hopp i Wisła (Malinka HS134), Polen. Hopprenn HS134 menn kl. 15.40 (norsk tid).\n\nNorsk visning: Viaplay (verify fester 2026/27-delingen).",
+    "id": "e321ab8d9e64",
+    "participants": [],
+    "norwegianPlayers": []
   },
   {
     "sport": "football",
@@ -2308,6 +2994,48 @@
     "awayTeamEntityId": "udinese"
   },
   {
+    "sport": "alpine",
+    "tournament": "FIS verdenscup alpint – Beaver Creek (Birds of Prey)",
+    "title": "Storslalåm menn",
+    "time": "2026-12-06T17:00:00Z",
+    "venue": "Beaver Creek, Colorado, USA",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "high",
+    "evidence": [
+      "https://bcworldcup.com/birds-of-prey",
+      "https://snowbrains.com/99-days-until-beaver-creek-world-cup/",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Alpine_Ski_World_Cup"
+    ],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://bcworldcup.com/birds-of-prey",
+        "basis": "primary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Beaver Creek menn (uke 49) på Viaplay per norske TV-guider – verify fester."
+      }
+    },
+    "summary": "FIS verdenscup alpint, Birds of Prey i Beaver Creek. Storslalåm menn: 1. omgang kl. 18.00, 2. omgang kl. 21.00 (norsk tid).\n\nNorsk visning: Viaplay (verify fester 2026/27-delingen).",
+    "id": "31e656830c05",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
     "sport": "football",
     "tournament": "La Liga",
     "title": "Valencia at Getafe",
@@ -2478,6 +3206,60 @@
     "awayTeamEntityId": "real-betis"
   },
   {
+    "sport": "chess",
+    "tournament": "World Chess Championship 2026",
+    "title": "VM-kamp Gukesh – Sindarov: parti 11",
+    "time": "2026-12-07T14:00:00Z",
+    "venue": "Fondation Martin Bodmer, Cologny, Genève",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
+      "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+    ],
+    "participants": [
+      {
+        "name": "Gukesh Dommaraju"
+      },
+      {
+        "name": "Javokhir Sindarov"
+      }
+    ],
+    "streaming": [
+      {
+        "platform": "World Chess / FIDE (YouTube)",
+        "url": "https://worldchess.com",
+        "urlKind": "landing"
+      },
+      {
+        "platform": "chess.com",
+        "url": "https://www.chess.com/tv",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fide",
+        "url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
+        "basis": "primary",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Klassisk parti kl. 15.00 CET = 14.00 UTC. Plan: hviledag 5. + 9. des; parti 10–12 på 6.–8. des, parti 13–14 på 10.–11. des."
+      },
+      "streaming": {
+        "sourceId": "world-chess",
+        "url": "https://worldchess.com",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      }
+    },
+    "summary": "Sjakk-VM 2026: regjerende verdensmester Gukesh Dommaraju møter utfordrer Javokhir Sindarov over inntil 14 klassiske partier i Genève.\n\nParti 11 kl. 15.00 (norsk tid). Spilles kun hvis kampen ikke allerede er avgjort (en spiller på 7,5 poeng) – verify fjerner gjenstående partier om tittelen er avgjort.\n\nIngen norsk TV-rettighet – gratis direkte på FIDE/World Chess (YouTube) + chess.com.",
+    "id": "e347344115de",
+    "norwegianPlayers": []
+  },
+  {
     "sport": "football",
     "tournament": "Serie A",
     "title": "Sassuolo at Venezia",
@@ -2576,6 +3358,60 @@
     "isFavorite": false,
     "round": null,
     "id": "15a5f9f20a98"
+  },
+  {
+    "sport": "chess",
+    "tournament": "World Chess Championship 2026",
+    "title": "VM-kamp Gukesh – Sindarov: parti 12",
+    "time": "2026-12-08T14:00:00Z",
+    "venue": "Fondation Martin Bodmer, Cologny, Genève",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
+      "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+    ],
+    "participants": [
+      {
+        "name": "Gukesh Dommaraju"
+      },
+      {
+        "name": "Javokhir Sindarov"
+      }
+    ],
+    "streaming": [
+      {
+        "platform": "World Chess / FIDE (YouTube)",
+        "url": "https://worldchess.com",
+        "urlKind": "landing"
+      },
+      {
+        "platform": "chess.com",
+        "url": "https://www.chess.com/tv",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fide",
+        "url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
+        "basis": "primary",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Klassisk parti kl. 15.00 CET = 14.00 UTC. Plan: hviledag 5. + 9. des; parti 10–12 på 6.–8. des, parti 13–14 på 10.–11. des."
+      },
+      "streaming": {
+        "sourceId": "world-chess",
+        "url": "https://worldchess.com",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      }
+    },
+    "summary": "Sjakk-VM 2026: regjerende verdensmester Gukesh Dommaraju møter utfordrer Javokhir Sindarov over inntil 14 klassiske partier i Genève.\n\nParti 12 kl. 15.00 (norsk tid). Spilles kun hvis kampen ikke allerede er avgjort (en spiller på 7,5 poeng) – verify fjerner gjenstående partier om tittelen er avgjort.\n\nIngen norsk TV-rettighet – gratis direkte på FIDE/World Chess (YouTube) + chess.com.",
+    "id": "24aedf0c50b6",
+    "norwegianPlayers": []
   },
   {
     "sport": "football",
@@ -3255,164 +4091,50 @@
     "id": "bea4a7108859"
   },
   {
-    "sport": "biathlon",
-    "tournament": "IBU verdenscup skiskyting – Hochfilzen",
-    "title": "Jaktstart kvinner 10 km",
-    "time": "2026-12-05T11:15:00Z",
-    "venue": "Hochfilzen, Østerrike",
-    "norwegian": true,
+    "sport": "esports",
+    "tournament": "PGL Major Singapore 2026",
+    "title": "PGL Major: Kvartfinaler (dag 1)",
+    "time": "2026-12-10T09:00:00Z",
+    "venue": "Singapore Indoor Stadium, Singapore",
+    "norwegian": false,
     "source": "ai-research",
     "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "high",
+    "confidence": "medium",
     "evidence": [
-      "https://www.biathlonworld.com/venue/HOC",
-      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-      "https://www.svt.se/sport/skidskytte/varldscupen-i-skidskytte-20262027"
+      "https://cs2major-singapore.com/en/playoffs/",
+      "https://en.wikipedia.org/wiki/PGL_Major_Singapore_2026",
+      "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
     ],
     "streaming": [
       {
-        "platform": "NRK",
-        "url": "https://tv.nrk.no/direkte",
-        "urlKind": "landing"
+        "platform": "PGL (Twitch)",
+        "url": "https://www.twitch.tv/pgl",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "PGL (YouTube)",
+        "url": "https://www.youtube.com/@PGLesports",
+        "urlKind": "deep"
       }
     ],
     "provenance": {
       "time": {
-        "sourceId": "ibu",
-        "url": "https://www.biathlonworld.com/venue/HOC",
+        "sourceId": "pgl",
+        "url": "https://cs2major-singapore.com/en/playoffs/",
         "basis": "primary",
         "retrievedAt": "2026-12-04T23:30:00Z"
       },
       "streaming": {
-        "sourceId": "nrk",
-        "url": "https://tv.nrk.no/direkte",
+        "sourceId": "pgl",
+        "url": "https://www.twitch.tv/pgl",
         "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Skiskyting i Norge deles NRK/TV 2 per helg t.o.m. 2030; Hochfilzen ligger på NRK (norwegian-rights 14.11). Verify fester lineær slot."
-      }
-    },
-    "summary": "IBU verdenscup skiskyting i Hochfilzen, Østerrike. Jaktstart kvinner 10 km starter kl. 12.15 (norsk tid).\n\nNorsk visning: NRK. Verify bekrefter lineær kanal.",
-    "id": "4c54ab63de1d"
-  },
-  {
-    "sport": "biathlon",
-    "tournament": "IBU verdenscup skiskyting – Hochfilzen",
-    "title": "Jaktstart menn 12,5 km",
-    "time": "2026-12-05T13:30:00Z",
-    "venue": "Hochfilzen, Østerrike",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "high",
-    "evidence": [
-      "https://www.biathlonworld.com/venue/HOC",
-      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-      "https://www.svt.se/sport/skidskytte/varldscupen-i-skidskytte-20262027"
-    ],
-    "streaming": [
-      {
-        "platform": "NRK",
-        "url": "https://tv.nrk.no/direkte",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "ibu",
-        "url": "https://www.biathlonworld.com/venue/HOC",
-        "basis": "primary",
         "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "nrk",
-        "url": "https://tv.nrk.no/direkte",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Skiskyting i Norge deles NRK/TV 2 per helg t.o.m. 2030; Hochfilzen ligger på NRK (norwegian-rights 14.11). Verify fester lineær slot."
       }
     },
-    "summary": "IBU verdenscup skiskyting i Hochfilzen, Østerrike. Jaktstart menn 12,5 km starter kl. 14.30 (norsk tid).\n\nNorsk visning: NRK. Verify bekrefter lineær kanal.",
-    "id": "d06e22cbf5f6"
-  },
-  {
-    "sport": "biathlon",
-    "tournament": "IBU verdenscup skiskyting – Hochfilzen",
-    "title": "Stafett kvinner 4×6 km",
-    "time": "2026-12-06T10:30:00Z",
-    "venue": "Hochfilzen, Østerrike",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "high",
-    "evidence": [
-      "https://www.biathlonworld.com/venue/HOC",
-      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-      "https://www.svt.se/sport/skidskytte/varldscupen-i-skidskytte-20262027"
-    ],
-    "streaming": [
-      {
-        "platform": "NRK",
-        "url": "https://tv.nrk.no/direkte",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "ibu",
-        "url": "https://www.biathlonworld.com/venue/HOC",
-        "basis": "primary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "nrk",
-        "url": "https://tv.nrk.no/direkte",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Skiskyting i Norge deles NRK/TV 2 per helg t.o.m. 2030; Hochfilzen ligger på NRK (norwegian-rights 14.11). Verify fester lineær slot."
-      }
-    },
-    "summary": "IBU verdenscup skiskyting i Hochfilzen, Østerrike. Stafett kvinner 4×6 km starter kl. 11.30 (norsk tid).\n\nNorsk visning: NRK. Verify bekrefter lineær kanal.",
-    "id": "de5c00ee6de6"
-  },
-  {
-    "sport": "biathlon",
-    "tournament": "IBU verdenscup skiskyting – Hochfilzen",
-    "title": "Stafett menn 4×7,5 km",
-    "time": "2026-12-06T13:15:00Z",
-    "venue": "Hochfilzen, Østerrike",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "high",
-    "evidence": [
-      "https://www.biathlonworld.com/venue/HOC",
-      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-      "https://www.svt.se/sport/skidskytte/varldscupen-i-skidskytte-20262027"
-    ],
-    "streaming": [
-      {
-        "platform": "NRK",
-        "url": "https://tv.nrk.no/direkte",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "ibu",
-        "url": "https://www.biathlonworld.com/venue/HOC",
-        "basis": "primary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "nrk",
-        "url": "https://tv.nrk.no/direkte",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Skiskyting i Norge deles NRK/TV 2 per helg t.o.m. 2030; Hochfilzen ligger på NRK (norwegian-rights 14.11). Verify fester lineær slot."
-      }
-    },
-    "summary": "IBU verdenscup skiskyting i Hochfilzen, Østerrike. Stafett menn 4×7,5 km starter kl. 14.15 (norsk tid).\n\nNorsk visning: NRK. Verify bekrefter lineær kanal.",
-    "id": "b1a838764de0"
+    "summary": "CS2 Major: PGL Major Singapore 2026, sluttspill (single-elim) på Singapore Indoor Stadium. To BO3-kvartfinaler (kl. 10.00 og 13.00 norsk tid).\n\nSluttspillfeltet kåres av Stage 3 (6. des); av lagene vi dekker er FURIA sikret plass. 100 Thieves (med Håvard «rain» Nygaard) ble slått ut i Stage 3 – ingen nordmann i sluttspillet. Deltakere bekreftes etter 6. des.\n\nGratis direkte på PGLs egne kanaler (Twitch/YouTube).",
+    "id": "8d3204929b45",
+    "participants": [],
+    "norwegianPlayers": []
   },
   {
     "sport": "biathlon",
@@ -3451,1238 +4173,9 @@
       }
     },
     "summary": "IBU verdenscup skiskyting i Le Grand-Bornand, Frankrike. Sprint kvinner 7,5 km starter kl. 14.15 (norsk tid). Tidene er foreløpige (én kalenderkilde) – verify fester mot IBU-programmet.\n\nNorsk visning: TV 2. Verify bekrefter lineær kanal.",
-    "id": "9e4be4b6eac6"
-  },
-  {
-    "sport": "biathlon",
-    "tournament": "IBU verdenscup skiskyting – Le Grand-Bornand",
-    "title": "Sprint menn 10 km",
-    "time": "2026-12-11T13:15:00Z",
-    "venue": "Le Grand-Bornand, Frankrike",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-      "https://en.legrandbornand.com/what-to-do/events-and-entertainment/highlights/the-biathlon-world-cup/"
-    ],
-    "streaming": [
-      {
-        "platform": "TV 2 / TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "ibu",
-        "url": "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Annecy/Le Grand-Bornand ligger på TV 2 i 2026/27-delingen (norwegian-rights 14.11). Verify fester lineær slot."
-      }
-    },
-    "summary": "IBU verdenscup skiskyting i Le Grand-Bornand, Frankrike. Sprint menn 10 km starter kl. 14.15 (norsk tid). Tidene er foreløpige (én kalenderkilde) – verify fester mot IBU-programmet.\n\nNorsk visning: TV 2. Verify bekrefter lineær kanal.",
-    "id": "7e192cf8eafc"
-  },
-  {
-    "sport": "biathlon",
-    "tournament": "IBU verdenscup skiskyting – Le Grand-Bornand",
-    "title": "Jaktstart kvinner 10 km",
-    "time": "2026-12-12T11:15:00Z",
-    "venue": "Le Grand-Bornand, Frankrike",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-      "https://en.legrandbornand.com/what-to-do/events-and-entertainment/highlights/the-biathlon-world-cup/"
-    ],
-    "streaming": [
-      {
-        "platform": "TV 2 / TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "ibu",
-        "url": "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Annecy/Le Grand-Bornand ligger på TV 2 i 2026/27-delingen (norwegian-rights 14.11). Verify fester lineær slot."
-      }
-    },
-    "summary": "IBU verdenscup skiskyting i Le Grand-Bornand, Frankrike. Jaktstart kvinner 10 km starter kl. 12.15 (norsk tid). Tidene er foreløpige (én kalenderkilde) – verify fester mot IBU-programmet.\n\nNorsk visning: TV 2. Verify bekrefter lineær kanal.",
-    "id": "9b1827c9b088"
-  },
-  {
-    "sport": "biathlon",
-    "tournament": "IBU verdenscup skiskyting – Le Grand-Bornand",
-    "title": "Jaktstart menn 12,5 km",
-    "time": "2026-12-12T13:45:00Z",
-    "venue": "Le Grand-Bornand, Frankrike",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-      "https://en.legrandbornand.com/what-to-do/events-and-entertainment/highlights/the-biathlon-world-cup/"
-    ],
-    "streaming": [
-      {
-        "platform": "TV 2 / TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "ibu",
-        "url": "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Annecy/Le Grand-Bornand ligger på TV 2 i 2026/27-delingen (norwegian-rights 14.11). Verify fester lineær slot."
-      }
-    },
-    "summary": "IBU verdenscup skiskyting i Le Grand-Bornand, Frankrike. Jaktstart menn 12,5 km starter kl. 14.45 (norsk tid). Tidene er foreløpige (én kalenderkilde) – verify fester mot IBU-programmet.\n\nNorsk visning: TV 2. Verify bekrefter lineær kanal.",
-    "id": "95f7cc6370e6"
-  },
-  {
-    "sport": "biathlon",
-    "tournament": "IBU verdenscup skiskyting – Le Grand-Bornand",
-    "title": "Fellesstart kvinner 12,5 km",
-    "time": "2026-12-13T11:15:00Z",
-    "venue": "Le Grand-Bornand, Frankrike",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-      "https://en.legrandbornand.com/what-to-do/events-and-entertainment/highlights/the-biathlon-world-cup/"
-    ],
-    "streaming": [
-      {
-        "platform": "TV 2 / TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "ibu",
-        "url": "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Annecy/Le Grand-Bornand ligger på TV 2 i 2026/27-delingen (norwegian-rights 14.11). Verify fester lineær slot."
-      }
-    },
-    "summary": "IBU verdenscup skiskyting i Le Grand-Bornand, Frankrike. Fellesstart kvinner 12,5 km starter kl. 12.15 (norsk tid). Tidene er foreløpige (én kalenderkilde) – verify fester mot IBU-programmet.\n\nNorsk visning: TV 2. Verify bekrefter lineær kanal.",
-    "id": "88e0e8e84324"
-  },
-  {
-    "sport": "biathlon",
-    "tournament": "IBU verdenscup skiskyting – Le Grand-Bornand",
-    "title": "Fellesstart menn 15 km",
-    "time": "2026-12-13T13:45:00Z",
-    "venue": "Le Grand-Bornand, Frankrike",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-      "https://en.legrandbornand.com/what-to-do/events-and-entertainment/highlights/the-biathlon-world-cup/"
-    ],
-    "streaming": [
-      {
-        "platform": "TV 2 / TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "ibu",
-        "url": "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Annecy/Le Grand-Bornand ligger på TV 2 i 2026/27-delingen (norwegian-rights 14.11). Verify fester lineær slot."
-      }
-    },
-    "summary": "IBU verdenscup skiskyting i Le Grand-Bornand, Frankrike. Fellesstart menn 15 km starter kl. 14.45 (norsk tid). Tidene er foreløpige (én kalenderkilde) – verify fester mot IBU-programmet.\n\nNorsk visning: TV 2. Verify bekrefter lineær kanal.",
-    "id": "8fc6ee0ea4b9"
-  },
-  {
-    "sport": "cross-country",
-    "tournament": "FIS verdenscup langrenn – Trondheim/Granåsen",
-    "title": "Sprint fri teknikk kvinner",
-    "time": "2026-12-05T09:15:00Z",
-    "venue": "Granåsen, Trondheim, Norge",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://etusuora.com/sv/langdskidor/varldscupen/trondheim",
-      "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
-      "https://kommunikasjon.ntb.no/pressemelding/19152554/world-cup-trondheim-4-6-desember"
-    ],
-    "streaming": [
-      {
-        "platform": "NRK",
-        "url": "https://tv.nrk.no/direkte",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "nrk",
-        "url": "https://tv.nrk.no/direkte",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Hjemmerenn i Norge – sterkt NRK-prior, men FIS-VC deles TV 2/Viaplay for utlandsrenn i 2026/27; verify bekrefter at Granåsen er NRK."
-      }
-    },
-    "summary": "FIS verdenscup langrenn på Granåsen i Trondheim – norsk hjemmerenn. Sprint fri teknikk kvinner, ca. kl. kval 10.15, finale 12.45 (norsk tid).\n\nTidene er foreløpige (kalenderkilde + FIS-terminliste) – verify fester. Norsk visning: NRK (hjemmerenn); verify bekrefter mot 2026/27-rettighetsdelingen.",
-    "id": "9a081fcb2cdd"
-  },
-  {
-    "sport": "cross-country",
-    "tournament": "FIS verdenscup langrenn – Trondheim/Granåsen",
-    "title": "Sprint fri teknikk menn",
-    "time": "2026-12-05T09:45:00Z",
-    "venue": "Granåsen, Trondheim, Norge",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://etusuora.com/sv/langdskidor/varldscupen/trondheim",
-      "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
-      "https://kommunikasjon.ntb.no/pressemelding/19152554/world-cup-trondheim-4-6-desember"
-    ],
-    "streaming": [
-      {
-        "platform": "NRK",
-        "url": "https://tv.nrk.no/direkte",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "nrk",
-        "url": "https://tv.nrk.no/direkte",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Hjemmerenn i Norge – sterkt NRK-prior, men FIS-VC deles TV 2/Viaplay for utlandsrenn i 2026/27; verify bekrefter at Granåsen er NRK."
-      }
-    },
-    "summary": "FIS verdenscup langrenn på Granåsen i Trondheim – norsk hjemmerenn. Sprint fri teknikk menn, ca. kl. kval 10.45, finale 13.15 (norsk tid).\n\nTidene er foreløpige (kalenderkilde + FIS-terminliste) – verify fester. Norsk visning: NRK (hjemmerenn); verify bekrefter mot 2026/27-rettighetsdelingen.",
-    "id": "1f14344c6421"
-  },
-  {
-    "sport": "cross-country",
-    "tournament": "FIS verdenscup langrenn – Trondheim/Granåsen",
-    "title": "20 km skiathlon menn",
-    "time": "2026-12-06T09:30:00Z",
-    "venue": "Granåsen, Trondheim, Norge",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://etusuora.com/sv/langdskidor/varldscupen/trondheim",
-      "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
-      "https://www.visitnorway.com/events/fis-world-cup-trondheim-cross-country-skiing-and-combined/505888/"
-    ],
-    "streaming": [
-      {
-        "platform": "NRK",
-        "url": "https://tv.nrk.no/direkte",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "nrk",
-        "url": "https://tv.nrk.no/direkte",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Hjemmerenn i Norge – sterkt NRK-prior, men FIS-VC deles TV 2/Viaplay for utlandsrenn i 2026/27; verify bekrefter at Granåsen er NRK."
-      }
-    },
-    "summary": "FIS verdenscup langrenn på Granåsen i Trondheim – norsk hjemmerenn. 20 km skiathlon menn, ca. kl. 10.30 (norsk tid).\n\nTidene er foreløpige (kalenderkilde + FIS-terminliste) – verify fester. Norsk visning: NRK (hjemmerenn); verify bekrefter mot 2026/27-rettighetsdelingen.",
-    "id": "9848d8bbb0bd"
-  },
-  {
-    "sport": "cross-country",
-    "tournament": "FIS verdenscup langrenn – Trondheim/Granåsen",
-    "title": "20 km skiathlon kvinner",
-    "time": "2026-12-06T11:30:00Z",
-    "venue": "Granåsen, Trondheim, Norge",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://etusuora.com/sv/langdskidor/varldscupen/trondheim",
-      "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
-      "https://www.visitnorway.com/events/fis-world-cup-trondheim-cross-country-skiing-and-combined/505888/"
-    ],
-    "streaming": [
-      {
-        "platform": "NRK",
-        "url": "https://tv.nrk.no/direkte",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "nrk",
-        "url": "https://tv.nrk.no/direkte",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Hjemmerenn i Norge – sterkt NRK-prior, men FIS-VC deles TV 2/Viaplay for utlandsrenn i 2026/27; verify bekrefter at Granåsen er NRK."
-      }
-    },
-    "summary": "FIS verdenscup langrenn på Granåsen i Trondheim – norsk hjemmerenn. 20 km skiathlon kvinner, ca. kl. 12.30 (norsk tid).\n\nTidene er foreløpige (kalenderkilde + FIS-terminliste) – verify fester. Norsk visning: NRK (hjemmerenn); verify bekrefter mot 2026/27-rettighetsdelingen.",
-    "id": "f6e995868b8a"
-  },
-  {
-    "sport": "cross-country",
-    "tournament": "FIS verdenscup langrenn – Davos",
-    "title": "Lagsprint kvinner",
-    "time": "2026-12-11T15:00:00Z",
-    "venue": "Davos, Sveits",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://etusuora.com/sv/langdskidor/varldscupen/davos",
-      "https://www.davos.ch/en/experience/events/coop-fis-cross-country-world-cup"
-    ],
-    "streaming": [],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://etusuora.com/sv/langdskidor/varldscupen/davos",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      }
-    },
-    "summary": "FIS verdenscup langrenn i Davos, Sveits. Lagsprint kvinner, ca. kl. kval 16.00, finale 18.00 (norsk tid). Program foreløpig.\n\nNorsk visning ikke fastsatt: FIS verdenscup utland deles TV 2 Play / Viaplay per helg i 2026/27 – verify fester kanalen når sendeplanen er klar.",
-    "id": "5eb575d5a3e5"
-  },
-  {
-    "sport": "cross-country",
-    "tournament": "FIS verdenscup langrenn – Davos",
-    "title": "Lagsprint menn",
-    "time": "2026-12-11T15:30:00Z",
-    "venue": "Davos, Sveits",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://etusuora.com/sv/langdskidor/varldscupen/davos",
-      "https://www.davos.ch/en/experience/events/coop-fis-cross-country-world-cup"
-    ],
-    "streaming": [],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://etusuora.com/sv/langdskidor/varldscupen/davos",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      }
-    },
-    "summary": "FIS verdenscup langrenn i Davos, Sveits. Lagsprint menn, ca. kl. kval 16.30, finale 18.30 (norsk tid). Program foreløpig.\n\nNorsk visning ikke fastsatt: FIS verdenscup utland deles TV 2 Play / Viaplay per helg i 2026/27 – verify fester kanalen når sendeplanen er klar.",
-    "id": "9f8d4f176dfa"
-  },
-  {
-    "sport": "cross-country",
-    "tournament": "FIS verdenscup langrenn – Davos",
-    "title": "Sprint fri teknikk kvinner",
-    "time": "2026-12-12T13:30:00Z",
-    "venue": "Davos, Sveits",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://etusuora.com/sv/langdskidor/varldscupen/davos",
-      "https://www.davos.ch/en/experience/events/coop-fis-cross-country-world-cup"
-    ],
-    "streaming": [],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://etusuora.com/sv/langdskidor/varldscupen/davos",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      }
-    },
-    "summary": "FIS verdenscup langrenn i Davos, Sveits. Sprint fri teknikk kvinner, ca. kl. kval 14.30, finale 17.00 (norsk tid). Program foreløpig.\n\nNorsk visning ikke fastsatt: FIS verdenscup utland deles TV 2 Play / Viaplay per helg i 2026/27 – verify fester kanalen når sendeplanen er klar.",
-    "id": "f6d0f6f7d800"
-  },
-  {
-    "sport": "cross-country",
-    "tournament": "FIS verdenscup langrenn – Davos",
-    "title": "Sprint fri teknikk menn",
-    "time": "2026-12-12T14:00:00Z",
-    "venue": "Davos, Sveits",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://etusuora.com/sv/langdskidor/varldscupen/davos",
-      "https://www.davos.ch/en/experience/events/coop-fis-cross-country-world-cup"
-    ],
-    "streaming": [],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://etusuora.com/sv/langdskidor/varldscupen/davos",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      }
-    },
-    "summary": "FIS verdenscup langrenn i Davos, Sveits. Sprint fri teknikk menn, ca. kl. kval 15.00, finale 17.30 (norsk tid). Program foreløpig.\n\nNorsk visning ikke fastsatt: FIS verdenscup utland deles TV 2 Play / Viaplay per helg i 2026/27 – verify fester kanalen når sendeplanen er klar.",
-    "id": "7596f574aa3c"
-  },
-  {
-    "sport": "cross-country",
-    "tournament": "FIS verdenscup langrenn – Davos",
-    "title": "Fellesstart 5 km fri kvinner",
-    "time": "2026-12-13T10:00:00Z",
-    "venue": "Davos, Sveits",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://etusuora.com/sv/langdskidor/varldscupen/davos",
-      "https://www.davos.ch/en/experience/events/coop-fis-cross-country-world-cup"
-    ],
-    "streaming": [],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://etusuora.com/sv/langdskidor/varldscupen/davos",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      }
-    },
-    "summary": "FIS verdenscup langrenn i Davos, Sveits. Fellesstart 5 km fri kvinner, ca. kl. 11.00 (norsk tid). Program foreløpig.\n\nNorsk visning ikke fastsatt: FIS verdenscup utland deles TV 2 Play / Viaplay per helg i 2026/27 – verify fester kanalen når sendeplanen er klar.",
-    "id": "aff133564d8a"
-  },
-  {
-    "sport": "cross-country",
-    "tournament": "FIS verdenscup langrenn – Davos",
-    "title": "Fellesstart 5 km fri menn",
-    "time": "2026-12-13T13:00:00Z",
-    "venue": "Davos, Sveits",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://etusuora.com/sv/langdskidor/varldscupen/davos",
-      "https://www.davos.ch/en/experience/events/coop-fis-cross-country-world-cup"
-    ],
-    "streaming": [],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://etusuora.com/sv/langdskidor/varldscupen/davos",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      }
-    },
-    "summary": "FIS verdenscup langrenn i Davos, Sveits. Fellesstart 5 km fri menn, ca. kl. 14.00 (norsk tid). Program foreløpig.\n\nNorsk visning ikke fastsatt: FIS verdenscup utland deles TV 2 Play / Viaplay per helg i 2026/27 – verify fester kanalen når sendeplanen er klar.",
-    "id": "14b09f45e5a2"
-  },
-  {
-    "sport": "alpine",
-    "tournament": "FIS verdenscup alpint – Beaver Creek (Birds of Prey)",
-    "title": "Super-G menn",
-    "time": "2026-12-05T17:30:00Z",
-    "venue": "Beaver Creek, Colorado, USA",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "high",
-    "evidence": [
-      "https://bcworldcup.com/birds-of-prey",
-      "https://unofficialnetworks.com/2026/11/30/birds-of-prey-confirmed-beaver-creek/",
-      "https://tvguide.vg.no/sport/fis-alpine-ski-world-cup"
-    ],
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://bcworldcup.com/birds-of-prey",
-        "basis": "primary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "viaplay",
-        "url": "https://viaplay.no",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Beaver Creek menn (uke 49) på Viaplay per norske TV-guider; 2026/27 deler TV 2/Viaplay utlandsrenn per renn – verify fester."
-      }
-    },
-    "summary": "FIS verdenscup alpint, Birds of Prey i Beaver Creek, Colorado. Super-G menn kl. 18.30 (norsk tid).\n\nUtfor torsdag/fredag ble delvis værrammet (minst ett renn avlyst); super-G og storslalåm går som normalt. Norsk visning: Viaplay (verify fester 2026/27-delingen).",
-    "id": "dacf85ae624e"
-  },
-  {
-    "sport": "alpine",
-    "tournament": "FIS verdenscup alpint – Beaver Creek (Birds of Prey)",
-    "title": "Storslalåm menn",
-    "time": "2026-12-06T17:00:00Z",
-    "venue": "Beaver Creek, Colorado, USA",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "high",
-    "evidence": [
-      "https://bcworldcup.com/birds-of-prey",
-      "https://snowbrains.com/99-days-until-beaver-creek-world-cup/",
-      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Alpine_Ski_World_Cup"
-    ],
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://bcworldcup.com/birds-of-prey",
-        "basis": "primary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "viaplay",
-        "url": "https://viaplay.no",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Beaver Creek menn (uke 49) på Viaplay per norske TV-guider – verify fester."
-      }
-    },
-    "summary": "FIS verdenscup alpint, Birds of Prey i Beaver Creek. Storslalåm menn: 1. omgang kl. 18.00, 2. omgang kl. 21.00 (norsk tid).\n\nNorsk visning: Viaplay (verify fester 2026/27-delingen).",
-    "id": "aa65d0a54e54"
-  },
-  {
-    "sport": "alpine",
-    "tournament": "FIS verdenscup alpint – Beaver Creek (kvinner)",
-    "title": "Utfor kvinner",
-    "time": "2026-12-11T18:00:00Z",
-    "venue": "Beaver Creek, Colorado, USA",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://bcworldcup.com/second-womens-downhill-added-2026/",
-      "https://snowbrains.com/99-days-until-beaver-creek-world-cup/",
-      "https://tvguide.vg.no/sport/fis-alpine-ski-world-cup"
-    ],
-    "streaming": [
-      {
-        "platform": "TV 2 Sport (TV 2 Play)",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://bcworldcup.com/second-womens-downhill-added-2026/",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Beaver Creek kvinner (uke 50) på TV 2 (TV 2 Sport 2) per tvguide.vg.no – verify fester."
-      }
-    },
-    "summary": "FIS verdenscup alpint kvinner i Beaver Creek – første av to utfor. Start ca. kl. 19.00 (norsk tid), kan endres.\n\nNorsk visning: TV 2 (TV 2 Sport 2) per norske TV-guider; verify fester.",
-    "id": "db8961ed6c03"
-  },
-  {
-    "sport": "alpine",
-    "tournament": "FIS verdenscup alpint – Beaver Creek (kvinner)",
-    "title": "Utfor kvinner (2)",
-    "time": "2026-12-12T18:00:00Z",
-    "venue": "Beaver Creek, Colorado, USA",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://bcworldcup.com/second-womens-downhill-added-2026/",
-      "https://snowbrains.com/99-days-until-beaver-creek-world-cup/",
-      "https://tvguide.vg.no/sport/fis-alpine-ski-world-cup"
-    ],
-    "streaming": [
-      {
-        "platform": "TV 2 Sport (TV 2 Play)",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://bcworldcup.com/second-womens-downhill-added-2026/",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Beaver Creek kvinner (uke 50) på TV 2 (TV 2 Sport 2) per tvguide.vg.no – verify fester."
-      }
-    },
-    "summary": "FIS verdenscup alpint kvinner i Beaver Creek – andre utfor. Start ca. kl. 19.00 (norsk tid), kan endres.\n\nNorsk visning: TV 2 (TV 2 Sport 2) per norske TV-guider; verify fester.",
-    "id": "1de327316b4b"
-  },
-  {
-    "sport": "alpine",
-    "tournament": "FIS verdenscup alpint – Beaver Creek (kvinner)",
-    "title": "Super-G kvinner",
-    "time": "2026-12-13T18:00:00Z",
-    "venue": "Beaver Creek, Colorado, USA",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://bcworldcup.com/second-womens-downhill-added-2026/",
-      "https://snowbrains.com/99-days-until-beaver-creek-world-cup/",
-      "https://tvguide.vg.no/sport/fis-alpine-ski-world-cup"
-    ],
-    "streaming": [
-      {
-        "platform": "TV 2 Sport (TV 2 Play)",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://bcworldcup.com/second-womens-downhill-added-2026/",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Beaver Creek kvinner (uke 50) på TV 2 (TV 2 Sport 2) per tvguide.vg.no – verify fester."
-      }
-    },
-    "summary": "FIS verdenscup alpint kvinner i Beaver Creek – super-G. Start ca. kl. 19.00 (norsk tid), kan endres.\n\nNorsk visning: TV 2 (TV 2 Sport 2) per norske TV-guider; verify fester.",
-    "id": "210f8b424655"
-  },
-  {
-    "sport": "alpine",
-    "tournament": "FIS verdenscup alpint – Val d'Isère",
-    "title": "Storslalåm menn",
-    "time": "2026-12-12T09:00:00Z",
-    "venue": "Val d'Isère, Frankrike",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "high",
-    "evidence": [
-      "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62940&seasoncode=2027",
-      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Alpine_Ski_World_Cup",
-      "https://tvguide.vg.no/sport/fis-alpine-ski-world-cup"
-    ],
-    "streaming": [
-      {
-        "platform": "TV 2 Sport (TV 2 Play)",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62940&seasoncode=2027",
-        "basis": "primary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Val d'Isère (uke 50) på TV 2 Sport 2 per tvguide.vg.no – verify fester."
-      }
-    },
-    "summary": "FIS verdenscup alpint menn i Val d'Isère, Frankrike. Storslalåm: 1. omgang kl. 10.00, 2. omgang kl. 13.00 (norsk tid).\n\nNorsk visning: TV 2 (TV 2 Sport 2); verify fester.",
-    "id": "adc2b405f309"
-  },
-  {
-    "sport": "alpine",
-    "tournament": "FIS verdenscup alpint – Val d'Isère",
-    "title": "Slalåm menn",
-    "time": "2026-12-13T09:00:00Z",
-    "venue": "Val d'Isère, Frankrike",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "high",
-    "evidence": [
-      "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131707",
-      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Alpine_Ski_World_Cup",
-      "https://tvguide.vg.no/sport/fis-alpine-ski-world-cup"
-    ],
-    "streaming": [
-      {
-        "platform": "TV 2 Sport (TV 2 Play)",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131707",
-        "basis": "primary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Val d'Isère (uke 50) på TV 2 Sport 2 per tvguide.vg.no (sending fra 09.55) – verify fester."
-      }
-    },
-    "summary": "FIS verdenscup alpint menn i Val d'Isère. Slalåm: 1. omgang kl. 10.00, 2. omgang kl. 13.00 (norsk tid).\n\nNorsk visning: TV 2 (TV 2 Sport 2); verify fester.",
-    "id": "51aa6bcea773"
-  },
-  {
-    "sport": "ski jumping",
-    "tournament": "FIS verdenscup hopp – Wisła",
-    "title": "Hopprenn HS134 kvinner",
-    "time": "2026-12-05T11:45:00Z",
-    "venue": "Wisła (Malinka HS134), Polen",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "high",
-    "evidence": [
-      "https://www.fis-ski.com/ski-jumping/news/2026-27/twardosz-eyes-historic-result-on-home-snow-as-world-s-best-ski-jumpers-compete-in-wisla",
-      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup"
-    ],
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/ski-jumping/news/2026-27/twardosz-eyes-historic-result-on-home-snow-as-world-s-best-ski-jumpers-compete-in-wisla",
-        "basis": "primary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "viaplay",
-        "url": "https://viaplay.no",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Wisła på Viaplay per norske TV-guider; hopp-VC deles TV 2/Viaplay i 2026/27 – verify fester."
-      }
-    },
-    "summary": "FIS verdenscup hopp i Wisła (Malinka HS134), Polen. Hopprenn HS134 kvinner kl. 12.45 (norsk tid).\n\nNorsk visning: Viaplay (verify fester 2026/27-delingen).",
-    "id": "ebf8706462d8"
-  },
-  {
-    "sport": "ski jumping",
-    "tournament": "FIS verdenscup hopp – Wisła",
-    "title": "Hopprenn HS134 menn",
-    "time": "2026-12-05T15:00:00Z",
-    "venue": "Wisła (Malinka HS134), Polen",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "high",
-    "evidence": [
-      "https://www.fis-ski.com/ski-jumping/news/2026-27/twardosz-eyes-historic-result-on-home-snow-as-world-s-best-ski-jumpers-compete-in-wisla",
-      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup"
-    ],
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/ski-jumping/news/2026-27/twardosz-eyes-historic-result-on-home-snow-as-world-s-best-ski-jumpers-compete-in-wisla",
-        "basis": "primary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "viaplay",
-        "url": "https://viaplay.no",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Wisła på Viaplay per norske TV-guider; hopp-VC deles TV 2/Viaplay i 2026/27 – verify fester."
-      }
-    },
-    "summary": "FIS verdenscup hopp i Wisła (Malinka HS134), Polen. Hopprenn HS134 menn kl. 16.00 (norsk tid).\n\nNorsk visning: Viaplay (verify fester 2026/27-delingen).",
-    "id": "a0336f9fef50"
-  },
-  {
-    "sport": "ski jumping",
-    "tournament": "FIS verdenscup hopp – Wisła",
-    "title": "Hopprenn HS134 menn",
-    "time": "2026-12-06T14:40:00Z",
-    "venue": "Wisła (Malinka HS134), Polen",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "high",
-    "evidence": [
-      "https://www.fis-ski.com/ski-jumping/news/2026-27/twardosz-eyes-historic-result-on-home-snow-as-world-s-best-ski-jumpers-compete-in-wisla",
-      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup"
-    ],
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/ski-jumping/news/2026-27/twardosz-eyes-historic-result-on-home-snow-as-world-s-best-ski-jumpers-compete-in-wisla",
-        "basis": "primary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "viaplay",
-        "url": "https://viaplay.no",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Wisła på Viaplay per norske TV-guider; hopp-VC deles TV 2/Viaplay i 2026/27 – verify fester."
-      }
-    },
-    "summary": "FIS verdenscup hopp i Wisła (Malinka HS134), Polen. Hopprenn HS134 menn kl. 15.40 (norsk tid).\n\nNorsk visning: Viaplay (verify fester 2026/27-delingen).",
-    "id": "0aa430608198"
-  },
-  {
-    "sport": "ski jumping",
-    "tournament": "FIS verdenscup hopp – Titisee-Neustadt",
-    "title": "Hopprenn HS142 menn",
-    "time": "2026-12-12T14:40:00Z",
-    "venue": "Titisee-Neustadt (Hochfirst HS142), Tyskland",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://etusuora.com/en/ski-jumping/world-cup/titisee-neustadt",
-      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup"
-    ],
-    "streaming": [
-      {
-        "platform": "TV 2 / TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://etusuora.com/en/ski-jumping/world-cup/titisee-neustadt",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Titisee på TV 2 per norske TV-guider – verify fester."
-      }
-    },
-    "summary": "FIS verdenscup hopp i Titisee-Neustadt (HS142), Tyskland. Hopprenn HS142 menn kl. 15.40 (norsk tid). Tid foreløpig.\n\nNorsk visning: TV 2 (verify fester 2026/27-delingen).",
-    "id": "8184125e69a1"
-  },
-  {
-    "sport": "ski jumping",
-    "tournament": "FIS verdenscup hopp – Titisee-Neustadt",
-    "title": "Hopprenn HS142 menn",
-    "time": "2026-12-13T14:30:00Z",
-    "venue": "Titisee-Neustadt (Hochfirst HS142), Tyskland",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://etusuora.com/en/ski-jumping/world-cup/titisee-neustadt",
-      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup"
-    ],
-    "streaming": [
-      {
-        "platform": "TV 2 / TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://etusuora.com/en/ski-jumping/world-cup/titisee-neustadt",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Titisee på TV 2 per norske TV-guider – verify fester."
-      }
-    },
-    "summary": "FIS verdenscup hopp i Titisee-Neustadt (HS142), Tyskland. Hopprenn HS142 menn kl. 15.30 (norsk tid). Tid foreløpig.\n\nNorsk visning: TV 2 (verify fester 2026/27-delingen).",
-    "id": "90836a7b88c4"
-  },
-  {
-    "sport": "chess",
-    "tournament": "XTX Markets London Chess Classic 2026 – Super Rapidplay",
-    "title": "Super Rapidplay dag 1 (runde 1–5)",
-    "time": "2026-12-05T12:00:00Z",
-    "venue": "Novotel London West, Hammersmith, London",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://www.londonchessclassic.com/lcc2026-super-rapid",
-      "https://en.chessbase.com/post/like-to-play-magnus-in-london"
-    ],
-    "norwegianPlayers": [
-      {
-        "name": "Magnus Carlsen"
-      }
-    ],
-    "streaming": [
-      {
-        "platform": "Gratis direkte (lichess)",
-        "url": "https://lichess.org/broadcast",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "london-chess-classic",
-        "url": "https://www.londonchessclassic.com/lcc2026-super-rapid",
-        "basis": "primary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "lichess",
-        "url": "https://lichess.org/broadcast",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      }
-    },
-    "summary": "XTX Markets London Chess Classic 2026 – Super Rapidplay (10-runders sveitser, 15 min + 10 sek). Magnus Carlsen er toppseed i feltet, sammen med bl.a. MVL, Anish Giri, Levon Aronian og Nihal Sarin.\n\nDag 1 (lørdag): runde 1 kl. 13.00 norsk tid, deretter runde 2–5 (13.00/14.30/16.00/17.30/19.00 norsk tid).\n\nIngen norsk TV-rettighet – gratis direkte online (lichess-sending, trolig også chess.com/YouTube).",
-    "id": "b18cb7c81bf6"
-  },
-  {
-    "sport": "chess",
-    "tournament": "XTX Markets London Chess Classic 2026 – Super Rapidplay",
-    "title": "Super Rapidplay dag 2 (runde 6–10)",
-    "time": "2026-12-06T10:30:00Z",
-    "venue": "Novotel London West, Hammersmith, London",
-    "norwegian": true,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://www.londonchessclassic.com/lcc2026-super-rapid",
-      "https://en.chessbase.com/post/like-to-play-magnus-in-london"
-    ],
-    "norwegianPlayers": [
-      {
-        "name": "Magnus Carlsen"
-      }
-    ],
-    "streaming": [
-      {
-        "platform": "Gratis direkte (lichess)",
-        "url": "https://lichess.org/broadcast",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "london-chess-classic",
-        "url": "https://www.londonchessclassic.com/lcc2026-super-rapid",
-        "basis": "primary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "lichess",
-        "url": "https://lichess.org/broadcast",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      }
-    },
-    "summary": "XTX Markets London Chess Classic 2026 – Super Rapidplay, dag 2 (søndag). Magnus Carlsen i feltet.\n\nRunde 6–10 fra kl. 11.30 norsk tid (11.30/13.00/14.30/16.00/17.30), premieutdeling etterpå.\n\nIngen norsk TV-rettighet – gratis direkte online (lichess-sending).",
-    "id": "0589e540dc86"
-  },
-  {
-    "sport": "chess",
-    "tournament": "World Chess Championship 2026",
-    "title": "VM-kamp Gukesh – Sindarov: parti 10",
-    "time": "2026-12-06T14:00:00Z",
-    "venue": "Fondation Martin Bodmer, Cologny, Genève",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
-      "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
-    ],
-    "participants": [
-      {
-        "name": "Gukesh Dommaraju"
-      },
-      {
-        "name": "Javokhir Sindarov"
-      }
-    ],
-    "streaming": [
-      {
-        "platform": "World Chess / FIDE (YouTube)",
-        "url": "https://worldchess.com",
-        "urlKind": "landing"
-      },
-      {
-        "platform": "chess.com",
-        "url": "https://www.chess.com/tv",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fide",
-        "url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
-        "basis": "primary",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Klassisk parti kl. 15.00 CET = 14.00 UTC. Plan: hviledag 5. + 9. des; parti 10–12 på 6.–8. des, parti 13–14 på 10.–11. des."
-      },
-      "streaming": {
-        "sourceId": "world-chess",
-        "url": "https://worldchess.com",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      }
-    },
-    "summary": "Sjakk-VM 2026: regjerende verdensmester Gukesh Dommaraju møter utfordrer Javokhir Sindarov over inntil 14 klassiske partier i Genève.\n\nParti 10 kl. 15.00 (norsk tid). Spilles kun hvis kampen ikke allerede er avgjort (en spiller på 7,5 poeng) – verify fjerner gjenstående partier om tittelen er avgjort.\n\nIngen norsk TV-rettighet – gratis direkte på FIDE/World Chess (YouTube) + chess.com.",
-    "id": "a4bcec7b5e1b"
-  },
-  {
-    "sport": "chess",
-    "tournament": "World Chess Championship 2026",
-    "title": "VM-kamp Gukesh – Sindarov: parti 11",
-    "time": "2026-12-07T14:00:00Z",
-    "venue": "Fondation Martin Bodmer, Cologny, Genève",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
-      "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
-    ],
-    "participants": [
-      {
-        "name": "Gukesh Dommaraju"
-      },
-      {
-        "name": "Javokhir Sindarov"
-      }
-    ],
-    "streaming": [
-      {
-        "platform": "World Chess / FIDE (YouTube)",
-        "url": "https://worldchess.com",
-        "urlKind": "landing"
-      },
-      {
-        "platform": "chess.com",
-        "url": "https://www.chess.com/tv",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fide",
-        "url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
-        "basis": "primary",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Klassisk parti kl. 15.00 CET = 14.00 UTC. Plan: hviledag 5. + 9. des; parti 10–12 på 6.–8. des, parti 13–14 på 10.–11. des."
-      },
-      "streaming": {
-        "sourceId": "world-chess",
-        "url": "https://worldchess.com",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      }
-    },
-    "summary": "Sjakk-VM 2026: regjerende verdensmester Gukesh Dommaraju møter utfordrer Javokhir Sindarov over inntil 14 klassiske partier i Genève.\n\nParti 11 kl. 15.00 (norsk tid). Spilles kun hvis kampen ikke allerede er avgjort (en spiller på 7,5 poeng) – verify fjerner gjenstående partier om tittelen er avgjort.\n\nIngen norsk TV-rettighet – gratis direkte på FIDE/World Chess (YouTube) + chess.com.",
-    "id": "cb2eb06a4e66"
-  },
-  {
-    "sport": "chess",
-    "tournament": "World Chess Championship 2026",
-    "title": "VM-kamp Gukesh – Sindarov: parti 12",
-    "time": "2026-12-08T14:00:00Z",
-    "venue": "Fondation Martin Bodmer, Cologny, Genève",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
-      "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
-    ],
-    "participants": [
-      {
-        "name": "Gukesh Dommaraju"
-      },
-      {
-        "name": "Javokhir Sindarov"
-      }
-    ],
-    "streaming": [
-      {
-        "platform": "World Chess / FIDE (YouTube)",
-        "url": "https://worldchess.com",
-        "urlKind": "landing"
-      },
-      {
-        "platform": "chess.com",
-        "url": "https://www.chess.com/tv",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fide",
-        "url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
-        "basis": "primary",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Klassisk parti kl. 15.00 CET = 14.00 UTC. Plan: hviledag 5. + 9. des; parti 10–12 på 6.–8. des, parti 13–14 på 10.–11. des."
-      },
-      "streaming": {
-        "sourceId": "world-chess",
-        "url": "https://worldchess.com",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      }
-    },
-    "summary": "Sjakk-VM 2026: regjerende verdensmester Gukesh Dommaraju møter utfordrer Javokhir Sindarov over inntil 14 klassiske partier i Genève.\n\nParti 12 kl. 15.00 (norsk tid). Spilles kun hvis kampen ikke allerede er avgjort (en spiller på 7,5 poeng) – verify fjerner gjenstående partier om tittelen er avgjort.\n\nIngen norsk TV-rettighet – gratis direkte på FIDE/World Chess (YouTube) + chess.com.",
-    "id": "7e63c68806af"
+    "id": "4ffd89c71253",
+    "participants": [],
+    "norwegianPlayers": []
   },
   {
     "sport": "chess",
@@ -4735,7 +4228,95 @@
       }
     },
     "summary": "Sjakk-VM 2026: regjerende verdensmester Gukesh Dommaraju møter utfordrer Javokhir Sindarov over inntil 14 klassiske partier i Genève.\n\nParti 13 kl. 15.00 (norsk tid). Spilles kun hvis kampen ikke allerede er avgjort (en spiller på 7,5 poeng) – verify fjerner gjenstående partier om tittelen er avgjort.\n\nIngen norsk TV-rettighet – gratis direkte på FIDE/World Chess (YouTube) + chess.com.",
-    "id": "3574ae00aadc"
+    "id": "098b676b7af1",
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "esports",
+    "tournament": "PGL Major Singapore 2026",
+    "title": "PGL Major: Kvartfinaler (dag 2)",
+    "time": "2026-12-11T09:00:00Z",
+    "venue": "Singapore Indoor Stadium, Singapore",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://cs2major-singapore.com/en/playoffs/",
+      "https://en.wikipedia.org/wiki/PGL_Major_Singapore_2026",
+      "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
+    ],
+    "streaming": [
+      {
+        "platform": "PGL (Twitch)",
+        "url": "https://www.twitch.tv/pgl",
+        "urlKind": "deep"
+      },
+      {
+        "platform": "PGL (YouTube)",
+        "url": "https://www.youtube.com/@PGLesports",
+        "urlKind": "deep"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "pgl",
+        "url": "https://cs2major-singapore.com/en/playoffs/",
+        "basis": "primary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "pgl",
+        "url": "https://www.twitch.tv/pgl",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      }
+    },
+    "summary": "CS2 Major: PGL Major Singapore 2026, sluttspill (single-elim) på Singapore Indoor Stadium. To BO3-kvartfinaler (kl. 10.00 og 13.00 norsk tid).\n\nSluttspillfeltet kåres av Stage 3 (6. des); av lagene vi dekker er FURIA sikret plass. 100 Thieves (med Håvard «rain» Nygaard) ble slått ut i Stage 3 – ingen nordmann i sluttspillet. Deltakere bekreftes etter 6. des.\n\nGratis direkte på PGLs egne kanaler (Twitch/YouTube).",
+    "id": "6abf12f89604",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "biathlon",
+    "tournament": "IBU verdenscup skiskyting – Le Grand-Bornand",
+    "title": "Sprint menn 10 km",
+    "time": "2026-12-11T13:15:00Z",
+    "venue": "Le Grand-Bornand, Frankrike",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+      "https://en.legrandbornand.com/what-to-do/events-and-entertainment/highlights/the-biathlon-world-cup/"
+    ],
+    "streaming": [
+      {
+        "platform": "TV 2 / TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "ibu",
+        "url": "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Annecy/Le Grand-Bornand ligger på TV 2 i 2026/27-delingen (norwegian-rights 14.11). Verify fester lineær slot."
+      }
+    },
+    "summary": "IBU verdenscup skiskyting i Le Grand-Bornand, Frankrike. Sprint menn 10 km starter kl. 14.15 (norsk tid). Tidene er foreløpige (én kalenderkilde) – verify fester mot IBU-programmet.\n\nNorsk visning: TV 2. Verify bekrefter lineær kanal.",
+    "id": "6c969306c8da",
+    "participants": [],
+    "norwegianPlayers": []
   },
   {
     "sport": "chess",
@@ -4788,95 +4369,226 @@
       }
     },
     "summary": "Sjakk-VM 2026: regjerende verdensmester Gukesh Dommaraju møter utfordrer Javokhir Sindarov over inntil 14 klassiske partier i Genève.\n\nParti 14 kl. 15.00 (norsk tid). Spilles kun hvis kampen ikke allerede er avgjort (en spiller på 7,5 poeng) – verify fjerner gjenstående partier om tittelen er avgjort.\n\nIngen norsk TV-rettighet – gratis direkte på FIDE/World Chess (YouTube) + chess.com.",
-    "id": "a50971e7634e"
+    "id": "8e32a683635b",
+    "norwegianPlayers": []
   },
   {
-    "sport": "esports",
-    "tournament": "PGL Major Singapore 2026",
-    "title": "PGL Major: Kvartfinaler (dag 1)",
-    "time": "2026-12-10T09:00:00Z",
-    "venue": "Singapore Indoor Stadium, Singapore",
+    "sport": "cross-country",
+    "tournament": "FIS verdenscup langrenn – Davos",
+    "title": "Lagsprint kvinner",
+    "time": "2026-12-11T15:00:00Z",
+    "venue": "Davos, Sveits",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://etusuora.com/sv/langdskidor/varldscupen/davos",
+      "https://www.davos.ch/en/experience/events/coop-fis-cross-country-world-cup"
+    ],
+    "streaming": [],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://etusuora.com/sv/langdskidor/varldscupen/davos",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      }
+    },
+    "summary": "FIS verdenscup langrenn i Davos, Sveits. Lagsprint kvinner, ca. kl. kval 16.00, finale 18.00 (norsk tid). Program foreløpig.\n\nNorsk visning ikke fastsatt: FIS verdenscup utland deles TV 2 Play / Viaplay per helg i 2026/27 – verify fester kanalen når sendeplanen er klar.",
+    "id": "d69a72a32927",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "cross-country",
+    "tournament": "FIS verdenscup langrenn – Davos",
+    "title": "Lagsprint menn",
+    "time": "2026-12-11T15:30:00Z",
+    "venue": "Davos, Sveits",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://etusuora.com/sv/langdskidor/varldscupen/davos",
+      "https://www.davos.ch/en/experience/events/coop-fis-cross-country-world-cup"
+    ],
+    "streaming": [],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://etusuora.com/sv/langdskidor/varldscupen/davos",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      }
+    },
+    "summary": "FIS verdenscup langrenn i Davos, Sveits. Lagsprint menn, ca. kl. kval 16.30, finale 18.30 (norsk tid). Program foreløpig.\n\nNorsk visning ikke fastsatt: FIS verdenscup utland deles TV 2 Play / Viaplay per helg i 2026/27 – verify fester kanalen når sendeplanen er klar.",
+    "id": "9bd393024802",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "alpine",
+    "tournament": "FIS verdenscup alpint – Beaver Creek (kvinner)",
+    "title": "Utfor kvinner",
+    "time": "2026-12-11T18:00:00Z",
+    "venue": "Beaver Creek, Colorado, USA",
     "norwegian": false,
     "source": "ai-research",
     "researchedAt": "2026-12-04T23:30:00Z",
     "confidence": "medium",
     "evidence": [
-      "https://cs2major-singapore.com/en/playoffs/",
-      "https://en.wikipedia.org/wiki/PGL_Major_Singapore_2026",
-      "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
+      "https://bcworldcup.com/second-womens-downhill-added-2026/",
+      "https://snowbrains.com/99-days-until-beaver-creek-world-cup/",
+      "https://tvguide.vg.no/sport/fis-alpine-ski-world-cup"
     ],
     "streaming": [
       {
-        "platform": "PGL (Twitch)",
-        "url": "https://www.twitch.tv/pgl",
-        "urlKind": "landing"
-      },
-      {
-        "platform": "PGL (YouTube)",
-        "url": "https://www.youtube.com/@PGLesports",
+        "platform": "TV 2 Sport (TV 2 Play)",
+        "url": "https://play.tv2.no/sport",
         "urlKind": "landing"
       }
     ],
     "provenance": {
       "time": {
-        "sourceId": "pgl",
-        "url": "https://cs2major-singapore.com/en/playoffs/",
-        "basis": "primary",
+        "sourceId": "fis",
+        "url": "https://bcworldcup.com/second-womens-downhill-added-2026/",
+        "basis": "secondary",
         "retrievedAt": "2026-12-04T23:30:00Z"
       },
       "streaming": {
-        "sourceId": "pgl",
-        "url": "https://www.twitch.tv/pgl",
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
         "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z"
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Beaver Creek kvinner (uke 50) på TV 2 (TV 2 Sport 2) per tvguide.vg.no – verify fester."
       }
     },
-    "summary": "CS2 Major: PGL Major Singapore 2026, sluttspill (single-elim) på Singapore Indoor Stadium. To BO3-kvartfinaler (kl. 10.00 og 13.00 norsk tid).\n\nSluttspillfeltet kåres av Stage 3 (6. des); av lagene vi dekker er FURIA sikret plass. 100 Thieves (med Håvard «rain» Nygaard) ble slått ut i Stage 3 – ingen nordmann i sluttspillet. Deltakere bekreftes etter 6. des.\n\nGratis direkte på PGLs egne kanaler (Twitch/YouTube).",
-    "id": "9529a05bbbc5"
+    "summary": "FIS verdenscup alpint kvinner i Beaver Creek – første av to utfor. Start ca. kl. 19.00 (norsk tid), kan endres.\n\nNorsk visning: TV 2 (TV 2 Sport 2) per norske TV-guider; verify fester.",
+    "id": "6d06df3c2747",
+    "participants": [],
+    "norwegianPlayers": []
   },
   {
-    "sport": "esports",
-    "tournament": "PGL Major Singapore 2026",
-    "title": "PGL Major: Kvartfinaler (dag 2)",
-    "time": "2026-12-11T09:00:00Z",
-    "venue": "Singapore Indoor Stadium, Singapore",
+    "sport": "football",
+    "tournament": "Bundesliga",
+    "title": "Schalke 04 at Hamburg SV",
+    "time": "2026-12-11T19:30:00.000Z",
+    "endTime": null,
+    "venue": "Volksparkstadion",
+    "meta": "Bundesliga",
+    "norwegian": false,
+    "streaming": [],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Hamburg SV",
+    "awayTeam": "Schalke 04",
+    "isFavorite": false,
+    "round": null,
+    "id": "9c409ff9ad27",
+    "homeTeamEntityId": "hamburger-sv",
+    "awayTeamEntityId": "schalke-04"
+  },
+  {
+    "sport": "football",
+    "tournament": "Serie A",
+    "title": "Frosinone at Udinese",
+    "time": "2026-12-11T19:45:00.000Z",
+    "endTime": null,
+    "venue": "Stadio Friuli",
+    "meta": "Serie A",
+    "norwegian": false,
+    "streaming": [],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Udinese",
+    "awayTeam": "Frosinone",
+    "isFavorite": false,
+    "round": null,
+    "id": "ff1196561368",
+    "homeTeamEntityId": "udinese",
+    "awayTeamEntityId": "frosinone"
+  },
+  {
+    "sport": "football",
+    "tournament": "La Liga",
+    "title": "Sevilla at Elche",
+    "time": "2026-12-11T20:00:00.000Z",
+    "endTime": null,
+    "venue": "Estadio Martínez Valero",
+    "meta": "La Liga",
+    "norwegian": false,
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Elche",
+    "awayTeam": "Sevilla",
+    "isFavorite": false,
+    "round": null,
+    "id": "68a605a96754",
+    "homeTeamEntityId": "elche",
+    "awayTeamEntityId": "sevilla"
+  },
+  {
+    "sport": "alpine",
+    "tournament": "FIS verdenscup alpint – Val d'Isère",
+    "title": "Storslalåm menn",
+    "time": "2026-12-12T09:00:00Z",
+    "venue": "Val d'Isère, Frankrike",
     "norwegian": false,
     "source": "ai-research",
     "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
+    "confidence": "high",
     "evidence": [
-      "https://cs2major-singapore.com/en/playoffs/",
-      "https://en.wikipedia.org/wiki/PGL_Major_Singapore_2026",
-      "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
+      "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62940&seasoncode=2027",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Alpine_Ski_World_Cup",
+      "https://tvguide.vg.no/sport/fis-alpine-ski-world-cup"
     ],
     "streaming": [
       {
-        "platform": "PGL (Twitch)",
-        "url": "https://www.twitch.tv/pgl",
-        "urlKind": "landing"
-      },
-      {
-        "platform": "PGL (YouTube)",
-        "url": "https://www.youtube.com/@PGLesports",
+        "platform": "TV 2 Sport (TV 2 Play)",
+        "url": "https://play.tv2.no/sport",
         "urlKind": "landing"
       }
     ],
     "provenance": {
       "time": {
-        "sourceId": "pgl",
-        "url": "https://cs2major-singapore.com/en/playoffs/",
+        "sourceId": "fis",
+        "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62940&seasoncode=2027",
         "basis": "primary",
         "retrievedAt": "2026-12-04T23:30:00Z"
       },
       "streaming": {
-        "sourceId": "pgl",
-        "url": "https://www.twitch.tv/pgl",
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
         "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z"
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Val d'Isère (uke 50) på TV 2 Sport 2 per tvguide.vg.no – verify fester."
       }
     },
-    "summary": "CS2 Major: PGL Major Singapore 2026, sluttspill (single-elim) på Singapore Indoor Stadium. To BO3-kvartfinaler (kl. 10.00 og 13.00 norsk tid).\n\nSluttspillfeltet kåres av Stage 3 (6. des); av lagene vi dekker er FURIA sikret plass. 100 Thieves (med Håvard «rain» Nygaard) ble slått ut i Stage 3 – ingen nordmann i sluttspillet. Deltakere bekreftes etter 6. des.\n\nGratis direkte på PGLs egne kanaler (Twitch/YouTube).",
-    "id": "ab00c0a2b1be"
+    "summary": "FIS verdenscup alpint menn i Val d'Isère, Frankrike. Storslalåm: 1. omgang kl. 10.00, 2. omgang kl. 13.00 (norsk tid).\n\nNorsk visning: TV 2 (TV 2 Sport 2); verify fester.",
+    "id": "5b84bfda37be",
+    "participants": [],
+    "norwegianPlayers": []
   },
   {
     "sport": "esports",
@@ -4897,12 +4609,12 @@
       {
         "platform": "PGL (Twitch)",
         "url": "https://www.twitch.tv/pgl",
-        "urlKind": "landing"
+        "urlKind": "deep"
       },
       {
         "platform": "PGL (YouTube)",
         "url": "https://www.youtube.com/@PGLesports",
-        "urlKind": "landing"
+        "urlKind": "deep"
       }
     ],
     "provenance": {
@@ -4920,7 +4632,300 @@
       }
     },
     "summary": "CS2 Major: PGL Major Singapore 2026, sluttspill (single-elim) på Singapore Indoor Stadium. To BO3-semifinaler (kl. 10.00 og 13.00 norsk tid).\n\nSluttspillfeltet kåres av Stage 3 (6. des); av lagene vi dekker er FURIA sikret plass. 100 Thieves (med Håvard «rain» Nygaard) ble slått ut i Stage 3 – ingen nordmann i sluttspillet. Deltakere bekreftes etter 6. des.\n\nGratis direkte på PGLs egne kanaler (Twitch/YouTube).",
-    "id": "8dce2f4703ad"
+    "id": "a0b956e18f35",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "biathlon",
+    "tournament": "IBU verdenscup skiskyting – Le Grand-Bornand",
+    "title": "Jaktstart kvinner 10 km",
+    "time": "2026-12-12T11:15:00Z",
+    "venue": "Le Grand-Bornand, Frankrike",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+      "https://en.legrandbornand.com/what-to-do/events-and-entertainment/highlights/the-biathlon-world-cup/"
+    ],
+    "streaming": [
+      {
+        "platform": "TV 2 / TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "ibu",
+        "url": "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Annecy/Le Grand-Bornand ligger på TV 2 i 2026/27-delingen (norwegian-rights 14.11). Verify fester lineær slot."
+      }
+    },
+    "summary": "IBU verdenscup skiskyting i Le Grand-Bornand, Frankrike. Jaktstart kvinner 10 km starter kl. 12.15 (norsk tid). Tidene er foreløpige (én kalenderkilde) – verify fester mot IBU-programmet.\n\nNorsk visning: TV 2. Verify bekrefter lineær kanal.",
+    "id": "4037f3b39eca",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "cross-country",
+    "tournament": "FIS verdenscup langrenn – Davos",
+    "title": "Sprint fri teknikk kvinner",
+    "time": "2026-12-12T13:30:00Z",
+    "venue": "Davos, Sveits",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://etusuora.com/sv/langdskidor/varldscupen/davos",
+      "https://www.davos.ch/en/experience/events/coop-fis-cross-country-world-cup"
+    ],
+    "streaming": [],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://etusuora.com/sv/langdskidor/varldscupen/davos",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      }
+    },
+    "summary": "FIS verdenscup langrenn i Davos, Sveits. Sprint fri teknikk kvinner, ca. kl. kval 14.30, finale 17.00 (norsk tid). Program foreløpig.\n\nNorsk visning ikke fastsatt: FIS verdenscup utland deles TV 2 Play / Viaplay per helg i 2026/27 – verify fester kanalen når sendeplanen er klar.",
+    "id": "182d7d3e2f45",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "biathlon",
+    "tournament": "IBU verdenscup skiskyting – Le Grand-Bornand",
+    "title": "Jaktstart menn 12,5 km",
+    "time": "2026-12-12T13:45:00Z",
+    "venue": "Le Grand-Bornand, Frankrike",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+      "https://en.legrandbornand.com/what-to-do/events-and-entertainment/highlights/the-biathlon-world-cup/"
+    ],
+    "streaming": [
+      {
+        "platform": "TV 2 / TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "ibu",
+        "url": "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Annecy/Le Grand-Bornand ligger på TV 2 i 2026/27-delingen (norwegian-rights 14.11). Verify fester lineær slot."
+      }
+    },
+    "summary": "IBU verdenscup skiskyting i Le Grand-Bornand, Frankrike. Jaktstart menn 12,5 km starter kl. 14.45 (norsk tid). Tidene er foreløpige (én kalenderkilde) – verify fester mot IBU-programmet.\n\nNorsk visning: TV 2. Verify bekrefter lineær kanal.",
+    "id": "a29acb5c6aa5",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "cross-country",
+    "tournament": "FIS verdenscup langrenn – Davos",
+    "title": "Sprint fri teknikk menn",
+    "time": "2026-12-12T14:00:00Z",
+    "venue": "Davos, Sveits",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://etusuora.com/sv/langdskidor/varldscupen/davos",
+      "https://www.davos.ch/en/experience/events/coop-fis-cross-country-world-cup"
+    ],
+    "streaming": [],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://etusuora.com/sv/langdskidor/varldscupen/davos",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      }
+    },
+    "summary": "FIS verdenscup langrenn i Davos, Sveits. Sprint fri teknikk menn, ca. kl. kval 15.00, finale 17.30 (norsk tid). Program foreløpig.\n\nNorsk visning ikke fastsatt: FIS verdenscup utland deles TV 2 Play / Viaplay per helg i 2026/27 – verify fester kanalen når sendeplanen er klar.",
+    "id": "3f30785f9340",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "ski jumping",
+    "tournament": "FIS verdenscup hopp – Titisee-Neustadt",
+    "title": "Hopprenn HS142 menn",
+    "time": "2026-12-12T14:40:00Z",
+    "venue": "Titisee-Neustadt (Hochfirst HS142), Tyskland",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://etusuora.com/en/ski-jumping/world-cup/titisee-neustadt",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup"
+    ],
+    "streaming": [
+      {
+        "platform": "TV 2 / TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://etusuora.com/en/ski-jumping/world-cup/titisee-neustadt",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Titisee på TV 2 per norske TV-guider – verify fester."
+      }
+    },
+    "summary": "FIS verdenscup hopp i Titisee-Neustadt (HS142), Tyskland. Hopprenn HS142 menn kl. 15.40 (norsk tid). Tid foreløpig.\n\nNorsk visning: TV 2 (verify fester 2026/27-delingen).",
+    "id": "949254574a3a",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "alpine",
+    "tournament": "FIS verdenscup alpint – Beaver Creek (kvinner)",
+    "title": "Utfor kvinner (2)",
+    "time": "2026-12-12T18:00:00Z",
+    "venue": "Beaver Creek, Colorado, USA",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://bcworldcup.com/second-womens-downhill-added-2026/",
+      "https://snowbrains.com/99-days-until-beaver-creek-world-cup/",
+      "https://tvguide.vg.no/sport/fis-alpine-ski-world-cup"
+    ],
+    "streaming": [
+      {
+        "platform": "TV 2 Sport (TV 2 Play)",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://bcworldcup.com/second-womens-downhill-added-2026/",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Beaver Creek kvinner (uke 50) på TV 2 (TV 2 Sport 2) per tvguide.vg.no – verify fester."
+      }
+    },
+    "summary": "FIS verdenscup alpint kvinner i Beaver Creek – andre utfor. Start ca. kl. 19.00 (norsk tid), kan endres.\n\nNorsk visning: TV 2 (TV 2 Sport 2) per norske TV-guider; verify fester.",
+    "id": "a454020878e5",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "alpine",
+    "tournament": "FIS verdenscup alpint – Val d'Isère",
+    "title": "Slalåm menn",
+    "time": "2026-12-13T09:00:00Z",
+    "venue": "Val d'Isère, Frankrike",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "high",
+    "evidence": [
+      "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131707",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Alpine_Ski_World_Cup",
+      "https://tvguide.vg.no/sport/fis-alpine-ski-world-cup"
+    ],
+    "streaming": [
+      {
+        "platform": "TV 2 Sport (TV 2 Play)",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131707",
+        "basis": "primary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Val d'Isère (uke 50) på TV 2 Sport 2 per tvguide.vg.no (sending fra 09.55) – verify fester."
+      }
+    },
+    "summary": "FIS verdenscup alpint menn i Val d'Isère. Slalåm: 1. omgang kl. 10.00, 2. omgang kl. 13.00 (norsk tid).\n\nNorsk visning: TV 2 (TV 2 Sport 2); verify fester.",
+    "id": "557642d03cda",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "cross-country",
+    "tournament": "FIS verdenscup langrenn – Davos",
+    "title": "Fellesstart 5 km fri kvinner",
+    "time": "2026-12-13T10:00:00Z",
+    "venue": "Davos, Sveits",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://etusuora.com/sv/langdskidor/varldscupen/davos",
+      "https://www.davos.ch/en/experience/events/coop-fis-cross-country-world-cup"
+    ],
+    "streaming": [],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://etusuora.com/sv/langdskidor/varldscupen/davos",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      }
+    },
+    "summary": "FIS verdenscup langrenn i Davos, Sveits. Fellesstart 5 km fri kvinner, ca. kl. 11.00 (norsk tid). Program foreløpig.\n\nNorsk visning ikke fastsatt: FIS verdenscup utland deles TV 2 Play / Viaplay per helg i 2026/27 – verify fester kanalen når sendeplanen er klar.",
+    "id": "a43a0c67e717",
+    "participants": [],
+    "norwegianPlayers": []
   },
   {
     "sport": "esports",
@@ -4941,12 +4946,12 @@
       {
         "platform": "PGL (Twitch)",
         "url": "https://www.twitch.tv/pgl",
-        "urlKind": "landing"
+        "urlKind": "deep"
       },
       {
         "platform": "PGL (YouTube)",
         "url": "https://www.youtube.com/@PGLesports",
-        "urlKind": "landing"
+        "urlKind": "deep"
       }
     ],
     "provenance": {
@@ -4964,6 +4969,201 @@
       }
     },
     "summary": "CS2 Major: PGL Major Singapore 2026, sluttspill (single-elim) på Singapore Indoor Stadium. BO5 Grand Final (kl. 11.00 norsk tid), bronsefinale tidligere på dagen.\n\nSluttspillfeltet kåres av Stage 3 (6. des); av lagene vi dekker er FURIA sikret plass. 100 Thieves (med Håvard «rain» Nygaard) ble slått ut i Stage 3 – ingen nordmann i sluttspillet. Deltakere bekreftes etter 6. des.\n\nGratis direkte på PGLs egne kanaler (Twitch/YouTube).",
-    "id": "18462d7eca0c"
+    "id": "3432eb637732",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "biathlon",
+    "tournament": "IBU verdenscup skiskyting – Le Grand-Bornand",
+    "title": "Fellesstart kvinner 12,5 km",
+    "time": "2026-12-13T11:15:00Z",
+    "venue": "Le Grand-Bornand, Frankrike",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+      "https://en.legrandbornand.com/what-to-do/events-and-entertainment/highlights/the-biathlon-world-cup/"
+    ],
+    "streaming": [
+      {
+        "platform": "TV 2 / TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "ibu",
+        "url": "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Annecy/Le Grand-Bornand ligger på TV 2 i 2026/27-delingen (norwegian-rights 14.11). Verify fester lineær slot."
+      }
+    },
+    "summary": "IBU verdenscup skiskyting i Le Grand-Bornand, Frankrike. Fellesstart kvinner 12,5 km starter kl. 12.15 (norsk tid). Tidene er foreløpige (én kalenderkilde) – verify fester mot IBU-programmet.\n\nNorsk visning: TV 2. Verify bekrefter lineær kanal.",
+    "id": "70ac28f41afb",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "cross-country",
+    "tournament": "FIS verdenscup langrenn – Davos",
+    "title": "Fellesstart 5 km fri menn",
+    "time": "2026-12-13T13:00:00Z",
+    "venue": "Davos, Sveits",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://etusuora.com/sv/langdskidor/varldscupen/davos",
+      "https://www.davos.ch/en/experience/events/coop-fis-cross-country-world-cup"
+    ],
+    "streaming": [],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://etusuora.com/sv/langdskidor/varldscupen/davos",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      }
+    },
+    "summary": "FIS verdenscup langrenn i Davos, Sveits. Fellesstart 5 km fri menn, ca. kl. 14.00 (norsk tid). Program foreløpig.\n\nNorsk visning ikke fastsatt: FIS verdenscup utland deles TV 2 Play / Viaplay per helg i 2026/27 – verify fester kanalen når sendeplanen er klar.",
+    "id": "d9508e4b62b7",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "biathlon",
+    "tournament": "IBU verdenscup skiskyting – Le Grand-Bornand",
+    "title": "Fellesstart menn 15 km",
+    "time": "2026-12-13T13:45:00Z",
+    "venue": "Le Grand-Bornand, Frankrike",
+    "norwegian": true,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+      "https://en.legrandbornand.com/what-to-do/events-and-entertainment/highlights/the-biathlon-world-cup/"
+    ],
+    "streaming": [
+      {
+        "platform": "TV 2 / TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "ibu",
+        "url": "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Annecy/Le Grand-Bornand ligger på TV 2 i 2026/27-delingen (norwegian-rights 14.11). Verify fester lineær slot."
+      }
+    },
+    "summary": "IBU verdenscup skiskyting i Le Grand-Bornand, Frankrike. Fellesstart menn 15 km starter kl. 14.45 (norsk tid). Tidene er foreløpige (én kalenderkilde) – verify fester mot IBU-programmet.\n\nNorsk visning: TV 2. Verify bekrefter lineær kanal.",
+    "id": "172b5c770970",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "ski jumping",
+    "tournament": "FIS verdenscup hopp – Titisee-Neustadt",
+    "title": "Hopprenn HS142 menn",
+    "time": "2026-12-13T14:30:00Z",
+    "venue": "Titisee-Neustadt (Hochfirst HS142), Tyskland",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://etusuora.com/en/ski-jumping/world-cup/titisee-neustadt",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup"
+    ],
+    "streaming": [
+      {
+        "platform": "TV 2 / TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://etusuora.com/en/ski-jumping/world-cup/titisee-neustadt",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Titisee på TV 2 per norske TV-guider – verify fester."
+      }
+    },
+    "summary": "FIS verdenscup hopp i Titisee-Neustadt (HS142), Tyskland. Hopprenn HS142 menn kl. 15.30 (norsk tid). Tid foreløpig.\n\nNorsk visning: TV 2 (verify fester 2026/27-delingen).",
+    "id": "9dc298bcf75a",
+    "participants": [],
+    "norwegianPlayers": []
+  },
+  {
+    "sport": "alpine",
+    "tournament": "FIS verdenscup alpint – Beaver Creek (kvinner)",
+    "title": "Super-G kvinner",
+    "time": "2026-12-13T18:00:00Z",
+    "venue": "Beaver Creek, Colorado, USA",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://bcworldcup.com/second-womens-downhill-added-2026/",
+      "https://snowbrains.com/99-days-until-beaver-creek-world-cup/",
+      "https://tvguide.vg.no/sport/fis-alpine-ski-world-cup"
+    ],
+    "streaming": [
+      {
+        "platform": "TV 2 Sport (TV 2 Play)",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://bcworldcup.com/second-womens-downhill-added-2026/",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Beaver Creek kvinner (uke 50) på TV 2 (TV 2 Sport 2) per tvguide.vg.no – verify fester."
+      }
+    },
+    "summary": "FIS verdenscup alpint kvinner i Beaver Creek – super-G. Start ca. kl. 19.00 (norsk tid), kan endres.\n\nNorsk visning: TV 2 (TV 2 Sport 2) per norske TV-guider; verify fester.",
+    "id": "d616ee15ca03",
+    "participants": [],
+    "norwegianPlayers": []
   }
 ]
