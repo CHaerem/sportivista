@@ -1,5 +1,13 @@
 [
   {
+    "runAt": "2026-12-05T21:50:32Z",
+    "verdict": "escalate",
+    "reason": "Coverage gap: Premier League contract-breach (imminent=true, high severity, in-season). Board shows only 3 upcoming PL events within 14 days; coverage contract promises ≥6. Research agent should fill missing matches from premier-league authority. RSS (55 items, 21:50 UTC Dec 5): past match results (Brentford v City live, finalized PL/international matches, women's World Cup qualifier), personnel (Freyr Alexandersson/Swansea), injuries (Solberg ACL, without schedule impact), no schedule/time/venue/broadcaster changes to tracked upcoming events, no CS2 hints. Escalation cap Dec 5 UTC: 0/2 before this run.",
+    "signals": [
+      "contract-breach-premier-league-imminent: 3 of ≥6 expected events within 14 days (high severity, in-season)"
+    ]
+  },
+  {
     "runAt": "2026-11-29T21:36:00Z",
     "verdict": "quiet",
     "reason": "RSS (14 items, 21:35 UTC Nov 29): all past match results & analysis (football 28–29 Nov—Arsenal/Man City draw, Barcelona/Deportivo, Bournemouth/Fulham, Liverpool/Everton, Tottenham/Sunderland, Crystal Palace/Hull, Swansea/Cardiff, England women call-up, Jude Bellingham red card/Real Madrid loss; Man Utd training ground protest—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (10 gaps, 3 anomalies): Alpine/Cross-country/Ski-jumping (imminent Nov 29) already escalated Nov 25 00:35 UTC—research agent notified. esports.json stale-retained 39 runs / 10 days (also pre-escalated Nov 27 23:15 UTC). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 29 UTC): 0/2 before this run.",
