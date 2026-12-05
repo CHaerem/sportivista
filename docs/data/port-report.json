@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T14:00:15.191Z",
+  "generatedAt": "2026-12-05T21:50:30.858Z",
   "windowDays": 14,
   "ports": {
     "coverage": "red",
     "amendRate": "green",
     "silentStops": "green",
     "participantStatus": "green",
-    "contracts": "green"
+    "contracts": "yellow"
   },
   "basis": {
     "coverageAudit": true,
@@ -27,7 +27,7 @@
       "medium": 1,
       "low": 1
     },
-    "oldestGapAgeDays": 23.12,
+    "oldestGapAgeDays": 23.45,
     "escalatable": 3,
     "catalogMatched": 4,
     "auditedAt": "2026-12-05T05:00:00Z",
@@ -35,47 +35,47 @@
       {
         "interest": "Kombinert (nordic combined) — FIS verdenscup: tavla har NULL kommende kombinert; Trondheim/Granåsen 3.–6. des PÅGÅR NÅ + Val di Fiemme 10.–13. + Ramsau 17.–20. mangler",
         "severity": "high",
-        "ageDays": 1.38,
+        "ageDays": 1.7,
         "recurrences": 1,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — domestisk toppserie (Elkjøp-ligaen MENN, inkl. tracked-laget Kolstad) + EHF CL HELT fraværende; wholesale-sport med tom klubbtavle",
         "severity": "high",
-        "ageDays": 20.1,
+        "ageDays": 20.42,
         "recurrences": 19,
         "catalogMatched": true
       },
       {
         "interest": "Fotball — Brann (tracked team) UEFA Conference League MD5 HJEMME mot Braga tor. 10. des 18.45 (17.45 UTC) ikke på tavla",
         "severity": "high",
-        "ageDays": 0.38,
+        "ageDays": 0.7,
         "recurrences": 0,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — NM-cupen FINALE menn (Oslo Spektrum ~28. des) innenfor horisonten",
         "severity": "medium",
-        "ageDays": 23.12,
+        "ageDays": 23.45,
         "recurrences": 21,
         "catalogMatched": false
       },
       {
         "interest": "Håndball — EHF EURO 2026 kvinner: mellomrunden (Norge) ~10.–16. des mangler bak tavlas horisont-kant",
         "severity": "low",
-        "ageDays": 17.02,
+        "ageDays": 17.35,
         "recurrences": 16,
         "catalogMatched": true
       }
     ]
   },
   "amendRate": {
-    "nearTermRate": 0,
-    "nearTermChecked": 3,
-    "nearTermAmended": 0,
-    "verifyRunAt": "2026-12-04T06:10:44Z",
+    "nearTermRate": 0.08,
+    "nearTermChecked": 25,
+    "nearTermAmended": 2,
+    "verifyRunAt": "2026-12-05T14:38:48.700Z",
     "windowRate": 0.01,
-    "windowChecks": 72,
+    "windowChecks": 82,
     "windowAmendments": 1,
     "windowCorrections": 8,
     "byDay": [
@@ -162,20 +162,27 @@
         "amendments": 0,
         "corrections": 0,
         "rate": 0
+      },
+      {
+        "date": "2026-12-05",
+        "checks": 10,
+        "amendments": 0,
+        "corrections": 0,
+        "rate": 0
       }
     ]
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-05T14:00:11.213Z",
+    "buildCheckedAt": "2026-12-05T21:50:25.133Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-05T03:15:48.736Z",
-    "manifestAgeHours": 10.74,
+    "manifestGeneratedAt": "2026-12-05T14:00:18.451Z",
+    "manifestAgeHours": 7.84,
     "staleFiles": []
   },
   "participantStatus": {
-    "checkedAt": "2026-12-04T06:10:44Z",
-    "verifyAgeHours": 31.83,
+    "checkedAt": "2026-12-05T14:38:48.700Z",
+    "verifyAgeHours": 7.2,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -183,7 +190,15 @@
   "contracts": {
     "total": 9,
     "inSeason": 5,
-    "breached": [],
-    "generatedAt": "2026-12-05T14:00:15.191Z"
+    "breached": [
+      {
+        "id": "football:premier-league",
+        "name": "Premier League",
+        "upcoming": 3,
+        "minUpcoming": 6,
+        "horizonDays": 14
+      }
+    ],
+    "generatedAt": "2026-12-05T21:50:30.858Z"
   }
 }
