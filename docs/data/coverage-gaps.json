@@ -1,19 +1,8 @@
 {
-  "generatedAt": "2026-12-05T03:15:48.519Z",
-  "gapCount": 4,
+  "generatedAt": "2026-12-05T14:00:18.291Z",
+  "gapCount": 3,
   "anomalyCount": 1,
   "gaps": [
-    {
-      "kind": "entity",
-      "entity": "Molde",
-      "type": "missing",
-      "imminent": false,
-      "headline": "Avgjorde toppkamp fra midtbanen: – En helt utrolig scoring",
-      "link": "https://www.nrk.no/sport/avgjorde-toppkamp-fra-midtbanen_-_-en-helt-utrolig-scoring-1.18093340",
-      "feed": "nrk-sport",
-      "matchCount": 1,
-      "detectedAt": "2026-12-05T03:15:47.341Z"
-    },
     {
       "kind": "tracked-claim",
       "entity": "Casper Ruud",
@@ -24,7 +13,7 @@
       "claimedDate": "2027-01-18T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "casper-ruud",
-      "detectedAt": "2026-12-05T03:15:48.322Z"
+      "detectedAt": "2026-12-05T14:00:16.152Z"
     },
     {
       "kind": "tracked-claim",
@@ -36,7 +25,7 @@
       "claimedDate": "2026-12-20T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "elkjop-ligaen-2026-27",
-      "detectedAt": "2026-12-05T03:15:48.322Z"
+      "detectedAt": "2026-12-05T14:00:16.152Z"
     },
     {
       "kind": "tracked-claim",
@@ -48,7 +37,7 @@
       "claimedDate": "2026-12-28T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "nm-sluttspillet-menn-2026-27",
-      "detectedAt": "2026-12-05T03:15:48.322Z"
+      "detectedAt": "2026-12-05T14:00:16.152Z"
     }
   ],
   "anomalies": [
@@ -57,7 +46,7 @@
       "issue": "file-empty",
       "detail": "docs/data/cycling.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-05T03:15:48.369Z"
+      "detectedAt": "2026-12-05T14:00:16.186Z"
     }
   ],
   "note": "Recall-biased mechanical detection — the coverage-critic and research agents triage these and cross-check the web. gaps: entity/sport in the news but missing or not imminent on the board (kind entity/sport), or a tracked.json reason that claims an upcoming event the board lacks (kind tracked-claim, RSS-independent). anomalies: a fetcher's own data looks unreliable — including `stale-retained`, a fetcher frozen on retainLastGood retention, which is reported even when the board looks covered. demand: distinct entities users publicly asked us to cover (open coverage-request issues), anonymous name+sport only — the research agent prioritises these when widening the catalog. kind contract-breach (WP-243): a wholesale-covered competition's pre-agreed coverage contract is broken (in season, fewer upcoming events than promised) — always high severity, treat as top priority and fill from the named authority."
