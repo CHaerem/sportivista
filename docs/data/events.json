@@ -4574,5 +4574,517 @@
     "id": "d616ee15ca03",
     "participants": [],
     "norwegianPlayers": []
+  },
+  {
+    "sport": "football",
+    "tournament": "UEFA Conference League",
+    "title": "SC Braga at Brann",
+    "time": "2026-12-10T17:45:00Z",
+    "endTime": null,
+    "venue": "Brann Stadion",
+    "norwegian": true,
+    "homeTeam": "Brann",
+    "awayTeam": "SC Braga",
+    "norwegianPlayers": [],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-06T02:50:00Z",
+    "confidence": "high",
+    "evidence": [
+      "catalog.json#tier2.teams",
+      "catalog.json#tier2.tournaments",
+      "https://www.uefa.com/uefaconferenceleague/match/2050388--brann-vs-braga/matchinfo/",
+      "https://www.fjordnorway.com/en/events/sk-brann---sc-braga-conference-league-atl84msusw2h2i6jee2q"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "uefa",
+        "url": "https://www.uefa.com/uefaconferenceleague/match/2050388--brann-vs-braga/matchinfo/",
+        "basis": "primary",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "MD5 league phase. Brann Stadion, tor. 10. des 18:45 CET = 17:45 UTC. UEFA-klubbside + fjordnorway/t-online enige; uavhengig write-time fact-check confirmed."
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Viaplay har EL+ECL eksklusivt i Norge (authority.json football:conference-league); verify firmer deep-lenke."
+      }
+    },
+    "summary": "SK Brann møter portugisiske SC Braga på Brann Stadion i Conference League-ligaspillet (MD5).\n\nAvspark torsdag 10. desember kl. 18.45 (norsk tid). Brann (tracked katalog-klubb) jakter avansement fra ligafasen.\n\nNorsk visning: Viaplay (ECL-rettighetshaver i Norge). Verify låser eksakt avspark + deep-lenke nær kampdag.",
+    "id": "8e0552f10276"
+  },
+  {
+    "sport": "football",
+    "tournament": "Premier League",
+    "title": "AFC Bournemouth at Arsenal",
+    "time": "2026-12-13T14:00:00Z",
+    "endTime": null,
+    "venue": "Emirates Stadium",
+    "meta": "Premier League",
+    "norwegian": false,
+    "homeTeam": "Arsenal",
+    "awayTeam": "AFC Bournemouth",
+    "norwegianPlayers": [],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-06T02:50:00Z",
+    "confidence": "high",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+      "https://www.skysports.com/football/news/11661/13555675/premier-league-2026-27-fixtures-dates-schedule-arsenal-face-coventry-and-liverpool-at-newcastle-in-opening-round"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "premier-league",
+        "url": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+        "basis": "primary",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Lest direkte fra premier-league.com all-380-terminlisten (UK-tid = GMT = UTC i desember). Uavhengig write-time fact-check (rateyourseats/sport-flash/oddscalendar) confirmed; NB enkelte aggregatorer lister Arsenal–Bournemouth lør. 12. des (provisorisk) — autoriteten + flertallet setter søn. 13. des."
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Viaplay har alle 380 PL-kamper eksklusivt i Norge 2026/27 (authority.json football:premier-league)."
+      }
+    },
+    "summary": "AFC Bournemouth møter Arsenal i Premier League-runden 13.–14. desember.\n\nNorsk visning: Viaplay (eksklusiv PL-rettighetshaver i Norge). Boardet fra autoriteten fordi den statiske ESPN-fetcheren ennå ikke har nådd denne runden (contract-breach-gap); dedup-merger når fetchervinduet ruller fram.",
+    "id": "5a740c25a37a"
+  },
+  {
+    "sport": "football",
+    "tournament": "Premier League",
+    "title": "Everton at Brighton & Hove Albion",
+    "time": "2026-12-13T14:00:00Z",
+    "endTime": null,
+    "venue": "American Express Stadium",
+    "meta": "Premier League",
+    "norwegian": false,
+    "homeTeam": "Brighton & Hove Albion",
+    "awayTeam": "Everton",
+    "norwegianPlayers": [],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-06T02:50:00Z",
+    "confidence": "high",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+      "https://www.skysports.com/football/news/11661/13555675/premier-league-2026-27-fixtures-dates-schedule-arsenal-face-coventry-and-liverpool-at-newcastle-in-opening-round"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "premier-league",
+        "url": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+        "basis": "primary",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Lest direkte fra premier-league.com all-380-terminlisten (UK-tid = GMT = UTC i desember). Uavhengig write-time fact-check (rateyourseats/sport-flash/oddscalendar) confirmed; NB enkelte aggregatorer lister Arsenal–Bournemouth lør. 12. des (provisorisk) — autoriteten + flertallet setter søn. 13. des."
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Viaplay har alle 380 PL-kamper eksklusivt i Norge 2026/27 (authority.json football:premier-league)."
+      }
+    },
+    "summary": "Everton møter Brighton & Hove Albion i Premier League-runden 13.–14. desember.\n\nNorsk visning: Viaplay (eksklusiv PL-rettighetshaver i Norge). Boardet fra autoriteten fordi den statiske ESPN-fetcheren ennå ikke har nådd denne runden (contract-breach-gap); dedup-merger når fetchervinduet ruller fram.",
+    "id": "8a123f64b038"
+  },
+  {
+    "sport": "football",
+    "tournament": "Premier League",
+    "title": "Nottingham Forest at Sunderland",
+    "time": "2026-12-13T14:00:00Z",
+    "endTime": null,
+    "venue": "Stadium of Light",
+    "meta": "Premier League",
+    "norwegian": false,
+    "homeTeam": "Sunderland",
+    "awayTeam": "Nottingham Forest",
+    "norwegianPlayers": [],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-06T02:50:00Z",
+    "confidence": "high",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+      "https://www.skysports.com/football/news/11661/13555675/premier-league-2026-27-fixtures-dates-schedule-arsenal-face-coventry-and-liverpool-at-newcastle-in-opening-round"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "premier-league",
+        "url": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+        "basis": "primary",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Lest direkte fra premier-league.com all-380-terminlisten (UK-tid = GMT = UTC i desember). Uavhengig write-time fact-check (rateyourseats/sport-flash/oddscalendar) confirmed; NB enkelte aggregatorer lister Arsenal–Bournemouth lør. 12. des (provisorisk) — autoriteten + flertallet setter søn. 13. des."
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Viaplay har alle 380 PL-kamper eksklusivt i Norge 2026/27 (authority.json football:premier-league)."
+      }
+    },
+    "summary": "Nottingham Forest møter Sunderland i Premier League-runden 13.–14. desember.\n\nNorsk visning: Viaplay (eksklusiv PL-rettighetshaver i Norge). Boardet fra autoriteten fordi den statiske ESPN-fetcheren ennå ikke har nådd denne runden (contract-breach-gap); dedup-merger når fetchervinduet ruller fram.",
+    "id": "71c078cbbc73"
+  },
+  {
+    "sport": "football",
+    "tournament": "Premier League",
+    "title": "Aston Villa at Coventry City",
+    "time": "2026-12-13T16:30:00Z",
+    "endTime": null,
+    "venue": "Coventry Building Society Arena",
+    "meta": "Premier League",
+    "norwegian": false,
+    "homeTeam": "Coventry City",
+    "awayTeam": "Aston Villa",
+    "norwegianPlayers": [],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-06T02:50:00Z",
+    "confidence": "high",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+      "https://www.skysports.com/football/news/11661/13555675/premier-league-2026-27-fixtures-dates-schedule-arsenal-face-coventry-and-liverpool-at-newcastle-in-opening-round"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "premier-league",
+        "url": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+        "basis": "primary",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Lest direkte fra premier-league.com all-380-terminlisten (UK-tid = GMT = UTC i desember). Uavhengig write-time fact-check (rateyourseats/sport-flash/oddscalendar) confirmed; NB enkelte aggregatorer lister Arsenal–Bournemouth lør. 12. des (provisorisk) — autoriteten + flertallet setter søn. 13. des."
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Viaplay har alle 380 PL-kamper eksklusivt i Norge 2026/27 (authority.json football:premier-league)."
+      }
+    },
+    "summary": "Aston Villa møter Coventry City i Premier League-runden 13.–14. desember.\n\nNorsk visning: Viaplay (eksklusiv PL-rettighetshaver i Norge). Boardet fra autoriteten fordi den statiske ESPN-fetcheren ennå ikke har nådd denne runden (contract-breach-gap); dedup-merger når fetchervinduet ruller fram.",
+    "id": "6611168b6741"
+  },
+  {
+    "sport": "football",
+    "tournament": "Premier League",
+    "title": "Manchester United at Crystal Palace",
+    "time": "2026-12-13T19:00:00Z",
+    "endTime": null,
+    "venue": "Selhurst Park",
+    "meta": "Premier League",
+    "norwegian": false,
+    "homeTeam": "Crystal Palace",
+    "awayTeam": "Manchester United",
+    "norwegianPlayers": [],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-06T02:50:00Z",
+    "confidence": "high",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+      "https://www.skysports.com/football/news/11661/13555675/premier-league-2026-27-fixtures-dates-schedule-arsenal-face-coventry-and-liverpool-at-newcastle-in-opening-round"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "premier-league",
+        "url": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+        "basis": "primary",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Lest direkte fra premier-league.com all-380-terminlisten (UK-tid = GMT = UTC i desember). Uavhengig write-time fact-check (rateyourseats/sport-flash/oddscalendar) confirmed; NB enkelte aggregatorer lister Arsenal–Bournemouth lør. 12. des (provisorisk) — autoriteten + flertallet setter søn. 13. des."
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Viaplay har alle 380 PL-kamper eksklusivt i Norge 2026/27 (authority.json football:premier-league)."
+      }
+    },
+    "summary": "Manchester United møter Crystal Palace i Premier League-runden 13.–14. desember.\n\nNorsk visning: Viaplay (eksklusiv PL-rettighetshaver i Norge). Boardet fra autoriteten fordi den statiske ESPN-fetcheren ennå ikke har nådd denne runden (contract-breach-gap); dedup-merger når fetchervinduet ruller fram.",
+    "id": "a0a1bea6d267"
+  },
+  {
+    "sport": "football",
+    "tournament": "Premier League",
+    "title": "Tottenham Hotspur at Hull City",
+    "time": "2026-12-14T20:00:00Z",
+    "endTime": null,
+    "venue": "MKM Stadium",
+    "meta": "Premier League",
+    "norwegian": false,
+    "homeTeam": "Hull City",
+    "awayTeam": "Tottenham Hotspur",
+    "norwegianPlayers": [],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-06T02:50:00Z",
+    "confidence": "high",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+      "https://www.skysports.com/football/news/11661/13555675/premier-league-2026-27-fixtures-dates-schedule-arsenal-face-coventry-and-liverpool-at-newcastle-in-opening-round"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "premier-league",
+        "url": "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season",
+        "basis": "primary",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Lest direkte fra premier-league.com all-380-terminlisten (UK-tid = GMT = UTC i desember). Uavhengig write-time fact-check (rateyourseats/sport-flash/oddscalendar) confirmed; NB enkelte aggregatorer lister Arsenal–Bournemouth lør. 12. des (provisorisk) — autoriteten + flertallet setter søn. 13. des."
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Viaplay har alle 380 PL-kamper eksklusivt i Norge 2026/27 (authority.json football:premier-league)."
+      }
+    },
+    "summary": "Tottenham Hotspur møter Hull City i Premier League-runden 13.–14. desember.\n\nNorsk visning: Viaplay (eksklusiv PL-rettighetshaver i Norge). Boardet fra autoriteten fordi den statiske ESPN-fetcheren ennå ikke har nådd denne runden (contract-breach-gap); dedup-merger når fetchervinduet ruller fram.",
+    "id": "210826c50ee4"
+  },
+  {
+    "sport": "handball",
+    "tournament": "Elkjøp-ligaen",
+    "title": "Kristiansand TH – Kolstad",
+    "time": "2026-12-06T15:00:00Z",
+    "endTime": null,
+    "venue": "Aquarama, Kristiansand",
+    "norwegian": true,
+    "homeTeam": "Kristiansand TH",
+    "awayTeam": "Kolstad",
+    "norwegianPlayers": [],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-06T02:50:00Z",
+    "confidence": "high",
+    "evidence": [
+      "catalog.json#tier1",
+      "catalog.json#tier2.teams",
+      "https://www.betexplorer.com/handball/team/kolstad/rTWbl2mC/fixtures/",
+      "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "handballforbundet",
+        "url": "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/",
+        "basis": "primary",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "handball.no (NHF, kommende runde) + betexplorer enige: tid i CET (UTC+1 i desember). Uavhengig write-time fact-check confirmed. Verify firmer mot handball.no-terminlisten."
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no",
+        "basis": "official",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "TV 2 har norsk toppseries rettigheter 2026/27 — alle kamper på TV 2 Play (authority.json handball:elkjop-ligaen)."
+      }
+    },
+    "summary": "Kristiansand TH møter Kolstad i Elkjøp-ligaen (øverste norske herrehåndball). Kolstad er tracked katalog-klubb.\n\nNorsk visning: TV 2 Play (alle seriekamper). Håndball har ingen statisk fetcher → research håndboarder runde for runde.",
+    "id": "9980803f1a9c"
+  },
+  {
+    "sport": "handball",
+    "tournament": "Elkjøp-ligaen",
+    "title": "Kolstad – Bergsøy",
+    "time": "2026-12-12T19:00:00Z",
+    "endTime": null,
+    "venue": "Trondheim Spektrum",
+    "norwegian": true,
+    "homeTeam": "Kolstad",
+    "awayTeam": "Bergsøy",
+    "norwegianPlayers": [],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-06T02:50:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier1",
+      "catalog.json#tier2.teams",
+      "https://www.betexplorer.com/handball/team/kolstad/rTWbl2mC/fixtures/"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "handballforbundet",
+        "url": "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "betexplorer Kolstad-terminliste: tid i CET (UTC+1 i desember). Uavhengig write-time fact-check confirmed. Verify firmer mot handball.no-terminlisten."
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no",
+        "basis": "official",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "TV 2 har norsk toppseries rettigheter 2026/27 — alle kamper på TV 2 Play (authority.json handball:elkjop-ligaen)."
+      }
+    },
+    "summary": "Kolstad møter Bergsøy i Elkjøp-ligaen (øverste norske herrehåndball). Kolstad er tracked katalog-klubb.\n\nNorsk visning: TV 2 Play (alle seriekamper). Håndball har ingen statisk fetcher → research håndboarder runde for runde.",
+    "id": "a5381af7e211"
+  },
+  {
+    "sport": "handball",
+    "tournament": "Elkjøp-ligaen",
+    "title": "Runar Sandefjord – Kolstad",
+    "time": "2026-12-17T17:15:00Z",
+    "endTime": null,
+    "venue": "Sandefjord",
+    "norwegian": true,
+    "homeTeam": "Runar Sandefjord",
+    "awayTeam": "Kolstad",
+    "norwegianPlayers": [],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-06T02:50:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier1",
+      "catalog.json#tier2.teams",
+      "https://www.betexplorer.com/handball/team/kolstad/rTWbl2mC/fixtures/"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "handballforbundet",
+        "url": "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "betexplorer Kolstad-terminliste: tid i CET (UTC+1 i desember). Uavhengig write-time fact-check confirmed. Verify firmer mot handball.no-terminlisten."
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no",
+        "basis": "official",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "TV 2 har norsk toppseries rettigheter 2026/27 — alle kamper på TV 2 Play (authority.json handball:elkjop-ligaen)."
+      }
+    },
+    "summary": "Runar Sandefjord møter Kolstad i Elkjøp-ligaen (øverste norske herrehåndball). Kolstad er tracked katalog-klubb.\n\nNorsk visning: TV 2 Play (alle seriekamper). Håndball har ingen statisk fetcher → research håndboarder runde for runde.",
+    "id": "40702c5b9fc6"
+  },
+  {
+    "sport": "nordic",
+    "tournament": "FIS verdenscup kombinert — Trondheim",
+    "title": "Gundersen 10 km (menn)",
+    "time": "2026-12-06T12:50:00Z",
+    "endTime": "2026-12-06T13:40:00Z",
+    "venue": "Granåsen, Trondheim",
+    "norwegian": true,
+    "norwegianPlayers": [],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "NRK",
+        "url": "https://tv.nrk.no/direkte",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-06T02:50:00Z",
+    "confidence": "high",
+    "evidence": [
+      "catalog.json#tier1",
+      "https://wctrondheim.no/program/",
+      "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://wctrondheim.no/program/",
+        "basis": "primary",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Arrangørens (wctrondheim.no) program: søn. 6. des hopp stor bakke 09:30, 10 km Gundersen langrenn 13:50 CET (12:50 UTC). TV-guide (tvkampen) + etusuora enige på 13:50. Uavhengig write-time fact-check confirmed. Tiden er langrennsdelen (avgjørelsen)."
+      },
+      "streaming": {
+        "sourceId": "nrk",
+        "url": "https://tv.nrk.no/direkte",
+        "basis": "official",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "NRK har norsk FIS verdenscup-rettighet (hjemmerenn Granåsen); samme helg/arena som langrennsrennene som sendes på NRK."
+      }
+    },
+    "summary": "Herrenes individuelle Gundersen i kombinert på hjemmebane i Granåsen — hopp fra stor bakke kl. 09.30, deretter 10 km langrenn kl. 13.50 (norsk tid) som avgjør rennet.\n\nAvslutningsdagen av World Cup Trondheim (3.–6. des), på samme Granåsen-helg som langrennsrennene.\n\nNorsk visning: NRK (direkte). Verify låser eksakte tider.",
+    "id": "391cd26020ac"
   }
 ]
