@@ -403,7 +403,10 @@
 /* ── Phones: keep the title (what's on) winning the width ─────────────────── */
 @media (max-width: 460px) {
 	:root { --time-col: 112px; }
-	.ev { column-gap: 10px; }
+	/* Tighter inter-column gap on phones hands the freed width to the title column,
+	   so a long single club word (e.g. "Mönchengladbach", ~142px) fits on one line
+	   instead of being chopped mid-word by overflow-wrap at iPhone-SE width. */
+	.ev { column-gap: 8px; }
 	.ev-time { font-size: 15px; }
 	.ev-title { font-size: 15.5px; }
 	.ev-meta { font-size: 13px; }

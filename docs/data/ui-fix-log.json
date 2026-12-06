@@ -1,10 +1,14 @@
 {
-  "runAt": "2026-12-05T16:48:45Z",
-  "action": "none",
-  "pr": null,
-  "fixed": [],
-  "notes": [
-    "visual-qa-log.json verdict is \"pass\" with an empty findings[] array (checkedAt 2026-12-05T16:48:45Z) — no high/medium rendering issues to fix. Per ui-fix 'When to act' rule 1, exiting cleanly with no PR.",
-    "No open ui-autofix/* PR exists."
-  ]
+	"runAt": "2026-12-06T17:49:00Z",
+	"action": "opened-pr",
+	"pr": "https://github.com/CHaerem/sportivista/pull/492",
+	"fixed": [
+		"375px agenda row: club name 'Mönchengladbach' broke mid-word ('Mönchengladbac'/'h') instead of wrapping at a word boundary (visual-qa medium finding)"
+	],
+	"notes": [
+		"Root cause: at iPhone-SE width the title column was 138px but the single word 'Mönchengladbach' is ~141.6px, so overflow-wrap:break-word chopped it mid-character. No info was hidden, but it read as broken.",
+		"Fix: tightened the agenda row's inter-column gap from 10px to 8px ONLY at the <=460px phone breakpoint (docs/css/cards.css). The freed 8px flows to the 1fr title column (138px -> 146px), so the word now fits on its own line and the row wraps cleanly 'Borussia / Mönchengladbach / – Eintracht / Frankfurt'.",
+		"Rejected hyphens:auto first: with lang=nb the hyphenation dictionary doesn't break that German word, so break-word still chopped it (verified by screenshot) — no effect. Did not shrink the time column (it holds multi-day date ranges like '10.–13. desember' that already wrap) nor the title font (readability).",
+		"Verified by cropped 375px screenshot (whole-word wrap confirmed) and full-page dark screenshots at 375/393/900 — single calm column, no new overflow/truncation, header/agenda/footer/Assistent button intact; 900px unchanged (gap rule is phone-only). npm test: 1555 passed."
+	]
 }
