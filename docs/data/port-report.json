@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T11:15:42.264Z",
+  "generatedAt": "2026-12-06T14:10:03.008Z",
   "windowDays": 14,
   "ports": {
     "coverage": "red",
     "amendRate": "green",
     "silentStops": "green",
     "participantStatus": "green",
-    "contracts": "green"
+    "contracts": "yellow"
   },
   "basis": {
     "coverageAudit": true,
@@ -21,50 +21,43 @@
     "coverageContracts": true
   },
   "coverage": {
-    "openGaps": 5,
+    "openGaps": 4,
     "bySeverity": {
-      "high": 3,
+      "high": 2,
       "medium": 1,
       "low": 1
     },
-    "oldestGapAgeDays": 24.01,
-    "escalatable": 3,
+    "oldestGapAgeDays": 24.13,
+    "escalatable": 2,
     "catalogMatched": 4,
-    "auditedAt": "2026-12-05T05:00:00Z",
+    "auditedAt": "2026-12-06T12:55:00Z",
     "gaps": [
       {
-        "interest": "Kombinert (nordic combined) — FIS verdenscup: tavla har NULL kommende kombinert; Trondheim/Granåsen 3.–6. des PÅGÅR NÅ + Val di Fiemme 10.–13. + Ramsau 17.–20. mangler",
+        "interest": "Kombinert (nordic combined) — FIS verdenscup: kun DAGENS Trondheim-renn boardet; neste to VC-helger Val di Fiemme ~10.–13. des + Ramsau ~17.–20. des mangler",
         "severity": "high",
-        "ageDays": 2.26,
-        "recurrences": 1,
+        "ageDays": 2.38,
+        "recurrences": 2,
         "catalogMatched": true
       },
       {
-        "interest": "Håndball — domestisk toppserie (Elkjøp-ligaen MENN, inkl. tracked-laget Kolstad) + EHF CL HELT fraværende; wholesale-sport med tom klubbtavle",
+        "interest": "Fotball — Brann (tracked team) UEFA Conference League MD6 BORTE mot KAA Gent tor. 17. des 21.00 CET ikke på tavla",
         "severity": "high",
-        "ageDays": 20.98,
-        "recurrences": 19,
-        "catalogMatched": true
-      },
-      {
-        "interest": "Fotball — Brann (tracked team) UEFA Conference League MD5 HJEMME mot Braga tor. 10. des 18.45 (17.45 UTC) ikke på tavla",
-        "severity": "high",
-        "ageDays": 1.26,
+        "ageDays": 0.05,
         "recurrences": 0,
         "catalogMatched": true
       },
       {
-        "interest": "Håndball — NM-cupen FINALE menn (Oslo Spektrum ~28. des) innenfor horisonten",
+        "interest": "Håndball — NM-cupen FINALE menn (Oslo Spektrum 28. des) innenfor horisonten",
         "severity": "medium",
-        "ageDays": 24.01,
-        "recurrences": 21,
-        "catalogMatched": false
+        "ageDays": 24.13,
+        "recurrences": 22,
+        "catalogMatched": true
       },
       {
-        "interest": "Håndball — EHF EURO 2026 kvinner: mellomrunden (Norge) ~10.–16. des mangler bak tavlas horisont-kant",
+        "interest": "Håndball — EHF EURO 2026 kvinner: mellomrunden (Norge) ~10.–16. des bak tavlas horisont-kant",
         "severity": "low",
-        "ageDays": 17.91,
-        "recurrences": 16,
+        "ageDays": 18.03,
+        "recurrences": 17,
         "catalogMatched": true
       }
     ]
@@ -75,17 +68,10 @@
     "nearTermAmended": 2,
     "verifyRunAt": "2026-12-05T14:38:48.700Z",
     "windowRate": 0.01,
-    "windowChecks": 82,
+    "windowChecks": 75,
     "windowAmendments": 1,
-    "windowCorrections": 8,
+    "windowCorrections": 6,
     "byDay": [
-      {
-        "date": "2026-11-22",
-        "checks": 7,
-        "amendments": 0,
-        "corrections": 2,
-        "rate": 0
-      },
       {
         "date": "2026-11-23",
         "checks": 10,
@@ -174,15 +160,15 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-06T11:15:38.192Z",
+    "buildCheckedAt": "2026-12-06T14:09:59.206Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-06T02:55:06.356Z",
-    "manifestAgeHours": 8.34,
+    "manifestGeneratedAt": "2026-12-06T11:15:44.269Z",
+    "manifestAgeHours": 2.91,
     "staleFiles": []
   },
   "participantStatus": {
     "checkedAt": "2026-12-05T14:38:48.700Z",
-    "verifyAgeHours": 20.61,
+    "verifyAgeHours": 23.52,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -190,7 +176,15 @@
   "contracts": {
     "total": 9,
     "inSeason": 5,
-    "breached": [],
-    "generatedAt": "2026-12-06T11:15:42.264Z"
+    "breached": [
+      {
+        "id": "f1:world-championship",
+        "name": "Formula 1 World Championship",
+        "upcoming": 0,
+        "minUpcoming": 1,
+        "horizonDays": 35
+      }
+    ],
+    "generatedAt": "2026-12-06T14:10:03.008Z"
   }
 }
