@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:49:52.594Z",
+  "lastUpdated": "2026-12-06T02:54:35.518Z",
   "source": "ESPN API + fotball.no",
   "tournaments": [
     {
@@ -141,32 +141,6 @@
       "name": "Premier League",
       "events": [
         {
-          "id": "football-manchester-city-at-brentford-1796500800000",
-          "title": "Manchester City at Brentford",
-          "time": "2026-12-05T20:00:00.000Z",
-          "venue": "Gtech Community Stadium",
-          "sport": "football",
-          "meta": "Premier League",
-          "tournament": "Premier League",
-          "streaming": [
-            {
-              "platform": "Peacock",
-              "url": "",
-              "type": "tv"
-            }
-          ],
-          "norwegian": false,
-          "homeTeam": "Brentford",
-          "awayTeam": "Manchester City",
-          "participants": [],
-          "norwegianPlayers": [],
-          "totalPlayers": null,
-          "isFavorite": true,
-          "additional": {
-            "status": "STATUS_SECOND_HALF"
-          }
-        },
-        {
           "id": "football-fulham-at-everton-1796565600000",
           "title": "Fulham at Everton",
           "time": "2026-12-06T14:00:00.000Z",
@@ -243,38 +217,92 @@
           "additional": {
             "status": "STATUS_SCHEDULED"
           }
+        },
+        {
+          "id": "football-brentford-at-fulham-1797087600000",
+          "title": "Brentford at Fulham",
+          "time": "2026-12-12T15:00:00.000Z",
+          "venue": "Craven Cottage",
+          "sport": "football",
+          "meta": "Premier League",
+          "tournament": "Premier League",
+          "streaming": [],
+          "norwegian": false,
+          "homeTeam": "Fulham",
+          "awayTeam": "Brentford",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": false,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
+        },
+        {
+          "id": "football-newcastle-united-at-ipswich-town-1797087600000",
+          "title": "Newcastle United at Ipswich Town",
+          "time": "2026-12-12T15:00:00.000Z",
+          "venue": "Portman Road",
+          "sport": "football",
+          "meta": "Premier League",
+          "tournament": "Premier League",
+          "streaming": [],
+          "norwegian": false,
+          "homeTeam": "Ipswich Town",
+          "awayTeam": "Newcastle United",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": false,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
+        },
+        {
+          "id": "football-leeds-united-at-liverpool-1797087600000",
+          "title": "Leeds United at Liverpool",
+          "time": "2026-12-12T15:00:00.000Z",
+          "venue": "Anfield",
+          "sport": "football",
+          "meta": "Premier League",
+          "tournament": "Premier League",
+          "streaming": [],
+          "norwegian": false,
+          "homeTeam": "Liverpool",
+          "awayTeam": "Leeds United",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": true,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
+        },
+        {
+          "id": "football-chelsea-at-manchester-city-1797096600000",
+          "title": "Chelsea at Manchester City",
+          "time": "2026-12-12T17:30:00.000Z",
+          "venue": "Etihad Stadium",
+          "sport": "football",
+          "meta": "Premier League",
+          "tournament": "Premier League",
+          "streaming": [],
+          "norwegian": false,
+          "homeTeam": "Manchester City",
+          "awayTeam": "Chelsea",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": true,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
         }
       ]
     },
     {
       "name": "La Liga",
       "events": [
-        {
-          "id": "football-celta-vigo-at-barcelona-1796500800000",
-          "title": "Celta Vigo at Barcelona",
-          "time": "2026-12-05T20:00:00.000Z",
-          "venue": "Spotify Camp Nou",
-          "sport": "football",
-          "meta": "La Liga",
-          "tournament": "La Liga",
-          "streaming": [
-            {
-              "platform": "ESPN Deportes",
-              "url": "",
-              "type": "tv"
-            }
-          ],
-          "norwegian": false,
-          "homeTeam": "Barcelona",
-          "awayTeam": "Celta Vigo",
-          "participants": [],
-          "norwegianPlayers": [],
-          "totalPlayers": null,
-          "isFavorite": true,
-          "additional": {
-            "status": "STATUS_SECOND_HALF"
-          }
-        },
         {
           "id": "football-elche-at-osasuna-1796562000000",
           "title": "Elche at Osasuna",
@@ -456,38 +484,116 @@
           "additional": {
             "status": "STATUS_SCHEDULED"
           }
+        },
+        {
+          "id": "football-alavés-at-levante-1797080400000",
+          "title": "Alavés at Levante",
+          "time": "2026-12-12T13:00:00.000Z",
+          "venue": "Estadi Ciutat de València",
+          "sport": "football",
+          "meta": "La Liga",
+          "tournament": "La Liga",
+          "streaming": [
+            {
+              "platform": "ESPN Deportes",
+              "url": "",
+              "type": "tv"
+            }
+          ],
+          "norwegian": false,
+          "homeTeam": "Levante",
+          "awayTeam": "Alavés",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": false,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
+        },
+        {
+          "id": "football-rayo-vallecano-at-villarreal-1797088500000",
+          "title": "Rayo Vallecano at Villarreal",
+          "time": "2026-12-12T15:15:00.000Z",
+          "venue": "Estadio de la Cerámica",
+          "sport": "football",
+          "meta": "La Liga",
+          "tournament": "La Liga",
+          "streaming": [
+            {
+              "platform": "ESPN Deportes",
+              "url": "",
+              "type": "tv"
+            }
+          ],
+          "norwegian": false,
+          "homeTeam": "Villarreal",
+          "awayTeam": "Rayo Vallecano",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": false,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
+        },
+        {
+          "id": "football-barcelona-at-málaga-1797096600000",
+          "title": "Barcelona at Málaga",
+          "time": "2026-12-12T17:30:00.000Z",
+          "venue": "La Rosaleda",
+          "sport": "football",
+          "meta": "La Liga",
+          "tournament": "La Liga",
+          "streaming": [
+            {
+              "platform": "ESPN Deportes",
+              "url": "",
+              "type": "tv"
+            }
+          ],
+          "norwegian": false,
+          "homeTeam": "Málaga",
+          "awayTeam": "Barcelona",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": true,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
+        },
+        {
+          "id": "football-racing-santander-at-real-betis-1797105600000",
+          "title": "Racing Santander at Real Betis",
+          "time": "2026-12-12T20:00:00.000Z",
+          "venue": "Estadio La Cartuja",
+          "sport": "football",
+          "meta": "La Liga",
+          "tournament": "La Liga",
+          "streaming": [
+            {
+              "platform": "ESPN Deportes",
+              "url": "",
+              "type": "tv"
+            }
+          ],
+          "norwegian": false,
+          "homeTeam": "Real Betis",
+          "awayTeam": "Racing Santander",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": false,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
         }
       ]
     },
     {
       "name": "Serie A",
       "events": [
-        {
-          "id": "football-lecce-at-napoli-1796499900000",
-          "title": "Lecce at Napoli",
-          "time": "2026-12-05T19:45:00.000Z",
-          "venue": "Stadio Diego Armando Maradona",
-          "sport": "football",
-          "meta": "Serie A",
-          "tournament": "Serie A",
-          "streaming": [
-            {
-              "platform": "Paramount+",
-              "url": "",
-              "type": "tv"
-            }
-          ],
-          "norwegian": false,
-          "homeTeam": "Napoli",
-          "awayTeam": "Lecce",
-          "participants": [],
-          "norwegianPlayers": [],
-          "totalPlayers": null,
-          "isFavorite": false,
-          "additional": {
-            "status": "STATUS_FULL_TIME"
-          }
-        },
         {
           "id": "football-torino-at-genoa-1796556600000",
           "title": "Torino at Genoa",
@@ -669,6 +775,84 @@
           "additional": {
             "status": "STATUS_SCHEDULED"
           }
+        },
+        {
+          "id": "football-venezia-at-cagliari-1797084000000",
+          "title": "Venezia at Cagliari",
+          "time": "2026-12-12T14:00:00.000Z",
+          "venue": "Unipol Domus",
+          "sport": "football",
+          "meta": "Serie A",
+          "tournament": "Serie A",
+          "streaming": [
+            {
+              "platform": "Paramount+",
+              "url": "",
+              "type": "tv"
+            }
+          ],
+          "norwegian": false,
+          "homeTeam": "Cagliari",
+          "awayTeam": "Venezia",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": false,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
+        },
+        {
+          "id": "football-sassuolo-at-lecce-1797094800000",
+          "title": "Sassuolo at Lecce",
+          "time": "2026-12-12T17:00:00.000Z",
+          "venue": "Via Del Mare",
+          "sport": "football",
+          "meta": "Serie A",
+          "tournament": "Serie A",
+          "streaming": [
+            {
+              "platform": "Paramount+",
+              "url": "",
+              "type": "tv"
+            }
+          ],
+          "norwegian": false,
+          "homeTeam": "Lecce",
+          "awayTeam": "Sassuolo",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": false,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
+        },
+        {
+          "id": "football-bologna-at-como-1797104700000",
+          "title": "Bologna at Como",
+          "time": "2026-12-12T19:45:00.000Z",
+          "venue": "Giuseppe Sinigaglia",
+          "sport": "football",
+          "meta": "Serie A",
+          "tournament": "Serie A",
+          "streaming": [
+            {
+              "platform": "Paramount+",
+              "url": "",
+              "type": "tv"
+            }
+          ],
+          "norwegian": false,
+          "homeTeam": "Como",
+          "awayTeam": "Bologna",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": false,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
         }
       ]
     },
@@ -739,6 +923,106 @@
           "norwegian": false,
           "homeTeam": "Hamburg SV",
           "awayTeam": "Schalke 04",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": false,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
+        },
+        {
+          "id": "football-fc-augsburg-at-borussia-dortmund-1797085800000",
+          "title": "FC Augsburg at Borussia Dortmund",
+          "time": "2026-12-12T14:30:00.000Z",
+          "venue": "Signal Iduna Park",
+          "sport": "football",
+          "meta": "Bundesliga",
+          "tournament": "Bundesliga",
+          "streaming": [],
+          "norwegian": false,
+          "homeTeam": "Borussia Dortmund",
+          "awayTeam": "FC Augsburg",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": false,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
+        },
+        {
+          "id": "football-rb-leipzig-at-fc-cologne-1797085800000",
+          "title": "RB Leipzig at FC Cologne",
+          "time": "2026-12-12T14:30:00.000Z",
+          "venue": "RheinEnergieStadion",
+          "sport": "football",
+          "meta": "Bundesliga",
+          "tournament": "Bundesliga",
+          "streaming": [],
+          "norwegian": false,
+          "homeTeam": "FC Cologne",
+          "awayTeam": "RB Leipzig",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": false,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
+        },
+        {
+          "id": "football-sv-elversberg-at-sc-paderborn-07-1797085800000",
+          "title": "SV Elversberg at SC Paderborn 07",
+          "time": "2026-12-12T14:30:00.000Z",
+          "venue": "Home Deluxe Arena",
+          "sport": "football",
+          "meta": "Bundesliga",
+          "tournament": "Bundesliga",
+          "streaming": [],
+          "norwegian": false,
+          "homeTeam": "SC Paderborn 07",
+          "awayTeam": "SV Elversberg",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": false,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
+        },
+        {
+          "id": "football-1.-fc-union-berlin-at-vfb-stuttgart-1797085800000",
+          "title": "1. FC Union Berlin at VfB Stuttgart",
+          "time": "2026-12-12T14:30:00.000Z",
+          "venue": "MHPArena",
+          "sport": "football",
+          "meta": "Bundesliga",
+          "tournament": "Bundesliga",
+          "streaming": [],
+          "norwegian": false,
+          "homeTeam": "VfB Stuttgart",
+          "awayTeam": "1. FC Union Berlin",
+          "participants": [],
+          "norwegianPlayers": [],
+          "totalPlayers": null,
+          "isFavorite": false,
+          "additional": {
+            "status": "STATUS_SCHEDULED"
+          }
+        },
+        {
+          "id": "football-eintracht-frankfurt-at-borussia-mönchengladbach-1797096600000",
+          "title": "Eintracht Frankfurt at Borussia Mönchengladbach",
+          "time": "2026-12-12T17:30:00.000Z",
+          "venue": "BORUSSIA-PARK",
+          "sport": "football",
+          "meta": "Bundesliga",
+          "tournament": "Bundesliga",
+          "streaming": [],
+          "norwegian": false,
+          "homeTeam": "Borussia Mönchengladbach",
+          "awayTeam": "Eintracht Frankfurt",
           "participants": [],
           "norwegianPlayers": [],
           "totalPlayers": null,

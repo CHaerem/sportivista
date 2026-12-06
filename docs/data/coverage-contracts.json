@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:50:30.858Z",
+  "generatedAt": "2026-12-06T02:55:05.002Z",
   "contracts": [
     {
       "id": "alpine:world-cup",
@@ -119,8 +119,8 @@
       ],
       "note": "Ukentlige runder (10 kamper) august–mai; 14 d + min 6 tåler cuphelger. breaks TILFØYD (improve, 09.11.2026): en FIFA-landslagspause tåles IKKE av min 6 — under en pause spiller PL ikke, upcoming faller til 0, og ingen minUpcoming > 0 kan oppfylles. months (hele måneder) kan ikke fange en midt-i-måneden-pause (novembervinduet 09.–17.11 ligger inni måned 11). breaks modellerer den dokumenterte årsaken (FIFAs landslagskalender 2026/27: 21.09–06.10, 09.–17.11 2026, 22.–30.03 2027) → status «break», aldri brudd, i disse vinduene. Juni-vinduet utelatt (PL off-season).",
       "inSeason": true,
-      "upcoming": 3,
-      "status": "breached"
+      "upcoming": 13,
+      "status": "met"
     },
     {
       "id": "golf:dp-world-tour",
@@ -198,8 +198,6 @@
       "status": "off-season"
     }
   ],
-  "breached": [
-    "football:premier-league"
-  ],
+  "breached": [],
   "note": "WP-243: dekningskontrakten per konkurranse — mekanisk måling av løftet i authority.json (contract-blokkene) mot tavla. Brudd triageres av coverage-critic/research via coverage-gaps.json; contracts-porten i port-report.json ruller dommen inn i G2-målingen."
 }

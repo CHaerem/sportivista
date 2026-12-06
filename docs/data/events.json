@@ -1190,111 +1190,6 @@
     ]
   },
   {
-    "sport": "football",
-    "tournament": "Serie A",
-    "title": "Lecce at Napoli",
-    "time": "2026-12-05T19:45:00.000Z",
-    "endTime": null,
-    "venue": "Stadio Diego Armando Maradona",
-    "meta": "Serie A",
-    "norwegian": false,
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://www.tvkampen.com/kamp/napoli-lecce-1899159",
-        "urlKind": "deep"
-      },
-      {
-        "platform": "Eurosport Norge",
-        "url": "https://www.tvkampen.com/kamp/napoli-lecce-1899159",
-        "urlKind": "deep"
-      }
-    ],
-    "participants": [],
-    "norwegianPlayers": [],
-    "totalPlayers": null,
-    "link": null,
-    "status": null,
-    "featuredGroups": [],
-    "homeTeam": "Napoli",
-    "awayTeam": "Lecce",
-    "isFavorite": false,
-    "round": null,
-    "id": "9400206d17d2",
-    "homeTeamEntityId": "napoli",
-    "awayTeamEntityId": "lecce"
-  },
-  {
-    "sport": "football",
-    "tournament": "Premier League",
-    "title": "Manchester City at Brentford",
-    "time": "2026-12-05T20:00:00.000Z",
-    "endTime": null,
-    "venue": "Gtech Community Stadium",
-    "meta": "Premier League",
-    "norwegian": false,
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://www.tvkampen.com/kamp/brentford-manchester-city-1914850",
-        "urlKind": "deep"
-      },
-      {
-        "platform": "Eurosport Norge",
-        "url": "https://www.tvkampen.com/kamp/brentford-manchester-city-1914850",
-        "urlKind": "deep"
-      }
-    ],
-    "participants": [],
-    "norwegianPlayers": [],
-    "totalPlayers": null,
-    "link": null,
-    "status": null,
-    "featuredGroups": [],
-    "homeTeam": "Brentford",
-    "awayTeam": "Manchester City",
-    "isFavorite": true,
-    "round": null,
-    "id": "09372c1efab2",
-    "homeTeamEntityId": "brentford",
-    "awayTeamEntityId": "manchester-city"
-  },
-  {
-    "sport": "football",
-    "tournament": "La Liga",
-    "title": "Celta Vigo at Barcelona",
-    "time": "2026-12-05T20:00:00.000Z",
-    "endTime": null,
-    "venue": "Spotify Camp Nou",
-    "meta": "La Liga",
-    "norwegian": false,
-    "streaming": [
-      {
-        "platform": "TV 2 Play",
-        "url": "https://www.tvkampen.com/kamp/barcelona-celta-vigo-1922703",
-        "urlKind": "deep"
-      },
-      {
-        "platform": "Viaplay",
-        "url": "https://www.tvkampen.com/kamp/barcelona-celta-vigo-1922703",
-        "urlKind": "deep"
-      }
-    ],
-    "participants": [],
-    "norwegianPlayers": [],
-    "totalPlayers": null,
-    "link": null,
-    "status": null,
-    "featuredGroups": [],
-    "homeTeam": "Barcelona",
-    "awayTeam": "Celta Vigo",
-    "isFavorite": true,
-    "round": null,
-    "id": "d234c8f3b689",
-    "homeTeamEntityId": "barcelona",
-    "awayTeamEntityId": "celta-vigo"
-  },
-  {
     "sport": "cross-country",
     "tournament": "FIS verdenscup langrenn – Trondheim/Granåsen",
     "title": "20 km skiathlon menn",
@@ -1513,6 +1408,50 @@
       "https://www.proxcskiing.com/traditional-skiing/finnish-cross-country-team-for-the-trondheim-world-cup/",
       "https://www.sportsidioten.no/langrenn/startlister-verdenscup-langrenn-trondheim-2026/"
     ]
+  },
+  {
+    "sport": "nordic",
+    "tournament": "FIS verdenscup kombinert — Trondheim",
+    "title": "Gundersen 10 km (menn)",
+    "time": "2026-12-06T12:50:00Z",
+    "endTime": "2026-12-06T13:40:00Z",
+    "venue": "Granåsen, Trondheim",
+    "norwegian": true,
+    "norwegianPlayers": [],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "NRK",
+        "url": "https://tv.nrk.no/direkte",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-06T02:50:00Z",
+    "confidence": "high",
+    "evidence": [
+      "catalog.json#tier1",
+      "https://wctrondheim.no/program/",
+      "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://wctrondheim.no/program/",
+        "basis": "primary",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Arrangørens (wctrondheim.no) program: søn. 6. des hopp stor bakke 09:30, 10 km Gundersen langrenn 13:50 CET (12:50 UTC). TV-guide (tvkampen) + etusuora enige på 13:50. Uavhengig write-time fact-check confirmed. Tiden er langrennsdelen (avgjørelsen)."
+      },
+      "streaming": {
+        "sourceId": "nrk",
+        "url": "https://tv.nrk.no/direkte",
+        "basis": "official",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "NRK har norsk FIS verdenscup-rettighet (hjemmerenn Granåsen); samme helg/arena som langrennsrennene som sendes på NRK."
+      }
+    },
+    "summary": "Herrenes individuelle Gundersen i kombinert på hjemmebane i Granåsen — hopp fra stor bakke kl. 09.30, deretter 10 km langrenn kl. 13.50 (norsk tid) som avgjør rennet.\n\nAvslutningsdagen av World Cup Trondheim (3.–6. des), på samme Granåsen-helg som langrennsrennene.\n\nNorsk visning: NRK (direkte). Verify låser eksakte tider.",
+    "id": "391cd26020ac"
   },
   {
     "sport": "f1",
@@ -1975,6 +1914,54 @@
       "https://www.fis-ski.com/ski-jumping/news/2026-27/twardosz-eyes-historic-result-on-home-snow-as-world-s-best-ski-jumpers-compete-in-wisla",
       "https://www.sportsidioten.no/resultater/verdenscup-hopp-wisla-2026/"
     ]
+  },
+  {
+    "sport": "handball",
+    "tournament": "Elkjøp-ligaen",
+    "title": "Kristiansand TH – Kolstad",
+    "time": "2026-12-06T15:00:00Z",
+    "endTime": null,
+    "venue": "Aquarama, Kristiansand",
+    "norwegian": true,
+    "homeTeam": "Kristiansand TH",
+    "awayTeam": "Kolstad",
+    "norwegianPlayers": [],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-06T02:50:00Z",
+    "confidence": "high",
+    "evidence": [
+      "catalog.json#tier1",
+      "catalog.json#tier2.teams",
+      "https://www.betexplorer.com/handball/team/kolstad/rTWbl2mC/fixtures/",
+      "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "handballforbundet",
+        "url": "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/",
+        "basis": "primary",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "handball.no (NHF, kommende runde) + betexplorer enige: tid i CET (UTC+1 i desember). Uavhengig write-time fact-check confirmed. Verify firmer mot handball.no-terminlisten."
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no",
+        "basis": "official",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "TV 2 har norsk toppseries rettigheter 2026/27 — alle kamper på TV 2 Play (authority.json handball:elkjop-ligaen)."
+      }
+    },
+    "summary": "Kristiansand TH møter Kolstad i Elkjøp-ligaen (øverste norske herrehåndball). Kolstad er tracked katalog-klubb.\n\nNorsk visning: TV 2 Play (alle seriekamper). Håndball har ingen statisk fetcher → research håndboarder runde for runde.",
+    "id": "9980803f1a9c",
+    "awayTeamEntityId": "kolstad-handball"
   },
   {
     "sport": "football",
@@ -3532,6 +3519,54 @@
     ]
   },
   {
+    "sport": "football",
+    "tournament": "UEFA Conference League",
+    "title": "SC Braga at Brann",
+    "time": "2026-12-10T17:45:00Z",
+    "endTime": null,
+    "venue": "Brann Stadion",
+    "norwegian": true,
+    "homeTeam": "Brann",
+    "awayTeam": "SC Braga",
+    "norwegianPlayers": [],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-06T02:50:00Z",
+    "confidence": "high",
+    "evidence": [
+      "catalog.json#tier2.teams",
+      "catalog.json#tier2.tournaments",
+      "https://www.uefa.com/uefaconferenceleague/match/2050388--brann-vs-braga/matchinfo/",
+      "https://www.fjordnorway.com/en/events/sk-brann---sc-braga-conference-league-atl84msusw2h2i6jee2q"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "uefa",
+        "url": "https://www.uefa.com/uefaconferenceleague/match/2050388--brann-vs-braga/matchinfo/",
+        "basis": "primary",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "MD5 league phase. Brann Stadion, tor. 10. des 18:45 CET = 17:45 UTC. UEFA-klubbside + fjordnorway/t-online enige; uavhengig write-time fact-check confirmed."
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "Viaplay har EL+ECL eksklusivt i Norge (authority.json football:conference-league); verify firmer deep-lenke."
+      }
+    },
+    "summary": "SK Brann møter portugisiske SC Braga på Brann Stadion i Conference League-ligaspillet (MD5).\n\nAvspark torsdag 10. desember kl. 18.45 (norsk tid). Brann (tracked katalog-klubb) jakter avansement fra ligafasen.\n\nNorsk visning: Viaplay (ECL-rettighetshaver i Norge). Verify låser eksakt avspark + deep-lenke nær kampdag.",
+    "id": "8e0552f10276",
+    "homeTeamEntityId": "brann"
+  },
+  {
     "sport": "esports",
     "tournament": "PGL Major Singapore 2026",
     "title": "PGL Major: Kvartfinaler (dag 2)",
@@ -4047,6 +4082,36 @@
     "norwegianPlayers": []
   },
   {
+    "sport": "football",
+    "tournament": "La Liga",
+    "title": "Alavés at Levante",
+    "time": "2026-12-12T13:00:00.000Z",
+    "endTime": null,
+    "venue": "Estadi Ciutat de València",
+    "meta": "La Liga",
+    "norwegian": false,
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Levante",
+    "awayTeam": "Alavés",
+    "isFavorite": false,
+    "round": null,
+    "id": "5e399bcfc708",
+    "homeTeamEntityId": "levante",
+    "awayTeamEntityId": "alaves"
+  },
+  {
     "sport": "cross-country",
     "tournament": "FIS verdenscup langrenn – Davos",
     "title": "Sprint fri teknikk kvinner",
@@ -4136,6 +4201,30 @@
     "norwegianPlayers": []
   },
   {
+    "sport": "football",
+    "tournament": "Serie A",
+    "title": "Venezia at Cagliari",
+    "time": "2026-12-12T14:00:00.000Z",
+    "endTime": null,
+    "venue": "Unipol Domus",
+    "meta": "Serie A",
+    "norwegian": false,
+    "streaming": [],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Cagliari",
+    "awayTeam": "Venezia",
+    "isFavorite": false,
+    "round": null,
+    "id": "7cdb40b3330b",
+    "homeTeamEntityId": "cagliari",
+    "awayTeamEntityId": "venezia"
+  },
+  {
     "sport": "cross-country",
     "tournament": "FIS verdenscup langrenn – Davos",
     "title": "Sprint fri teknikk menn",
@@ -4184,6 +4273,102 @@
     ]
   },
   {
+    "sport": "football",
+    "tournament": "Bundesliga",
+    "title": "FC Augsburg at Borussia Dortmund",
+    "time": "2026-12-12T14:30:00.000Z",
+    "endTime": null,
+    "venue": "Signal Iduna Park",
+    "meta": "Bundesliga",
+    "norwegian": false,
+    "streaming": [],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Borussia Dortmund",
+    "awayTeam": "FC Augsburg",
+    "isFavorite": false,
+    "round": null,
+    "id": "e107908d0bd5",
+    "homeTeamEntityId": "borussia-dortmund",
+    "awayTeamEntityId": "fc-augsburg"
+  },
+  {
+    "sport": "football",
+    "tournament": "Bundesliga",
+    "title": "RB Leipzig at FC Cologne",
+    "time": "2026-12-12T14:30:00.000Z",
+    "endTime": null,
+    "venue": "RheinEnergieStadion",
+    "meta": "Bundesliga",
+    "norwegian": false,
+    "streaming": [],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "FC Cologne",
+    "awayTeam": "RB Leipzig",
+    "isFavorite": false,
+    "round": null,
+    "id": "9638132de47f",
+    "homeTeamEntityId": "1-fc-koln",
+    "awayTeamEntityId": "rb-leipzig"
+  },
+  {
+    "sport": "football",
+    "tournament": "Bundesliga",
+    "title": "SV Elversberg at SC Paderborn 07",
+    "time": "2026-12-12T14:30:00.000Z",
+    "endTime": null,
+    "venue": "Home Deluxe Arena",
+    "meta": "Bundesliga",
+    "norwegian": false,
+    "streaming": [],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "SC Paderborn 07",
+    "awayTeam": "SV Elversberg",
+    "isFavorite": false,
+    "round": null,
+    "id": "efee2605aebb",
+    "homeTeamEntityId": "sc-paderborn-07",
+    "awayTeamEntityId": "sv-elversberg"
+  },
+  {
+    "sport": "football",
+    "tournament": "Bundesliga",
+    "title": "1. FC Union Berlin at VfB Stuttgart",
+    "time": "2026-12-12T14:30:00.000Z",
+    "endTime": null,
+    "venue": "MHPArena",
+    "meta": "Bundesliga",
+    "norwegian": false,
+    "streaming": [],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "VfB Stuttgart",
+    "awayTeam": "1. FC Union Berlin",
+    "isFavorite": false,
+    "round": null,
+    "id": "88f0bef2da26",
+    "homeTeamEntityId": "vfb-stuttgart",
+    "awayTeamEntityId": "1-fc-union-berlin"
+  },
+  {
     "sport": "ski jumping",
     "tournament": "FIS verdenscup hopp – Titisee-Neustadt",
     "title": "Hopprenn HS142 menn",
@@ -4223,6 +4408,234 @@
     "id": "949254574a3a",
     "participants": [],
     "norwegianPlayers": []
+  },
+  {
+    "sport": "football",
+    "tournament": "Premier League",
+    "title": "Brentford at Fulham",
+    "time": "2026-12-12T15:00:00.000Z",
+    "endTime": null,
+    "venue": "Craven Cottage",
+    "meta": "Premier League",
+    "norwegian": false,
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Fulham",
+    "awayTeam": "Brentford",
+    "isFavorite": false,
+    "round": null,
+    "id": "173bfd085dfa",
+    "homeTeamEntityId": "fulham",
+    "awayTeamEntityId": "brentford"
+  },
+  {
+    "sport": "football",
+    "tournament": "Premier League",
+    "title": "Newcastle United at Ipswich Town",
+    "time": "2026-12-12T15:00:00.000Z",
+    "endTime": null,
+    "venue": "Portman Road",
+    "meta": "Premier League",
+    "norwegian": false,
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Ipswich Town",
+    "awayTeam": "Newcastle United",
+    "isFavorite": false,
+    "round": null,
+    "id": "a9c41f01bfc9",
+    "homeTeamEntityId": "ipswich-town",
+    "awayTeamEntityId": "newcastle-united"
+  },
+  {
+    "sport": "football",
+    "tournament": "Premier League",
+    "title": "Leeds United at Liverpool",
+    "time": "2026-12-12T15:00:00.000Z",
+    "endTime": null,
+    "venue": "Anfield",
+    "meta": "Premier League",
+    "norwegian": false,
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Liverpool",
+    "awayTeam": "Leeds United",
+    "isFavorite": true,
+    "round": null,
+    "id": "85233191ac52",
+    "homeTeamEntityId": "liverpool",
+    "awayTeamEntityId": "leeds-united"
+  },
+  {
+    "sport": "football",
+    "tournament": "La Liga",
+    "title": "Rayo Vallecano at Villarreal",
+    "time": "2026-12-12T15:15:00.000Z",
+    "endTime": null,
+    "venue": "Estadio de la Cerámica",
+    "meta": "La Liga",
+    "norwegian": false,
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Villarreal",
+    "awayTeam": "Rayo Vallecano",
+    "isFavorite": false,
+    "round": null,
+    "id": "1afc9712dbe7",
+    "homeTeamEntityId": "villarreal",
+    "awayTeamEntityId": "rayo-vallecano"
+  },
+  {
+    "sport": "football",
+    "tournament": "Serie A",
+    "title": "Sassuolo at Lecce",
+    "time": "2026-12-12T17:00:00.000Z",
+    "endTime": null,
+    "venue": "Via Del Mare",
+    "meta": "Serie A",
+    "norwegian": false,
+    "streaming": [],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Lecce",
+    "awayTeam": "Sassuolo",
+    "isFavorite": false,
+    "round": null,
+    "id": "b328c24cb679",
+    "homeTeamEntityId": "lecce",
+    "awayTeamEntityId": "sassuolo"
+  },
+  {
+    "sport": "football",
+    "tournament": "Premier League",
+    "title": "Chelsea at Manchester City",
+    "time": "2026-12-12T17:30:00.000Z",
+    "endTime": null,
+    "venue": "Etihad Stadium",
+    "meta": "Premier League",
+    "norwegian": false,
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Manchester City",
+    "awayTeam": "Chelsea",
+    "isFavorite": true,
+    "round": null,
+    "id": "49c09ac61610",
+    "homeTeamEntityId": "manchester-city",
+    "awayTeamEntityId": "chelsea"
+  },
+  {
+    "sport": "football",
+    "tournament": "La Liga",
+    "title": "Barcelona at Málaga",
+    "time": "2026-12-12T17:30:00.000Z",
+    "endTime": null,
+    "venue": "La Rosaleda",
+    "meta": "La Liga",
+    "norwegian": false,
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Málaga",
+    "awayTeam": "Barcelona",
+    "isFavorite": true,
+    "round": null,
+    "id": "a09dd7969d6f",
+    "homeTeamEntityId": "malaga",
+    "awayTeamEntityId": "barcelona"
+  },
+  {
+    "sport": "football",
+    "tournament": "Bundesliga",
+    "title": "Eintracht Frankfurt at Borussia Mönchengladbach",
+    "time": "2026-12-12T17:30:00.000Z",
+    "endTime": null,
+    "venue": "BORUSSIA-PARK",
+    "meta": "Bundesliga",
+    "norwegian": false,
+    "streaming": [],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Borussia Mönchengladbach",
+    "awayTeam": "Eintracht Frankfurt",
+    "isFavorite": false,
+    "round": null,
+    "id": "4d39cebe0ed0",
+    "homeTeamEntityId": "borussia-monchengladbach",
+    "awayTeamEntityId": "eintracht-frankfurt"
   },
   {
     "sport": "alpine",
@@ -4265,6 +4678,107 @@
     "id": "a454020878e5",
     "participants": [],
     "norwegianPlayers": []
+  },
+  {
+    "sport": "handball",
+    "tournament": "Elkjøp-ligaen",
+    "title": "Kolstad – Bergsøy",
+    "time": "2026-12-12T19:00:00Z",
+    "endTime": null,
+    "venue": "Trondheim Spektrum",
+    "norwegian": true,
+    "homeTeam": "Kolstad",
+    "awayTeam": "Bergsøy",
+    "norwegianPlayers": [],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-06T02:50:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier1",
+      "catalog.json#tier2.teams",
+      "https://www.betexplorer.com/handball/team/kolstad/rTWbl2mC/fixtures/"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "handballforbundet",
+        "url": "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "betexplorer Kolstad-terminliste: tid i CET (UTC+1 i desember). Uavhengig write-time fact-check confirmed. Verify firmer mot handball.no-terminlisten."
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no",
+        "basis": "official",
+        "retrievedAt": "2026-12-06T02:50:00Z",
+        "note": "TV 2 har norsk toppseries rettigheter 2026/27 — alle kamper på TV 2 Play (authority.json handball:elkjop-ligaen)."
+      }
+    },
+    "summary": "Kolstad møter Bergsøy i Elkjøp-ligaen (øverste norske herrehåndball). Kolstad er tracked katalog-klubb.\n\nNorsk visning: TV 2 Play (alle seriekamper). Håndball har ingen statisk fetcher → research håndboarder runde for runde.",
+    "id": "a5381af7e211",
+    "homeTeamEntityId": "kolstad-handball"
+  },
+  {
+    "sport": "football",
+    "tournament": "Serie A",
+    "title": "Bologna at Como",
+    "time": "2026-12-12T19:45:00.000Z",
+    "endTime": null,
+    "venue": "Giuseppe Sinigaglia",
+    "meta": "Serie A",
+    "norwegian": false,
+    "streaming": [],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Como",
+    "awayTeam": "Bologna",
+    "isFavorite": false,
+    "round": null,
+    "id": "4caed5ebc9f3",
+    "homeTeamEntityId": "como",
+    "awayTeamEntityId": "bologna"
+  },
+  {
+    "sport": "football",
+    "tournament": "La Liga",
+    "title": "Racing Santander at Real Betis",
+    "time": "2026-12-12T20:00:00.000Z",
+    "endTime": null,
+    "venue": "Estadio La Cartuja",
+    "meta": "La Liga",
+    "norwegian": false,
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Real Betis",
+    "awayTeam": "Racing Santander",
+    "isFavorite": false,
+    "round": null,
+    "id": "c2eb8bda68f1",
+    "homeTeamEntityId": "real-betis",
+    "awayTeamEntityId": "racing-santander"
   },
   {
     "sport": "alpine",
@@ -4493,136 +5007,6 @@
     "norwegianPlayers": []
   },
   {
-    "sport": "ski jumping",
-    "tournament": "FIS verdenscup hopp – Titisee-Neustadt",
-    "title": "Hopprenn HS142 menn",
-    "time": "2026-12-13T14:30:00Z",
-    "venue": "Titisee-Neustadt (Hochfirst HS142), Tyskland",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://etusuora.com/en/ski-jumping/world-cup/titisee-neustadt",
-      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup"
-    ],
-    "streaming": [
-      {
-        "platform": "TV 2 / TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://etusuora.com/en/ski-jumping/world-cup/titisee-neustadt",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Titisee på TV 2 per norske TV-guider – verify fester."
-      }
-    },
-    "summary": "FIS verdenscup hopp i Titisee-Neustadt (HS142), Tyskland. Hopprenn HS142 menn kl. 15.30 (norsk tid). Tid foreløpig.\n\nNorsk visning: TV 2 (verify fester 2026/27-delingen).",
-    "id": "9dc298bcf75a",
-    "participants": [],
-    "norwegianPlayers": []
-  },
-  {
-    "sport": "alpine",
-    "tournament": "FIS verdenscup alpint – Beaver Creek (kvinner)",
-    "title": "Super-G kvinner",
-    "time": "2026-12-13T18:00:00Z",
-    "venue": "Beaver Creek, Colorado, USA",
-    "norwegian": false,
-    "source": "ai-research",
-    "researchedAt": "2026-12-04T23:30:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://bcworldcup.com/second-womens-downhill-added-2026/",
-      "https://snowbrains.com/99-days-until-beaver-creek-world-cup/",
-      "https://tvguide.vg.no/sport/fis-alpine-ski-world-cup"
-    ],
-    "streaming": [
-      {
-        "platform": "TV 2 Sport (TV 2 Play)",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://bcworldcup.com/second-womens-downhill-added-2026/",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-04T23:30:00Z",
-        "note": "Beaver Creek kvinner (uke 50) på TV 2 (TV 2 Sport 2) per tvguide.vg.no – verify fester."
-      }
-    },
-    "summary": "FIS verdenscup alpint kvinner i Beaver Creek – super-G. Start ca. kl. 19.00 (norsk tid), kan endres.\n\nNorsk visning: TV 2 (TV 2 Sport 2) per norske TV-guider; verify fester.",
-    "id": "d616ee15ca03",
-    "participants": [],
-    "norwegianPlayers": []
-  },
-  {
-    "sport": "football",
-    "tournament": "UEFA Conference League",
-    "title": "SC Braga at Brann",
-    "time": "2026-12-10T17:45:00Z",
-    "endTime": null,
-    "venue": "Brann Stadion",
-    "norwegian": true,
-    "homeTeam": "Brann",
-    "awayTeam": "SC Braga",
-    "norwegianPlayers": [],
-    "participants": [],
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-06T02:50:00Z",
-    "confidence": "high",
-    "evidence": [
-      "catalog.json#tier2.teams",
-      "catalog.json#tier2.tournaments",
-      "https://www.uefa.com/uefaconferenceleague/match/2050388--brann-vs-braga/matchinfo/",
-      "https://www.fjordnorway.com/en/events/sk-brann---sc-braga-conference-league-atl84msusw2h2i6jee2q"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "uefa",
-        "url": "https://www.uefa.com/uefaconferenceleague/match/2050388--brann-vs-braga/matchinfo/",
-        "basis": "primary",
-        "retrievedAt": "2026-12-06T02:50:00Z",
-        "note": "MD5 league phase. Brann Stadion, tor. 10. des 18:45 CET = 17:45 UTC. UEFA-klubbside + fjordnorway/t-online enige; uavhengig write-time fact-check confirmed."
-      },
-      "streaming": {
-        "sourceId": "viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-06T02:50:00Z",
-        "note": "Viaplay har EL+ECL eksklusivt i Norge (authority.json football:conference-league); verify firmer deep-lenke."
-      }
-    },
-    "summary": "SK Brann møter portugisiske SC Braga på Brann Stadion i Conference League-ligaspillet (MD5).\n\nAvspark torsdag 10. desember kl. 18.45 (norsk tid). Brann (tracked katalog-klubb) jakter avansement fra ligafasen.\n\nNorsk visning: Viaplay (ECL-rettighetshaver i Norge). Verify låser eksakt avspark + deep-lenke nær kampdag.",
-    "id": "8e0552f10276"
-  },
-  {
     "sport": "football",
     "tournament": "Premier League",
     "title": "AFC Bournemouth at Arsenal",
@@ -4667,7 +5051,9 @@
       }
     },
     "summary": "AFC Bournemouth møter Arsenal i Premier League-runden 13.–14. desember.\n\nNorsk visning: Viaplay (eksklusiv PL-rettighetshaver i Norge). Boardet fra autoriteten fordi den statiske ESPN-fetcheren ennå ikke har nådd denne runden (contract-breach-gap); dedup-merger når fetchervinduet ruller fram.",
-    "id": "5a740c25a37a"
+    "id": "5a740c25a37a",
+    "homeTeamEntityId": "arsenal",
+    "awayTeamEntityId": "afc-bournemouth"
   },
   {
     "sport": "football",
@@ -4714,7 +5100,9 @@
       }
     },
     "summary": "Everton møter Brighton & Hove Albion i Premier League-runden 13.–14. desember.\n\nNorsk visning: Viaplay (eksklusiv PL-rettighetshaver i Norge). Boardet fra autoriteten fordi den statiske ESPN-fetcheren ennå ikke har nådd denne runden (contract-breach-gap); dedup-merger når fetchervinduet ruller fram.",
-    "id": "8a123f64b038"
+    "id": "8a123f64b038",
+    "homeTeamEntityId": "brighton-hove-albion",
+    "awayTeamEntityId": "everton"
   },
   {
     "sport": "football",
@@ -4761,7 +5149,50 @@
       }
     },
     "summary": "Nottingham Forest møter Sunderland i Premier League-runden 13.–14. desember.\n\nNorsk visning: Viaplay (eksklusiv PL-rettighetshaver i Norge). Boardet fra autoriteten fordi den statiske ESPN-fetcheren ennå ikke har nådd denne runden (contract-breach-gap); dedup-merger når fetchervinduet ruller fram.",
-    "id": "71c078cbbc73"
+    "id": "71c078cbbc73",
+    "homeTeamEntityId": "sunderland",
+    "awayTeamEntityId": "nottingham-forest"
+  },
+  {
+    "sport": "ski jumping",
+    "tournament": "FIS verdenscup hopp – Titisee-Neustadt",
+    "title": "Hopprenn HS142 menn",
+    "time": "2026-12-13T14:30:00Z",
+    "venue": "Titisee-Neustadt (Hochfirst HS142), Tyskland",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://etusuora.com/en/ski-jumping/world-cup/titisee-neustadt",
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup"
+    ],
+    "streaming": [
+      {
+        "platform": "TV 2 / TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://etusuora.com/en/ski-jumping/world-cup/titisee-neustadt",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Titisee på TV 2 per norske TV-guider – verify fester."
+      }
+    },
+    "summary": "FIS verdenscup hopp i Titisee-Neustadt (HS142), Tyskland. Hopprenn HS142 menn kl. 15.30 (norsk tid). Tid foreløpig.\n\nNorsk visning: TV 2 (verify fester 2026/27-delingen).",
+    "id": "9dc298bcf75a",
+    "participants": [],
+    "norwegianPlayers": []
   },
   {
     "sport": "football",
@@ -4808,7 +5239,51 @@
       }
     },
     "summary": "Aston Villa møter Coventry City i Premier League-runden 13.–14. desember.\n\nNorsk visning: Viaplay (eksklusiv PL-rettighetshaver i Norge). Boardet fra autoriteten fordi den statiske ESPN-fetcheren ennå ikke har nådd denne runden (contract-breach-gap); dedup-merger når fetchervinduet ruller fram.",
-    "id": "6611168b6741"
+    "id": "6611168b6741",
+    "homeTeamEntityId": "coventry-city",
+    "awayTeamEntityId": "aston-villa"
+  },
+  {
+    "sport": "alpine",
+    "tournament": "FIS verdenscup alpint – Beaver Creek (kvinner)",
+    "title": "Super-G kvinner",
+    "time": "2026-12-13T18:00:00Z",
+    "venue": "Beaver Creek, Colorado, USA",
+    "norwegian": false,
+    "source": "ai-research",
+    "researchedAt": "2026-12-04T23:30:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://bcworldcup.com/second-womens-downhill-added-2026/",
+      "https://snowbrains.com/99-days-until-beaver-creek-world-cup/",
+      "https://tvguide.vg.no/sport/fis-alpine-ski-world-cup"
+    ],
+    "streaming": [
+      {
+        "platform": "TV 2 Sport (TV 2 Play)",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://bcworldcup.com/second-womens-downhill-added-2026/",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-04T23:30:00Z"
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-04T23:30:00Z",
+        "note": "Beaver Creek kvinner (uke 50) på TV 2 (TV 2 Sport 2) per tvguide.vg.no – verify fester."
+      }
+    },
+    "summary": "FIS verdenscup alpint kvinner i Beaver Creek – super-G. Start ca. kl. 19.00 (norsk tid), kan endres.\n\nNorsk visning: TV 2 (TV 2 Sport 2) per norske TV-guider; verify fester.",
+    "id": "d616ee15ca03",
+    "participants": [],
+    "norwegianPlayers": []
   },
   {
     "sport": "football",
@@ -4855,7 +5330,9 @@
       }
     },
     "summary": "Manchester United møter Crystal Palace i Premier League-runden 13.–14. desember.\n\nNorsk visning: Viaplay (eksklusiv PL-rettighetshaver i Norge). Boardet fra autoriteten fordi den statiske ESPN-fetcheren ennå ikke har nådd denne runden (contract-breach-gap); dedup-merger når fetchervinduet ruller fram.",
-    "id": "a0a1bea6d267"
+    "id": "a0a1bea6d267",
+    "homeTeamEntityId": "crystal-palace",
+    "awayTeamEntityId": "manchester-united"
   },
   {
     "sport": "football",
@@ -4902,100 +5379,9 @@
       }
     },
     "summary": "Tottenham Hotspur møter Hull City i Premier League-runden 13.–14. desember.\n\nNorsk visning: Viaplay (eksklusiv PL-rettighetshaver i Norge). Boardet fra autoriteten fordi den statiske ESPN-fetcheren ennå ikke har nådd denne runden (contract-breach-gap); dedup-merger når fetchervinduet ruller fram.",
-    "id": "210826c50ee4"
-  },
-  {
-    "sport": "handball",
-    "tournament": "Elkjøp-ligaen",
-    "title": "Kristiansand TH – Kolstad",
-    "time": "2026-12-06T15:00:00Z",
-    "endTime": null,
-    "venue": "Aquarama, Kristiansand",
-    "norwegian": true,
-    "homeTeam": "Kristiansand TH",
-    "awayTeam": "Kolstad",
-    "norwegianPlayers": [],
-    "participants": [],
-    "streaming": [
-      {
-        "platform": "TV 2 Play",
-        "url": "https://play.tv2.no",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-06T02:50:00Z",
-    "confidence": "high",
-    "evidence": [
-      "catalog.json#tier1",
-      "catalog.json#tier2.teams",
-      "https://www.betexplorer.com/handball/team/kolstad/rTWbl2mC/fixtures/",
-      "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "handballforbundet",
-        "url": "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/",
-        "basis": "primary",
-        "retrievedAt": "2026-12-06T02:50:00Z",
-        "note": "handball.no (NHF, kommende runde) + betexplorer enige: tid i CET (UTC+1 i desember). Uavhengig write-time fact-check confirmed. Verify firmer mot handball.no-terminlisten."
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no",
-        "basis": "official",
-        "retrievedAt": "2026-12-06T02:50:00Z",
-        "note": "TV 2 har norsk toppseries rettigheter 2026/27 — alle kamper på TV 2 Play (authority.json handball:elkjop-ligaen)."
-      }
-    },
-    "summary": "Kristiansand TH møter Kolstad i Elkjøp-ligaen (øverste norske herrehåndball). Kolstad er tracked katalog-klubb.\n\nNorsk visning: TV 2 Play (alle seriekamper). Håndball har ingen statisk fetcher → research håndboarder runde for runde.",
-    "id": "9980803f1a9c"
-  },
-  {
-    "sport": "handball",
-    "tournament": "Elkjøp-ligaen",
-    "title": "Kolstad – Bergsøy",
-    "time": "2026-12-12T19:00:00Z",
-    "endTime": null,
-    "venue": "Trondheim Spektrum",
-    "norwegian": true,
-    "homeTeam": "Kolstad",
-    "awayTeam": "Bergsøy",
-    "norwegianPlayers": [],
-    "participants": [],
-    "streaming": [
-      {
-        "platform": "TV 2 Play",
-        "url": "https://play.tv2.no",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-06T02:50:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier1",
-      "catalog.json#tier2.teams",
-      "https://www.betexplorer.com/handball/team/kolstad/rTWbl2mC/fixtures/"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "handballforbundet",
-        "url": "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-06T02:50:00Z",
-        "note": "betexplorer Kolstad-terminliste: tid i CET (UTC+1 i desember). Uavhengig write-time fact-check confirmed. Verify firmer mot handball.no-terminlisten."
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no",
-        "basis": "official",
-        "retrievedAt": "2026-12-06T02:50:00Z",
-        "note": "TV 2 har norsk toppseries rettigheter 2026/27 — alle kamper på TV 2 Play (authority.json handball:elkjop-ligaen)."
-      }
-    },
-    "summary": "Kolstad møter Bergsøy i Elkjøp-ligaen (øverste norske herrehåndball). Kolstad er tracked katalog-klubb.\n\nNorsk visning: TV 2 Play (alle seriekamper). Håndball har ingen statisk fetcher → research håndboarder runde for runde.",
-    "id": "a5381af7e211"
+    "id": "210826c50ee4",
+    "homeTeamEntityId": "hull-city",
+    "awayTeamEntityId": "tottenham-hotspur"
   },
   {
     "sport": "handball",
@@ -5012,7 +5398,7 @@
     "streaming": [
       {
         "platform": "TV 2 Play",
-        "url": "https://play.tv2.no",
+        "url": "https://play.tv2.no/sport",
         "urlKind": "landing"
       }
     ],
@@ -5041,50 +5427,7 @@
       }
     },
     "summary": "Runar Sandefjord møter Kolstad i Elkjøp-ligaen (øverste norske herrehåndball). Kolstad er tracked katalog-klubb.\n\nNorsk visning: TV 2 Play (alle seriekamper). Håndball har ingen statisk fetcher → research håndboarder runde for runde.",
-    "id": "40702c5b9fc6"
-  },
-  {
-    "sport": "nordic",
-    "tournament": "FIS verdenscup kombinert — Trondheim",
-    "title": "Gundersen 10 km (menn)",
-    "time": "2026-12-06T12:50:00Z",
-    "endTime": "2026-12-06T13:40:00Z",
-    "venue": "Granåsen, Trondheim",
-    "norwegian": true,
-    "norwegianPlayers": [],
-    "participants": [],
-    "streaming": [
-      {
-        "platform": "NRK",
-        "url": "https://tv.nrk.no/direkte",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-06T02:50:00Z",
-    "confidence": "high",
-    "evidence": [
-      "catalog.json#tier1",
-      "https://wctrondheim.no/program/",
-      "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://wctrondheim.no/program/",
-        "basis": "primary",
-        "retrievedAt": "2026-12-06T02:50:00Z",
-        "note": "Arrangørens (wctrondheim.no) program: søn. 6. des hopp stor bakke 09:30, 10 km Gundersen langrenn 13:50 CET (12:50 UTC). TV-guide (tvkampen) + etusuora enige på 13:50. Uavhengig write-time fact-check confirmed. Tiden er langrennsdelen (avgjørelsen)."
-      },
-      "streaming": {
-        "sourceId": "nrk",
-        "url": "https://tv.nrk.no/direkte",
-        "basis": "official",
-        "retrievedAt": "2026-12-06T02:50:00Z",
-        "note": "NRK har norsk FIS verdenscup-rettighet (hjemmerenn Granåsen); samme helg/arena som langrennsrennene som sendes på NRK."
-      }
-    },
-    "summary": "Herrenes individuelle Gundersen i kombinert på hjemmebane i Granåsen — hopp fra stor bakke kl. 09.30, deretter 10 km langrenn kl. 13.50 (norsk tid) som avgjør rennet.\n\nAvslutningsdagen av World Cup Trondheim (3.–6. des), på samme Granåsen-helg som langrennsrennene.\n\nNorsk visning: NRK (direkte). Verify låser eksakte tider.",
-    "id": "391cd26020ac"
+    "id": "40702c5b9fc6",
+    "awayTeamEntityId": "kolstad-handball"
   }
 ]
