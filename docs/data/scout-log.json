@@ -337,5 +337,14 @@
     "verdict": "quiet",
     "reason": "RSS (55 items, 13:59 UTC Dec 5): live Premier League matches Chelsea v Liverpool / Man Utd v Coventry (man utd fans blocking team departure—operational/protest issue, NOT a schedule/time/venue change; match still at scheduled time 15:00 UTC), cross-country sprint results (Klæbo lost to Heggen—past results), ski jumping results (Midtskogen won), biathlon results (Hochfilzen, Karoline Knotten), F1 Abu Dhabi practice (on schedule), cycling transfers (Kuss/Gelders—personnel, no events)—all past results, operational news, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements. Coverage gaps (3 tracked-claims, 1 anomaly): Casper Ruud (tennis, Dec 20), Elkjøp-ligaen (handball, Dec 20), NM-sluttspillet (handball, Dec 28)—all far-future imminent=false. Cycling empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 5 UTC): 0/2 before this run.",
     "signals": []
+  },
+  {
+    "runAt": "2026-12-06T14:40:56.241Z",
+    "verdict": "escalate",
+    "reason": "F1 coverage contract-breach (imminent=true, high severity, in-season): board has 0 F1 events, contract promises ≥1 within 35 days. Magnus Carlsen (chess, tracked entity, imminent=today): claimed board coverage but zero event. RSS (39 items, 14:09 UTC Dec 6): all past results & analysis (Newcastle v Sunderland PL live, various finalized matches, transfer gossip, biathlon/skiing/cycling results, women's World Cup, injuries without schedule impact), no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints. Escalation cap Dec 6 UTC: 0/2 before this run.",
+    "signals": [
+      "contract-breach-formula1-imminent: 0 of ≥1 expected events within 35 days (high severity, in-season)",
+      "Magnus Carlsen (chess): tracked-claim gap, imminent 2026-12-06 (today), no board event"
+    ]
   }
 ]
