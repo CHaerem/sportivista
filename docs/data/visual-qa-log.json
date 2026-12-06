@@ -1,14 +1,23 @@
 {
-  "checkedAt": "2026-12-05T16:48:45Z",
+  "checkedAt": "2026-12-06T16:54:42Z",
   "widths": [375, 393, 900],
-  "verdict": "pass",
-  "findings": [],
+  "verdict": "issues",
+  "findings": [
+    {
+      "width": 375,
+      "area": "agenda row — Bundesliga, 18:30 'Borussia Mönchengladbach – Eintracht Frankfurt'",
+      "issue": "The club name 'Mönchengladbach' breaks mid-word across lines ('Mönchengladbac' / 'h') instead of wrapping at a word boundary. Confirmed this is width-specific: at 393px and 900px the same row wraps cleanly after 'Mönchengladbach' with no broken word. No information is hidden (both fragments are readable), but it reads as broken/sloppy and violates the calm, scannable bar at the narrowest supported width (iPhone SE class).",
+      "severity": "medium"
+    }
+  ],
   "notes": [
-    "No horizontal scroll or overflow at any width (confirmed both visually and mechanically — scrollWidth === clientWidth at 375px). Long fixture names wrap onto a second line rather than truncating — e.g. 'Manchester United – Coventry City', '1. FC Union Berlin – Hamburg SV' read in full at 375px; Norwegian sides (Aalesund – Bodø/Glimt, KFUM Oslo – Fredrikstad, Norge – Sveits) are never hidden.",
-    "Every channel spotted is Norwegian — Viaplay, Viaplay +1, TV 2 Play, TV 2 / TV 2 Play, lichess (free/direct) for the chess round. Searched the full rendered page text for ESPN/FOX/Sky/BT Sport/beIN — no matches anywhere.",
-    "Flags/crests render as real icons on every row checked in the live viewport (Norway flag for Nedbank Golf Challenge, club crests for Monza–Como, Union Berlin–Hamburg). Crest <img>s further down the page report naturalWidth 0 only because they're native lazy-loaded and not yet scrolled into view — not broken images (full-page screenshots show them rendering fine once visible).",
-    "The floating 'Assistent' button sits over a mid-agenda row at 900px and glyph-collapses correctly at ≤460px; verified by bounding-rect at 375px after scrolling to the true page bottom that it sits BELOW the last agenda/footer content ('AI-budsjett' line), never occluding it — matches the DESIGN.md-sanctioned floating-button idiom.",
-    "Footer's 'AI-budsjett: uke 14% · økt ?%' — the '?' for the session figure is the documented fallback (chrome.js) for a null session reading in usage-state.json, not a rendering bug.",
-    "Header (wordmark, date, kveldsbriefen line, theme glyph), day headings ('I DAG'/'I MORGEN'), the Uke/Nyheter toggle, 'Dette dekker vi' disclosure, 'Neste opp' (Magnus Carlsen / Gukesh Dommaraju), and the footer all render intact and aligned at 375/393/900px."
+    "No horizontal scroll/overflow at any width; no truncation that hides information anywhere checked — long names wrap onto 2-3 lines instead (e.g. 'Sunderland – Nottingham Forest', 'Borussia Mönchengladbach – Eintracht Frankfurt' at ≥393px, 'Fellesstart 5 km fri kvinner').",
+    "Every channel spotted is Norwegian or an honest placeholder: Viaplay, Viaplay +1, TV 2 Play, TV 2 / TV 2 Play, TV 2 Sport (TV 2 Play), and a faint '–' for unknown (Lecce–Sassuolo, Como–Bologna). The one non-Norwegian label, 'World Chess / FIDE (YouTube)' on the live Gukesh–Sindarov game, is the event's own official global stream, not a commercial broadcaster poaching Norwegian rights — not flagged.",
+    "Crests and flags render as real icons throughout (Everton, Newcastle, Liverpool, Villarreal, Borussia Mönchengladbach, Real Betis, Norway flag on Nedbank Golf Challenge) — no broken-image icons or empty boxes seen.",
+    "Must-see accent dots are sparse (e.g. Liverpool–Leeds, Man City–Chelsea, Málaga–Barcelona) not applied to every row — matches the 'sparingly' rule.",
+    "Footer line 'AI-budsjett: uke 17% · økt ?%' — checked against docs/data/usage-state.json (session: null) and chrome.js (`se ?? '?'`): the '?' is the documented honest-unknown fallback for a missing session reading, not a rendering bug.",
+    "Zoomed into the true bottom-right corner at 375px after scrolling to the page end: the floating 'Assistent' button sits clearly below/beside the last footer text ('· økt ?%'), never covering it — consistent with the DESIGN.md-sanctioned floating-button idiom; the one hard guarantee (never occlude the last row/footer) holds.",
+    "Single quiet column confirmed at 900px — content stays within a centered ~640px column with the Assistent button resting in the empty side margin, overlapping nothing.",
+    "Header, day headings ('I DAG'/date headings), Uka/Nyheter toggle, live-now ticker, 'Neste opp', 'Dette dekker vi'/'Merker og kilder' disclosures, and the footer all render intact and aligned at 375/393/900px."
   ]
 }
