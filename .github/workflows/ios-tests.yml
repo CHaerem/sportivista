@@ -91,7 +91,7 @@ jobs:
       # siste cache på samme Xcode-versjon — en delvis varm cache er fortsatt
       # mye bedre enn kald.
       - name: Cache DerivedData
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ios/build/ci-derived-data
           key: deriveddata-${{ runner.os }}-xcode26-${{ hashFiles('ios/**/*.swift', 'ios/project.yml') }}
