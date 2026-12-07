@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T02:58:22.335Z",
+  "generatedAt": "2026-12-07T12:41:30.808Z",
   "windowDays": 14,
   "ports": {
     "coverage": "red",
     "amendRate": "yellow",
-    "silentStops": "green",
+    "silentStops": "yellow",
     "participantStatus": "green",
     "contracts": "yellow"
   },
@@ -27,7 +27,7 @@
       "medium": 1,
       "low": 1
     },
-    "oldestGapAgeDays": 24.66,
+    "oldestGapAgeDays": 25.07,
     "escalatable": 2,
     "catalogMatched": 4,
     "auditedAt": "2026-12-06T12:55:00Z",
@@ -35,28 +35,28 @@
       {
         "interest": "Kombinert (nordic combined) — FIS verdenscup: kun DAGENS Trondheim-renn boardet; neste to VC-helger Val di Fiemme ~10.–13. des + Ramsau ~17.–20. des mangler",
         "severity": "high",
-        "ageDays": 2.92,
+        "ageDays": 3.32,
         "recurrences": 2,
         "catalogMatched": true
       },
       {
         "interest": "Fotball — Brann (tracked team) UEFA Conference League MD6 BORTE mot KAA Gent tor. 17. des 21.00 CET ikke på tavla",
         "severity": "high",
-        "ageDays": 0.59,
+        "ageDays": 0.99,
         "recurrences": 0,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — NM-cupen FINALE menn (Oslo Spektrum 28. des) innenfor horisonten",
         "severity": "medium",
-        "ageDays": 24.66,
+        "ageDays": 25.07,
         "recurrences": 22,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — EHF EURO 2026 kvinner: mellomrunden (Norge) ~10.–16. des bak tavlas horisont-kant",
         "severity": "low",
-        "ageDays": 18.56,
+        "ageDays": 18.97,
         "recurrences": 17,
         "catalogMatched": true
       }
@@ -167,15 +167,21 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-07T02:58:17.737Z",
+    "buildCheckedAt": "2026-12-07T12:41:25.657Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-06T22:15:02.892Z",
-    "manifestAgeHours": 4.72,
-    "staleFiles": []
+    "manifestGeneratedAt": "2026-12-07T02:58:23.743Z",
+    "manifestAgeHours": 9.72,
+    "staleFiles": [
+      {
+        "file": "tracked.json",
+        "sourceLastUpdated": "2026-12-06T02:55:00Z",
+        "ageHours": 33.78
+      }
+    ]
   },
   "participantStatus": {
     "checkedAt": "2026-12-06T14:38:12.619Z",
-    "verifyAgeHours": 12.34,
+    "verifyAgeHours": 22.06,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -192,6 +198,6 @@
         "horizonDays": 35
       }
     ],
-    "generatedAt": "2026-12-07T02:58:22.331Z"
+    "generatedAt": "2026-12-07T12:41:30.807Z"
   }
 }
