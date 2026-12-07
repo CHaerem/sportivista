@@ -1,7 +1,7 @@
 {
 	"runAt": "2026-12-07T20:40:00Z",
 	"action": "opened-pr",
-	"pr": null,
+	"pr": "https://github.com/CHaerem/sportivista/pull/495",
 	"proposal": "Remove month 12 from the f1:world-championship contract in scripts/config/authority.json (months 3–12 → 3–11) + rewrite the note. The F1 season ENDS with the Abu Dhabi finale in early December (2026: Sunday 6 Dec), then no GP until March — but `months` are whole calendar months, so keeping December in-season made the dead tail of the month (after the finale → New Year) fire a FALSE HIGH contract breach (upcoming 0, status 'breached') every static-pipeline run, even though coverage was correct and complete (season over, nothing to board). The fix makes December off-season for the contract; the early-December finale is a ragged season edge filled on cadence by research/coverage-gaps (and still floored by the 35-day horizon from November — the finale sits inside the horizon all November), exactly as alpine/biathlon/cross-country already keep their season openers and March finales outside `months`, and as tennis/PGA/Eliteserien/PL model documented legitimate pauses. Pure config-note change: no new machinery, matches the established 'sharpen what exists' bias.",
 	"evidence": [
 		"docs/data/coverage-contracts.json (generatedAt 2026-12-07T16:38Z) shows f1:world-championship status 'breached' (inSeason true, upcoming 0) and lists it in the top-level `breached` array — the ONLY breached contract. The other eight are 'met' or correctly 'off-season'.",
