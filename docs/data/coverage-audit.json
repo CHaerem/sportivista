@@ -1,41 +1,41 @@
 {
-  "auditedAt": "2026-12-06T12:55:00Z",
+  "auditedAt": "2026-12-07T13:05:00Z",
   "horizonDays": 28,
   "gaps": [
     {
-      "interest": "Kombinert (nordic combined) — FIS verdenscup: kun DAGENS Trondheim-renn boardet; neste to VC-helger Val di Fiemme ~10.–13. des + Ramsau ~17.–20. des mangler",
-      "whatsMissing": "Tavla har nøyaktig ÉN kommende kombinert-event: 'Gundersen 10 km (menn)' i Trondheim i dag (6. des). Trondheim-helgen (3.–6. des) avsluttes dermed, men de to neste verdenscup-stoppene innen horisont er IKKE boardet: Val di Fiemme (ITA) ~10.–13. des (IMMINENT, ~4–7 d ut) og Ramsau am Dachstein (AUT) ~17.–20. des. Begge har menn + kvinner (fire individuelle renn hver helg). Norske storfavoritter: Ida Marie Hagen, Mari Leinan Lund, Gyda Westvold Hansen.",
-      "why": "Pass A (imminent). 'nordic' (kombinert) er catalog-tier1 (wholesale) men har INGEN statisk fetcher OG INGEN authority.json contract-blokk → ingen mekanisk floor. Gårsdagens deep-eskalering boardet de tre FIS/IBU-grenene MED kontrakt (alpint/skiskyting/langrenn) + hopp på kadens — og la inn ett enkelt kombinert-renn i dag, men ikke de neste helgene. De andre grenene ER boardet for 11.–13. des-helgen (alpint Val d'Isère, langrenn Davos, skiskyting Le Grand-Bornand, hopp Titisee) mens kombinert i Val di Fiemme SAMME helg mangler — den ene vintergrenen uten floor faller fortsatt gjennom etter første renn. Web-bekreftet 06.12 mot dolomiti.it (Val di Fiemme 11.–13.) + allsportdb/etusuora (10.–13.) og steiermark.com (Ramsau 18.–19.) + snowtrex/allsportdb (17.–20.).",
+      "interest": "Håndball — KVINNENES EHF EURO 2026 Norge (regjerende europamester): HELE mellomrunden + sluttspillet mangler på tavla",
+      "whatsMissing": "Tavla har KUN Norges siste gruppekamp (Nord-Makedonia–Norge 8. des). Norge er videre til mellomrunden (slo Romania 26–24 4. des + sikret avansement iflg. TV 2). Mellomrunden (gruppe A/B/C i Cluj-Napoca, BT Arena) spilles KAMPDAGER 10., 12., 14. og 15. des — tre norske mellomrundekamper, alle innen horisont og alle IMMINENT (første 10. des, ~3 d ut) — pluss semifinaler 18. des (Katowice) + finale/bronse 20. des. INGEN av disse er boardet. Norges mellomrunde-MOTSTANDERE pinnes først når gruppe A/B/C er ferdigspilt (etter 8. des), men kampdager + arena (Cluj) + Norges deltakelse er bekreftet nå.",
+      "why": "Pass A/B. Håndball er catalog-tier1 (wholesale) men har INGEN statisk fetcher OG ingen authority.json contract-blokk → all håndball håndboardes av research. Norges EM-kamper er primetime-TV i Norge (NRK/TV3/Viaplay). Dette er presist recall-svikten vi finnes for å hindre: regjerende europamesters knockout-kamper i et pågående EM mangler helt. To uavhengige kilder: EHFs offisielle kampoppsett (mellomrunde 10.–15. des, semi 18., finale 20. — ehfeuro.eurohandball.com) + norsk presse (TV 2 'Norge knuste Sveits: Sikret avansement'). vg.no/tv2.no/handball.no alle reliabilitet 1.0.",
       "corroboration": [
-        "https://www.dolomiti.it/en/fiemme/events/nordic-combined-world-cup-val-di-fiemme",
-        "https://www.snowtrex.co.uk/magazine/event/nordic-combined-world-cup/",
-        "https://www.steiermark.com/en/Schladming-Dachstein/Vacation-planning/Events/FIS-World-Cup-Ramsau-am-Dachstein_ed_87811925"
+        "https://ehfeuro.eurohandball.com/news/en/womens-ehf-euro-2026-when-and-where-are-the-games/",
+        "https://tickets.eurohandball.com/women2026/schedule",
+        "https://www.tv2.no/a/19508107"
       ],
-      "suggestedSource": "https://www.fis-ski.com/nordic-combined/",
+      "suggestedSource": "https://ehfeuro.eurohandball.com/women/",
       "severity": "high",
-      "firstSeen": "2026-12-04T05:00:00Z",
-      "recurrences": 2,
-      "severityBumpedFor": "imminent-pass: tier1-wholesale-gren (kombinert) der KUN dagens renn er boardet mens neste VC-helg (Val di Fiemme ~10.–13. des) er imminent og de andre vintergrenene ER boardet samme helg. Eneste vintergren uten floor → faller gjennom etter første renn. Holdes high.",
-      "note": "Carry-forward 05.12→06.12 (recurrences 1→2). DELVIS LØST siden i går: i går var tavla HELT tom for kombinert; nå er dagens Trondheim-renn boardet. GJENSTÅR: Val di Fiemme ~10.–13. des (imminent) + Ramsau ~17.–20. des. Datoene spriker litt mellom kilder (Val di Fiemme 10.–13. vs 11.–13.; Ramsau 17.–20. vs 18.–19.) → research boarder helgene nå, verify pinner eksakt renn-tid/program mot FIS. Kanal: trolig delt NRK/Viaplay — verify bekrefter. STRUKTURELT: kombinert mangler authority.json contract-blokk HELT (se sourceIssue)."
+      "firstSeen": "2026-11-18T13:30:00Z",
+      "recurrences": 18,
+      "severityBumpedFor": "low→high: mellomrunden er NÅ imminent (start 10. des, ~3 d ut) og Norges avansement er bekreftet. I går holdt jeg den low fordi paringene ikke var satt før gruppespillet (8. des) — men kampdager + arena + Norges deltakelse er bekreftet, så slotene er boardbare nå (motstander TBD, verify pinner). Nøyaktig overgangen jeg varslet i går ('forvent at dette blir medium/high neste kjøring hvis fortsatt tomt').",
+      "note": "Carry-forward 06.12→07.12 (recurrences 17→18). Research bør boarde Norges TRE mellomrundekamper (10., 12., 14./15. des, Cluj-Napoca BT Arena) NÅ med motstander 'avgjøres etter gruppespill 8. des' + semi 18. des (Katowice) + finale 20. des hvis Norge når dit. Kanal tradisjonelt delt TV3/Viaplay + NRK/TV 2 — verify bekrefter per kamp. Grunnlag: Norge i gruppe B (Cluj) m/Romania/Sveits/Nord-Makedonia; mellomrunde gruppe A+B+C spilles i Cluj."
     },
     {
-      "interest": "Fotball — Brann (tracked team) UEFA Conference League MD6 BORTE mot KAA Gent tor. 17. des 21.00 CET ikke på tavla",
-      "whatsMissing": "Gårsdagens MD5-hull (Brann–Braga 10. des) er nå LØST (boardet som ai-research 10.12 17.45). Men MD6 Gent–Brann (Planet Group Arena, Gent) tor. 17. des kl. 21.00 CET (20.00 UTC) mangler — Branns siste og avgjørende league-phase-kamp, ~11 d ut (horisont, boardbar nå).",
-      "why": "Pass A/B + tracked team. Brann er tracked.team (football); Conference League er i catalog.tier2.tournaments. ESPN-fetcheren leverer IKKE uefa.conference-endepunktet (strukturell sourceIssue), så alle ECL-runder håndboardes av research — MD5 falt gjennom i går (nå fikset), MD6 har samme strukturelle årsak. Web-bekreftet 06.12 mot sportscafe (Gent vs Brann 17.12.2026) + foresportia (Gent–Brann MD6 2026-12-17) + t-online liveticker (KAA Gent–Brann 17.12.2026 21.00). uefa.com reliabilitet 1.0 (47 sjekker).",
+      "interest": "Kombinert (nordic combined) — FIS verdenscup: Val di Fiemme-helgen (11.–13. des) NÅ boardet; neste VC-stopp Ramsau am Dachstein ~17.–20. des (renn 18.–19.) mangler",
+      "whatsMissing": "Gårsdagens høy-gap er DELVIS løst: tavla har nå fem kombinert-renn i Val di Fiemme 11.–13. des (Individuell Compact 11., Gundersen 12., Lagkonkurranse mixed 13.). GJENSTÅR: neste verdenscup-stopp Ramsau am Dachstein (AUT), fire individuelle renn (menn + kvinner) 18.–19. des (bredere vindu 17.–20. iflg. snowtrex/allsportdb). ~11–12 d ut, innen horisont men ikke imminent.",
+      "why": "Pass A/B. 'nordic' (kombinert) er catalog-tier1 (wholesale) men har INGEN statisk fetcher OG INGEN authority.json contract-blokk → ingen mekanisk floor; eneste vintergren (sammen med hopp) uten garantert gulv. Den faller gjennom helg-for-helg så snart research ikke treffer kadensen. Web-bekreftet 07.12: steiermark.com (Ramsau 18.–19. des, fire individuelle renn) + snowtrex/allsportdb (17.–20. des).",
       "corroboration": [
-        "https://www.foresportia.com/en/prediction/conference-league/gent-brann-2026-12-17/",
-        "https://sportscafe.in/football/live/international/uefa-europa-conference-league/gen-vs-bra-6903803/match-details"
+        "https://www.steiermark.com/en/Schladming-Dachstein/Vacation-planning/Events/FIS-World-Cup-Ramsau-am-Dachstein_ed_87811925",
+        "https://www.snowtrex.co.uk/magazine/event/nordic-combined-world-cup/"
       ],
-      "suggestedSource": "https://www.uefa.com/uefaconferenceleague/clubs/52770--brann/matches/",
-      "severity": "high",
-      "firstSeen": "2026-12-06T12:55:00Z",
-      "recurrences": 0,
-      "note": "NY (MD5-forgjengeren er løst). Research bør boarde Gent–Brann 17. des NÅ (mal finnes: Brann–Braga MD5, Viaplay for ECL i Norge). Verify låser eksakt avspark mot uefa.com (kildene gir 21.00 CET / 20.00 UTC). Samme strukturelle ESPN-blindsone som MD5 — en varig fiks (ESPN uefa.conference-endepunkt eller ECL-kontrakt for tracked norske lag) ville lukket runde-for-runde-missen."
+      "suggestedSource": "https://www.fis-ski.com/nordic-combined/",
+      "severity": "medium",
+      "firstSeen": "2026-12-04T05:00:00Z",
+      "recurrences": 3,
+      "note": "Carry-forward 06.12→07.12 (recurrences 2→3). NEDGRADERT high→medium: den IMMINENTE helgen (Val di Fiemme 11.–13.) er nå boardet; kun det neste, ikke-imminente stoppet (Ramsau ~18.–19. des) gjenstår. IKKE bumpet trass recurrences>=3 — gapet ble DELVIS adressert (ikke 'unaddressed'). Research boarder Ramsau-helgen; verify pinner eksakt renn-tid/program mot FIS. STRUKTURELT: kombinert (+ hopp) mangler contract-blokk HELT (se sourceIssue, carry-forward high)."
     },
     {
       "interest": "Håndball — NM-cupen FINALE menn (Oslo Spektrum 28. des) innenfor horisonten",
-      "whatsMissing": "NM-finalene returnerer til Oslo Spektrum 28. des 2026 (fire finaler: junior + senior kvinner/menn). Seniorfinalen(e) står ikke på tavla; tavlas håndball stopper 17. des (Runar–Kolstad). ~22 d ut, innenfor 28-d-horisonten. Finalistene/rekkefølgen fastsettes når lagene er klare.",
-      "why": "Pass B / sesong-oppfølger. En bekreftet navngitt finaledag med venue + dato (Oslo Spektrum, 28. des — bekreftet 05.12 mot VisitOslo + handball.no) er et reelt, dekket event innenfor horisonten. coverage-gaps' tracked-claim 'NM-sluttspillet håndball menn 2026/27 (Final 4)' (claimedDate 2026-12-28) bekrefter mekanisk samme hull.",
+      "whatsMissing": "NM-finalene returnerer til Oslo Spektrum 28. des 2026 (fire finaler: junior + senior kvinner/menn). Seniorfinalen(e) står ikke på tavla; tavlas håndball stopper 17. des (Runar–Kolstad). ~21 d ut, innenfor horisont. Finalistene/rekkefølgen fastsettes når lagene er klare.",
+      "why": "Pass B / sesong-oppfølger. En bekreftet navngitt finaledag med venue + dato (Oslo Spektrum, 28. des) er et reelt, dekket event innenfor horisonten. coverage-gaps' tracked-claim 'NM-sluttspillet håndball menn 2026/27 (Final 4)' (claimedDate 2026-12-28) bekrefter mekanisk samme hull.",
       "corroboration": [
         "https://www.visitoslo.com/no/event/nm-finals-2026",
         "https://www.handball.no/nyheter/2026/10/nm-finalene-returnerer-til-oslo-spektrum/"
@@ -43,46 +43,39 @@
       "suggestedSource": "https://www.handball.no/",
       "severity": "medium",
       "firstSeen": "2026-11-12T11:05:00Z",
-      "recurrences": 22,
-      "severityBumpedFor": "recall-exhaustion (recurrences 22): en bekreftet navngitt finaledag (dato + venue kjent) godt innenfor horisonten er boardbar nå selv uten festet klokkeslett/finalister. Holdes medium.",
-      "note": "Carry-forward 05.12→06.12 (recurrences 21→22). Research bør boarde nå (dato 28. des + Oslo Spektrum kjent); verify refiner avkast-tid, finalister og kanal (tradisjonelt TV 2 Direkte / play.tv2.no; MyGame har NM t.o.m. semi). Board dag/venue, la verify sette lagene."
-    },
-    {
-      "interest": "Håndball — EHF EURO 2026 kvinner: mellomrunden (Norge) ~10.–16. des bak tavlas horisont-kant",
-      "whatsMissing": "Tavla har Norges gjenværende gruppekamper (Sveits 6., Nord-Makedonia 8. des — innen horisont) men STOPPER der. Norge (regjerende europamester, toppseedet) går nær sikkert videre til mellomrunden ~10.–16. des — innen 28-d-horisont men ikke boardet.",
-      "why": "Pass B / sesong-oppfølger. Mellomrunde-PARINGENE avhenger av gruppesluttstillingen (ikke endelig før 8. des), så de kan ikke pinnes firmt ennå → low. Fra og med ~9. des blir kampene boardbare.",
-      "corroboration": [
-        "https://ehfeuro.eurohandball.com/news/en/ehf-confirms-throw-off-times-for-women-s-ehf-euro-2026/"
-      ],
-      "suggestedSource": "https://ehfeuro.eurohandball.com/",
-      "severity": "low",
-      "firstSeen": "2026-11-18T13:30:00Z",
-      "recurrences": 17,
-      "note": "Carry-forward 05.12→06.12 (recurrences 16→17). BEVISST IKKE bumpet trass recurrences>=3: paringene fastsettes ikke før gruppespillet er ferdig 8. des → et mekanisk fyllbart hull finnes ikke ennå. Fra og med ~9. des blir mellomrunde-kampene boardbare → forvent at dette blir medium/high neste kjøring hvis fortsatt tomt. Kanal: delt TV3/Viaplay + TV 2/TV 2 Play."
+      "recurrences": 23,
+      "severityBumpedFor": "recall-exhaustion (recurrences 23): en bekreftet navngitt finaledag (dato + venue kjent) godt innenfor horisonten er boardbar nå selv uten festet klokkeslett/finalister. Holdes medium.",
+      "note": "Carry-forward 06.12→07.12 (recurrences 22→23). Research bør boarde nå (dato 28. des + Oslo Spektrum kjent); verify refiner avkast-tid, finalister og kanal (tradisjonelt TV 2 Direkte / play.tv2.no; MyGame har NM t.o.m. semi). Board dag/venue, la verify sette lagene."
     }
   ],
   "sourceIssues": [
     {
-      "source": "Statisk pipeline — INGEN wholesale vintersport-fetcher + MANGLENDE kontrakt-floor for KOMBINERT og HOPP (STRUKTURELT, ROT-ÅRSAK)",
-      "issue": "De tre vintergrenene MED authority.json contract-blokk (alpint/skiskyting/langrenn) rapporterer status 'met' (alle boardet gjennom 11.–13. des-helgen). MEN: 'nordic' (kombinert) har INGEN contract-blokk → KUN dagens Trondheim-renn boardet, neste VC-helg (Val di Fiemme ~10.–13. des) imminent og usynlig; ski jumping har heller INGEN contract-blokk og boardes kun på kadens (3 renn nå, ikke garantert). En wholesale vintergren uten mekanisk floor er usynlig til en agent tilfeldigvis treffer kadensen.",
-      "impact": "Argument (HIGH) for NYE authority.json contract-blokker for nordic-combined:world-cup OG ski-jumping:world-cup (begge mangler floor; samme des–feb-kjernesesong-mønster som de tre eksisterende), ELLER en FIS-fetcher. Kontraktene BEVISTE verdien 05.12 (de fyrte → ble boardet); kombinert manglet signalet og falt gjennom igjen i dag etter første renn. Self-repair/improve-sak.",
+      "source": "authority.json f1:world-championship contract-blokk — MISKALIBRERT months (FALSKT BRUDD, ROT-ÅRSAK for coverage-gaps HIGH i dag)",
+      "issue": "coverage-gaps + coverage-contracts melder f1:world-championship som 'breached' (0 av min 1 innen 35 d, status high). Dette er et FALSKT brudd: 2026-sesongen avsluttet med Abu Dhabi GP SØNDAG 6. DES (Yas Marina) — web-bekreftet 07.12 mot formula1.com/gulfnews. Fra 7. des er sesongen over til mars 2027, så tavla er KORREKT tom. Kontraktens months inkluderer 12, men F1-sesongen slutter første søndag i desember → kontrakten fyrer brudd hver kjøring gjennom resten av desember mens dekningen er komplett. Nøyaktig 'en legitim sesongpause months-lista ikke fanget', som schemaet advarer mot (falskt brudd koster agent-triage + G2-støy).",
+      "impact": "Argument (HIGH) for self-repair/improve: FJERN måned 12 fra f1:world-championship.months (den ragged sesongfinalen tidlig des fylles på kadens av research/coverage-gaps som de andre sesongkantene), ELLER legg til et breaks-vindu ~7. des→slutten av feb. Uten fiks re-fyrer dette HIGH-bruddet hver kjøring gjennom desember. IKKE eskalert som gap (ikke et reelt dekningshull).",
       "severity": "high"
     },
     {
-      "source": "ESPN-fetcheren — INGEN Europa League / Conference League-endepunkt (STRUKTURELT, carry-forward — ny konkret miss)",
-      "issue": "ESPN-fetcheren leverer Champions League wholesale som static (MD 8.–9. des boardet korrekt), men uefa.europa + uefa.conference hentes fortsatt IKKE → alle EL/ECL-runder håndboardes av research. MD5 Brann–Braga (10. des) ble fikset etter gårsdagens eskalering, men MD6 Gent–Brann (17. des) har falt gjennom med samme årsak.",
-      "impact": "Argument (MEDIUM) for at ESPN-fetcheren får uefa.europa + uefa.conference-endepunktene, ELLER authority.json contract-blokker for EL/ECL (minst for tracked norske lag som Brann). Runde-for-runde-missen gjentar seg hver MD Brann ikke boardes manuelt. Self-repair/improve-sak.",
-      "severity": "medium"
+      "source": "Statisk pipeline — MANGLENDE authority.json contract-floor for KOMBINERT og HOPP (STRUKTURELT, carry-forward high)",
+      "issue": "De tre vintergrenene MED contract-blokk (alpint/skiskyting/langrenn) rapporterer 'met' (boardet gjennom 11.–13. des-helgen). MEN 'nordic' (kombinert) + ski jumping har INGEN contract-blokk → ingen mekanisk floor. Kombinert-helgen Val di Fiemme ble boardet i tide denne gang (gårsdagens eskalering), men neste stopp (Ramsau ~18.–19. des) står igjen usynlig til en agent tilfeldigvis treffer kadensen.",
+      "impact": "Argument (HIGH) for NYE authority.json contract-blokker for nordic-combined:world-cup OG ski-jumping:world-cup (begge mangler floor; samme des–feb-kjernesesong-mønster som de tre eksisterende FIS-kontraktene). Kontraktene BEVISTE verdien 05.–06.12 (de fyrte → ble boardet). Self-repair/improve-sak.",
+      "severity": "high"
     },
     {
-      "source": "Statisk pipeline — ingen wholesale håndball-fetcher (STRUKTURELT, carry-forward — mindre akutt denne kjøringen)",
-      "issue": "Håndball er catalog-tier1 (wholesale) men har INGEN statisk fetcher OG ingen authority.json contract-blokk → ALL håndball håndboardes runde-for-runde av research. DENNE kjøringen er tracked Kolstad sine Elkjøp-kamper boardet (Kristiansand TH 6., Bergsøy 12., Runar 17. des) — gårsdagens recurrences-19 domestisk-hull er dermed løst. Men dekningen avhenger fortsatt av at research treffer kadensen hver runde; EHF CL-mellomrunden (nytt 2026/27-format, 18./19. nov → tidlig mars) kan inneholde Kolstad-kamper i des som jeg IKKE kunne bekrefte mekanisk i dag (ingen bekreftet Kolstad-fixture-liste funnet).",
-      "impact": "Argument (MEDIUM) for en handball.no/eurohandball-fetcher ELLER authority.json contract-blokker for Elkjøp-ligaen (menn + kvinner) + EHF CL + NM-cupen. handball.no reliabilitet 1.0 (22 sjekker) → en fetcher ville vært høy-tillit. Self-repair/improve-sak.",
+      "source": "Statisk pipeline — ingen wholesale håndball-fetcher + ingen contract-floor (STRUKTURELT, carry-forward)",
+      "issue": "Håndball er catalog-tier1 (wholesale) men har INGEN statisk fetcher OG ingen authority.json contract-blokk → ALL håndball håndboardes runde-for-runde av research. I dag er KVINNENES EHF EURO mellomrunde + sluttspill (Norge, regjerende mester) usynlig (se HIGH-gap) + NM-finalen 28. des (medium-gap). Et contract-floor eller en fetcher ville gjort disse mekanisk synlige.",
+      "impact": "Argument (MEDIUM→HIGH) for en handball.no/eurohandball-fetcher ELLER authority.json contract-blokker for Elkjøp-ligaen (menn+kvinner) + EHF CL + mesterskap (EHF EURO/IHF VM) + NM-cupen. handball.no + tv2.no + vg.no alle reliabilitet 1.0 → høy-tillit-fetcher mulig. Self-repair/improve-sak. Oppgradert denne kjøringen fordi et Norge-EM-hull (høy severity) nå demonstrerer kostnaden konkret.",
+      "severity": "high"
+    },
+    {
+      "source": "ESPN-fetcheren — INGEN Europa League / Conference League-endepunkt (STRUKTURELT, carry-forward — mindre akutt i dag)",
+      "issue": "ESPN-fetcheren leverer Champions League wholesale som static (MD 8.–9. des boardet korrekt), men uefa.europa + uefa.conference hentes fortsatt IKKE → alle EL/ECL-runder håndboardes av research. DENNE kjøringen er BÅDE Brann ECL MD5 (Braga 10. des) OG MD6 (Gent 17. des) boardet (ai-research) — gårsdagens MD6-hull er løst. Men hvert MD avhenger fortsatt av at research treffer kadensen.",
+      "impact": "Argument (MEDIUM) for at ESPN-fetcheren får uefa.europa + uefa.conference-endepunktene, ELLER authority.json contract-blokker for EL/ECL (minst for tracked norske lag som Brann). Self-repair/improve-sak.",
       "severity": "medium"
     },
     {
       "source": "esports.json (Liquipedia CS2-fetcher) — parser fortsatt 0 kamper (carry-forward)",
-      "issue": "esports.json er fersk (lastUpdated 06.12 11:14Z), INGEN _retained-stempel. _fetchMetadata viser liquipedia.parsedMatches:0, focusMatches:0 → fetcheren KJØRER men Liquipedia:Matches gir null parsede kamper. Sannsynlig ødelagt parse (gzip/Accept-Encoding-dekompresjon eller sidestruktur-endring). Gapet (CS2 PGL Major-sluttspill) er dekket av research (kvartfinaler 10.–11., semi 12., finale 13. des boardet).",
+      "issue": "esports.json: _fetchMetadata viser liquipedia.parsedMatches:0, focusMatches:0 → fetcheren KJØRER men Liquipedia:Matches gir null parsede kamper. Sannsynlig ødelagt parse (gzip/Accept-Encoding-dekompresjon eller sidestruktur-endring). Gapet (CS2 PGL Major-sluttspill) er dekket av research (kvartfinaler 10.–11., semi 12., finale 13. des boardet).",
       "impact": "Argument (MEDIUM) for self-repair: verifiser hvorfor Liquipedia:Matches-parsen gir 0 kamper. Ingen aktiv recall-svikt (Major boardet). Self-repair-sak.",
       "severity": "medium"
     },
@@ -94,22 +87,22 @@
     }
   ],
   "coveredWell": [
-    "VINTERSPORT (FIS/IBU-kontrakter 'met'): SKISKYTING 8 renn (Hochfilzen stafetter 6. des → Le Grand-Bornand 10.–13.), LANGRENN 8 renn (Trondheim skiathlon 6. → Davos 11.–13.), ALPINT 6 renn (Beaver Creek → Val d'Isère 11.–13.), HOPP 3 renn (Wisła → Titisee 12.–13.). KOMBINERT kun dagens renn (se gap).",
-    "FOTBALL — IMMINENT KOMPLETT: 66 fotball-events innen horisont. La Liga + Serie A + Bundesliga + PL helgerunder, Champions League MD 8.–9. des (inkl. Man City–Barcelona, Bodø/Glimt–Lens, Viking FK–Feyenoord), Eliteserien/OBOS sesongavslutning 6. des. Static (ESPN wholesale + CL) + Brann ECL MD5 (ai-research).",
-    "F1 — KOMPLETT (sesongslutt): Abu Dhabi sesongfinale 6. des boardet (static). Etter dette er sesongen over til mars 2027 → korrekt tomt. f1:world-championship-kontrakt 'met'. (Obligatorisk F1-sjekk utført: ingen GP-helg mellom nå og mars 2027.)",
-    "SJAKK — VM Gukesh–Sindarov partier 10–14 (6.–11. des) + London Chess Classic Super Rapid (Carlsen) runde 6 i dag — begge gårsdagens high-gaps nå boardet.",
+    "FOTBALL — IMMINENT KOMPLETT: 68 fotball-events innen horisont. Champions League MD 8.–9. des (Man City–Barcelona, Real Madrid–Arsenal, Bodø/Glimt–Lens, Viking FK–Feyenoord, FC Porto–Liverpool), La Liga + Serie A + Bundesliga + PL helgerunder, Eliteserien/OBOS sesongavslutning 13. des. Static (ESPN wholesale + CL). BRANN ECL MD5 (Braga 10.) OG MD6 (Gent 17. des) BEGGE boardet (ai-research) — gårsdagens MD6-hull løst.",
+    "VINTERSPORT (FIS/IBU-kontrakter 'met', 11.–13. des-helgen komplett): SKISKYTING 6 renn, LANGRENN 6 renn, ALPINT 5 renn, HOPP 2 renn, KOMBINERT 5 renn (Val di Fiemme — gårsdagens high-gap nå boardet). Neste helg (Ramsau kombinert ~18.–19.) gjenstår for grenene uten floor.",
+    "F1 — KORREKT TOMT (sesongslutt): Abu Dhabi sesongfinale 6. des kjørt. Sesongen over til mars 2027 → tavla korrekt tom. (Obligatorisk F1-sjekk utført web 07.12: ingen GP mellom nå og mars 2027. coverage-gaps' 'breach' er et FALSKT brudd pga miskalibrert kontrakt — se sourceIssue HIGH.)",
+    "SJAKK — VM Gukesh–Sindarov partier 11–14 (7.–11. des) boardet. Carlsen ingen imminent fixture innen horisont (Total Chess WC Budapest avsluttet 21. nov; neste bekreftet Norway Chess juni 2027) → korrekt fravær.",
     "CS2 — PGL Major sluttspill boardet: kvartfinaler 10.–11., semifinaler 12., finale 13. des (ai-research). (esports-fetcher parser 0, se sourceIssue — men Major dekket.)",
     "GOLF — PGA Q-School + AfrAsia Bank Mauritius Open 10. des boardet (static). DP World/PGA-kontraktene 'off-season' (korrekt).",
-    "HÅNDBALL — KVINNENES EHF EURO 2026 Norge-kamper (Sveits 6., Nord-Makedonia 8. des) + tracked KOLSTAD Elkjøp-kamper (Kristiansand TH 6., Bergsøy 12., Runar 17. des) boardet. Gårsdagens domestisk-hull (recurrences 19) løst. Mellomrunde + NM-finale gjenstår (se gaps).",
-    "TENNIS — KORREKT TOMT (Next Gen ATP Finals 8. des boardet): regulær ATP/WTA-tour sesong-slutt, tennis:tour-kontrakt 'off-season'."
+    "HÅNDBALL (domestisk) — tracked KOLSTAD Elkjøp-kamper (Bergsøy 12., Runar 17. des) boardet. GJENSTÅR: KVINNENES EHF EURO mellomrunde/sluttspill (HIGH-gap) + NM-finale 28. des (medium-gap).",
+    "TENNIS — KORREKT TOMT (Next Gen ATP Finals 9. des boardet): regulær ATP/WTA-tour sesong-slutt, tennis:tour-kontrakt 'off-season'."
   ],
   "escalated": true,
   "notes": [
-    "Kjøring 2026-12-06 (recall-audit, manuell invokasjon). STOR framgang siden 05.12: gårsdagens deep-eskalering (8 high-gaps) landet bredt — alle fire FIS/IBU-vintergrenene med kontrakt/kadens, CS2 Major-sluttspillet, begge sjakk-eventene, OG Brann ECL MD5 + tracked Kolstad domestisk håndball er nå boardet. Kontraktene alpine/biathlon/cross-country/f1/PL 'met'; ingen breached.",
-    "GJENSTÅENDE RECALL-SVIKT (2 high, 1 medium, 1 low): (1) KOMBINERT — kun dagens Trondheim-renn boardet; neste VC-helg Val di Fiemme ~10.–13. des IMMINENT + Ramsau ~17.–20. des mangler (eneste vintergren uten floor, faller gjennom etter første renn). (2) BRANN ECL MD6 Gent BORTE 17. des — tracked team, ESPN henter ikke ECL (MD5 fikset, MD6 samme årsak). → TO high-gaps → ESKALERT (escalate.request='deep', max 1/kjøring brukt). (3) NM-håndballfinale menn Oslo Spektrum 28. des (medium, recurrences 22). (4) EHF EURO kvinner mellomrunde ~10.–16. des (low, boardbar fra ~9. des).",
-    "WEB-VERIFISERT 06.12: (a) Kombinert Val di Fiemme ~10.–13. des (dolomiti.it 11.–13., allsportdb/etusuora 10.–13.) + Ramsau ~17.–20. des (steiermark 18.–19., snowtrex/allsportdb 17.–20.); begge med menn + kvinner. (b) Brann MD6: Gent–Brann tor. 17. des 21.00 CET Planet Group Arena (sportscafe/foresportia/t-online; uefa.com bekrefter MD5 10.12 18.45 Brann Stadion). (c) EHF CL menn 2026/27 nytt format: gruppespill slutt 28.–29. okt, mellomrunde 18./19. nov → tidlig mars — Kolstad i gruppe F, men ingen bekreftet des-fixture funnet (sourceIssue, ikke firmt gap).",
-    "KONTRAKT-STATUS (WP-243): coverage-contracts rapporterer NULL breached — alpine/biathlon/cross-country/f1/premier-league alle 'met'; eliteserien/golf(DP+PGA)/tennis 'off-season' (korrekt sesonghvile). MEN hopp + KOMBINERT mangler kontrakt-blokk HELT → ingen floor; kombinert falt gjennom etter første renn i dag (sourceIssue, HIGH).",
-    "KORREKTE FRAVÆR / FEIL-FLAGG (ikke gap): coverage-gaps RSS-treff Barça/Barca (Rodri–City-forhåndsomtale) = kampen ER boardet (Man City–Barcelona 8. des). Bodø/Glimt (VAR-drama AaFK) = boardet (Glimt–Lens 9. des). Rosenborg (resultat-nyhet) = ikke schedule. 'Fotball-VM i Brasil' = kvinnenes VM 2027 (langt utenfor horisont). 'European Tour' = feilmatch på Leeds/Ipswich-sak (ikke golf). Tour de France (doping-nyhet) = off-season. Håndball-EM = kvinnenes EHF EURO Norge-kamper boardet (mellomrunde = low gap). tracked-claim Ruud (AO jan 2027) = utenfor horisont. cycling file-empty = off-season (korrekt). esports parse 0 = fetcher-feil, men Major boardet.",
-    "ROT-ÅRSAKER (HIGH, carry-forward): kontraktene VIRKER — grenene med floor ble boardet så snart bruddet fyrte. Det som faller gjennom er presist (1) kombinert + hopp UTEN contract-blokk, (2) EL/ECL som ESPN ikke henter (Brann), (3) håndball uten fetcher (dekket denne runden, men kadens-avhengig). En strukturell self-repair/improve-sak per punkt ville lukket recall-klassene mekanisk i stedet for å stole på kadens."
+    "Kjøring 2026-12-07 (recall-audit). STOR framgang bekreftet siden 06.12: gårsdagens deep-eskalering landet — Val di Fiemme kombinert-helgen (11.–13. des) OG Brann ECL MD6 (Gent 17. des) er nå begge boardet. To av gårsdagens tre åpne gaps løst/delvis løst.",
+    "ÉN NY HIGH denne kjøringen: KVINNENES EHF EURO 2026 Norge — mellomrunden (10./12./14./15. des Cluj) + semi (18.) + finale (20. des) mangler HELT; tavla har kun gruppekampen 8. des. Norge (regjerende europamester) er bekreftet videre (slo Romania 26–24, sikret avansement). Dette er den dyreste recall-svikten nå: nasjonslagets EM-knockout mangler. → ESKALERT (escalate.request='deep', max 1/kjøring brukt).",
+    "WEB-VERIFISERT 07.12: (a) F1 Abu Dhabi finale søndag 6. des Yas Marina (formula1.com/gulfnews) → sesong over, F1-'breach' er falskt (miskalibrert kontrakt). (b) EHF EURO kvinner mellomrunde kampdager 10./12./14./15. des (gruppe A/B/C Cluj-Napoca), semi 18. (Katowice), finale 20. des; Norge i gruppe B, videre (ehfeuro.eurohandball.com + TV 2). Motstandere pinnes etter gruppespill 8. des. (c) Kombinert Ramsau am Dachstein renn 18.–19. des (steiermark.com), bredere vindu 17.–20. (snowtrex/allsportdb).",
+    "KONTRAKT-STATUS (WP-243): coverage-contracts melder f1:world-championship 'breached' — men dette er FALSKT (sesongslutt 6. des, kontraktens months inkluderer 12). Alpine/biathlon/cross-country/premier-league 'met'; eliteserien/golf(DP+PGA)/tennis 'off-season' (korrekt). FIKS: fjern måned 12 fra f1-kontrakten ELLER legg til breaks ~7.des→feb (sourceIssue HIGH). Hopp + kombinert mangler kontrakt-blokk HELT → ingen floor (sourceIssue HIGH, carry-forward).",
+    "KORREKTE FRAVÆR / FEIL-FLAGG (ikke gap): coverage-gaps RSS-treff Nora Mørk/Mørk ('Norge knuste Sveits: Sikret avansement') = KVINNENES EHF EURO — bekrefter HIGH-gapet (mellomrunden mangler). NAVI (b1t-intervju) = retrospektiv, ikke schedule. OBOS-ligaen ('Disse lagene er klare for OBOS') = opp/nedrykk-nyhet, sesongslutt. Nations League ('England Euro 2028 qualifying draw') = EM-kval mars 2027, ikke Nations League. Giro (Eulálio-portrett) = off-season. tracked-claim Ruud (AO 18. jan 2027) = utenfor horisont (~42 d). tracked-claim Carlsen (29. jun 2027) = utenfor horisont. cycling file-empty = off-season (korrekt). esports parse 0 = fetcher-feil, men Major boardet.",
+    "ROT-ÅRSAKER (carry-forward): recall-svikten er presist (1) håndball uten fetcher/floor (EHF EURO Norge + NM-finale) — oppgradert til HIGH sourceIssue i dag siden et Norge-EM-hull demonstrerer kostnaden, (2) kombinert + hopp uten contract-blokk (Ramsau), (3) F1-kontrakt miskalibrert (falskt brudd). En strukturell self-repair/improve-sak per punkt ville lukket recall-klassene mekanisk i stedet for å stole på kadens + eskalering."
   ]
 }
