@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:41:30.808Z",
+  "generatedAt": "2026-12-07T16:38:51.966Z",
   "windowDays": 14,
   "ports": {
     "coverage": "red",
@@ -21,43 +21,36 @@
     "coverageContracts": true
   },
   "coverage": {
-    "openGaps": 4,
+    "openGaps": 3,
     "bySeverity": {
-      "high": 2,
-      "medium": 1,
-      "low": 1
+      "high": 1,
+      "medium": 2,
+      "low": 0
     },
-    "oldestGapAgeDays": 25.07,
-    "escalatable": 2,
-    "catalogMatched": 4,
-    "auditedAt": "2026-12-06T12:55:00Z",
+    "oldestGapAgeDays": 25.23,
+    "escalatable": 3,
+    "catalogMatched": 3,
+    "auditedAt": "2026-12-07T13:05:00Z",
     "gaps": [
       {
-        "interest": "Kombinert (nordic combined) — FIS verdenscup: kun DAGENS Trondheim-renn boardet; neste to VC-helger Val di Fiemme ~10.–13. des + Ramsau ~17.–20. des mangler",
+        "interest": "Håndball — KVINNENES EHF EURO 2026 Norge (regjerende europamester): HELE mellomrunden + sluttspillet mangler på tavla",
         "severity": "high",
-        "ageDays": 3.32,
-        "recurrences": 2,
+        "ageDays": 19.13,
+        "recurrences": 18,
         "catalogMatched": true
       },
       {
-        "interest": "Fotball — Brann (tracked team) UEFA Conference League MD6 BORTE mot KAA Gent tor. 17. des 21.00 CET ikke på tavla",
-        "severity": "high",
-        "ageDays": 0.99,
-        "recurrences": 0,
+        "interest": "Kombinert (nordic combined) — FIS verdenscup: Val di Fiemme-helgen (11.–13. des) NÅ boardet; neste VC-stopp Ramsau am Dachstein ~17.–20. des (renn 18.–19.) mangler",
+        "severity": "medium",
+        "ageDays": 3.49,
+        "recurrences": 3,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — NM-cupen FINALE menn (Oslo Spektrum 28. des) innenfor horisonten",
         "severity": "medium",
-        "ageDays": 25.07,
-        "recurrences": 22,
-        "catalogMatched": true
-      },
-      {
-        "interest": "Håndball — EHF EURO 2026 kvinner: mellomrunden (Norge) ~10.–16. des bak tavlas horisont-kant",
-        "severity": "low",
-        "ageDays": 18.97,
-        "recurrences": 17,
+        "ageDays": 25.23,
+        "recurrences": 23,
         "catalogMatched": true
       }
     ]
@@ -68,17 +61,10 @@
     "nearTermAmended": 2,
     "verifyRunAt": "2026-12-06T14:38:12.619Z",
     "windowRate": 0.01,
-    "windowChecks": 81,
+    "windowChecks": 71,
     "windowAmendments": 1,
-    "windowCorrections": 6,
+    "windowCorrections": 5,
     "byDay": [
-      {
-        "date": "2026-11-23",
-        "checks": 10,
-        "amendments": 0,
-        "corrections": 1,
-        "rate": 0
-      },
       {
         "date": "2026-11-24",
         "checks": 3,
@@ -167,21 +153,21 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-07T12:41:25.657Z",
+    "buildCheckedAt": "2026-12-07T16:38:49.432Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-07T02:58:23.743Z",
-    "manifestAgeHours": 9.72,
+    "manifestGeneratedAt": "2026-12-07T12:41:32.142Z",
+    "manifestAgeHours": 3.96,
     "staleFiles": [
       {
-        "file": "tracked.json",
-        "sourceLastUpdated": "2026-12-06T02:55:00Z",
-        "ageHours": 33.78
+        "file": "f1.json",
+        "sourceLastUpdated": "2026-12-06T11:14:28.532Z",
+        "ageHours": 29.41
       }
     ]
   },
   "participantStatus": {
     "checkedAt": "2026-12-06T14:38:12.619Z",
-    "verifyAgeHours": 22.06,
+    "verifyAgeHours": 26.01,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -198,6 +184,6 @@
         "horizonDays": 35
       }
     ],
-    "generatedAt": "2026-12-07T12:41:30.807Z"
+    "generatedAt": "2026-12-07T16:38:51.966Z"
   }
 }
