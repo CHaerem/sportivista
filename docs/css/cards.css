@@ -192,8 +192,12 @@
 }
 .ev.expandable:hover .ev-info { color: var(--accent); }
 
-/* Where to watch — quiet, inline in the meta line. Faint dash when unknown. */
-.ev-where { color: var(--fg-2); }
+/* Where to watch — quiet, inline in the meta line. Faint dash when unknown.
+   nowrap keeps a spaced channel name whole ("TV 2 Play"), so the meta line
+   breaks at the " · " BEFORE it rather than mid-name ("… · TV" / "2 Play") —
+   splitting a channel across two lines read as a typo (visual-qa 2026-12-07).
+   Names are short, so the whole unit simply drops to the next line; no overflow. */
+.ev-where { color: var(--fg-2); white-space: nowrap; }
 .ev-where a { border-bottom: 1px dotted var(--fg-3); }
 .ev-where a:hover { border-bottom: 1px solid var(--accent); color: var(--accent); }
 .ev-where.unknown { color: var(--fg-3); }
