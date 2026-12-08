@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T16:38:51.966Z",
+  "generatedAt": "2026-12-08T05:31:59.996Z",
   "windowDays": 14,
   "ports": {
     "coverage": "red",
-    "amendRate": "yellow",
+    "amendRate": "green",
     "silentStops": "yellow",
     "participantStatus": "green",
-    "contracts": "yellow"
+    "contracts": "green"
   },
   "basis": {
     "coverageAudit": true,
@@ -27,7 +27,7 @@
       "medium": 2,
       "low": 0
     },
-    "oldestGapAgeDays": 25.23,
+    "oldestGapAgeDays": 25.77,
     "escalatable": 3,
     "catalogMatched": 3,
     "auditedAt": "2026-12-07T13:05:00Z",
@@ -35,33 +35,33 @@
       {
         "interest": "Håndball — KVINNENES EHF EURO 2026 Norge (regjerende europamester): HELE mellomrunden + sluttspillet mangler på tavla",
         "severity": "high",
-        "ageDays": 19.13,
+        "ageDays": 19.67,
         "recurrences": 18,
         "catalogMatched": true
       },
       {
         "interest": "Kombinert (nordic combined) — FIS verdenscup: Val di Fiemme-helgen (11.–13. des) NÅ boardet; neste VC-stopp Ramsau am Dachstein ~17.–20. des (renn 18.–19.) mangler",
         "severity": "medium",
-        "ageDays": 3.49,
+        "ageDays": 4.02,
         "recurrences": 3,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — NM-cupen FINALE menn (Oslo Spektrum 28. des) innenfor horisonten",
         "severity": "medium",
-        "ageDays": 25.23,
+        "ageDays": 25.77,
         "recurrences": 23,
         "catalogMatched": true
       }
     ]
   },
   "amendRate": {
-    "nearTermRate": 0.29,
+    "nearTermRate": 0,
     "nearTermChecked": 7,
-    "nearTermAmended": 2,
-    "verifyRunAt": "2026-12-06T14:38:12.619Z",
+    "nearTermAmended": 0,
+    "verifyRunAt": "2026-12-07T17:23:56Z",
     "windowRate": 0.01,
-    "windowChecks": 71,
+    "windowChecks": 76,
     "windowAmendments": 1,
     "windowCorrections": 5,
     "byDay": [
@@ -148,42 +148,43 @@
         "amendments": 0,
         "corrections": 0,
         "rate": 0
+      },
+      {
+        "date": "2026-12-07",
+        "checks": 5,
+        "amendments": 0,
+        "corrections": 0,
+        "rate": 0
       }
     ]
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-07T16:38:49.432Z",
+    "buildCheckedAt": "2026-12-08T05:31:55.152Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-07T12:41:32.142Z",
-    "manifestAgeHours": 3.96,
+    "manifestGeneratedAt": "2026-12-07T16:38:54.911Z",
+    "manifestAgeHours": 12.88,
     "staleFiles": [
       {
         "file": "f1.json",
         "sourceLastUpdated": "2026-12-06T11:14:28.532Z",
-        "ageHours": 29.41
+        "ageHours": 42.29
       }
     ]
   },
   "participantStatus": {
-    "checkedAt": "2026-12-06T14:38:12.619Z",
-    "verifyAgeHours": 26.01,
-    "corrections": 0,
+    "checkedAt": "2026-12-07T17:23:56Z",
+    "verifyAgeHours": 12.13,
+    "corrections": 1,
     "unresolved": 0,
-    "signals": []
+    "signals": [
+      "PGL Major Singapore: playoff-vindu 10.-13.12 bekreftet (semifinaler 12.12, grand final 13.12) mot Liquipedia/tips.gg. Deltakere fortsatt TBD-korrekt (fylles …"
+    ]
   },
   "contracts": {
     "total": 9,
-    "inSeason": 5,
-    "breached": [
-      {
-        "id": "f1:world-championship",
-        "name": "Formula 1 World Championship",
-        "upcoming": 0,
-        "minUpcoming": 1,
-        "horizonDays": 35
-      }
-    ],
-    "generatedAt": "2026-12-07T16:38:51.966Z"
+    "inSeason": 4,
+    "breached": [],
+    "generatedAt": "2026-12-08T05:31:59.996Z"
   }
 }

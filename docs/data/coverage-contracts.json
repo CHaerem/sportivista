@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:38:51.966Z",
+  "generatedAt": "2026-12-08T05:31:59.996Z",
   "contracts": [
     {
       "id": "alpine:world-cup",
@@ -68,13 +68,12 @@
         8,
         9,
         10,
-        11,
-        12
+        11
       ],
-      "note": "GP-helger mars–desember, som regel hver 1.–2. uke; 35 d + min 1 tåler sommerpausen (~4 uker).",
-      "inSeason": true,
+      "note": "Den tette, pålitelige kjernesesongen er mars–november (GP-helg som regel hver 1.–2. uke); 35 d + min 1 tåler sommerpausen (~4 uker). Måned 12 FJERNET (improve, 07.12.2026): sesongen AVSLUTTES med Abu Dhabi-finalen i tidlig desember (2026: søndag 6. des), og deretter kjøres ingen GP før mars — men months (hele kalendermåneder) holdt hele desember in-season, så den døde hale-halvdelen av måneden (etter finalen → nyttår) fyrte et falskt HIGH-brudd (upcoming 0) hver kjøring selv om dekningen var korrekt og komplett (sesongen over, ingenting å boarde). Akkurat som den dokumenterte legitime pausen months ikke kan fange for tennis (novemberfinale-halen), PGA (~2,5-ukers høstpause) og Eliteserien/PL (FIFA-vinduer). Den ragged tidlig-desember-finalen er en sesongkant som fylles på kadens av research + coverage-gaps/coverage-critic — og floorsettes uansett av det 35-dagers-horisontet fra november (finalen ligger innenfor horisonten gjennom hele november) — ikke av kontrakten, nøyaktig som alpint/skiskyting/langrenn holder sine sesongåpninger og mars-finaler utenfor months.",
+      "inSeason": false,
       "upcoming": 0,
-      "status": "breached"
+      "status": "off-season"
     },
     {
       "id": "football:eliteserien",
@@ -198,8 +197,6 @@
       "status": "off-season"
     }
   ],
-  "breached": [
-    "f1:world-championship"
-  ],
+  "breached": [],
   "note": "WP-243: dekningskontrakten per konkurranse — mekanisk måling av løftet i authority.json (contract-blokkene) mot tavla. Brudd triageres av coverage-critic/research via coverage-gaps.json; contracts-porten i port-report.json ruller dommen inn i G2-målingen."
 }
