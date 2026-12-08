@@ -1,23 +1,23 @@
 {
-  "checkedAt": "2026-12-07T21:21:07Z",
+  "checkedAt": "2026-12-08T19:58:00.000Z",
   "widths": [375, 393, 900],
   "verdict": "issues",
   "findings": [
     {
-      "width": 393,
-      "area": "agenda row meta line",
-      "issue": "The sport/channel meta line wraps mid-channel-name, splitting \"TV 2 Play\" across two lines instead of keeping it together — e.g. \"Champions League · TV\" / \"2 Play +1\" (Bayern Munich – Slavia Prague, 21:00) and \"Champions League · TV\" / \"2 Play +1\" (Manchester United – RB Leipzig, 21:00). It reads as a typo rather than the channel name \"TV 2 Play\". Same pattern recurs on most Champions League rows at this width. Not present at 900px (line fits on one line there).",
-      "severity": "medium"
+      "width": 375,
+      "area": "footer — AI-budsjett line",
+      "issue": "Footer reads \"AI-budsjett: uke 11% · økt ?%\" — a literal \"?\" character renders where the session (økt) usage percentage should be, because usage-state.json currently has session: null. Same literal \"?\" appears identically at 393px and 900px. Reads as a broken/unfinished value rather than an honest omission (unlike the dash used elsewhere for unknown channels).",
+      "severity": "low"
     }
   ],
   "notes": [
-    "No truncation of team/match names anywhere checked — long fixtures (e.g. \"Aston Villa – Paris Saint-Germain\", \"Viking – Feyenoord Rotterdam\") wrap onto a second/third line instead of clipping, so nothing hides which teams are playing.",
-    "All visible channels are Norwegian-appropriate: Viaplay, TV 2 Play, TV 2, TV 2 Sport, HBO Max (Sport) — no FOX/ESPN/Sky seen. Unknown channel shown honestly as \"–\" (Werder Bremen – Bayer Leverkusen, Napoli – AC Milan).",
-    "Club crests and national flags render correctly as small badges; two rows (Slovan Bratislava – Shakhtar Donetsk, LASK Linz – Fenerbahce) fall back to a plain grey placeholder circle instead of a crest — looks like a graceful missing-data fallback, not a broken image, so not flagged as a bug.",
-    "\"DIREKTE NÅ\" live section renders correctly with green indicator bars at all three widths.",
-    "Floating \"Assistent\" button: confirmed it sits over mid-agenda rows (e.g. Barcelona – Manchester City at 375px, Manchester United – RB Leipzig at 900px) per the sanctioned iOS-26 floating-button design (DESIGN.md § Hjelperen) — not flagged. Explicitly checked the one real guarantee: at the very bottom of the page (375px, scrolled to end) the button sits clear of the last agenda row and the footer text (\"Oppdatert …\", \"AI-budsjett …\") — no occlusion.",
-    "No horizontal scroll/overflow observed at any of the three widths; header, day-group headings, and footer are intact and aligned.",
-    "Must-see accent dots appear sparingly (a handful of rows per day), consistent with the design intent.",
-    "Noticed but NOT flagged as a visual finding (outside this review's scope — a possible data/content issue, not a rendering issue): \"Viking – Feyenoord Rotterdam\" and \"Villarreal – Sabah\" are labelled \"Champions League\", which looks surprising for a Norwegian Eliteserien club like Viking — worth a data-side sanity check, but not verifiable from a screenshot alone."
+    "Core correctness looks solid across all three widths: no truncated match names (Norwegian teams/athletes read in full, e.g. 'Nord-Makedonia – Norge', 'Bodø/Glimt – Sarpsborg 08'), no clipped text, no horizontal overflow (programmatically confirmed scrollWidth == viewport width at 375/393/900).",
+    "Channels are correctly Norwegian throughout (TV 2 Play, TV 2 Sport, Viaplay) — no foreign broadcaster (FOX/ESPN/Sky) seen. Bundesliga and Serie A rows honestly show a faint '–' where no NO rights exist, per design.",
+    "National flags and club/team crests render correctly (no broken-image icons); entities without a known crest show a generic placeholder circle, not a broken icon.",
+    "AI-research ⓘ provenance icons appear correctly on research-sourced events (handball EHF EURO, alpine/biathlon/combined World Cup events).",
+    "Live 'DIREKTE NÅ' section renders cleanly with green indicators; must-see accent dots used sparingly (a handful of rows per day), not overused.",
+    "The floating 'Assistent' button at 900px sits in the empty right margin beside the 640px-equivalent column and overlaps nothing; at 375/393px it rests over mid-agenda rows per the sanctioned iOS-26 floating-button design (DESIGN.md § Hjelperen) — confirmed it does NOT occlude the final agenda row or the footer at any of the three widths (checked the scroll position where the button is visible against the true last row/footer).",
+    "Header, day-group headings ('I DAG', 'I MORGEN', weekday+date headers), and footer (Oppdatert-dato, Abonner i kalender, last ned, Aktivitet, Personvern) are all intact and aligned at every width.",
+    "Noted but out of scope for visual QA (a data/coverage question, not a rendering defect): every Eliteserien fixture on søndag 13. desember lists kickoff 17:00 — plausible for a single round but worth a coverage/data sanity check elsewhere."
   ]
 }
