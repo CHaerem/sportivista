@@ -1,12 +1,10 @@
 {
-	"runAt": "2026-12-07T22:40:00Z",
-	"action": "opened-pr",
-	"pr": "https://github.com/CHaerem/sportivista/pull/498",
-	"fixed": [
-		"393px/375px: channel name no longer breaks mid-name on the meta line — \"TV 2 Play\" wrapped as \"… · TV\" / \"2 Play\" (read as a typo); now the whole channel name stays together and the line breaks at the \" · \" before it"
-	],
+	"runAt": "2026-12-08T21:13:39.000Z",
+	"action": "none",
+	"pr": null,
+	"fixed": [],
 	"notes": [
-		"Fix: added white-space: nowrap to .ev-where in docs/css/cards.css — the channel name (and its +N count) now wrap as one unit at the separator. Channel names are short, so no horizontal overflow at 375/393; 900px unchanged (already fit on one line).",
-		"Verified by screenshot at 375/393/900: finding resolved, no regression (header/agenda/footer intact, no new overflow or truncation, calm design preserved). npm test green (1555 tests)."
+		"visual-qa-log.json verdict is \"issues\" but the sole finding is severity \"low\" — no high/medium findings, so per ui-fix rule #1 no PR is opened.",
+		"The low finding (footer \"AI-budsjett: … · økt ?%\" showing a literal \"?\" when usage-state.json session is null) is really a data/honest-omission question upstream of the frontend; it is not a high/medium rendering defect and is below the action threshold. No ui-autofix PR was open."
 	]
 }
