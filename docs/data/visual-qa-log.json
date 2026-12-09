@@ -1,23 +1,23 @@
 {
-  "checkedAt": "2026-12-08T19:58:00.000Z",
+  "checkedAt": "2026-12-09T23:04:22Z",
   "widths": [375, 393, 900],
   "verdict": "issues",
   "findings": [
     {
       "width": 375,
-      "area": "footer — AI-budsjett line",
-      "issue": "Footer reads \"AI-budsjett: uke 11% · økt ?%\" — a literal \"?\" character renders where the session (økt) usage percentage should be, because usage-state.json currently has session: null. Same literal \"?\" appears identically at 393px and 900px. Reads as a broken/unfinished value rather than an honest omission (unlike the dash used elsewhere for unknown channels).",
-      "severity": "low"
+      "area": "Neste opp section",
+      "issue": "Between the single 'Neste opp' entry (Gukesh Dommaraju · i dag) and the 'Dette dekker vi' disclosure there is a fully empty row bounded by two divider lines, with no text or icon in it — reads as a rendering glitch (e.g. a second, empty 'neste opp' entity) rather than intentional spacing. Reproduces identically at 393px and 900px.",
+      "severity": "medium"
     }
   ],
   "notes": [
-    "Core correctness looks solid across all three widths: no truncated match names (Norwegian teams/athletes read in full, e.g. 'Nord-Makedonia – Norge', 'Bodø/Glimt – Sarpsborg 08'), no clipped text, no horizontal overflow (programmatically confirmed scrollWidth == viewport width at 375/393/900).",
-    "Channels are correctly Norwegian throughout (TV 2 Play, TV 2 Sport, Viaplay) — no foreign broadcaster (FOX/ESPN/Sky) seen. Bundesliga and Serie A rows honestly show a faint '–' where no NO rights exist, per design.",
-    "National flags and club/team crests render correctly (no broken-image icons); entities without a known crest show a generic placeholder circle, not a broken icon.",
-    "AI-research ⓘ provenance icons appear correctly on research-sourced events (handball EHF EURO, alpine/biathlon/combined World Cup events).",
-    "Live 'DIREKTE NÅ' section renders cleanly with green indicators; must-see accent dots used sparingly (a handful of rows per day), not overused.",
-    "The floating 'Assistent' button at 900px sits in the empty right margin beside the 640px-equivalent column and overlaps nothing; at 375/393px it rests over mid-agenda rows per the sanctioned iOS-26 floating-button design (DESIGN.md § Hjelperen) — confirmed it does NOT occlude the final agenda row or the footer at any of the three widths (checked the scroll position where the button is visible against the true last row/footer).",
-    "Header, day-group headings ('I DAG', 'I MORGEN', weekday+date headers), and footer (Oppdatert-dato, Abonner i kalender, last ned, Aktivitet, Personvern) are all intact and aligned at every width.",
-    "Noted but out of scope for visual QA (a data/coverage question, not a rendering defect): every Eliteserien fixture on søndag 13. desember lists kickoff 17:00 — plausible for a single round but worth a coverage/data sanity check elsewhere."
+    "Correctness checked across all three widths: match names read in full, not truncated (e.g. 'Brann – SC Braga', 'Real Zaragoza – Barcelona' wrap onto two lines cleanly rather than clipping).",
+    "Every football fixture shows an honest '–' when the Norwegian channel is unknown (Serie A, Bundesliga, several Copa del Rey ties) or a real Norwegian channel (TV 2 Play, Viaplay) — no foreign broadcaster (ESPN/FOX/Sky) seen anywhere.",
+    "Round labels present for cup ties ('16-delsfinale' on Copa del Rey matches).",
+    "National flags (Norway, Montenegro, Denmark, Hungary) and club crests (Brann, Dortmund, Villarreal, Barcelona, Cologne, etc.) render correctly — no broken-image icons.",
+    "No horizontal scroll/overflow observed at any width, including 375px.",
+    "The floating 'Assistent' button sits over a mid-agenda row in the full-page captures — confirmed by design (DESIGN.md § Hjelperen) and not flagged. Took dedicated scroll-to-bottom screenshots at all three widths to check the one real constraint: the button never covers the last agenda row or the footer ('Oppdatert …', 'AI-budsjett: …') — confirmed clear in all three.",
+    "Single quiet column, generous spacing, calm agenda — no cluttered grid; must-see accent dots used sparingly on a minority of rows.",
+    "Dark theme not captured this run (script defaults to light; not required by the standard 3-width checklist)."
   ]
 }
