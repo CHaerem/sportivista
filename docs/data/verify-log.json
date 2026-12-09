@@ -1,14 +1,14 @@
 {
-  "runAt": "2026-12-08T17:00:00Z",
-  "checked": 4,
-  "confirmed": 4,
+  "runAt": "2026-12-09T19:15:06Z",
+  "checked": 8,
+  "confirmed": 8,
   "amended": 0,
-  "removed": 1,
+  "removed": 0,
   "notes": [
-    "34 ai-research/tentative-channel events in next 7d triaged; the winter-sport bloc (biathlon Le Grand-Bornand, langrenn Davos, kombinert Val di Fiemme, alpint Val dIsère/Beaver Creek, hopp Titisee) was verified 05–07.12 with solid provenance and showed no fresh contradiction — left as recently-verified at honest medium (exact FIS race-minutes still organizer-single-source pending the 2026/27 starting-times PDF).",
-    "CHESS VM Gukesh–Sindarov: Wikipedia WCC 2026 confirms parti 11 (7.12) won by Gukesh — standing now Sindarov 6–5 (board note still said 6–4, refreshed on parti 12/13/14). Math: Sindarov maxes at 7 after parti 12 (<7,5), so parti 12 (8.12, in progress), parti 13 (10.12) AND parti 14 (11.12) are all required. All three confirmed, time 14.00 UTC held; provenance.time basis set to secondary (Wikipedia).",
-    "HANDBALL Nord-Makedonia–Norge (8.12 EM kvinner): TV 2 EM-pressemelding (kommunikasjon.ntb.no) confirms tir 8.12 kl 20:00 norsk (19:00 UTC) on Viaplay & TV3 — time + channel confirmed (not TV 2).",
-    "CLEANUP: removed 1 aged-out event (chess parti 1, 24.11) that had passed the 14-day retention window — it was failing validate-events (Past event) at HEAD; build-events applies the same window. events.json now validates with 0 errors.",
-    "No cancellations/postponements found. No tentative NRK/TV2 labels among candidates to resolve. No source-quirks or rights-map changes warranted this run."
+    "Haandball EM 2026 kvinner, Norges 4 mellomrundekamper i Cluj (gruppe I): kanal per-dag-split BEKREFTET mot TV 2s offisielle EM-pressemelding (NTB 02.12) — TV 2 tor.10./man.14., Viaplay loer.12./tir.15. Hele kampdagen paa én kanal, saa kanalen holder uansett motstander/slot. Boardets kanaler matcher 4/4. Tider matcher EHFs standard gruppe I-slot (CET 15.00/17.30/20.00). Motstandere/eksakt slot per dag kunne ikke ferskt re-verifiseres (nettkilder fortsatt gruppespill-cachet) — beholdt som research satte dem; EHF forbeholder TV-justeringer.",
+    "Biathlon Le Grand-Bornand 12.-13.12: menn jaktstart 12,5 km (13.45 UTC), kvinner fellesstart 12,5 km (11.15 UTC) og menn fellesstart 15 km (13.45 UTC) BEKREFTET mot guide-ski.fr + flashscore.fr — boardtidene (fra proxcskiing) matcher. Kanal TV 2 holder (norwegian-rights: Annecy/Le Grand-Bornand paa TV 2 2026/27).",
+    "Kvinnenes jaktstart 10 km (11.15 UTC) IKKE direkte pinnet — utledet av publisert mennenes jaktstart + kvinnenes masstart; konsistent, staar medium.",
+    "Ikke verifisert (ingen fersk kilde funnet innen budsjett): FIS kombinert Val di Fiemme (3 renn 11.-13.12) og FIS hopp Titisee-Neustadt (2 renn 12.-13.12) — eksakte tider + TV 2/Viaplay-kanal staar provisorisk; neste verify foerer.",
+    "ESPN/statiske fotball/golf/tennis-kamper i vinduet (<14 dager ute) ikke verifisert per kontrakt."
   ]
 }

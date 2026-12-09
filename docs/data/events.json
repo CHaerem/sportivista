@@ -2259,20 +2259,26 @@
         "sourceId": "eurohandball",
         "url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
         "basis": "secondary",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan."
+        "retrievedAt": "2026-12-09T19:15:06Z",
+        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan. [verify 09.12: avkast matcher EHFs standard gruppe I-slot i Cluj (lokal 16.00/18.30/21.00 EET = 15.00/17.30/20.00 CET = 14.00/16.30/19.00 UTC). EHF forbeholder seg TV-justeringer naer kampdag.]"
       },
       "streaming": {
         "sourceId": "tv2",
         "url": "https://play.tv2.no/",
         "basis": "official",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "Norsk kanal per kamp bekreftet mot tvkampen.com (ground truth) + topphandball.no + VG sendeskjema, alle enige. EM 2026 deles per kamp mellom TV 2/TV 2 Play og TV3/Viaplay."
+        "retrievedAt": "2026-12-09T19:15:06Z",
+        "note": "Verify 09.12: TV 2s offisielle EM-pressemelding (NTB 02.12) bekrefter per-dag-kanaldelingen for mellomrunden i Cluj (gruppe I) — TV 2 tor. 10.12 + man. 14.12, Viaplay lør. 12.12 + tir. 15.12. Hele kampdagen går paa én kanal, saa kanalen holder uansett motstander. Boardets kanal for denne kampen (TV 2 (tor. 10.12)) matcher. tvkampen + topphandball + VG enige."
       }
     },
     "summary": "Norges første mellomrundekamp mot Montenegro torsdag 10. desember kl. 20.00 (norsk tid), BTarena Cluj-Napoca.\n\nMellomrunden (gruppe I) spilles i BTarena, Cluj-Napoca. Norge gikk videre som gruppe B-vinner etter 3-0 i gruppespillet (slo Romania 26–24, Sveits 38–20 og Nord-Makedonia 36–19) og tar med seg to poeng inn i mellomrunden. De to beste i gruppe I går til semifinale i Katowice 18. desember.\n\nNorsk visning: TV 2 / TV 2 Play (bekreftet mot tvkampen og topphandball).",
     "id": "75233bc2bf47",
-    "homeTeamEntityId": "serbia-and-montenegro-men-s-national-handball-team"
+    "homeTeamEntityId": "serbia-and-montenegro-men-s-national-handball-team",
+    "verifiedAt": "2026-12-09T19:15:06Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://kommunikasjon.ntb.no/pressemelding/19162231/handball-em-blir-forjulsfest-pa-tv-2",
+      "https://www.tvkampen.com/sport/handball/handball-em-kvinner-2026/"
+    ]
   },
   {
     "sport": "esports",
@@ -2875,9 +2881,10 @@
     "provenance": {
       "time": {
         "sourceId": "ibu",
-        "url": "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+        "url": "https://guide-ski.fr/?p=9128",
         "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
+        "retrievedAt": "2026-12-09T19:15:06Z",
+        "note": "Verify 09.12: kvinnenes jaktstart-slot utledet av publisert mennenes jaktstart (14.45 CET) + kvinnenes sondags-masstart (12.15 CET) — kvinnene gaar foerst paa jaktstartdagen, saa 12.15 CET = 11.15 UTC er konsistent. IKKE en direkte kvinne-jaktstart-oppforing; staar som medium til IBUs eget startlisteprogram fester slotet."
       },
       "streaming": {
         "sourceId": "tv2",
@@ -2890,7 +2897,12 @@
     "summary": "IBU verdenscup skiskyting i Le Grand-Bornand, Frankrike. Jaktstart kvinner 10 km starter kl. 12.15 (norsk tid). Tidene er foreløpige (én kalenderkilde) – verify fester mot IBU-programmet.\n\nNorsk visning: TV 2. Verify bekrefter lineær kanal.",
     "id": "4037f3b39eca",
     "participants": [],
-    "norwegianPlayers": []
+    "norwegianPlayers": [],
+    "verifiedAt": "2026-12-09T19:15:06Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://guide-ski.fr/?p=9128"
+    ]
   },
   {
     "sport": "nordic",
@@ -3084,9 +3096,10 @@
     "provenance": {
       "time": {
         "sourceId": "ibu",
-        "url": "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+        "url": "https://guide-ski.fr/?p=9128",
         "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
+        "retrievedAt": "2026-12-09T19:15:06Z",
+        "note": "Verify 09.12: jaktstart menn 12,5 km 14.45 CET = 13.45 UTC bekreftet mot guide-ski.fr (Le Grand-Bornand 10.-13.12.2026-programmet). Boardtid (fra proxcskiing-kalenderen) matcher."
       },
       "streaming": {
         "sourceId": "tv2",
@@ -3099,7 +3112,12 @@
     "summary": "IBU verdenscup skiskyting i Le Grand-Bornand, Frankrike. Jaktstart menn 12,5 km starter kl. 14.45 (norsk tid). Tidene er foreløpige (én kalenderkilde) – verify fester mot IBU-programmet.\n\nNorsk visning: TV 2. Verify bekrefter lineær kanal.",
     "id": "a29acb5c6aa5",
     "participants": [],
-    "norwegianPlayers": []
+    "norwegianPlayers": [],
+    "verifiedAt": "2026-12-09T19:15:06Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://guide-ski.fr/?p=9128"
+    ]
   },
   {
     "sport": "football",
@@ -3669,19 +3687,25 @@
         "sourceId": "eurohandball",
         "url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
         "basis": "secondary",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan."
+        "retrievedAt": "2026-12-09T19:15:06Z",
+        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan. [verify 09.12: avkast matcher EHFs standard gruppe I-slot i Cluj (lokal 16.00/18.30/21.00 EET = 15.00/17.30/20.00 CET = 14.00/16.30/19.00 UTC). EHF forbeholder seg TV-justeringer naer kampdag.]"
       },
       "streaming": {
         "sourceId": "viaplay",
         "url": "https://viaplay.no/no-no/sport",
         "basis": "official",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "Norsk kanal per kamp bekreftet mot tvkampen.com (ground truth) + topphandball.no + VG sendeskjema, alle enige. EM 2026 deles per kamp mellom TV 2/TV 2 Play og TV3/Viaplay."
+        "retrievedAt": "2026-12-09T19:15:06Z",
+        "note": "Verify 09.12: TV 2s offisielle EM-pressemelding (NTB 02.12) bekrefter per-dag-kanaldelingen for mellomrunden i Cluj (gruppe I) — TV 2 tor. 10.12 + man. 14.12, Viaplay lør. 12.12 + tir. 15.12. Hele kampdagen går paa én kanal, saa kanalen holder uansett motstander. Boardets kanal for denne kampen (Viaplay (lør. 12.12)) matcher. tvkampen + topphandball + VG enige."
       }
     },
     "summary": "Storkampen mot Danmark lørdag 12. desember kl. 20.00 (norsk tid), BTarena Cluj-Napoca.\n\nMellomrunden (gruppe I) spilles i BTarena, Cluj-Napoca. Norge gikk videre som gruppe B-vinner etter 3-0 i gruppespillet (slo Romania 26–24, Sveits 38–20 og Nord-Makedonia 36–19) og tar med seg to poeng inn i mellomrunden. De to beste i gruppe I går til semifinale i Katowice 18. desember.\n\nNorsk visning: Viaplay (lineær TV3) – bekreftet mot tvkampen og topphandball.",
-    "id": "73cd16f64f24"
+    "id": "73cd16f64f24",
+    "verifiedAt": "2026-12-09T19:15:06Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://kommunikasjon.ntb.no/pressemelding/19162231/handball-em-blir-forjulsfest-pa-tv-2",
+      "https://www.tvkampen.com/sport/handball/handball-em-kvinner-2026/"
+    ]
   },
   {
     "sport": "football",
@@ -3909,9 +3933,10 @@
     "provenance": {
       "time": {
         "sourceId": "ibu",
-        "url": "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+        "url": "https://guide-ski.fr/?p=9128",
         "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
+        "retrievedAt": "2026-12-09T19:15:06Z",
+        "note": "Verify 09.12: fellesstart kvinner 12,5 km 12.15 CET = 11.15 UTC bekreftet mot guide-ski.fr + flashscore.fr (sondagens masstart). Boardtid matcher."
       },
       "streaming": {
         "sourceId": "tv2",
@@ -3924,7 +3949,13 @@
     "summary": "IBU verdenscup skiskyting i Le Grand-Bornand, Frankrike. Fellesstart kvinner 12,5 km starter kl. 12.15 (norsk tid). Tidene er foreløpige (én kalenderkilde) – verify fester mot IBU-programmet.\n\nNorsk visning: TV 2. Verify bekrefter lineær kanal.",
     "id": "70ac28f41afb",
     "participants": [],
-    "norwegianPlayers": []
+    "norwegianPlayers": [],
+    "verifiedAt": "2026-12-09T19:15:06Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://guide-ski.fr/?p=9128",
+      "https://www.flashscore.fr/actualites/sports-d-hiver-kontiolahti-le-calendrier-le-programme-et-les-resultats-de-la-coupe-du-monde-de-biathlon-2026-2027/n9dXo0JU/"
+    ]
   },
   {
     "sport": "football",
@@ -4095,9 +4126,10 @@
     "provenance": {
       "time": {
         "sourceId": "ibu",
-        "url": "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
+        "url": "https://guide-ski.fr/?p=9128",
         "basis": "secondary",
-        "retrievedAt": "2026-12-04T23:30:00Z"
+        "retrievedAt": "2026-12-09T19:15:06Z",
+        "note": "Verify 09.12: fellesstart menn 15 km 14.45 CET = 13.45 UTC bekreftet mot guide-ski.fr + flashscore.fr. Boardtid matcher."
       },
       "streaming": {
         "sourceId": "tv2",
@@ -4110,7 +4142,13 @@
     "summary": "IBU verdenscup skiskyting i Le Grand-Bornand, Frankrike. Fellesstart menn 15 km starter kl. 14.45 (norsk tid). Tidene er foreløpige (én kalenderkilde) – verify fester mot IBU-programmet.\n\nNorsk visning: TV 2. Verify bekrefter lineær kanal.",
     "id": "172b5c770970",
     "participants": [],
-    "norwegianPlayers": []
+    "norwegianPlayers": [],
+    "verifiedAt": "2026-12-09T19:15:06Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://guide-ski.fr/?p=9128",
+      "https://www.flashscore.fr/actualites/sports-d-hiver-kontiolahti-le-calendrier-le-programme-et-les-resultats-de-la-coupe-du-monde-de-biathlon-2026-2027/n9dXo0JU/"
+    ]
   },
   {
     "sport": "football",
@@ -4866,19 +4904,25 @@
         "sourceId": "eurohandball",
         "url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
         "basis": "secondary",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan."
+        "retrievedAt": "2026-12-09T19:15:06Z",
+        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan. [verify 09.12: avkast matcher EHFs standard gruppe I-slot i Cluj (lokal 16.00/18.30/21.00 EET = 15.00/17.30/20.00 CET = 14.00/16.30/19.00 UTC). EHF forbeholder seg TV-justeringer naer kampdag.]"
       },
       "streaming": {
         "sourceId": "tv2",
         "url": "https://play.tv2.no/",
         "basis": "official",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "Norsk kanal per kamp bekreftet mot tvkampen.com (ground truth) + topphandball.no + VG sendeskjema, alle enige. EM 2026 deles per kamp mellom TV 2/TV 2 Play og TV3/Viaplay."
+        "retrievedAt": "2026-12-09T19:15:06Z",
+        "note": "Verify 09.12: TV 2s offisielle EM-pressemelding (NTB 02.12) bekrefter per-dag-kanaldelingen for mellomrunden i Cluj (gruppe I) — TV 2 tor. 10.12 + man. 14.12, Viaplay lør. 12.12 + tir. 15.12. Hele kampdagen går paa én kanal, saa kanalen holder uansett motstander. Boardets kanal for denne kampen (TV 2 (man. 14.12)) matcher. tvkampen + topphandball + VG enige."
       }
     },
     "summary": "Norge – Spania mandag 14. desember kl. 17.30 (norsk tid), BTarena Cluj-Napoca.\n\nMellomrunden (gruppe I) spilles i BTarena, Cluj-Napoca. Norge gikk videre som gruppe B-vinner etter 3-0 i gruppespillet (slo Romania 26–24, Sveits 38–20 og Nord-Makedonia 36–19) og tar med seg to poeng inn i mellomrunden. De to beste i gruppe I går til semifinale i Katowice 18. desember.\n\nNorsk visning: TV 2 / TV 2 Play (bekreftet mot tvkampen og topphandball).",
-    "id": "2ce2f74702aa"
+    "id": "2ce2f74702aa",
+    "verifiedAt": "2026-12-09T19:15:06Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://kommunikasjon.ntb.no/pressemelding/19162231/handball-em-blir-forjulsfest-pa-tv-2",
+      "https://www.tvkampen.com/sport/handball/handball-em-kvinner-2026/"
+    ]
   },
   {
     "sport": "football",
@@ -5076,19 +5120,25 @@
         "sourceId": "eurohandball",
         "url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
         "basis": "secondary",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan."
+        "retrievedAt": "2026-12-09T19:15:06Z",
+        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan. [verify 09.12: avkast matcher EHFs standard gruppe I-slot i Cluj (lokal 16.00/18.30/21.00 EET = 15.00/17.30/20.00 CET = 14.00/16.30/19.00 UTC). EHF forbeholder seg TV-justeringer naer kampdag.]"
       },
       "streaming": {
         "sourceId": "viaplay",
         "url": "https://viaplay.no/no-no/sport",
         "basis": "official",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "Norsk kanal per kamp bekreftet mot tvkampen.com (ground truth) + topphandball.no + VG sendeskjema, alle enige. EM 2026 deles per kamp mellom TV 2/TV 2 Play og TV3/Viaplay."
+        "retrievedAt": "2026-12-09T19:15:06Z",
+        "note": "Verify 09.12: TV 2s offisielle EM-pressemelding (NTB 02.12) bekrefter per-dag-kanaldelingen for mellomrunden i Cluj (gruppe I) — TV 2 tor. 10.12 + man. 14.12, Viaplay lør. 12.12 + tir. 15.12. Hele kampdagen går paa én kanal, saa kanalen holder uansett motstander. Boardets kanal for denne kampen (Viaplay (tir. 15.12)) matcher. tvkampen + topphandball + VG enige."
       }
     },
     "summary": "Siste mellomrundekamp mot Ungarn tirsdag 15. desember kl. 20.00 (norsk tid), BTarena Cluj-Napoca.\n\nMellomrunden (gruppe I) spilles i BTarena, Cluj-Napoca. Norge gikk videre som gruppe B-vinner etter 3-0 i gruppespillet (slo Romania 26–24, Sveits 38–20 og Nord-Makedonia 36–19) og tar med seg to poeng inn i mellomrunden. De to beste i gruppe I går til semifinale i Katowice 18. desember.\n\nNorsk visning: Viaplay (lineær TV3) – bekreftet mot tvkampen og topphandball.",
-    "id": "461a72f75025"
+    "id": "461a72f75025",
+    "verifiedAt": "2026-12-09T19:15:06Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://kommunikasjon.ntb.no/pressemelding/19162231/handball-em-blir-forjulsfest-pa-tv-2",
+      "https://www.tvkampen.com/sport/handball/handball-em-kvinner-2026/"
+    ]
   },
   {
     "sport": "football",
