@@ -1754,12 +1754,12 @@
     "streaming": [
       {
         "platform": "TV 2 Play",
-        "url": "https://www.tvkampen.com/kamp/arsenal-u19-real-madrid-u19-1963281",
+        "url": "https://www.tvkampen.com/kamp/arsenal-real-madrid-1961343",
         "urlKind": "deep"
       },
       {
-        "platform": "TV 2 Sport 1",
-        "url": "https://www.tvkampen.com/kamp/arsenal-u19-real-madrid-u19-1963281",
+        "platform": "Viaplay",
+        "url": "https://www.tvkampen.com/kamp/arsenal-real-madrid-1961343",
         "urlKind": "deep"
       }
     ],
@@ -2223,6 +2223,56 @@
       "https://www.fjordnorway.com/en/events/sk-brann---sc-braga-conference-league-atl84msusw2h2i6jee2q",
       "https://www.uefa.com/uefaconferenceleague/match/2050388--brann-vs-braga/matchinfo/"
     ]
+  },
+  {
+    "sport": "handball",
+    "tournament": "EHF EURO 2026 (kvinner)",
+    "venue": "BTarena, Cluj-Napoca",
+    "norwegian": true,
+    "norwegianPlayers": [],
+    "participants": [],
+    "source": "ai-research",
+    "researchedAt": "2026-12-09T11:30:00Z",
+    "confidence": "medium",
+    "title": "Mellomrunde: Montenegro – Norge",
+    "time": "2026-12-10T19:00:00Z",
+    "endTime": null,
+    "homeTeam": "Montenegro",
+    "awayTeam": "Norge",
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "evidence": [
+      "catalog.json#tier1",
+      "catalog.json#tier2.tournaments",
+      "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+      "https://www.topphandball.no/artikkel/topphandball-no-artikkel-handball-em-2026-kvinner-kampprogram/",
+      "https://ehfeuro.eurohandball.com/women/2026/news/en/womens-ehf-euro-2026-when-and-where-are-the-games/",
+      "https://www.tvkampen.com/sport/handball/handball-em-kvinner-2026/"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "eurohandball",
+        "url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-09T11:30:00Z",
+        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan."
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/",
+        "basis": "official",
+        "retrievedAt": "2026-12-09T11:30:00Z",
+        "note": "Norsk kanal per kamp bekreftet mot tvkampen.com (ground truth) + topphandball.no + VG sendeskjema, alle enige. EM 2026 deles per kamp mellom TV 2/TV 2 Play og TV3/Viaplay."
+      }
+    },
+    "summary": "Norges første mellomrundekamp mot Montenegro torsdag 10. desember kl. 20.00 (norsk tid), BTarena Cluj-Napoca.\n\nMellomrunden (gruppe I) spilles i BTarena, Cluj-Napoca. Norge gikk videre som gruppe B-vinner etter 3-0 i gruppespillet (slo Romania 26–24, Sveits 38–20 og Nord-Makedonia 36–19) og tar med seg to poeng inn i mellomrunden. De to beste i gruppe I går til semifinale i Katowice 18. desember.\n\nNorsk visning: TV 2 / TV 2 Play (bekreftet mot tvkampen og topphandball).",
+    "id": "75233bc2bf47",
+    "homeTeamEntityId": "serbia-and-montenegro-men-s-national-handball-team"
   },
   {
     "sport": "esports",
@@ -3585,6 +3635,55 @@
     "homeTeamEntityId": "kolstad-handball"
   },
   {
+    "sport": "handball",
+    "tournament": "EHF EURO 2026 (kvinner)",
+    "venue": "BTarena, Cluj-Napoca",
+    "norwegian": true,
+    "norwegianPlayers": [],
+    "participants": [],
+    "source": "ai-research",
+    "researchedAt": "2026-12-09T11:30:00Z",
+    "confidence": "medium",
+    "title": "Mellomrunde: Danmark – Norge",
+    "time": "2026-12-12T19:00:00Z",
+    "endTime": null,
+    "homeTeam": "Danmark",
+    "awayTeam": "Norge",
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "evidence": [
+      "catalog.json#tier1",
+      "catalog.json#tier2.tournaments",
+      "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+      "https://www.topphandball.no/artikkel/topphandball-no-artikkel-handball-em-2026-kvinner-kampprogram/",
+      "https://ehfeuro.eurohandball.com/women/2026/news/en/womens-ehf-euro-2026-when-and-where-are-the-games/",
+      "https://www.tvkampen.com/sport/handball/handball-em-kvinner-2026/"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "eurohandball",
+        "url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-09T11:30:00Z",
+        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan."
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-09T11:30:00Z",
+        "note": "Norsk kanal per kamp bekreftet mot tvkampen.com (ground truth) + topphandball.no + VG sendeskjema, alle enige. EM 2026 deles per kamp mellom TV 2/TV 2 Play og TV3/Viaplay."
+      }
+    },
+    "summary": "Storkampen mot Danmark lørdag 12. desember kl. 20.00 (norsk tid), BTarena Cluj-Napoca.\n\nMellomrunden (gruppe I) spilles i BTarena, Cluj-Napoca. Norge gikk videre som gruppe B-vinner etter 3-0 i gruppespillet (slo Romania 26–24, Sveits 38–20 og Nord-Makedonia 36–19) og tar med seg to poeng inn i mellomrunden. De to beste i gruppe I går til semifinale i Katowice 18. desember.\n\nNorsk visning: Viaplay (lineær TV3) – bekreftet mot tvkampen og topphandball.",
+    "id": "73cd16f64f24"
+  },
+  {
     "sport": "football",
     "tournament": "Serie A",
     "title": "Bologna at Como",
@@ -4733,6 +4832,55 @@
     "awayTeamEntityId": "osasuna"
   },
   {
+    "sport": "handball",
+    "tournament": "EHF EURO 2026 (kvinner)",
+    "venue": "BTarena, Cluj-Napoca",
+    "norwegian": true,
+    "norwegianPlayers": [],
+    "participants": [],
+    "source": "ai-research",
+    "researchedAt": "2026-12-09T11:30:00Z",
+    "confidence": "medium",
+    "title": "Mellomrunde: Norge – Spania",
+    "time": "2026-12-14T16:30:00Z",
+    "endTime": null,
+    "homeTeam": "Norge",
+    "awayTeam": "Spania",
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "evidence": [
+      "catalog.json#tier1",
+      "catalog.json#tier2.tournaments",
+      "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+      "https://www.topphandball.no/artikkel/topphandball-no-artikkel-handball-em-2026-kvinner-kampprogram/",
+      "https://ehfeuro.eurohandball.com/women/2026/news/en/womens-ehf-euro-2026-when-and-where-are-the-games/",
+      "https://www.tvkampen.com/sport/handball/handball-em-kvinner-2026/"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "eurohandball",
+        "url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-09T11:30:00Z",
+        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan."
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/",
+        "basis": "official",
+        "retrievedAt": "2026-12-09T11:30:00Z",
+        "note": "Norsk kanal per kamp bekreftet mot tvkampen.com (ground truth) + topphandball.no + VG sendeskjema, alle enige. EM 2026 deles per kamp mellom TV 2/TV 2 Play og TV3/Viaplay."
+      }
+    },
+    "summary": "Norge – Spania mandag 14. desember kl. 17.30 (norsk tid), BTarena Cluj-Napoca.\n\nMellomrunden (gruppe I) spilles i BTarena, Cluj-Napoca. Norge gikk videre som gruppe B-vinner etter 3-0 i gruppespillet (slo Romania 26–24, Sveits 38–20 og Nord-Makedonia 36–19) og tar med seg to poeng inn i mellomrunden. De to beste i gruppe I går til semifinale i Katowice 18. desember.\n\nNorsk visning: TV 2 / TV 2 Play (bekreftet mot tvkampen og topphandball).",
+    "id": "2ce2f74702aa"
+  },
+  {
     "sport": "football",
     "tournament": "Serie A",
     "title": "Genoa at Atalanta",
@@ -4892,6 +5040,55 @@
     "round": "16-delsfinale",
     "id": "d5b366d8b3ee",
     "awayTeamEntityId": "real-betis"
+  },
+  {
+    "sport": "handball",
+    "tournament": "EHF EURO 2026 (kvinner)",
+    "venue": "BTarena, Cluj-Napoca",
+    "norwegian": true,
+    "norwegianPlayers": [],
+    "participants": [],
+    "source": "ai-research",
+    "researchedAt": "2026-12-09T11:30:00Z",
+    "confidence": "medium",
+    "title": "Mellomrunde: Ungarn – Norge",
+    "time": "2026-12-15T19:00:00Z",
+    "endTime": null,
+    "homeTeam": "Ungarn",
+    "awayTeam": "Norge",
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "evidence": [
+      "catalog.json#tier1",
+      "catalog.json#tier2.tournaments",
+      "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+      "https://www.topphandball.no/artikkel/topphandball-no-artikkel-handball-em-2026-kvinner-kampprogram/",
+      "https://ehfeuro.eurohandball.com/women/2026/news/en/womens-ehf-euro-2026-when-and-where-are-the-games/",
+      "https://www.tvkampen.com/sport/handball/handball-em-kvinner-2026/"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "eurohandball",
+        "url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-09T11:30:00Z",
+        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan."
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "basis": "official",
+        "retrievedAt": "2026-12-09T11:30:00Z",
+        "note": "Norsk kanal per kamp bekreftet mot tvkampen.com (ground truth) + topphandball.no + VG sendeskjema, alle enige. EM 2026 deles per kamp mellom TV 2/TV 2 Play og TV3/Viaplay."
+      }
+    },
+    "summary": "Siste mellomrundekamp mot Ungarn tirsdag 15. desember kl. 20.00 (norsk tid), BTarena Cluj-Napoca.\n\nMellomrunden (gruppe I) spilles i BTarena, Cluj-Napoca. Norge gikk videre som gruppe B-vinner etter 3-0 i gruppespillet (slo Romania 26–24, Sveits 38–20 og Nord-Makedonia 36–19) og tar med seg to poeng inn i mellomrunden. De to beste i gruppe I går til semifinale i Katowice 18. desember.\n\nNorsk visning: Viaplay (lineær TV3) – bekreftet mot tvkampen og topphandball.",
+    "id": "461a72f75025"
   },
   {
     "sport": "football",
@@ -5273,201 +5470,5 @@
       }
     },
     "id": "f700c3aaac0e"
-  },
-  {
-    "sport": "handball",
-    "tournament": "EHF EURO 2026 (kvinner)",
-    "venue": "BTarena, Cluj-Napoca",
-    "norwegian": true,
-    "norwegianPlayers": [],
-    "participants": [],
-    "source": "ai-research",
-    "researchedAt": "2026-12-09T11:30:00Z",
-    "confidence": "medium",
-    "title": "Mellomrunde: Montenegro – Norge",
-    "time": "2026-12-10T19:00:00Z",
-    "endTime": null,
-    "homeTeam": "Montenegro",
-    "awayTeam": "Norge",
-    "streaming": [
-      {
-        "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/",
-        "urlKind": "landing"
-      }
-    ],
-    "evidence": [
-      "catalog.json#tier1",
-      "catalog.json#tier2.tournaments",
-      "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
-      "https://www.topphandball.no/artikkel/topphandball-no-artikkel-handball-em-2026-kvinner-kampprogram/",
-      "https://ehfeuro.eurohandball.com/women/2026/news/en/womens-ehf-euro-2026-when-and-where-are-the-games/",
-      "https://www.tvkampen.com/sport/handball/handball-em-kvinner-2026/"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "eurohandball",
-        "url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan."
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/",
-        "basis": "official",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "Norsk kanal per kamp bekreftet mot tvkampen.com (ground truth) + topphandball.no + VG sendeskjema, alle enige. EM 2026 deles per kamp mellom TV 2/TV 2 Play og TV3/Viaplay."
-      }
-    },
-    "summary": "Norges første mellomrundekamp mot Montenegro torsdag 10. desember kl. 20.00 (norsk tid), BTarena Cluj-Napoca.\n\nMellomrunden (gruppe I) spilles i BTarena, Cluj-Napoca. Norge gikk videre som gruppe B-vinner etter 3-0 i gruppespillet (slo Romania 26–24, Sveits 38–20 og Nord-Makedonia 36–19) og tar med seg to poeng inn i mellomrunden. De to beste i gruppe I går til semifinale i Katowice 18. desember.\n\nNorsk visning: TV 2 / TV 2 Play (bekreftet mot tvkampen og topphandball).",
-    "id": "18172b9cf094"
-  },
-  {
-    "sport": "handball",
-    "tournament": "EHF EURO 2026 (kvinner)",
-    "venue": "BTarena, Cluj-Napoca",
-    "norwegian": true,
-    "norwegianPlayers": [],
-    "participants": [],
-    "source": "ai-research",
-    "researchedAt": "2026-12-09T11:30:00Z",
-    "confidence": "medium",
-    "title": "Mellomrunde: Danmark – Norge",
-    "time": "2026-12-12T19:00:00Z",
-    "endTime": null,
-    "homeTeam": "Danmark",
-    "awayTeam": "Norge",
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "evidence": [
-      "catalog.json#tier1",
-      "catalog.json#tier2.tournaments",
-      "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
-      "https://www.topphandball.no/artikkel/topphandball-no-artikkel-handball-em-2026-kvinner-kampprogram/",
-      "https://ehfeuro.eurohandball.com/women/2026/news/en/womens-ehf-euro-2026-when-and-where-are-the-games/",
-      "https://www.tvkampen.com/sport/handball/handball-em-kvinner-2026/"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "eurohandball",
-        "url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan."
-      },
-      "streaming": {
-        "sourceId": "viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "Norsk kanal per kamp bekreftet mot tvkampen.com (ground truth) + topphandball.no + VG sendeskjema, alle enige. EM 2026 deles per kamp mellom TV 2/TV 2 Play og TV3/Viaplay."
-      }
-    },
-    "summary": "Storkampen mot Danmark lørdag 12. desember kl. 20.00 (norsk tid), BTarena Cluj-Napoca.\n\nMellomrunden (gruppe I) spilles i BTarena, Cluj-Napoca. Norge gikk videre som gruppe B-vinner etter 3-0 i gruppespillet (slo Romania 26–24, Sveits 38–20 og Nord-Makedonia 36–19) og tar med seg to poeng inn i mellomrunden. De to beste i gruppe I går til semifinale i Katowice 18. desember.\n\nNorsk visning: Viaplay (lineær TV3) – bekreftet mot tvkampen og topphandball.",
-    "id": "61587258ad80"
-  },
-  {
-    "sport": "handball",
-    "tournament": "EHF EURO 2026 (kvinner)",
-    "venue": "BTarena, Cluj-Napoca",
-    "norwegian": true,
-    "norwegianPlayers": [],
-    "participants": [],
-    "source": "ai-research",
-    "researchedAt": "2026-12-09T11:30:00Z",
-    "confidence": "medium",
-    "title": "Mellomrunde: Norge – Spania",
-    "time": "2026-12-14T16:30:00Z",
-    "endTime": null,
-    "homeTeam": "Norge",
-    "awayTeam": "Spania",
-    "streaming": [
-      {
-        "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/",
-        "urlKind": "landing"
-      }
-    ],
-    "evidence": [
-      "catalog.json#tier1",
-      "catalog.json#tier2.tournaments",
-      "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
-      "https://www.topphandball.no/artikkel/topphandball-no-artikkel-handball-em-2026-kvinner-kampprogram/",
-      "https://ehfeuro.eurohandball.com/women/2026/news/en/womens-ehf-euro-2026-when-and-where-are-the-games/",
-      "https://www.tvkampen.com/sport/handball/handball-em-kvinner-2026/"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "eurohandball",
-        "url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan."
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/",
-        "basis": "official",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "Norsk kanal per kamp bekreftet mot tvkampen.com (ground truth) + topphandball.no + VG sendeskjema, alle enige. EM 2026 deles per kamp mellom TV 2/TV 2 Play og TV3/Viaplay."
-      }
-    },
-    "summary": "Norge – Spania mandag 14. desember kl. 17.30 (norsk tid), BTarena Cluj-Napoca.\n\nMellomrunden (gruppe I) spilles i BTarena, Cluj-Napoca. Norge gikk videre som gruppe B-vinner etter 3-0 i gruppespillet (slo Romania 26–24, Sveits 38–20 og Nord-Makedonia 36–19) og tar med seg to poeng inn i mellomrunden. De to beste i gruppe I går til semifinale i Katowice 18. desember.\n\nNorsk visning: TV 2 / TV 2 Play (bekreftet mot tvkampen og topphandball).",
-    "id": "cc6ef8395408"
-  },
-  {
-    "sport": "handball",
-    "tournament": "EHF EURO 2026 (kvinner)",
-    "venue": "BTarena, Cluj-Napoca",
-    "norwegian": true,
-    "norwegianPlayers": [],
-    "participants": [],
-    "source": "ai-research",
-    "researchedAt": "2026-12-09T11:30:00Z",
-    "confidence": "medium",
-    "title": "Mellomrunde: Ungarn – Norge",
-    "time": "2026-12-15T19:00:00Z",
-    "endTime": null,
-    "homeTeam": "Ungarn",
-    "awayTeam": "Norge",
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "evidence": [
-      "catalog.json#tier1",
-      "catalog.json#tier2.tournaments",
-      "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
-      "https://www.topphandball.no/artikkel/topphandball-no-artikkel-handball-em-2026-kvinner-kampprogram/",
-      "https://ehfeuro.eurohandball.com/women/2026/news/en/womens-ehf-euro-2026-when-and-where-are-the-games/",
-      "https://www.tvkampen.com/sport/handball/handball-em-kvinner-2026/"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "eurohandball",
-        "url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "EHF-arrangøren publiserer tidene i CET (UTC+1), ikke Cluj lokal (EET/UTC+2); Cluj-kamp 20.00 CET = 19.00 UTC = 21.00 lokalt. EHF matches/-siden er JS-rendret/uleselig → tid hentet fra Wikipedia (note «All times are UTC+1») + topphandball.no + eurohandball-forhåndsartikkel, alle enige. Uavhengig fresh-context write-time fact-check 4/4 confirmed. basis=secondary til verify fester mot arrangørens egen leselige sendeplan."
-      },
-      "streaming": {
-        "sourceId": "viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "basis": "official",
-        "retrievedAt": "2026-12-09T11:30:00Z",
-        "note": "Norsk kanal per kamp bekreftet mot tvkampen.com (ground truth) + topphandball.no + VG sendeskjema, alle enige. EM 2026 deles per kamp mellom TV 2/TV 2 Play og TV3/Viaplay."
-      }
-    },
-    "summary": "Siste mellomrundekamp mot Ungarn tirsdag 15. desember kl. 20.00 (norsk tid), BTarena Cluj-Napoca.\n\nMellomrunden (gruppe I) spilles i BTarena, Cluj-Napoca. Norge gikk videre som gruppe B-vinner etter 3-0 i gruppespillet (slo Romania 26–24, Sveits 38–20 og Nord-Makedonia 36–19) og tar med seg to poeng inn i mellomrunden. De to beste i gruppe I går til semifinale i Katowice 18. desember.\n\nNorsk visning: Viaplay (lineær TV3) – bekreftet mot tvkampen og topphandball.",
-    "id": "bb5c4e1c8b1f"
   }
 ]
