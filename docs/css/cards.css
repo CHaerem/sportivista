@@ -314,7 +314,11 @@
 /* ── "Dine neste": the compact top glance ─────────────────────────────────
    A quiet borderless list under a muted label — flat rows, one hairline + air
    below to set it apart from the schedule. Upcoming-only. */
-.next-up { margin: 20px 0; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+/* No bottom border: the following "Dette dekker vi" disclosure (.followed) carries
+   its own top border, so a border here produced a second hairline ~40px below the
+   first — an empty, divider-bounded band that read as a glitchy empty entry. One
+   separator (followed's) is enough; keep only the air below. */
+.next-up { margin: 20px 0 22px; }
 .nu-label {
 	font-size: 12px; font-weight: 600; color: var(--fg-2);
 	letter-spacing: 0.08em; text-transform: uppercase;
