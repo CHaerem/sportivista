@@ -1,10 +1,14 @@
 {
-	"runAt": "2026-12-08T21:13:39.000Z",
-	"action": "none",
-	"pr": null,
-	"fixed": [],
+	"runAt": "2026-12-10T00:01:00Z",
+	"action": "opened-pr",
+	"pr": "https://github.com/CHaerem/sportivista/pull/500",
+	"fixed": [
+		"Empty divider-bounded band between the single 'Neste opp' entry and the 'Dette dekker vi' disclosure (medium, 375/393/900px) — removed the redundant .next-up bottom border so only one hairline separates the sections"
+	],
 	"notes": [
-		"visual-qa-log.json verdict is \"issues\" but the sole finding is severity \"low\" — no high/medium findings, so per ui-fix rule #1 no PR is opened.",
-		"The low finding (footer \"AI-budsjett: … · økt ?%\" showing a literal \"?\" when usage-state.json session is null) is really a data/honest-omission question upstream of the frontend; it is not a high/medium rendering defect and is below the action threshold. No ui-autofix PR was open."
+		"Root cause: .next-up had `padding-bottom:18px; border-bottom:1px solid var(--line)` AND the following .followed has its own `border-top` + `margin-top:40px`, so two hairlines sat ~40px apart with empty space between — read as a glitchy empty entry.",
+		"Fix: .next-up { margin: 20px 0 22px; } (dropped padding-bottom + border-bottom). followed's existing top border is the single separator; when next-up is hidden nothing changes.",
+		"Verified with focused region crops + full-page screenshots at 375/393/900px: the empty band is gone, one clean hairline remains, header/agenda/footer intact, no new overflow or truncation.",
+		"npm test green (88 files / 1555 tests)."
 	]
 }
