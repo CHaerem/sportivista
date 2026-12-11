@@ -1,30 +1,8 @@
 {
-  "generatedAt": "2026-12-11T02:19:12.825Z",
-  "gapCount": 11,
+  "generatedAt": "2026-12-11T11:17:55.758Z",
+  "gapCount": 8,
   "anomalyCount": 2,
   "gaps": [
-    {
-      "kind": "entity",
-      "entity": "Sander Sagosen",
-      "type": "missing",
-      "imminent": false,
-      "headline": "– Det er et sjokk",
-      "link": "https://www.tv2.no/a/19523929",
-      "feed": "tv2-sport",
-      "matchCount": 1,
-      "detectedAt": "2026-12-11T02:19:10.268Z"
-    },
-    {
-      "kind": "entity",
-      "entity": "Sagosen",
-      "type": "missing",
-      "imminent": false,
-      "headline": "– Det er et sjokk",
-      "link": "https://www.tv2.no/a/19523929",
-      "feed": "tv2-sport",
-      "matchCount": 1,
-      "detectedAt": "2026-12-11T02:19:10.268Z"
-    },
     {
       "kind": "entity",
       "entity": "Champions League",
@@ -33,8 +11,8 @@
       "headline": "Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
       "link": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
       "feed": "guardian-football",
-      "matchCount": 5,
-      "detectedAt": "2026-12-11T02:19:10.268Z"
+      "matchCount": 3,
+      "detectedAt": "2026-12-11T11:17:54.601Z"
     },
     {
       "kind": "entity",
@@ -45,7 +23,7 @@
       "link": "https://www.theguardian.com/football/2026/dec/10/europa-league-roundup-celtic-omonia-jagiellonia-crystal-palace-bournemouth-viktoria-brighton-monaco",
       "feed": "guardian-football",
       "matchCount": 1,
-      "detectedAt": "2026-12-11T02:19:10.268Z"
+      "detectedAt": "2026-12-11T11:17:54.601Z"
     },
     {
       "kind": "entity",
@@ -56,18 +34,7 @@
       "link": "https://www.nrk.no/sport/lillestrom-mistet-seieren-i-dramatisk-oppgjor_-_-veldig-surt-1.18095798",
       "feed": "nrk-sport",
       "matchCount": 2,
-      "detectedAt": "2026-12-11T02:19:10.268Z"
-    },
-    {
-      "kind": "entity",
-      "entity": "Paris-Roubaix",
-      "type": "missing",
-      "imminent": false,
-      "headline": "'I actually started crying myself' – Fully recovered Jonas Vingegaard reveals emotional reaction to Wout van Aert's Paris-Roubaix triumph",
-      "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-actually-started-crying-myself-fully-recovered-jonas-vingegaard-reveals-emotional-reaction-to-wout-van-aerts-paris-roubaix-triumph/",
-      "feed": "cyclingnews",
-      "matchCount": 2,
-      "detectedAt": "2026-12-11T02:19:10.268Z"
+      "detectedAt": "2026-12-11T11:17:54.601Z"
     },
     {
       "kind": "entity",
@@ -78,7 +45,7 @@
       "link": "https://www.nrk.no/sport/sjakk-vm-avgjort-_-regjerende-mester-mistet-tittelen-1.18095793",
       "feed": "nrk-sport",
       "matchCount": 1,
-      "detectedAt": "2026-12-11T02:19:10.268Z"
+      "detectedAt": "2026-12-11T11:17:54.601Z"
     },
     {
       "kind": "tracked-claim",
@@ -90,7 +57,7 @@
       "claimedDate": "2027-01-18T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "casper-ruud",
-      "detectedAt": "2026-12-11T02:19:10.845Z"
+      "detectedAt": "2026-12-11T11:17:55.538Z"
     },
     {
       "kind": "tracked-claim",
@@ -102,7 +69,7 @@
       "claimedDate": "2027-06-29T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "magnus-carlsen",
-      "detectedAt": "2026-12-11T02:19:10.845Z"
+      "detectedAt": "2026-12-11T11:17:55.538Z"
     },
     {
       "kind": "tracked-claim",
@@ -114,7 +81,7 @@
       "claimedDate": "2027-07-25T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "f1-world-championship-2026",
-      "detectedAt": "2026-12-11T02:19:10.845Z"
+      "detectedAt": "2026-12-11T11:17:55.538Z"
     },
     {
       "kind": "tracked-claim",
@@ -126,25 +93,25 @@
       "claimedDate": "2026-12-28T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "nm-sluttspillet-menn-2026-27",
-      "detectedAt": "2026-12-11T02:19:10.845Z"
+      "detectedAt": "2026-12-11T11:17:55.538Z"
     }
   ],
   "anomalies": [
     {
       "sport": "f1",
       "issue": "stale-retained",
-      "detail": "docs/data/f1.json has been served from retention for 14 consecutive run(s) — no fresh fetch in 4 day(s). The fetcher is producing nothing; the file only looks current because retainLastGood re-writes the last good copy.",
-      "consecutiveRetains": 14,
-      "staleDays": 4,
+      "detail": "docs/data/f1.json has been served from retention for 15 consecutive run(s) — no fresh fetch in 5 day(s). The fetcher is producing nothing; the file only looks current because retainLastGood re-writes the last good copy.",
+      "consecutiveRetains": 15,
+      "staleDays": 5,
       "severity": "high",
-      "detectedAt": "2026-12-11T02:19:10.867Z"
+      "detectedAt": "2026-12-11T11:17:55.575Z"
     },
     {
       "sport": "cycling",
       "issue": "file-empty",
       "detail": "docs/data/cycling.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-11T02:19:10.867Z"
+      "detectedAt": "2026-12-11T11:17:55.575Z"
     }
   ],
   "note": "Recall-biased mechanical detection — the coverage-critic and research agents triage these and cross-check the web. gaps: entity/sport in the news but missing or not imminent on the board (kind entity/sport), or a tracked.json reason that claims an upcoming event the board lacks (kind tracked-claim, RSS-independent). anomalies: a fetcher's own data looks unreliable — including `stale-retained`, a fetcher frozen on retainLastGood retention, which is reported even when the board looks covered. demand: distinct entities users publicly asked us to cover (open coverage-request issues), anonymous name+sport only — the research agent prioritises these when widening the catalog. kind contract-breach (WP-243): a wholesale-covered competition's pre-agreed coverage contract is broken (in season, fewer upcoming events than promised) — always high severity, treat as top priority and fill from the named authority."
