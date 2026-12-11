@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T10:06:47.384Z",
+  "generatedAt": "2026-12-11T02:19:10.059Z",
   "windowDays": 14,
   "ports": {
     "coverage": "yellow",
@@ -21,64 +21,71 @@
     "coverageContracts": true
   },
   "coverage": {
-    "openGaps": 4,
+    "openGaps": 6,
     "bySeverity": {
       "high": 0,
-      "medium": 3,
-      "low": 1
+      "medium": 4,
+      "low": 2
     },
-    "oldestGapAgeDays": 27.96,
+    "oldestGapAgeDays": 28.63,
     "escalatable": 1,
     "catalogMatched": 2,
-    "auditedAt": "2026-12-09T07:30:00Z",
+    "auditedAt": "2026-12-10T10:20:00Z",
     "gaps": [
       {
-        "interest": "Alpint — HELE neste verdenscup-helg 18.–21. des (Val Gardena + Alta Badia menn, St. Moritz kvinner) mangler på tavla",
+        "interest": "Hopp — HOPPUKA / Four Hills Tournament (28. des–6. jan) HELT fraværende på tavla",
         "severity": "medium",
-        "ageDays": 1.11,
+        "ageDays": 0.67,
         "recurrences": 0,
         "catalogMatched": false
       },
       {
-        "interest": "Hopp — verdenscup Engelberg 19.–20. des mangler på tavla",
+        "interest": "Langrenn — TOUR DE SKI (~31. des–6. jan innen horisont) fraværende på tavla",
         "severity": "medium",
-        "ageDays": 1.11,
+        "ageDays": 0.67,
         "recurrences": 0,
         "catalogMatched": false
       },
       {
-        "interest": "Håndball — NM-cupen FINALE menn (28. des) innenfor horisonten + VENUE-KONFLIKT",
+        "interest": "Alpint — jul/nyttår-rennene (Bormio 28.–29. des + kvinnenes teknikk-helg) fraværende på tavla",
         "severity": "medium",
-        "ageDays": 27.96,
-        "recurrences": 25,
+        "ageDays": 0.67,
+        "recurrences": 0,
+        "catalogMatched": false
+      },
+      {
+        "interest": "Håndball — NM-finalene menn (28. des) innenfor horisonten + uavklart VENUE",
+        "severity": "medium",
+        "ageDays": 28.63,
+        "recurrences": 26,
         "catalogMatched": true
+      },
+      {
+        "interest": "Skiskyting — verdenscupen gjenopptas TIDLIGERE enn antatt: Pokljuka (nytt) 2.–3. jan + Ruhpolding 6.–10. jan innen horisont",
+        "severity": "low",
+        "ageDays": 0.67,
+        "recurrences": 0,
+        "catalogMatched": false
       },
       {
         "interest": "Håndball — KVINNENES EHF EURO 2026 semifinaler (18. des Katowice) + bronse/finale (20. des) — betinget norsk deltakelse",
         "severity": "low",
-        "ageDays": 1.11,
-        "recurrences": 0,
+        "ageDays": 1.78,
+        "recurrences": 1,
         "catalogMatched": true
       }
     ]
   },
   "amendRate": {
-    "nearTermRate": 0,
-    "nearTermChecked": 8,
-    "nearTermAmended": 0,
-    "verifyRunAt": "2026-12-09T19:15:06Z",
+    "nearTermRate": 0.11,
+    "nearTermChecked": 9,
+    "nearTermAmended": 1,
+    "verifyRunAt": "2026-12-10T21:15:00Z",
     "windowRate": 0.01,
     "windowChecks": 74,
     "windowAmendments": 1,
-    "windowCorrections": 4,
+    "windowCorrections": 5,
     "byDay": [
-      {
-        "date": "2026-11-26",
-        "checks": 4,
-        "amendments": 0,
-        "corrections": 0,
-        "rate": 0
-      },
       {
         "date": "2026-11-27",
         "checks": 4,
@@ -162,26 +169,33 @@
         "amendments": 0,
         "corrections": 0,
         "rate": 0
+      },
+      {
+        "date": "2026-12-10",
+        "checks": 4,
+        "amendments": 0,
+        "corrections": 1,
+        "rate": 0
       }
     ]
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-10T10:06:44.704Z",
+    "buildCheckedAt": "2026-12-11T02:19:06.424Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-10T08:02:37.454Z",
-    "manifestAgeHours": 2.07,
+    "manifestGeneratedAt": "2026-12-10T10:06:48.726Z",
+    "manifestAgeHours": 16.21,
     "staleFiles": [
       {
         "file": "f1.json",
         "sourceLastUpdated": "2026-12-06T11:14:28.532Z",
-        "ageHours": 94.87
+        "ageHours": 111.08
       }
     ]
   },
   "participantStatus": {
-    "checkedAt": "2026-12-09T19:15:06Z",
-    "verifyAgeHours": 14.86,
+    "checkedAt": "2026-12-10T21:15:00Z",
+    "verifyAgeHours": 5.07,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -190,6 +204,6 @@
     "total": 9,
     "inSeason": 4,
     "breached": [],
-    "generatedAt": "2026-12-10T10:06:47.383Z"
+    "generatedAt": "2026-12-11T02:19:10.058Z"
   }
 }
