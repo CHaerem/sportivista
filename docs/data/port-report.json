@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T11:17:54.307Z",
+  "generatedAt": "2026-12-11T21:41:52.855Z",
   "windowDays": 14,
   "ports": {
-    "coverage": "yellow",
+    "coverage": "red",
     "amendRate": "green",
     "silentStops": "yellow",
     "participantStatus": "green",
@@ -21,57 +21,64 @@
     "coverageContracts": true
   },
   "coverage": {
-    "openGaps": 6,
+    "openGaps": 7,
     "bySeverity": {
-      "high": 0,
+      "high": 1,
       "medium": 4,
       "low": 2
     },
-    "oldestGapAgeDays": 29.01,
+    "oldestGapAgeDays": 29.44,
     "escalatable": 1,
-    "catalogMatched": 2,
-    "auditedAt": "2026-12-10T10:20:00Z",
+    "catalogMatched": 3,
+    "auditedAt": "2026-12-11T11:40:00Z",
     "gaps": [
+      {
+        "interest": "Håndball — Kolstad–Bergsøy (lør. 12. des 20:00 CET) boardet med NEDBRENT venue: Trondheim Spektrum",
+        "severity": "high",
+        "ageDays": 0.42,
+        "recurrences": 0,
+        "catalogMatched": true
+      },
       {
         "interest": "Hopp — HOPPUKA / Four Hills Tournament (28. des–6. jan) HELT fraværende på tavla",
         "severity": "medium",
-        "ageDays": 1.04,
-        "recurrences": 0,
+        "ageDays": 1.47,
+        "recurrences": 1,
         "catalogMatched": false
       },
       {
-        "interest": "Langrenn — TOUR DE SKI (~31. des–6. jan innen horisont) fraværende på tavla",
+        "interest": "Langrenn — TOUR DE SKI (~1.–6. jan innen horisont) fraværende på tavla",
         "severity": "medium",
-        "ageDays": 1.04,
-        "recurrences": 0,
+        "ageDays": 1.47,
+        "recurrences": 1,
         "catalogMatched": false
       },
       {
-        "interest": "Alpint — jul/nyttår-rennene (Bormio 28.–29. des + kvinnenes teknikk-helg) fraværende på tavla",
+        "interest": "Alpint — jul/nyttår-rennene (Bormio 28.–29. des + kvinnenes teknikk-helg + Zagreb nyttår) fraværende på tavla",
         "severity": "medium",
-        "ageDays": 1.04,
-        "recurrences": 0,
+        "ageDays": 1.47,
+        "recurrences": 1,
         "catalogMatched": false
       },
       {
         "interest": "Håndball — NM-finalene menn (28. des) innenfor horisonten + uavklart VENUE",
         "severity": "medium",
-        "ageDays": 29.01,
-        "recurrences": 26,
+        "ageDays": 29.44,
+        "recurrences": 27,
         "catalogMatched": true
       },
       {
-        "interest": "Skiskyting — verdenscupen gjenopptas TIDLIGERE enn antatt: Pokljuka (nytt) 2.–3. jan + Ruhpolding 6.–10. jan innen horisont",
+        "interest": "Skiskyting — verdenscupen gjenopptas Pokljuka (nytt) 31. des–3. jan + Ruhpolding 5.–10. jan innen horisont",
         "severity": "low",
-        "ageDays": 1.04,
-        "recurrences": 0,
+        "ageDays": 1.47,
+        "recurrences": 1,
         "catalogMatched": false
       },
       {
-        "interest": "Håndball — KVINNENES EHF EURO 2026 semifinaler (18. des Katowice) + bronse/finale (20. des) — betinget norsk deltakelse",
+        "interest": "Håndball — KVINNENES EHF EURO 2026 semifinaler (18. des) + bronse/finale (20. des) — betinget norsk deltakelse",
         "severity": "low",
-        "ageDays": 2.16,
-        "recurrences": 1,
+        "ageDays": 2.59,
+        "recurrences": 2,
         "catalogMatched": true
       }
     ]
@@ -81,18 +88,11 @@
     "nearTermChecked": 9,
     "nearTermAmended": 1,
     "verifyRunAt": "2026-12-10T21:15:00Z",
-    "windowRate": 0.01,
-    "windowChecks": 74,
-    "windowAmendments": 1,
+    "windowRate": 0,
+    "windowChecks": 70,
+    "windowAmendments": 0,
     "windowCorrections": 5,
     "byDay": [
-      {
-        "date": "2026-11-27",
-        "checks": 4,
-        "amendments": 1,
-        "corrections": 0,
-        "rate": 0.25
-      },
       {
         "date": "2026-11-28",
         "checks": 3,
@@ -181,26 +181,26 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-11T11:17:49.271Z",
+    "buildCheckedAt": "2026-12-11T21:41:46.548Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-11T02:19:12.972Z",
-    "manifestAgeHours": 8.98,
+    "manifestGeneratedAt": "2026-12-11T11:17:55.958Z",
+    "manifestAgeHours": 10.4,
     "staleFiles": [
       {
         "file": "f1.json",
         "sourceLastUpdated": "2026-12-06T11:14:28.532Z",
-        "ageHours": 120.06
+        "ageHours": 130.46
       },
       {
         "file": "tracked.json",
         "sourceLastUpdated": "2026-12-10T03:20:00Z",
-        "ageHours": 31.97
+        "ageHours": 42.36
       }
     ]
   },
   "participantStatus": {
     "checkedAt": "2026-12-10T21:15:00Z",
-    "verifyAgeHours": 14.05,
+    "verifyAgeHours": 24.45,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -209,6 +209,6 @@
     "total": 9,
     "inSeason": 4,
     "breached": [],
-    "generatedAt": "2026-12-11T11:17:54.307Z"
+    "generatedAt": "2026-12-11T21:41:52.854Z"
   }
 }
