@@ -1,23 +1,19 @@
 {
-  "checkedAt": "2026-12-09T23:04:22Z",
+  "checkedAt": "2026-12-11T01:04:26Z",
   "widths": [375, 393, 900],
-  "verdict": "issues",
-  "findings": [
-    {
-      "width": 375,
-      "area": "Neste opp section",
-      "issue": "Between the single 'Neste opp' entry (Gukesh Dommaraju · i dag) and the 'Dette dekker vi' disclosure there is a fully empty row bounded by two divider lines, with no text or icon in it — reads as a rendering glitch (e.g. a second, empty 'neste opp' entity) rather than intentional spacing. Reproduces identically at 393px and 900px.",
-      "severity": "medium"
-    }
-  ],
+  "verdict": "pass",
+  "findings": [],
   "notes": [
-    "Correctness checked across all three widths: match names read in full, not truncated (e.g. 'Brann – SC Braga', 'Real Zaragoza – Barcelona' wrap onto two lines cleanly rather than clipping).",
-    "Every football fixture shows an honest '–' when the Norwegian channel is unknown (Serie A, Bundesliga, several Copa del Rey ties) or a real Norwegian channel (TV 2 Play, Viaplay) — no foreign broadcaster (ESPN/FOX/Sky) seen anywhere.",
-    "Round labels present for cup ties ('16-delsfinale' on Copa del Rey matches).",
-    "National flags (Norway, Montenegro, Denmark, Hungary) and club crests (Brann, Dortmund, Villarreal, Barcelona, Cologne, etc.) render correctly — no broken-image icons.",
-    "No horizontal scroll/overflow observed at any width, including 375px.",
-    "The floating 'Assistent' button sits over a mid-agenda row in the full-page captures — confirmed by design (DESIGN.md § Hjelperen) and not flagged. Took dedicated scroll-to-bottom screenshots at all three widths to check the one real constraint: the button never covers the last agenda row or the footer ('Oppdatert …', 'AI-budsjett: …') — confirmed clear in all three.",
-    "Single quiet column, generous spacing, calm agenda — no cluttered grid; must-see accent dots used sparingly on a minority of rows.",
+    "Previously flagged empty divider-bounded band between the 'Neste opp' entry and 'Dette dekker vi' (fixed by PR #500, ui-fix-log.json) is confirmed resolved at all three widths — a single hairline now separates the sections, no blank glitch band.",
+    "Match names read in full at every width, including long ones ('Borussia Mönchengladbach – Eintracht Frankfurt') which wrap cleanly onto multiple lines rather than truncating or clipping, even at 375px.",
+    "Every football fixture shows a real Norwegian channel (TV 2, TV 2 Play, Viaplay, TV 2 Sport) or an honest '–' when unknown (several Bundesliga/Serie A/Copa del Rey fixtures) — no foreign broadcaster (ESPN/FOX/Sky) seen anywhere across the full multi-day agenda.",
+    "National flags (Norway, Denmark, Hungary) and club crests (Málaga, Borussia Mönchengladbach, Como, Real Betis, Arsenal, Atlético Madrid, Villarreal, etc.) render correctly throughout — no broken-image icons observed.",
+    "Round/competition labels present and sensible ('16-delsfinale' on Copa del Rey ties, 'EHF EURO 2026 (kvinner)' on handball internationals, 'FIS verdenscup …' / 'IBU verdenscup …' venue labels on winter-sport entries).",
+    "No horizontal scroll or overflow at any width; nothing clipped at the screen edge, including the 375px shot.",
+    "Single quiet column, generous spacing, scannable agenda — must-see accent dots appear on only a minority of rows, not overused.",
+    "The floating 'Assistent' (sparkles) button only appears correctly in a normal single-viewport screenshot (confirmed with an extra unscaled 393px capture) — in the --full-page captures used for this review it renders once at an arbitrary stitched position rather than at its true scroll-anchored spot, a known full-page-screenshot limitation with position:fixed elements, not a page bug. In the real viewport capture it sits over a mid-agenda row exactly as DESIGN.md § Hjelperen sanctions. Dedicated scroll-to-bottom crops at all three widths confirm the one real constraint holds: it never covers the last agenda row or the footer ('Oppdatert …', 'Abonner i kalender', 'AI-budsjett: …').",
+    "Footer's 'AI-budsjett: uke 13% · økt ?%' shows '?%' for the session figure because usage-state.json currently has session: null — this is the documented fallback in chrome.js (`se ?? '?'`), not a rendering bug.",
+    "Header, day headings ('I DAG', 'I MORGEN', weekday + date headers for later days), and footer all intact and aligned at every width.",
     "Dark theme not captured this run (script defaults to light; not required by the standard 3-width checklist)."
   ]
 }
