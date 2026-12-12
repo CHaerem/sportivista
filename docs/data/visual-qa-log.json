@@ -1,18 +1,17 @@
 {
-  "checkedAt": "2026-12-12T01:05:58Z",
+  "checkedAt": "2026-12-12T23:38:27Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "All team/event names fully readable, no truncation that hides key info — long names (e.g. 'Borussia Mönchengladbach - Eintracht Frankfurt') wrap cleanly instead of clipping, at all three widths.",
-    "Channels are all Norwegian (TV 2, TV 2 Play, Viaplay, Eurosport 1) — no foreign broadcaster spotted on any row checked.",
-    "Flags (🇳🇴) and club crests render correctly, no broken-image icons.",
-    "Round labels for cup matches present (e.g. 'Copa del Rey - 16-dedelsfinale').",
-    "Must-see accent dot used sparingly — only on Norwegian-flagged entries (AfrAsia Mauritius Open, Individuell Mass start), not on every row.",
-    "No horizontal scroll/overflow at 375px; single quiet column, generous spacing at all widths.",
-    "Verified via DOM bounding boxes (not just visual inspection) that the floating 'Assistent' button never occludes the footer: at 375px the button spans y:437.5-486, the last footer text line ('AI-budsjett: uke 14% · økt ?%') ends at y:423.95 — a ~14px gap. Matches the DESIGN.md-sanctioned floating-button idiom; not a finding.",
-    "'AI-budsjett: uke 14% · økt ?%' shows a literal '?%' for the week-over-week delta — reads as an honest placeholder for unavailable data (consistent with the product's honest-faint-dash convention elsewhere), not a rendering bug, but noted in case the underlying metric is supposed to be populated.",
-    "Header, day-group headings ('I DAG', 'FREDAG 18. DESEMBER'), and footer all intact and aligned at every width checked.",
-    "Collapsed disclosures ('Dette dekker vi', 'Merker og kilder') render correctly collapsed by default — not expanded, consistent with calm design."
+    "Match names fully readable at all three widths — no truncation hiding key info (e.g. 'Brighton & Hove Albion - Everton', 'TSG Hoffenheim - Bayern Munich', 'Crystal Palace - Manchester United' all render in full).",
+    "Channels shown are Norwegian throughout the checked days — Viaplay, TV 2, TV 2 Play, TV 2 Sport (TV 2 Play) — no FOX/ESPN/Sky or other foreign broadcaster spotted.",
+    "Team crests, tournament flags, and national flags (e.g. Norway for the EHF EURO 2026 kvinner match) render as proper small icons, not broken-image boxes.",
+    "Round/competition labels present under each event (Premier League, La Liga, Eliteserien, Bundesliga, Serie A, FIS verdenscup disciplines, IBU verdenscup skiskyting, Copa del Rey) and day-group headings ('I DAG', 'I MORGEN', 'TIRSDAG 15. DESEMBER', ...) all intact and correctly ordered through 19. desember.",
+    "Single quiet column maintained at every width; no horizontal scroll or clipped content at the screen edge, checked hardest at 375px.",
+    "Must-see accent dots appear on a minority of rows, not on every event — consistent with sparing use.",
+    "At 900px the floating 'Assistent' button sits over a mid-agenda Bundesliga row (by design, DESIGN.md Hjelperen) and does not cover the last agenda row or the footer, which remain fully visible below it.",
+    "Header (wordmark, date, Uke/Nyheter toggle) and footer disclosures ('Dette dekker vi', 'Merker og kilder', AI-budsjett line) render collapsed and aligned at all three widths.",
+    "Several Premier League/Eliteserien rows show no second-line channel text where other rows show one (e.g. 'La Liga - TV 2 Play') — could not tell at screenshot resolution whether this is a rendered honest '-' (sanctioned) or truly blank; flagging as a note only, not a finding, since the design explicitly allows an honest unknown-channel dash."
   ]
 }
