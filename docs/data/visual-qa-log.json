@@ -1,19 +1,18 @@
 {
-  "checkedAt": "2026-12-11T01:04:26Z",
+  "checkedAt": "2026-12-12T01:05:58Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "Previously flagged empty divider-bounded band between the 'Neste opp' entry and 'Dette dekker vi' (fixed by PR #500, ui-fix-log.json) is confirmed resolved at all three widths — a single hairline now separates the sections, no blank glitch band.",
-    "Match names read in full at every width, including long ones ('Borussia Mönchengladbach – Eintracht Frankfurt') which wrap cleanly onto multiple lines rather than truncating or clipping, even at 375px.",
-    "Every football fixture shows a real Norwegian channel (TV 2, TV 2 Play, Viaplay, TV 2 Sport) or an honest '–' when unknown (several Bundesliga/Serie A/Copa del Rey fixtures) — no foreign broadcaster (ESPN/FOX/Sky) seen anywhere across the full multi-day agenda.",
-    "National flags (Norway, Denmark, Hungary) and club crests (Málaga, Borussia Mönchengladbach, Como, Real Betis, Arsenal, Atlético Madrid, Villarreal, etc.) render correctly throughout — no broken-image icons observed.",
-    "Round/competition labels present and sensible ('16-delsfinale' on Copa del Rey ties, 'EHF EURO 2026 (kvinner)' on handball internationals, 'FIS verdenscup …' / 'IBU verdenscup …' venue labels on winter-sport entries).",
-    "No horizontal scroll or overflow at any width; nothing clipped at the screen edge, including the 375px shot.",
-    "Single quiet column, generous spacing, scannable agenda — must-see accent dots appear on only a minority of rows, not overused.",
-    "The floating 'Assistent' (sparkles) button only appears correctly in a normal single-viewport screenshot (confirmed with an extra unscaled 393px capture) — in the --full-page captures used for this review it renders once at an arbitrary stitched position rather than at its true scroll-anchored spot, a known full-page-screenshot limitation with position:fixed elements, not a page bug. In the real viewport capture it sits over a mid-agenda row exactly as DESIGN.md § Hjelperen sanctions. Dedicated scroll-to-bottom crops at all three widths confirm the one real constraint holds: it never covers the last agenda row or the footer ('Oppdatert …', 'Abonner i kalender', 'AI-budsjett: …').",
-    "Footer's 'AI-budsjett: uke 13% · økt ?%' shows '?%' for the session figure because usage-state.json currently has session: null — this is the documented fallback in chrome.js (`se ?? '?'`), not a rendering bug.",
-    "Header, day headings ('I DAG', 'I MORGEN', weekday + date headers for later days), and footer all intact and aligned at every width.",
-    "Dark theme not captured this run (script defaults to light; not required by the standard 3-width checklist)."
+    "All team/event names fully readable, no truncation that hides key info — long names (e.g. 'Borussia Mönchengladbach - Eintracht Frankfurt') wrap cleanly instead of clipping, at all three widths.",
+    "Channels are all Norwegian (TV 2, TV 2 Play, Viaplay, Eurosport 1) — no foreign broadcaster spotted on any row checked.",
+    "Flags (🇳🇴) and club crests render correctly, no broken-image icons.",
+    "Round labels for cup matches present (e.g. 'Copa del Rey - 16-dedelsfinale').",
+    "Must-see accent dot used sparingly — only on Norwegian-flagged entries (AfrAsia Mauritius Open, Individuell Mass start), not on every row.",
+    "No horizontal scroll/overflow at 375px; single quiet column, generous spacing at all widths.",
+    "Verified via DOM bounding boxes (not just visual inspection) that the floating 'Assistent' button never occludes the footer: at 375px the button spans y:437.5-486, the last footer text line ('AI-budsjett: uke 14% · økt ?%') ends at y:423.95 — a ~14px gap. Matches the DESIGN.md-sanctioned floating-button idiom; not a finding.",
+    "'AI-budsjett: uke 14% · økt ?%' shows a literal '?%' for the week-over-week delta — reads as an honest placeholder for unavailable data (consistent with the product's honest-faint-dash convention elsewhere), not a rendering bug, but noted in case the underlying metric is supposed to be populated.",
+    "Header, day-group headings ('I DAG', 'FREDAG 18. DESEMBER'), and footer all intact and aligned at every width checked.",
+    "Collapsed disclosures ('Dette dekker vi', 'Merker og kilder') render correctly collapsed by default — not expanded, consistent with calm design."
   ]
 }
