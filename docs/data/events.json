@@ -2632,7 +2632,7 @@
     "title": "Kolstad – Bergsøy",
     "time": "2026-12-12T19:00:00Z",
     "endTime": null,
-    "venue": "Trondheim Spektrum",
+    "venue": "Kolstad Arena, Trondheim",
     "norwegian": true,
     "homeTeam": "Kolstad",
     "awayTeam": "Bergsøy",
@@ -2655,11 +2655,11 @@
     ],
     "provenance": {
       "time": {
-        "sourceId": "handballforbundet",
-        "url": "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/",
+        "sourceId": "kolstad",
+        "url": "https://kolstad-handball.no/2026/07/31/opplev-norges-raeste-handballopplevelse/",
         "basis": "secondary",
-        "retrievedAt": "2026-12-06T02:50:00Z",
-        "note": "betexplorer Kolstad-terminliste: tid i CET (UTC+1 i desember). Uavhengig write-time fact-check confirmed. Verify firmer mot handball.no-terminlisten."
+        "retrievedAt": "2026-12-12T20:58:57.546Z",
+        "note": "betexplorer Kolstad-terminliste: tid i CET (UTC+1 i desember). Uavhengig write-time fact-check confirmed. Verify firmer mot handball.no-terminlisten. [verify 12.12: Kolstads egen klubbside + flashscore bekrefter lør. 12. des avkast 20.00 lokal = 19.00 UTC — men ARENA er Kolstad Arena (klubbens siste hjemmekamp før jul), IKKE Trondheim Spektrum. Venue rettet.]"
       },
       "streaming": {
         "sourceId": "tv2",
@@ -2671,7 +2671,13 @@
     },
     "summary": "Kolstad møter Bergsøy i Elkjøp-ligaen (øverste norske herrehåndball). Kolstad er tracked katalog-klubb.\n\nNorsk visning: TV 2 Play (alle seriekamper). Håndball har ingen statisk fetcher → research håndboarder runde for runde.",
     "id": "a5381af7e211",
-    "homeTeamEntityId": "kolstad-handball"
+    "homeTeamEntityId": "kolstad-handball",
+    "verifiedAt": "2026-12-12T20:58:57.546Z",
+    "verificationStatus": "amended",
+    "verificationSources": [
+      "https://kolstad-handball.no/2026/07/31/opplev-norges-raeste-handballopplevelse/",
+      "https://www.flashscore.com/match/handball/bergsoy-6amNVMl5/kolstad-rTWbl2mC/"
+    ]
   },
   {
     "sport": "handball",
@@ -4861,21 +4867,27 @@
         "sourceId": "fis",
         "url": "https://www.graubuenden.ch/en/events/audi-fis-skiworldcup-st-moritz-super-g",
         "basis": "primary",
-        "retrievedAt": "2026-12-10T03:20:00Z",
-        "note": "Start 10.30 CET = 09.30 UTC per arrangørens (Engadin St. Moritz) egen program."
+        "retrievedAt": "2026-12-12T20:58:57.546Z",
+        "note": "Start 10.30 CET = 09.30 UTC per arrangørens (Engadin St. Moritz) egen program. [verify 12.12: Engadin St. Moritz + stmoritz.com bekrefter begge super-G (fre. 18. + lør. 19.) start 10.30 CET = 09.30 UTC på Corviglia/Salastrains.]"
       },
       "streaming": {
         "sourceId": "tv2",
         "url": "https://play.tv2.no/sport",
         "basis": "official",
-        "retrievedAt": "2026-12-10T03:20:00Z",
-        "note": "Uke 51 (14.-21. des) FIS-verdenscup — hopp Engelberg, kombinert Ramsau, alpint St. Moritz + Val Gardena + Alta Badia (inkl. mandag 21.) — på TV 2 per TV 2s egen vinter-sesongpressemelding. TV 2/Viaplay deler utlandsrennene uke-for-uke; uke 51 er TV 2s. verify fester per-renn-kanal/klokkeslett."
+        "retrievedAt": "2026-12-12T20:58:57.546Z",
+        "note": "Uke 51 (14.-21. des) FIS-verdenscup — hopp Engelberg, kombinert Ramsau, alpint St. Moritz + Val Gardena + Alta Badia (inkl. mandag 21.) — på TV 2 per TV 2s egen vinter-sesongpressemelding. TV 2/Viaplay deler utlandsrennene uke-for-uke; uke 51 er TV 2s. verify fester per-renn-kanal/klokkeslett. [verify 12.12: St. Moritz alpint utland = TV 2 Play per norwegian-rights-skill (TV 2 holder St. Moritz 2026/27).]"
       }
     },
     "summary": "Første av to super-G-renn for kvinnene på Corviglia i St. Moritz.",
     "participants": [],
     "norwegianPlayers": [],
-    "id": "d692a58f5dbe"
+    "id": "d692a58f5dbe",
+    "verifiedAt": "2026-12-12T20:58:57.546Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://www.graubuenden.ch/en/events/audi-fis-skiworldcup-st-moritz-super-g",
+      "https://www.stmoritz.com/en/directory/events/audi-fis-ski-world-cup-st-moritz-super-g-on-saturday"
+    ]
   },
   {
     "sport": "alpine",
@@ -4967,8 +4979,8 @@
         "sourceId": "fis",
         "url": "https://www.steiermark.com/en/Schladming-Dachstein/Vacation-planning/Events/FIS-World-Cup-Ramsau-am-Dachstein_ed_87811925",
         "basis": "primary",
-        "retrievedAt": "2026-12-07T22:05:00Z",
-        "note": "Arrangørens (steiermark.com / schladming-dachstein.at) offisielle Ramsau-program 18.–19. des 2026. Uavhengig write-time fact-check CONFIRMED datoer/format/tider til minuttet (CET=UTC+1). Event-tid = langrennsdelen; fre. Compact (langrenn først, hopp avgjør), lør. Gundersen (hopp om morgenen, langrenn avgjør). FIS 2026/27 starting-times-PDF ikke endelig publisert → verify firmer minutter mot FIS."
+        "retrievedAt": "2026-12-12T20:58:57.546Z",
+        "note": "Arrangørens (steiermark.com / schladming-dachstein.at) offisielle Ramsau-program 18.–19. des 2026. Uavhengig write-time fact-check CONFIRMED datoer/format/tider til minuttet (CET=UTC+1). Event-tid = langrennsdelen; fre. Compact (langrenn først, hopp avgjør), lør. Gundersen (hopp om morgenen, langrenn avgjør). FIS 2026/27 starting-times-PDF ikke endelig publisert → verify firmer minutter mot FIS. [verify 12.12: steiermark.com-programmet bekrefter fre. 18. des damenes massestart (langrenn 5 km) 13.00 lokal = 12.00 UTC. Format = Mass start (langrenn), hoppdel HS98 15.20.]"
       },
       "streaming": {
         "sourceId": "tv2",
@@ -4978,7 +4990,12 @@
         "note": "FIS verdenscup UTENFOR Norge 2026/27 deles TV 2 Play + Viaplay per helg (NRK kun norske renn); Val di Fiemme-kombinert (uke 50) lå på TV 2. Ramsau-kanal (uke 51) ikke endelig allokert → verify bekrefter per helg."
       }
     },
-    "id": "228e154286f2"
+    "id": "228e154286f2",
+    "verifiedAt": "2026-12-12T20:58:57.546Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://www.steiermark.com/en/Schladming-Dachstein/Vacation-planning/Events/FIS-World-Cup-Ramsau-am-Dachstein_ed_87811925"
+    ]
   },
   {
     "sport": "nordic",
@@ -5021,8 +5038,8 @@
         "sourceId": "fis",
         "url": "https://www.steiermark.com/en/Schladming-Dachstein/Vacation-planning/Events/FIS-World-Cup-Ramsau-am-Dachstein_ed_87811925",
         "basis": "primary",
-        "retrievedAt": "2026-12-07T22:05:00Z",
-        "note": "Arrangørens (steiermark.com / schladming-dachstein.at) offisielle Ramsau-program 18.–19. des 2026. Uavhengig write-time fact-check CONFIRMED datoer/format/tider til minuttet (CET=UTC+1). Event-tid = langrennsdelen; fre. Compact (langrenn først, hopp avgjør), lør. Gundersen (hopp om morgenen, langrenn avgjør). FIS 2026/27 starting-times-PDF ikke endelig publisert → verify firmer minutter mot FIS."
+        "retrievedAt": "2026-12-12T20:58:57.546Z",
+        "note": "Arrangørens (steiermark.com / schladming-dachstein.at) offisielle Ramsau-program 18.–19. des 2026. Uavhengig write-time fact-check CONFIRMED datoer/format/tider til minuttet (CET=UTC+1). Event-tid = langrennsdelen; fre. Compact (langrenn først, hopp avgjør), lør. Gundersen (hopp om morgenen, langrenn avgjør). FIS 2026/27 starting-times-PDF ikke endelig publisert → verify firmer minutter mot FIS. [verify 12.12: steiermark.com bekrefter fre. 18. des herrenes massestart (langrenn 10 km) 13.45 lokal = 12.45 UTC. Hoppdel HS98 16.10.]"
       },
       "streaming": {
         "sourceId": "tv2",
@@ -5032,7 +5049,12 @@
         "note": "FIS verdenscup UTENFOR Norge 2026/27 deles TV 2 Play + Viaplay per helg (NRK kun norske renn); Val di Fiemme-kombinert (uke 50) lå på TV 2. Ramsau-kanal (uke 51) ikke endelig allokert → verify bekrefter per helg."
       }
     },
-    "id": "3285bd2e89d6"
+    "id": "3285bd2e89d6",
+    "verifiedAt": "2026-12-12T20:58:57.546Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://www.steiermark.com/en/Schladming-Dachstein/Vacation-planning/Events/FIS-World-Cup-Ramsau-am-Dachstein_ed_87811925"
+    ]
   },
   {
     "sport": "football",
@@ -5134,21 +5156,27 @@
         "sourceId": "fis",
         "url": "https://www.graubuenden.ch/en/events/audi-fis-skiworldcup-st-moritz-super-g",
         "basis": "primary",
-        "retrievedAt": "2026-12-10T03:20:00Z",
-        "note": "Start 10.30 CET = 09.30 UTC per arrangørens (Engadin St. Moritz) egen program."
+        "retrievedAt": "2026-12-12T20:58:57.546Z",
+        "note": "Start 10.30 CET = 09.30 UTC per arrangørens (Engadin St. Moritz) egen program. [verify 12.12: andre super-G lør. 19. des start 10.30 CET = 09.30 UTC bekreftet mot Engadin St. Moritz + stmoritz.com («Super-G on Saturday»).]"
       },
       "streaming": {
         "sourceId": "tv2",
         "url": "https://play.tv2.no/sport",
         "basis": "official",
-        "retrievedAt": "2026-12-10T03:20:00Z",
-        "note": "Uke 51 (14.-21. des) FIS-verdenscup — hopp Engelberg, kombinert Ramsau, alpint St. Moritz + Val Gardena + Alta Badia (inkl. mandag 21.) — på TV 2 per TV 2s egen vinter-sesongpressemelding. TV 2/Viaplay deler utlandsrennene uke-for-uke; uke 51 er TV 2s. verify fester per-renn-kanal/klokkeslett."
+        "retrievedAt": "2026-12-12T20:58:57.546Z",
+        "note": "Uke 51 (14.-21. des) FIS-verdenscup — hopp Engelberg, kombinert Ramsau, alpint St. Moritz + Val Gardena + Alta Badia (inkl. mandag 21.) — på TV 2 per TV 2s egen vinter-sesongpressemelding. TV 2/Viaplay deler utlandsrennene uke-for-uke; uke 51 er TV 2s. verify fester per-renn-kanal/klokkeslett. [verify 12.12: St. Moritz alpint utland = TV 2 Play per norwegian-rights-skill.]"
       }
     },
     "summary": "Andre super-G-renn for kvinnene på Corviglia samme helg.",
     "participants": [],
     "norwegianPlayers": [],
-    "id": "7cc2157a3f67"
+    "id": "7cc2157a3f67",
+    "verifiedAt": "2026-12-12T20:58:57.546Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://www.graubuenden.ch/en/events/audi-fis-skiworldcup-st-moritz-super-g",
+      "https://www.stmoritz.com/en/directory/events/audi-fis-ski-world-cup-st-moritz-super-g-on-saturday"
+    ]
   },
   {
     "sport": "alpine",
@@ -5178,21 +5206,27 @@
         "sourceId": "fis",
         "url": "https://www.valgardena.it/en/winter-holidays-dolomites/events-highlights/fis-ski-world-cup/",
         "basis": "primary",
-        "retrievedAt": "2026-12-10T03:20:00Z",
-        "note": "Starttid 12.00 CET = 11.00 UTC per arrangørens (Val Gardena/Saslong) egen program; FIS sanksjonerer kalenderen, lokal arrangør setter klokka."
+        "retrievedAt": "2026-12-12T20:58:57.546Z",
+        "note": "Starttid 12.00 CET = 11.00 UTC per arrangørens (Val Gardena/Saslong) egen program; FIS sanksjonerer kalenderen, lokal arrangør setter klokka. [verify 12.12: Val Gardena bekrefter utfor lør. 19. des start 12.00 CET = 11.00 UTC (nytt slot, et kvarter senere enn før — alle treninger/renn flyttet til 12.00). Saslong, Val Gardena.]"
       },
       "streaming": {
         "sourceId": "tv2",
         "url": "https://play.tv2.no/sport",
         "basis": "official",
-        "retrievedAt": "2026-12-10T03:20:00Z",
-        "note": "Uke 51 (14.-21. des) FIS-verdenscup — hopp Engelberg, kombinert Ramsau, alpint St. Moritz + Val Gardena + Alta Badia (inkl. mandag 21.) — på TV 2 per TV 2s egen vinter-sesongpressemelding. TV 2/Viaplay deler utlandsrennene uke-for-uke; uke 51 er TV 2s. verify fester per-renn-kanal/klokkeslett."
+        "retrievedAt": "2026-12-12T20:58:57.546Z",
+        "note": "Uke 51 (14.-21. des) FIS-verdenscup — hopp Engelberg, kombinert Ramsau, alpint St. Moritz + Val Gardena + Alta Badia (inkl. mandag 21.) — på TV 2 per TV 2s egen vinter-sesongpressemelding. TV 2/Viaplay deler utlandsrennene uke-for-uke; uke 51 er TV 2s. verify fester per-renn-kanal/klokkeslett. [verify 12.12: Val Gardena alpint utland = TV 2 Play per norwegian-rights-skill.]"
       }
     },
     "summary": "Den klassiske Saslong-utforen med Kamelpuklene — en av sesongens høydepunkter i fart.",
     "participants": [],
     "norwegianPlayers": [],
-    "id": "89b5ae1efe9c"
+    "id": "89b5ae1efe9c",
+    "verifiedAt": "2026-12-12T20:58:57.546Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://www.val-gardena.com/en/events-calendar/detail/base/events/fis-ski-world-cup-val-gardena-mens-downhill/624A66F66F75424FA859835799EF2822/",
+      "https://www.snow-online.com/skimag/val-gardena-steps-in-for-cancelled-beaver-creek-downhill.htm"
+    ]
   },
   {
     "sport": "nordic",
@@ -5235,8 +5269,8 @@
         "sourceId": "fis",
         "url": "https://www.steiermark.com/en/Schladming-Dachstein/Vacation-planning/Events/FIS-World-Cup-Ramsau-am-Dachstein_ed_87811925",
         "basis": "primary",
-        "retrievedAt": "2026-12-07T22:05:00Z",
-        "note": "Arrangørens (steiermark.com / schladming-dachstein.at) offisielle Ramsau-program 18.–19. des 2026. Uavhengig write-time fact-check CONFIRMED datoer/format/tider til minuttet (CET=UTC+1). Event-tid = langrennsdelen; fre. Compact (langrenn først, hopp avgjør), lør. Gundersen (hopp om morgenen, langrenn avgjør). FIS 2026/27 starting-times-PDF ikke endelig publisert → verify firmer minutter mot FIS."
+        "retrievedAt": "2026-12-12T20:58:57.546Z",
+        "note": "Arrangørens (steiermark.com / schladming-dachstein.at) offisielle Ramsau-program 18.–19. des 2026. Uavhengig write-time fact-check CONFIRMED datoer/format/tider til minuttet (CET=UTC+1). Event-tid = langrennsdelen; fre. Compact (langrenn først, hopp avgjør), lør. Gundersen (hopp om morgenen, langrenn avgjør). FIS 2026/27 starting-times-PDF ikke endelig publisert → verify firmer minutter mot FIS. [verify 12.12: steiermark.com bekrefter lør. 19. des herrenes Gundersen langrenn (10 km) 14.45 lokal = 13.45 UTC (hopp HS98 kl. 10.00 om morgenen).]"
       },
       "streaming": {
         "sourceId": "tv2",
@@ -5246,7 +5280,12 @@
         "note": "FIS verdenscup UTENFOR Norge 2026/27 deles TV 2 Play + Viaplay per helg (NRK kun norske renn); Val di Fiemme-kombinert (uke 50) lå på TV 2. Ramsau-kanal (uke 51) ikke endelig allokert → verify bekrefter per helg."
       }
     },
-    "id": "671048763943"
+    "id": "671048763943",
+    "verifiedAt": "2026-12-12T20:58:57.546Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://www.steiermark.com/en/Schladming-Dachstein/Vacation-planning/Events/FIS-World-Cup-Ramsau-am-Dachstein_ed_87811925"
+    ]
   },
   {
     "sport": "nordic",
@@ -5289,8 +5328,8 @@
         "sourceId": "fis",
         "url": "https://www.steiermark.com/en/Schladming-Dachstein/Vacation-planning/Events/FIS-World-Cup-Ramsau-am-Dachstein_ed_87811925",
         "basis": "primary",
-        "retrievedAt": "2026-12-07T22:05:00Z",
-        "note": "Arrangørens (steiermark.com / schladming-dachstein.at) offisielle Ramsau-program 18.–19. des 2026. Uavhengig write-time fact-check CONFIRMED datoer/format/tider til minuttet (CET=UTC+1). Event-tid = langrennsdelen; fre. Compact (langrenn først, hopp avgjør), lør. Gundersen (hopp om morgenen, langrenn avgjør). FIS 2026/27 starting-times-PDF ikke endelig publisert → verify firmer minutter mot FIS."
+        "retrievedAt": "2026-12-12T20:58:57.546Z",
+        "note": "Arrangørens (steiermark.com / schladming-dachstein.at) offisielle Ramsau-program 18.–19. des 2026. Uavhengig write-time fact-check CONFIRMED datoer/format/tider til minuttet (CET=UTC+1). Event-tid = langrennsdelen; fre. Compact (langrenn først, hopp avgjør), lør. Gundersen (hopp om morgenen, langrenn avgjør). FIS 2026/27 starting-times-PDF ikke endelig publisert → verify firmer minutter mot FIS. [verify 12.12: steiermark.com bekrefter lør. 19. des damenes Gundersen langrenn (5 km) 15.30 lokal = 14.30 UTC (hopp HS98 kl. 09.00 om morgenen).]"
       },
       "streaming": {
         "sourceId": "tv2",
@@ -5300,7 +5339,12 @@
         "note": "FIS verdenscup UTENFOR Norge 2026/27 deles TV 2 Play + Viaplay per helg (NRK kun norske renn); Val di Fiemme-kombinert (uke 50) lå på TV 2. Ramsau-kanal (uke 51) ikke endelig allokert → verify bekrefter per helg."
       }
     },
-    "id": "f700c3aaac0e"
+    "id": "f700c3aaac0e",
+    "verifiedAt": "2026-12-12T20:58:57.546Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://www.steiermark.com/en/Schladming-Dachstein/Vacation-planning/Events/FIS-World-Cup-Ramsau-am-Dachstein_ed_87811925"
+    ]
   },
   {
     "sport": "ski jumping",
