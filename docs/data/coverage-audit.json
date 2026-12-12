@@ -1,42 +1,40 @@
 {
-  "auditedAt": "2026-12-11T11:40:00Z",
+  "auditedAt": "2026-12-12T19:30:00Z",
   "horizonDays": 28,
   "gaps": [
     {
-      "interest": "Håndball — Kolstad–Bergsøy (lør. 12. des 20:00 CET) boardet med NEDBRENT venue: Trondheim Spektrum",
-      "whatsMissing": "Tavla har Kolstad–Bergsøy (Elkjøp-ligaen) 12. des 19:00Z med venue 'Trondheim Spektrum' — men Trondheim Spektrum brant torsdag kveld 10. des, har 'fått store skader' og er p.t. UBRUKELIG (NRK 11.12). Nidaros Jets' kamper i samme hall fre./lør. er ALLEREDE flyttet; Håndballforbundets president kaller det en tragedie og sier 'nye løsninger må søkes' for de mange håndball-lagene som bruker hallen. Kolstads hjemmekamp i morgen (imminent) spilles altså IKKE på den boardede arenaen — den er enten FLYTTET til en annen Trondheim-hall eller UTSATT. NHF har ikke kunngjort erstatnings-venue ennå, så korrekt sted/status er uavklart. Board-eventet er nå positivt FEIL om 'hvor'.",
-      "why": "Pass A (imminent, i morgen). Produktets kjerneløfte er korrekt når·hva·HVOR; et imminent event med en venue som bokstavelig talt har brent ned er en confidently-real WRONG-svikt. Tre uavhengige NRK-artikler bekrefter brannen + store skader + at hallens arrangementer flyttes (Nidaros Jets allerede flyttet). Kolstad Håndball spiller sine hjemmekamper på Trondheim Spektrum (board-eventets venue-felt bekrefter), så kampen ER berørt. Eventet er medium-confidence ai-research (kun betexplorer-evidens, ingen handball.no-kryssjekk på venue). verify/research MÅ amendere: hent erstatnings-venue eller utsettelse fra handball.no/NHF/Kolstad; er det ikke kunngjort, merk venue som uavklart heller enn å påstå den nedbrente hallen.",
+      "interest": "Sjakk — FIDE World Rapid & Blitz Championships 2026 (Istanbul, 26.–30. des) HELT fraværende på tavla",
+      "whatsMissing": "Tavla har NULL sjakk-events etter at VM Gukesh–Sindarov ble avgjort 11. des (Sindarov ny verdensmester). FIDE World Rapid & Blitz Championships 2026 er web-bekreftet til Istanbul, Tyrkia, 26.–30. des (FIDE: 26.–30.; ChessBase-pressemelding: 25.–30. — startdato spriker). Dette er sjakkårets store jul-event (hurtig først, deretter lyn), og Magnus Carlsen (tier2.athlete, entity-gate) er REGJERENDE DOBBELTMESTER (vant både hurtig og lyn i 2025; rekordholder 9 lyn-VM / 6 hurtig-VM). ~14 d ut, innenfor horisont. INGEN event boardet.",
+      "why": "Pass B (horisont). Sjakk er catalog entity-gated: kun en navngitt entity (Carlsen) slipper inn et event. Carlsen er defending champion og spiller tradisjonelt denne — men hans registrering er IKKE bekreftet i kildene jeg nådde (han har hatt FIDE-konflikter). Derfor MEDIUM, ikke high: eventet er to-kilde-bekreftet (FIDE + chess.com), men entity-gate-faktumet (Carlsen påmeldt) er uavklart — en high ville vært en selvmotsigelse uten bekreftet entity. Norsk topinteresse rundt Carlsen i nettopp hurtig/lyn-VM; NRK har historisk sendt det med Carlsen.",
       "corroboration": [
-        "https://www.nrk.no/sport/handballpresidenten-etter-brannen-i-trondheim-spektrum_---en-tragedie-1.18095943",
-        "https://www.nrk.no/sport/nidaros-jets-rystet-etter-trondheim-brannen_-_-vi-star-pa-bar-bakke-1.18095905",
-        "https://www.nrk.no/sport/storbrannen-i-trondheim-rammer-barn-og-unge-hardt_-_-drastiske-tall-1.18095984"
+        "https://www.fide.com/istanbul-to-host-fide-world-rapid-and-blitz-championships-2026/",
+        "https://www.chess.com/news/view/istanbul-to-host-2026-world-rapid-blitz-championships"
       ],
-      "suggestedSource": "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/",
-      "severity": "high",
-      "firstSeen": "2026-12-11T11:40:00Z",
+      "suggestedSource": "https://www.fide.com/istanbul-to-host-fide-world-rapid-and-blitz-championships-2026/",
+      "severity": "medium",
+      "firstSeen": "2026-12-12T19:30:00Z",
       "recurrences": 0,
-      "note": "NY denne kjøringen. Imminent (i morgen). Fix-tid: erstatnings-venue er trolig IKKE kunngjort ennå (NHF 'søker løsninger'), så research/verify kan i verste fall bare demote/merke venue som uavklart + legge inn note om mulig flytting/utsettelse — fortsatt en forbedring over å påstå den nedbrente arenaen. verify-kjøringen 05:30Z 12.12 (~14 t før kampen) er best posisjonert når NHF har bestemt seg. Eneste high-gap denne kjøringen → eskalerer (deep)."
+      "note": "NY denne kjøringen. research MÅ først bekrefte Carlsens påmelding (entity-gate) — er han påmeldt, boardes hurtig-VM (26.–28. des) + lyn-VM (29.–30. des) i Istanbul med norsk kanal (NRK sender historisk Carlsens hurtig/lyn-VM; ellers chess.com/Take Take Take-stream). Er påmelding uavklart, board med medium-confidence 'Carlsen ventet (defending champion), bekreftes' eller hold til verify fester. Bumpes til high når 26. des krysser inn i det imminente vinduet (~22.-23. des) HVIS Carlsen da er bekreftet."
     },
     {
       "interest": "Hopp — HOPPUKA / Four Hills Tournament (28. des–6. jan) HELT fraværende på tavla",
-      "whatsMissing": "Tavlas hopp stopper 20. des (Engelberg HS140). Hoppuka — vinterens mest sette hopp-event i Norge — er web-bekreftet MENN: Oberstdorf 28.–29. des (28. kvalik, 29. første renn), Garmisch-Partenkirchen (nyttårshopp) 31. des–1. jan, Innsbruck (Bergisel) 2.–3. jan, Bischofshofen 5.–6. jan. NYTT i år: egen KVINNE-Hoppuke på samme bakker (dagen før mennene — Oberstdorf 28. des osv.). INGEN av disse ~8+ rennene er boardet. Oberstdorf 28. des = ~17 d ut (innenfor 28-d-horisont); resten 31. des–6. jan også innenfor.",
-      "why": "Pass B (horisont). Hopp er catalog-tier1 (wholesale) men har VERKEN statisk fetcher NOR en authority.json contract-blokk → ingen mekanisk gulv; all hopp håndboardes av research på kadens. Hoppuka er den klassiske jul/nyttår-begivenheten (storbakke, norsk toppinteresse). Re-bekreftet 11.12 mot allsportdb + snowtrex + vierschanzentournee.com (offisiell) + FIS (kvinne-utgaven). Dyr recall-svikt hvis ikke boardet før jul.",
+      "whatsMissing": "Tavlas hopp stopper 20. des (Engelberg HS140). Hoppuka — vinterens mest sette hopp-event i Norge — er web-bekreftet MENN: Oberstdorf 28.–29. des (28. kvalik, 29. første renn), Garmisch-Partenkirchen (nyttårshopp) 31. des–1. jan, Innsbruck (Bergisel) 2.–3. jan, Bischofshofen 5.–6. jan. NYTT i år: egen KVINNE-Hoppuke på samme bakker (dagen før mennene). INGEN av ~8+ rennene boardet. Oberstdorf 28. des = ~16 d ut (innenfor horisont); resten også innenfor.",
+      "why": "Pass B (horisont). Hopp er catalog-tier1 (wholesale) men har VERKEN statisk fetcher NOR en authority.json contract-blokk → ingen mekanisk gulv; all hopp håndboardes av research på kadens. Hoppuka er den klassiske jul/nyttår-begivenheten (storbakke, norsk toppinteresse). To-kilde-bekreftet (allsportdb/snowtrex + vierschanzentournee.com + FIS for kvinne-utgaven) senest 11.12 (<48 t). Dyr recall-svikt hvis ikke boardet før jul.",
       "corroboration": [
         "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup",
-        "https://www.snowtrex.co.uk/magazine/events/four-hills-tournament/",
         "https://www.vierschanzentournee.com/en/oberstdorf/",
         "https://www.fis-ski.com/ski-jumping/news/2025-26/first-womens-four-hills-tournament-confirmed-at-fis-spring-meetings"
       ],
       "suggestedSource": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html",
       "severity": "medium",
       "firstSeen": "2026-12-10T10:20:00Z",
-      "recurrences": 1,
-      "note": "Carry-forward 10.12→11.12 (recurrences 0→1). Board menn Oberstdorf (28.-29. des), Garmisch (31. des–1. jan), Innsbruck (2.-3. jan), Bischofshofen (5.-6. jan) + evt. kvinne-Hoppuka samme bakker dagen før. Norsk kringkasting: TV 2 / Viaplay (abroad → IKKE NRK; NRK kun for FIS-renn i Norge). verify fester eksakt program/klokkeslett + kanal per renn. Bumpes til HIGH hvis fortsatt tomt ~22.-23. des (da imminent)."
+      "recurrences": 2,
+      "note": "Carry-forward 11.12→12.12 (recurrences 1→2). Board menn Oberstdorf (28.-29. des), Garmisch (31. des–1. jan), Innsbruck (2.-3. jan), Bischofshofen (5.-6. jan) + evt. kvinne-Hoppuka samme bakker dagen før. Norsk kringkasting: TV 2 / Viaplay (abroad → IKKE NRK; NRK kun for FIS-renn i Norge). verify fester eksakt program/klokkeslett + kanal per renn. Bumpes til HIGH når fortsatt tomt ~22.-23. des (da imminent)."
     },
     {
       "interest": "Langrenn — TOUR DE SKI (~1.–6. jan innen horisont) fraværende på tavla",
-      "whatsMissing": "Tavlas langrenn stopper 13. des (Davos). Tour de Ski 2026/27 er web-bekreftet med åpning i Les Rousses (FRA) rundt årsskiftet — sprint 1. jan, fellesstart 2. jan, jaktstart 3. jan — så Oberstdorf (GER) 5.–6. jan; finalen (Val di Fiemme, sluttklatring ~8.–10. jan) ligger UTENFOR 28-d-horisonten (til ~8. jan). De ~5 etappene 1.–6. jan er alle innenfor horisont og INGEN er boardet. Klæbo + norsk toppinteresse. ~21–26 d ut.",
-      "why": "Pass B (horisont). Langrenn er catalog-tier1 (wholesale), MEN cross-country:world-cup-kontrakten (months [12,1,2], min 1) melder 'met' fordi Davos-renn ligger på tavla — kontrakten er et GULV som tåler jule-pausen, IKKE completeness; den fanger ikke at HELE Tour de Ski mangler. To kilder bekrefter Les Rousses-åpningen; de spriker på Oberstdorf/Val di Fiemme-slottene → verify må feste mot FIS. Tour de Ski er en av sesongens største langrennsbegivenheter.",
+      "whatsMissing": "Tavlas langrenn stopper 13. des (Davos). Tour de Ski 2026/27 er web-bekreftet med åpning i Les Rousses (FRA) rundt årsskiftet — sprint 1. jan, fellesstart 2. jan, jaktstart 3. jan — så Oberstdorf (GER) 5.–6. jan; finalen (Val di Fiemme, sluttklatring ~8.–10. jan) ligger på/utenfor 28-d-horisontkanten. De ~5 etappene 1.–6. jan er alle innenfor horisont og INGEN er boardet. Klæbo + norsk toppinteresse. ~20–25 d ut.",
+      "why": "Pass B (horisont). Langrenn er catalog-tier1 (wholesale), MEN cross-country:world-cup-kontrakten (months [12,1,2], min 1) melder 'met' fordi Davos-renn ligger på tavla — kontrakten er et GULV som tåler jule-pausen, IKKE completeness; den fanger ikke at HELE Tour de Ski mangler. To kilder bekrefter Les Rousses-åpningen (fasterskier + nordicmag); de spriker på Oberstdorf/Val di Fiemme-slottene → verify fester mot FIS. En av sesongens største langrennsbegivenheter.",
       "corroboration": [
         "https://fasterskier.com/2026/05/fis-unveils-proposed-2026-2027-cross-country-world-cup-calendar",
         "https://www.nordicmag.info/en/cross-country-skiing-the-start-of-the-tour-de-ski-confirmed-in-les-rousses-twelve-stages-finals-in-ulricehamn-the-full-programme-for-the-2026-2027-world-cup-0508/"
@@ -44,13 +42,13 @@
       "suggestedSource": "https://www.fis-ski.com/DB/cross-country/calendar-results.html",
       "severity": "medium",
       "firstSeen": "2026-12-10T10:20:00Z",
-      "recurrences": 1,
-      "note": "Carry-forward 10.12→11.12 (recurrences 0→1). Board Tour de Ski-etappene innen horisont: Les Rousses (1.-3. jan) + Oberstdorf (5.-6. jan). Val di Fiemme-finalen (~8.-10. jan) utenfor 28 d — boardes neste uke. Norsk kringkasting: TV 2 / Viaplay (abroad → ikke NRK). verify fester eksakt etappe-program/klokkeslett + kanal. Bumpes til HIGH hvis fortsatt tomt ~26.-27. des."
+      "recurrences": 2,
+      "note": "Carry-forward 11.12→12.12 (recurrences 1→2). Board Tour de Ski-etappene innen horisont: Les Rousses (1.-3. jan) + Oberstdorf (5.-6. jan). Val di Fiemme-finalen (~8.-10. jan) på horisontkanten — boardes neste uke. Norsk kringkasting: TV 2 / Viaplay (abroad → ikke NRK). verify fester eksakt etappe-program/klokkeslett + kanal. Bumpes til HIGH når fortsatt tomt ~26.-27. des."
     },
     {
       "interest": "Alpint — jul/nyttår-rennene (Bormio 28.–29. des + kvinnenes teknikk-helg + Zagreb nyttår) fraværende på tavla",
-      "whatsMissing": "Tavlas alpint stopper 21. des (Alta Badia nattslalåm). Web-bekreftet: MENN Bormio (Stelvio) — utfor 28. des + Super-G 29. des. KVINNER teknikk-helg 28.–29. des (storslalåm + slalåm; venue uavklart mellom kildene: Gosau/Dachstein West vs Semmering vs TBD → MÅ verifiseres). Deretter nyttår-/tidlig-januar-renn (f.eks. Zagreb slalåm ~4.–6. jan) også innenfor horisont. INGEN av disse boardet. ~17 d ut (Bormio).",
-      "why": "Pass B (horisont). Alpint er catalog-tier1 (wholesale) men har INGEN statisk fetcher — alt håndboardes av research. alpine:world-cup-kontrakten melder 'met' (upcoming 13) fordi 11.–21.-des-rennene ligger på tavla — gulv, ikke completeness; fanger ikke at jul/nyttår-rennene mangler. Bormio-utfor (Stelvio) er en av sesongens mest ikoniske renn. Kvinne-venuet må festes (sprik mellom kilder).",
+      "whatsMissing": "Tavlas alpint stopper 21. des (Alta Badia nattslalåm). Web-bekreftet: MENN Bormio (Stelvio) — utfor 28. des + Super-G 29. des. KVINNER teknikk-helg 28.–29. des (storslalåm + slalåm; venue uavklart mellom kildene → MÅ verifiseres). Deretter nyttår-/tidlig-januar-renn (f.eks. Zagreb slalåm ~4.–6. jan) også innenfor horisont. INGEN av disse boardet. ~16 d ut (Bormio).",
+      "why": "Pass B (horisont). Alpint er catalog-tier1 (wholesale) men har INGEN statisk fetcher — alt håndboardes av research. alpine:world-cup-kontrakten melder 'met' (upcoming 11) fordi 12.–21.-des-rennene ligger på tavla — gulv, ikke completeness; fanger ikke at jul/nyttår-rennene mangler. Bormio-utfor (Stelvio) er en av sesongens mest ikoniske renn. Kvinne-venuet må festes (sprik mellom kilder). To-kilde-bekreftet (bormio.eu + Wikipedia) 11.12.",
       "corroboration": [
         "https://skiworldcup.bormio.eu/en/",
         "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Alpine_Ski_World_Cup"
@@ -58,13 +56,13 @@
       "suggestedSource": "https://www.fis-ski.com/DB/alpine-skiing/calendar-results.html",
       "severity": "medium",
       "firstSeen": "2026-12-10T10:20:00Z",
-      "recurrences": 1,
-      "note": "Carry-forward 10.12→11.12 (recurrences 0→1). Board Bormio menn (utfor 28., Super-G 29. des) + kvinnenes teknikk-helg 28.-29. des (verify fester venue) + evt. tidlig-jan-slalåm (Zagreb ~4.-6. jan). Norsk kringkasting: TV 2 / Viaplay (abroad → ikke NRK). verify fester klokkeslett + kanal + kvinne-venue. Bumpes til HIGH hvis fortsatt tomt ~22.-23. des."
+      "recurrences": 2,
+      "note": "Carry-forward 11.12→12.12 (recurrences 1→2). Board Bormio menn (utfor 28., Super-G 29. des) + kvinnenes teknikk-helg 28.-29. des (verify fester venue) + evt. tidlig-jan-slalåm (Zagreb ~4.-6. jan). Norsk kringkasting: TV 2 / Viaplay (abroad → ikke NRK). verify fester klokkeslett + kanal + kvinne-venue. Bumpes til HIGH når fortsatt tomt ~22.-23. des."
     },
     {
       "interest": "Håndball — NM-finalene menn (28. des) innenfor horisonten + uavklart VENUE",
-      "whatsMissing": "NM-finalene spilles 28. des 2026 (fire finaler: junior + senior kvinner/menn). Seniorfinalen(e) står ikke på tavla; tavlas håndball stopper 17. des (Runar–Kolstad). ~17 d ut, innenfor horisont. VENUE-KONFLIKT består: Visit Oslo sier Oslo Spektrum, NHFs forbundsstyre-protokoll sier Unity Arena. Finalistene/rekkefølgen fastsettes når lagene er klare.",
-      "why": "Pass B / sesong-oppfølger. En bekreftet navngitt finaledag (28. des) innenfor horisonten er et reelt, dekket event. coverage-gaps' tracked-claim 'NM-sluttspillet håndball menn 2026/27 (Final 4)' (claimedDate 2026-12-28) bekrefter mekanisk samme hull. Håndball er catalog-tier1 (wholesale) men uten fetcher/floor. Venue-konflikten MÅ research/verify løse mot primærkilde (handball.no/NHF) før boarding — ikke gjett. (NB: NM-finalene er IKKE i Trondheim Spektrum, så dagens brann påvirker dem ikke direkte.)",
+      "whatsMissing": "NM-finalene spilles 28. des 2026 (fire finaler: junior + senior kvinner/menn). Seniorfinalen(e) står ikke på tavla; tavlas håndball stopper 17. des (Runar–Kolstad). ~16 d ut, innenfor horisont. VENUE-KONFLIKT består: Visit Oslo sier Oslo Spektrum, NHFs forbundsstyre-protokoll sier Unity Arena. Finalistene/rekkefølgen fastsettes når lagene er klare.",
+      "why": "Pass B / sesong-oppfølger. En bekreftet navngitt finaledag (28. des) innenfor horisonten er et reelt, dekket event. coverage-gaps' tracked-claim 'NM-sluttspillet håndball menn 2026/27 (Final 4)' (claimedDate 2026-12-28) bekrefter mekanisk samme hull. Håndball er catalog-tier1 (wholesale) men uten fetcher/floor. Venue-konflikten MÅ research/verify løse mot primærkilde (handball.no/NHF) før boarding — ikke gjett. (NB: NM-finalene er IKKE i Trondheim Spektrum, så brannen 10.12 påvirker dem ikke direkte.)",
       "corroboration": [
         "https://www.visitoslo.com/no/event/nm-finals-2026",
         "https://www.handball.no/"
@@ -72,105 +70,107 @@
       "suggestedSource": "https://www.handball.no/",
       "severity": "medium",
       "firstSeen": "2026-11-12T11:05:00Z",
-      "recurrences": 27,
-      "severityBumpedFor": "recall-exhaustion (recurrences 27): en bekreftet navngitt finaledag (28. des) godt innenfor horisonten er boardbar nå selv uten festet klokkeslett/finalister. Holdes medium (ikke bumpet til high: ~17 d ut, ikke imminent, finalistene genuint ikke klare, OG venue uavklart mellom to kilder).",
-      "note": "Carry-forward 10.12→11.12 (recurrences 26→27). Research bør boarde dag 28. des + kanal (NHF-protokoll: begge seniorfinaler på TV 2 Direkte / play.tv2.no, juniorfinaler TV 2 Sport 2); verify fester venue (sjekk handball.no/NHF direkte), avkast-tid og finalister så snart lagene er klare."
+      "recurrences": 28,
+      "severityBumpedFor": "recall-exhaustion (recurrences 28): en bekreftet navngitt finaledag (28. des) godt innenfor horisonten er boardbar nå selv uten festet klokkeslett/finalister. Holdes medium (ikke bumpet til high: ~16 d ut, ikke imminent, finalistene genuint ikke klare, OG venue uavklart mellom to kilder).",
+      "note": "Carry-forward 11.12→12.12 (recurrences 27→28). Research bør boarde dag 28. des + kanal (NHF-protokoll: begge seniorfinaler på TV 2 Direkte / play.tv2.no, juniorfinaler TV 2 Sport 2); verify fester venue (sjekk handball.no/NHF direkte), avkast-tid og finalister så snart lagene er klare."
+    },
+    {
+      "interest": "Håndball — KVINNENES EHF EURO 2026 semifinaler (18. des) + bronse/finale (20. des), Katowice — betinget norsk deltakelse",
+      "whatsMissing": "Tavla har Norges mellomrunde (Danmark 12., Spania 14., Ungarn 15. des — alle boardet). GJENSTÅR: semifinaler fre. 18. des (17:45 + 20:30 CET) + bronse/finale søn. 20. des (bronse 15:15, finale 18:00 CET) — sluttspillet er i KATOWICE (Spodek Arena), nå web-bekreftet. Norges deltakelse er BETINGET av topp-2 i mellomrunden (avgjøres etter 15. des). Lag/slot ikke boardbart ennå. ~6 d ut (semi).",
+      "why": "Pass A/B grensetilfelle — nå ~6 d ut, krysser inn mot imminent. Genuint betinget: kun topp 2 går til semi. Norge (regjerende europamester) er favoritt, men slot/motstander kan ikke festes før mellomrunden er ferdigspilt 15. des. Venue + eksakte tider NÅ bekreftet mot offisiell kilde (eurohandball + EHF-throw-off-kunngjøring), så research/verify kan boarde dag/tid/venue så snart Norge er kvalifisert.",
+      "corroboration": [
+        "https://ehfeuro.eurohandball.com/women/2026/",
+        "https://ehfcl.eurohandball.com/news/en/ehf-confirms-throw-off-times-for-women-s-ehf-euro-2026/"
+      ],
+      "suggestedSource": "https://ehfeuro.eurohandball.com/women/2026/",
+      "severity": "medium",
+      "firstSeen": "2026-12-09T07:30:00Z",
+      "recurrences": 3,
+      "severityBumpedFor": "recall-exhaustion (recurrences 3): low→medium. Semien er nå ~6 d ut (nærmer seg imminent) og venue/tider er bekreftet; kun kvalifiseringen (Norges topp-2) står igjen, avgjøres 15. des.",
+      "note": "Carry-forward 11.12→12.12 (recurrences 2→3, bump low→medium). Sluttspill KATOWICE (Spodek Arena): semi 18. des 17:45 + 20:30 CET, bronse 20. des 15:15, finale 20. des 18:00 CET. Delt norsk kanal TV 2 / Viaplay. Research/verify boarder så snart Norges topp-2 er bekreftet (etter mellomrunde-slutt 15. des) — fest motstander + hvilket semi-slot. KILDE-QUIRK (durabel): eurohandball.com feil-merker av og til tider; de 17:45/20:30 CET-tidene er fra EHFs offisielle throw-off-kunngjøring."
     },
     {
       "interest": "Skiskyting — verdenscupen gjenopptas Pokljuka (nytt) 31. des–3. jan + Ruhpolding 5.–10. jan innen horisont",
-      "whatsMissing": "Tavlas skiskyting stopper 13. des (Le Grand Bornand) — julepause. Oberhof er FLYTTET til mars 2027; verdenscupen gjenopptas i stedet med et NYTT Pokljuka-stopp (SLO). RE-BEKREFTET 11.12: IBU-kalenderen lister Pokljuka 31. des 2026–3. jan 2027 (TIDLIGERE enn forrige audits '2.–3. jan'), så Ruhpolding (GER) 5.–10. jan. Pokljuka 31. des–3. jan + Ruhpolding-starten 5.–7. jan ligger innenfor 28-d-horisonten (til ~8. jan) og er IKKE boardet. ~20 d ut.",
-      "why": "Pass B (horisont). Skiskyting er catalog-tier1 med biathlon:world-cup-kontrakt (months [12,1,2], min 1) som melder 'met' pga Le Grand Bornand — gulv, ikke completeness. To kilder (ProXCskiing sesongguide + IBU-kalender via snowtrex/sky) bekrefter Pokljuka 31.12 + Oberhof→mars.",
+      "whatsMissing": "Tavlas skiskyting stopper 13. des (Le Grand Bornand) — julepause. Oberhof er FLYTTET til mars 2027; verdenscupen gjenopptas i stedet med et NYTT Pokljuka-stopp (SLO) 31. des 2026–3. jan 2027, så Ruhpolding (GER) 5.–10. jan. Pokljuka 31. des–3. jan + Ruhpolding-starten 5.–7. jan ligger innenfor 28-d-horisonten og er IKKE boardet. ~19 d ut.",
+      "why": "Pass B (horisont). Skiskyting er catalog-tier1 med biathlon:world-cup-kontrakt (months [12,1,2], min 1) som melder 'met' (upcoming 3) pga Le Grand Bornand — gulv, ikke completeness. To-kilde-bekreftet (ProXCskiing sesongguide + IBU-kalender via snowtrex/Wikipedia) senest 11.12.",
       "corroboration": [
         "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/",
-        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup",
-        "https://www.snowtrex.co.uk/magazine/event/biathlon-world-cup/"
+        "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
       ],
       "suggestedSource": "https://www.biathlonworld.com/",
       "severity": "low",
       "firstSeen": "2026-12-10T10:20:00Z",
-      "recurrences": 1,
-      "note": "Carry-forward 10.12→11.12 (recurrences 0→1). OPPDATERT: Pokljuka starter 31. des (ikke 2. jan) — gjenopptakelsen er enda tidligere. Board Pokljuka (31. des–3. jan) + evt. Ruhpolding-starten (5.-7. jan). LOW nå — ~20 d ut, research har kadens-tid; det meste av Ruhpolding ligger utenfor horisonten (boardes neste uke). Norsk kringkasting: TV 2 + NRK. Bumpes til medium/high etter hvert som 31. des nærmer seg det imminente vinduet (~27. des)."
-    },
-    {
-      "interest": "Håndball — KVINNENES EHF EURO 2026 semifinaler (18. des) + bronse/finale (20. des) — betinget norsk deltakelse",
-      "whatsMissing": "Tavla har Norges mellomrunde (Danmark 12., Spania 14., Ungarn 15. des — alle boardet). GJENSTÅR: semifinaler fre. 18. des + bronse/finale søn. 20. des (mellomrunde i Cluj + Katowice; sluttspill-by ikke endelig festet i kildene jeg nådde). Norges deltakelse er BETINGET av topp-2 i mellomrunden (avgjøres etter 15. des). Ikke boardbart ennå (hvilke lag, hvilket slot). ~7–9 d ut.",
-      "why": "Pass A/B grensetilfelle. Genuint betinget: kun topp 2 går til semi. Norge (regjerende europamester) er favoritt, men slot/motstander kan ikke festes før mellomrunden er ferdigspilt 15. des. Derfor LOW — research/verify boarder så snart Norge er kvalifisert.",
-      "corroboration": [
-        "https://ehfeuro.eurohandball.com/women/2026/",
-        "https://en.wikipedia.org/wiki/2026_European_Women's_Handball_Championship"
-      ],
-      "suggestedSource": "https://ehfeuro.eurohandball.com/women/2026/",
-      "severity": "low",
-      "firstSeen": "2026-12-09T07:30:00Z",
       "recurrences": 2,
-      "note": "Carry-forward 10.12→11.12 (recurrences 1→2). KILDE-QUIRK (durabel): eurohandball.com feil-merker tider. Semifinale-tidspunktene oppgis 17:45/20:30 i offisiell programplan. Research/verify fester sluttspill-by + eksakt tid + delt TV 2/Viaplay-kanal så snart Norges topp-2 er bekreftet (etter mellomrunde-slutt 15. des). Bumpes til medium/high ~14.-15. des når semien krysser inn i imminent + kvalifisering avklares."
+      "note": "Carry-forward 11.12→12.12 (recurrences 1→2). Board Pokljuka (31. des–3. jan) + evt. Ruhpolding-starten (5.-7. jan). LOW nå — ~19 d ut, research har kadens-tid; mesteparten av Ruhpolding ligger på horisontkanten (boardes neste uke). Norsk kringkasting: TV 2 + NRK. Bumpes til medium/high etter hvert som 31. des nærmer seg det imminente vinduet (~27. des)."
     }
   ],
   "sourceIssues": [
     {
-      "source": "Trondheim Spektrum NEDBRENT (10.12) — alle boardede events i hallen er nå venue-FEIL (NY, HIGH)",
-      "issue": "Trondheim Spektrum brant torsdag kveld 10. des med store skader og er p.t. ubrukelig; ~20.000 halltimer for breddeidretten berørt, arrangementer flyttes (NRK ×3, 11.12). Tavlas Kolstad–Bergsøy 12. des bærer venue 'Trondheim Spektrum' — nå positivt feil. Dette er en ekstern-hendelse-quirk: en venue som var korrekt ved skrivetid (06.12) er ugyldiggjort av en brann 4 dager senere. Ingen kilde/kalibrering kan forutse dette; bare en fersk nyhets-kryssjekk fanger det.",
-      "impact": "verify/research MÅ sjekke alle fremtidige Kolstad-hjemmekamper (og evt. andre Trondheim-arena-events) mot handball.no/NHF/Kolstad til hallen er tilbake i drift; merk venue uavklart heller enn å påstå den nedbrente hallen. Generell lærdom (source-quirks-kandidat): et boardet venue må revurderes når fersk nyheter melder brann/skade/stenging på arenaen — tid/kanal-kalibrering dekker ikke venue-gyldighet.",
-      "severity": "high"
+      "source": "Fix-loopen amenderte IKKE Kolstad–Bergsøy-venuet før avkast (OPPFØLGER fra 11.12 HIGH-eskalering)",
+      "issue": "Gårsdagens (11.12) eneste high-gap — tavlas Kolstad–Bergsøy 12. des bar venue 'Trondheim Spektrum', men hallen brant ned 10. des — ble ESKALERT (deep). Men board-eventet bærer FORTSATT venue 'Trondheim Spektrum' uendret (confidence medium, kun betexplorer-evidens, ingen handball.no-venue-kryssjekk). Kampen kaster av nå (12. des 20:00 CET), så feilen er p.t. MOOT for recall (ikke et fremtidig event å fikse). Ingen fremtidige Kolstad-HJEMMEkamper på tavla innen horisont (neste Kolstad-kamp 17. des er BORTE i Sandefjord). Men den eskalerte venue-fiksen traff ikke tidsvinduet — en reell miss-fix å notere.",
+      "impact": "Generell lærdom (source-quirks-kandidat, carry): et boardet venue må revurderes når fersk nyheter melder brann/skade/stenging på arenaen — tid/kanal-kalibrering dekker ikke venue-gyldighet. verify/research MÅ sjekke ALLE fremtidige Kolstad-hjemmekamper (og evt. andre Trondheim-arena-events) mot handball.no/NHF/Kolstad til Trondheim Spektrum er tilbake i drift; merk venue uavklart heller enn å påstå den nedbrente hallen. Ikke lenger et aktivt high-event (ingen fremtidig berørt event på tavla) → severity medium.",
+      "severity": "medium"
     },
     {
       "source": "authority.json — MANGLENDE contract-floor for HOPP (ski jumping) OG KOMBINERT (nordic) (STRUKTURELT, carry-forward HIGH)",
-      "issue": "De tre vintergrenene MED contract-blokk (alpint/skiskyting/langrenn) rapporterer 'met'. MEN 'ski jumping' + 'nordic' (kombinert) har INGEN contract-blokk → ingen mekanisk gulv; all hopp/kombinert håndboardes runde-for-runde av research. NB: et gulv ville IKKE fanget denne kjøringens Hoppuka-/Tour de Ski-hull (de er completeness-hull, ikke floor-brudd — noe hopp ligger på tavla t.o.m. 20. des), så argumentet er gulvets GENERELLE verdi (fange en HEL stille vinterperiode).",
+      "issue": "De tre vintergrenene MED contract-blokk (alpint/skiskyting/langrenn) rapporterer 'met'. MEN 'ski jumping' + 'nordic' (kombinert) har INGEN contract-blokk → ingen mekanisk gulv; all hopp/kombinert håndboardes runde-for-runde av research. NB: et gulv ville IKKE fanget denne kjøringens Hoppuka-/Tour de Ski-hull (completeness-hull, ikke floor-brudd — noe hopp ligger på tavla t.o.m. 20. des), så argumentet er gulvets GENERELLE verdi (fange en HEL stille vinterperiode).",
       "impact": "Argument (HIGH) for NYE authority.json contract-blokker for ski-jumping:world-cup OG nordic-combined:world-cup — samme des–feb-kjernesesong-mønster (months [12,1,2], horizonDays 28, minUpcoming 1) som de tre eksisterende FIS-kontraktene. Self-repair/improve-sak.",
       "severity": "high"
     },
     {
       "source": "Statisk pipeline — ingen wholesale håndball-fetcher + ingen contract-floor (STRUKTURELT, carry-forward HIGH)",
-      "issue": "Håndball er catalog-tier1 (wholesale) men har INGEN statisk fetcher OG ingen authority.json contract-blokk → ALL håndball håndboardes runde-for-runde av research. NM-finalen 28. des (medium-gap) + EHF EURO semi/finale (low-gap) + domestisk Elkjøp-liga avhenger alle av at research treffer kadensen — og i dag måtte coverage-critic fange venue-feilen på Kolstad-kampen manuelt (ingen fetcher ville oppdaget den).",
+      "issue": "Håndball er catalog-tier1 (wholesale) men har INGEN statisk fetcher OG ingen authority.json contract-blokk → ALL håndball håndboardes runde-for-runde av research. NM-finalen 28. des (medium-gap) + EHF EURO semi/finale (nå medium) + domestisk Elkjøp-liga avhenger alle av at research treffer kadensen — og 11.12 måtte coverage-critic fange venue-feilen på Kolstad-kampen manuelt (ingen fetcher ville oppdaget den).",
       "impact": "Argument (HIGH) for en handball.no/eurohandball-fetcher ELLER authority.json contract-blokker for Elkjøp-ligaen (menn+kvinner) + EHF CL + mesterskap + NM-cupen. handball.no + tv2.no + vg.no alle reliabilitet 1.0 → høy-tillit-fetcher mulig. Self-repair/improve-sak.",
       "severity": "high"
     },
     {
-      "source": "f1.json (ESPN F1-fetcher) — stale-retained 15 kjøringer (carry-forward, off-season)",
-      "issue": "coverage-gaps anomali (high): f1.json er servert fra retainLastGood i 15 påfølgende kjøringer (ingen fersk fetch på 5 dager) — fetcheren produserer ingenting, filen ser bare fersk ut fordi retention gjenskriver siste gode kopi (Abu Dhabi-finalen 6. des). INGEN recall-impact nå: F1 er korrekt off-season (ingen GP før mars 2027, f1-kontrakten 'off-season'). Men en fetcher som har sluttet å produsere er ødelagt uansett om tavla skjuler det.",
+      "source": "f1.json (ESPN F1-fetcher) — stale-retained 17 kjøringer (carry-forward, off-season)",
+      "issue": "coverage-gaps anomali (high): f1.json er servert fra retainLastGood i 17 påfølgende kjøringer (ingen fersk fetch på 6 dager) — fetcheren produserer ingenting, filen ser bare fersk ut fordi retention gjenskriver siste gode kopi (Abu Dhabi-finalen 6. des). INGEN recall-impact nå: F1 er korrekt off-season (ingen GP før mars 2027, f1-kontrakten 'off-season'). Men en fetcher som har sluttet å produsere er ødelagt uansett om tavla skjuler det.",
       "impact": "Argument (MEDIUM) for self-repair: verifiser om ESPN F1-endepunktet faktisk returnerer tomt off-season (forventet) eller er ødelagt, og vurder om retainLastGood bør slutte å re-serve Abu Dhabi-data når sesongen er over. Ikke haster (off-season).",
       "severity": "medium"
     },
     {
       "source": "ESPN-fetcheren — INGEN Europa League / Conference League-endepunkt (STRUKTURELT, carry-forward MEDIUM)",
-      "issue": "ESPN-fetcheren leverer Champions League wholesale som static, men uefa.europa + uefa.conference hentes fortsatt IKKE → alle EL/ECL-runder håndboardes av research. Brann ECL MD6 (Gent 17. des) er boardet (ai-research) — ingen aktiv svikt i dag.",
+      "issue": "ESPN-fetcheren leverer Champions League wholesale som static, men uefa.europa + uefa.conference hentes fortsatt IKKE → alle EL/ECL-runder håndboardes av research. Brann ECL MD6 (Gent 17. des) er boardet (ai-research, high) — ingen aktiv svikt i dag.",
       "impact": "Argument (MEDIUM) for at ESPN-fetcheren får uefa.europa + uefa.conference-endepunktene, ELLER authority.json contract-blokker for EL/ECL (minst for tracked norske lag som Brann). Self-repair/improve-sak.",
       "severity": "medium"
     },
     {
       "source": "esports.json (Liquipedia CS2-fetcher) — parser fortsatt 0 kamper (carry-forward MEDIUM)",
-      "issue": "Fetcheren KJØRER men Liquipedia:Matches gir null parsede kamper (sannsynlig ødelagt parse). CS2 PGL Major-sluttspillet (QF 10.–11., semi 12., finale 13. des) er dekket av research. Ingen aktiv recall-svikt.",
+      "issue": "Fetcheren KJØRER men Liquipedia:Matches gir null parsede kamper (sannsynlig ødelagt parse). CS2 PGL Major-finalen (13. des) er dekket av research. Ingen aktiv recall-svikt.",
       "impact": "Argument (MEDIUM) for self-repair: verifiser hvorfor Liquipedia:Matches-parsen gir 0 kamper. Self-repair-sak.",
       "severity": "medium"
     },
     {
-      "source": "Sjakk-VM — mulig stale board-event etter at tittelen er avgjort (NY, LOW — verify-sjekk)",
-      "issue": "RSS (NRK 10.12): 'Sjakk-VM avgjort – regjerende mester mistet tittelen'. Tavla har 'VM-kamp Gukesh – Sindarov: parti 14' 11. des 14:00. Hvis matchen ble avgjort før parti 14 kan board-eventet være et stale/formelt parti eller feil-datert. Covered, ikke recall-hull — men verify bør bekrefte om parti 14 faktisk spilles i dag eller om VM er over.",
-      "impact": "Argument (LOW) for verify: bekreft Sjakk-VM-sluttstatus; fjern/amender parti 14-eventet hvis matchen er ferdig. Ikke et recall-hull.",
+      "source": "Sjakk-VM — RESOLVED (tidligere LOW): Sindarov ny verdensmester, parti 14-eventet er nå fortid",
+      "issue": "Gårsdagens LOW verify-flagg (mulig stale parti 14) er avklart: RSS 12.12 bekrefter 'Javokhir Sindarov er den nye verdensmesteren i sjakk' — VM Gukesh–Sindarov er AVGJORT. Board-eventet 'parti 14' var datert 11. des og er nå fortid (faller av upcoming-vinduet av seg selv). Ingen stale fremtidig event.",
+      "impact": "Ingen handling nødvendig — selv-løst. (Chess-dekningens NESTE event er FIDE World Rapid & Blitz 26.–30. des, se medium-gap.)",
       "severity": "low"
     },
     {
       "source": "golf (golf.json) + sykkel (cycling.json) — off-season (carry-forward LAV)",
-      "issue": "golf.json har kun inneværende turnering (Mauritius Open boardet); DP World/PGA-kontraktene 'off-season' (korrekt). cycling.json tom, INGEN _retained-stempel — KORREKT: WorldTour-sesongen er slutt (coverage-gaps file-empty-anomali, low).",
+      "issue": "golf.json har kun inneværende turnering; DP World/PGA-kontraktene 'off-season' (korrekt). cycling.json tom, INGEN _retained-stempel (coverage-gaps file-empty-anomali, low) — KORREKT: WorldTour-sesongen er slutt.",
       "impact": "Argument (LAV, off-season) for golf-look-ahead før 2027-sesongstart og en sykkel-fetcher/WorldTour-kontrakt før våren 2027. Haster ikke.",
       "severity": "low"
     }
   ],
   "coveredWell": [
-    "IMMINENT (11.–15. des) KOMPLETT på tvers av grenene: ALPINT (Val d'Isère menn storslalåm/slalåm 12.–13. + Beaver Creek/St.Moritz kvinner 11.–13.), SKISKYTING (Le Grand Bornand sprint/jakt/fellesstart 11.–13.), LANGRENN (Davos lagsprint/sprint/fellesstart 11.–13.), HOPP HS142 (12.–13.), KOMBINERT (11.–13.), HÅNDBALL EHF EURO kvinner mellomrunde (Danmark 12., Spania 14., Ungarn 15.), SJAKK VM parti 14 (11.), CS2 PGL Major QF/SF/finale (11.–13.), FOTBALL helgerunder (PL/La Liga/Serie A/Bundesliga + Eliteserien/OBOS sesongavslutning 13.) + Copa del Rey + Brann ECL 17. Ingen imminent RECALL-svikt — men ÉN imminent KORREKTHETS-svikt funnet (Kolstad-kampens nedbrente venue).",
-    "FOTBALL — 64 events innen horisont. Boxing Day-runden (26. des) ennå utenfor ESPN-fetcherens ~5–6-dagersvindu → fylles når den nærmer seg (ikke et gap).",
+    "IMMINENT (12.–16. des) KOMPLETT på tvers av grenene: ALPINT (Val d'Isère menn slalåm 13. + Super-G/utfor-helgen + kvinnenes fart Beaver Creek/St. Moritz 12.–13.), SKISKYTING (Le Grand Bornand fellesstart 12.–13.), LANGRENN (Davos sprint/fellesstart 12.–13.), HOPP HS142 (12.–13.), KOMBINERT (12.–13.), HÅNDBALL EHF EURO kvinner mellomrunde (Danmark–Norge 12., Norge–Spania 14., Ungarn–Norge 15.), CS2 PGL Major FINALE (13.), FOTBALL helgerunder (PL/La Liga/Serie A/Bundesliga + Eliteserien/OBOS sesongavslutning 13.) + Copa del Rey + Brann ECL 17. Ingen imminent RECALL-svikt.",
+    "FOTBALL — 64+ events innen horisont. Boxing Day-runden (26. des) ennå utenfor ESPN-fetcherens ~5–6-dagersvindu → fylles når den nærmer seg (ikke et gap).",
     "F1 — KORREKT TOMT: Abu Dhabi-finalen 6. des kjørt, ingen GP før mars 2027. f1-kontrakten 'off-season'. (f1.json-fetcheren frosset — se sourceIssue, men ingen recall-impact.)",
-    "TENNIS / GOLF (DP+PGA) / SYKKEL — KORREKT OFF-SEASON: kontraktene melder 'off-season'/'break'. Golf: Mauritius Open boardet (static).",
+    "TENNIS / GOLF (DP+PGA) / SYKKEL — KORREKT OFF-SEASON: kontraktene melder 'off-season'/'break'.",
     "DES 22.–27. GENUIN KONKURRANSE-PAUSE (korrekt fravær): etter at vinterrennene stopper ~20.-21. des er det en reell pre-jul-pause i alle FIS/IBU-grener fram til Bormio/Hoppuka/Pokljuka 28.-31. des — IKKE et hull.",
     "VINTERSPORT-KANAL: TV 2 + Viaplay holder FIS verdenscup hopp/alpint/langrenn/kombinert 2026/27 (NRK KUN for FIS-renn i Norge); TV 2 + NRK for skiskyting. Tavlas 'TV 2 / TV 2 Play'-merking er korrekt."
   ],
-  "escalated": true,
+  "escalated": false,
   "notes": [
-    "Kjøring 2026-12-11 (recall-audit). HOVEDFUNN (NYTT, HIGH): en imminent KORREKTHETS-svikt — tavlas Kolstad–Bergsøy (12. des, i morgen) bærer venue 'Trondheim Spektrum', men hallen BRANT ned torsdag 10. des og er ubrukelig (NRK ×3; Nidaros Jets' samme-hall-kamper allerede flyttet). Board-eventet er positivt FEIL om 'hvor'. Eneste high-gap → ESKALERT (escalate.request='deep'). Fix-realisme: NHF har ikke kunngjort erstatnings-venue ennå, så research/verify kan i verste fall bare merke venue uavklart + note om mulig flytting/utsettelse — fortsatt bedre enn å påstå den nedbrente hallen. verify 05:30Z 12.12 er best posisjonert (nærmest kampen).",
-    "ANDRE HOVEDFUNN (carry-forward, uendret fra 10.12): jul/nyttår-vinterkalenderen ligger innenfor 28-d-horisonten (til ~8. jan) men bak Christmas-klippen og er HELT fraværende: HOPPUKA/Four Hills (28. des–6. jan + ny kvinne-utgave), TOUR DE SKI (1.–6. jan innen horisont), BORMIO + kvinnenes teknikk-helg (28.–29. des), skiskytingens gjenopptakelse POKLJUKA (nå bekreftet 31. des–3. jan, TIDLIGERE enn antatt). Alle medium/low — ~17–20 d ut, IKKE imminente, research har kadens-tid. recurrences 0→1 (Hoppuka/TdS/Bormio/Pokljuka), bumpes til high når de krysser ~22.-27. des.",
-    "RE-VERIFISERT 11.12: (a) Four Hills — Oberstdorf 28.–29. des, Garmisch 31. des–1. jan, Innsbruck 2.–3. jan, Bischofshofen 5.–6. jan; kvinne-utgave dagen før (allsportdb + snowtrex + vierschanzentournee.com + FIS). (b) Biathlon — Oberhof FLYTTET til mars 2027 (IBU-begrunnelse: vær); Pokljuka 31. des–3. jan er januar-stoppet (TIDLIGERE enn forrige audits '2.–3. jan'), så Ruhpolding 5.–10. jan (ProXCskiing + IBU-kalender). (c) EHF EURO kvinner — mellomrunde i Cluj + Katowice pågår; semi 18. des (tider 17:45/20:30 i offisiell programplan), finale 20. des; Norges slot betinget av topp-2. (d) Trondheim Spektrum-brann bekreftet via tre NRK-artikler + board-eventets eget venue-felt.",
-    "KORREKTE FRAVÆR / FEIL-FLAGG (ikke gap): coverage-gaps RSS-treff 'Champions League'/'Europa League'/'Europaligaen' = referat av spilte 9.–10.-des-kamper (fortid) — Barcelona ER på tavla (Málaga 12., Zaragoza 15.), neste CL-ligafase-runde er sent januar (utenfor horisont). 'Sjakk-VM' RSS-treff = VM-eventet ER på tavla (parti 14), men se LOW sourceIssue om mulig stale parti 14. tracked-claim Ruud (AO 18. jan 2027), Carlsen (29. jun 2027), F1 (25. jul 2027) = alle utenfor 28-d-horisont → korrekt fravær. (Ruud: en sesongåpning United Cup/Brisbane ~sent des/tidlig jan er mulig innen horisont — research vurderer på neste sveip; ikke flagget uten bekreftelse.) cycling file-empty + f1 stale-retained = off-season. esports parse 0 = fetcher-feil, Major boardet.",
+    "Kjøring 2026-12-12 (recall-audit). INGEN high-severity actionable gap denne kjøringen → IKKE eskalert (legitim stille kjøring). Imminent-vinduet (12.–16. des) er komplett dekket på tvers av alle grenene; ingen imminent recall-svikt funnet.",
+    "NYTT FUNN (medium): sjakk-dekningen er HELT tom etter at VM ble avgjort 11. des, men FIDE World Rapid & Blitz Championships (Istanbul, 26.–30. des) ligger innenfor horisont — sjakkårets store jul-event, Carlsen (tracked entity) er regjerende dobbeltmester. Medium (ikke high): eventet er to-kilde-bekreftet, men entity-gate-faktumet (Carlsen påmeldt) er UAVKLART — research MÅ bekrefte påmeldingen før boarding.",
+    "OPPFØLGER på gårsdagens high-eskalering: Kolstad–Bergsøy-venuet (Trondheim Spektrum, nedbrent 10.12) ble IKKE amendert av research/verify før kampen — men kampen kaster av nå (12. des 20:00 CET), så feilen er p.t. moot for recall. Flyttet til sourceIssue (medium): lærdommen om venue-revurdering ved brann/skade står; verify må sjekke fremtidige Kolstad-hjemmekamper mot handball.no til hallen er tilbake.",
+    "CARRY-FORWARD (uendret substans fra 10.–11.12, verifisert <48 t): jul/nyttår-vinterkalenderen ligger innenfor 28-d-horisonten men bak Christmas-klippen og er HELT fraværende: HOPPUKA/Four Hills (28. des–6. jan + ny kvinne-utgave), TOUR DE SKI (1.–6. jan innen horisont), BORMIO + kvinnenes teknikk-helg (28.–29. des), skiskytingens POKLJUKA-gjenopptakelse (31. des–3. jan). Alle medium/low — ~16–19 d ut, IKKE imminente, research har kadens-tid. recurrences 1→2 (Hoppuka/TdS/Bormio/Pokljuka), bumpes til high når de krysser ~22.-27. des.",
+    "EHF EURO kvinner (medium, BUMPET low→medium ved recall-exhaustion recurrences 3): sluttspillet er nå web-bekreftet til KATOWICE (Spodek Arena) — semi 18. des 17:45/20:30 CET, bronse 20. des 15:15, finale 20. des 18:00 CET. Kun kvalifiseringen (Norges topp-2) står igjen (avgjøres 15. des); research/verify boarder slot/motstander så snart kvalifiseringen er klar. Delt TV 2/Viaplay.",
+    "KORREKTE FRAVÆR / FEIL-FLAGG (ikke gap): coverage-gaps RSS-entity-treff 'Ingebrigtsen' (patent-nyhet), 'Carlsen/Magnus Carlsen' (Sindarov-arvtaker-nyhet, ikke event), 'Man City' (overgangsrykte), 'Formula 1' (standings-nyhet, off-season), 'Tour de France/Giro' (2027-forhåndsomtale, off-season), 'Håndball-EM' (Selma Henriksen forlater troppen — tropp-nyhet, mesterskapet ER boardet) = alle RSS-støy, ikke recall-hull. tracked-claim Ruud (AO 18. jan 2027), Carlsen (29. jun 2027), F1 (25. jul 2027) = alle utenfor 28-d-horisont → korrekt fravær (NB: Carlsens NESTE reelle event innen horisont er Rapid&Blitz 26. des — se medium-gap). RSS 'Timon Haugan fraktet på båre / trolig korsbåndskadet' = alpint-skade-nyhet, ikke recall-hull (alpint boardet). cycling file-empty + f1 stale-retained = off-season.",
     "KONTRAKT-STATUS (WP-243): coverage-contracts melder INGEN brudd (breached: []). Alpine/biathlon/cross-country/premier-league 'met'; f1/eliteserien/golf(DP+PGA)/tennis 'off-season'/'break' (korrekt). Hopp + kombinert mangler kontrakt-blokk HELT → ingen floor (sourceIssue HIGH). Floor ≠ completeness: de tre vinter-floorene melder 'met' selv om jul/nyttår-completeness-hullene er reelle.",
-    "ROT-ÅRSAKER: (1) NY ekstern-hendelse-quirk — et boardet venue kan ugyldiggjøres av brann/skade/stenging som ingen kilde-kalibrering fanger; verify/research må kryssjekke venue mot fersk nyheter. (source-quirks-kandidat). (2) jul/nyttår-vinterkalenderen bak Christmas-klippen (kadens-sak research tar neste ~3–7 dager). (3) HOPP + KOMBINERT uten contract-blokk (HIGH strukturell). (4) håndball uten fetcher/floor (HIGH strukturell) — i dag særlig smertelig: ingen fetcher ville oppdaget venue-feilen."
+    "ROT-ÅRSAKER: (1) jul/nyttår-vinterkalenderen + Rapid&Blitz bak Christmas-klippen (kadens-sak research tar neste ~3–7 dager). (2) HOPP + KOMBINERT uten contract-blokk (HIGH strukturell). (3) håndball uten fetcher/floor (HIGH strukturell). (4) venue-invalidering ved ekstern hendelse (brann) som ingen kilde-kalibrering fanger — verify/research må kryssjekke venue mot fersk nyheter (source-quirks-kandidat)."
   ]
 }
