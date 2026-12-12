@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:39:58.681Z",
+  "generatedAt": "2026-12-12T20:23:58.419Z",
   "contracts": [
     {
       "id": "alpine:world-cup",
@@ -15,7 +15,7 @@
       ],
       "note": "Dekningskontrakt KUN for den tette kjernesesongen des–feb, der verdenscupen reelt kjører (nær) hver helg i alle grener (teknisk + fart). horizonDays 28 + min 1 tåler jule-/nyttårspausen (~1–2 uker) og måler bare at tavla IKKE er stille i hele 4 uker midt på vinteren — en reell, taus svikt (ingen statisk fetcher fanger alpint, så floor-garantien er kontraktens jobb). Sesongåpningen (Sölden okt / Levi nov) og mars-finalen er BEVISST utenfor months: de ragged sesongkantene har flere ukers hull og fylles på kadens av research + coverage-gaps/coverage-critic (harde frister), ikke av kontrakten — konservativt per skjemaets advarsel om at et falskt brudd koster agent-triage og G2-støy.",
       "inSeason": true,
-      "upcoming": 11,
+      "upcoming": 10,
       "status": "met"
     },
     {
@@ -32,7 +32,7 @@
       ],
       "note": "Samme konservative kjernesesong-floor som alpint: des–feb kjører IBU-verdenscupen (nær) hver helg. horizonDays 28 tåler skiskytingens lengste in-season-hull (julepausen ~3 uker mellom siste des-stopp og Oberhof i tidlig januar) og måler bare at tavla ikke er stille i 4 uker midtvinters. Åpningen (Kontiolahti ~26. nov) og mars-halen er utenfor months — ragged kanter, fylles på kadens av research/coverage-gaps, ikke kontrakten.",
       "inSeason": true,
-      "upcoming": 3,
+      "upcoming": 2,
       "status": "met"
     },
     {
@@ -49,7 +49,7 @@
       ],
       "note": "Samme konservative kjernesesong-floor som alpint/skiskyting: des–feb kjører langrennsverdenscupen (nær) hver helg, Tour de Ski bygger bro over jul/nyttår. horizonDays 28 tåler enhver in-season-pause og måler bare at tavla ikke er stille i 4 uker midtvinters. Ruka-åpningen (~27. nov) + Beitostølen (~20.–22. nov) og mars-halen er utenfor months — ragged kanter, fylles på kadens av research/coverage-gaps, ikke kontrakten.",
       "inSeason": true,
-      "upcoming": 4,
+      "upcoming": 2,
       "status": "met"
     },
     {
@@ -118,7 +118,7 @@
       ],
       "note": "Ukentlige runder (10 kamper) august–mai; 14 d + min 6 tåler cuphelger. breaks TILFØYD (improve, 09.11.2026): en FIFA-landslagspause tåles IKKE av min 6 — under en pause spiller PL ikke, upcoming faller til 0, og ingen minUpcoming > 0 kan oppfylles. months (hele måneder) kan ikke fange en midt-i-måneden-pause (novembervinduet 09.–17.11 ligger inni måned 11). breaks modellerer den dokumenterte årsaken (FIFAs landslagskalender 2026/27: 21.09–06.10, 09.–17.11 2026, 22.–30.03 2027) → status «break», aldri brudd, i disse vinduene. Juni-vinduet utelatt (PL off-season).",
       "inSeason": true,
-      "upcoming": 10,
+      "upcoming": 6,
       "status": "met"
     },
     {
