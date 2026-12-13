@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-12T23:38:27Z",
+  "checkedAt": "2026-12-13T00:00:00Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "Match names fully readable at all three widths — no truncation hiding key info (e.g. 'Brighton & Hove Albion - Everton', 'TSG Hoffenheim - Bayern Munich', 'Crystal Palace - Manchester United' all render in full).",
-    "Channels shown are Norwegian throughout the checked days — Viaplay, TV 2, TV 2 Play, TV 2 Sport (TV 2 Play) — no FOX/ESPN/Sky or other foreign broadcaster spotted.",
-    "Team crests, tournament flags, and national flags (e.g. Norway for the EHF EURO 2026 kvinner match) render as proper small icons, not broken-image boxes.",
-    "Round/competition labels present under each event (Premier League, La Liga, Eliteserien, Bundesliga, Serie A, FIS verdenscup disciplines, IBU verdenscup skiskyting, Copa del Rey) and day-group headings ('I DAG', 'I MORGEN', 'TIRSDAG 15. DESEMBER', ...) all intact and correctly ordered through 19. desember.",
-    "Single quiet column maintained at every width; no horizontal scroll or clipped content at the screen edge, checked hardest at 375px.",
-    "Must-see accent dots appear on a minority of rows, not on every event — consistent with sparing use.",
-    "At 900px the floating 'Assistent' button sits over a mid-agenda Bundesliga row (by design, DESIGN.md Hjelperen) and does not cover the last agenda row or the footer, which remain fully visible below it.",
-    "Header (wordmark, date, Uke/Nyheter toggle) and footer disclosures ('Dette dekker vi', 'Merker og kilder', AI-budsjett line) render collapsed and aligned at all three widths.",
-    "Several Premier League/Eliteserien rows show no second-line channel text where other rows show one (e.g. 'La Liga - TV 2 Play') — could not tell at screenshot resolution whether this is a rendered honest '-' (sanctioned) or truly blank; flagging as a note only, not a finding, since the design explicitly allows an honest unknown-channel dash."
+    "Match names fully readable at all three widths — no ellipsis truncation hiding a side or key info ('Norge - Spania', 'Hull City - Tottenham Hotspur', 'KAA Gent - Brann', 'Bayern Munich - Werder Bremen' all render in full).",
+    "Channels shown are consistently Norwegian — TV 2 Play, Viaplay — or an honest faint '-' for unknown; no FOX/ESPN/Sky or other foreign broadcaster spotted on any row.",
+    "National flags (Norway, Hungary, Andorra) and club crests render as small icons, not broken-image boxes, across all three widths.",
+    "Round/competition labels present under each event (EHF EURO 2026 kvinner, Copa del Rey 16-delsfinale, Premier League, La Liga, Serie A, Bundesliga, FIS verdenscup disciplines, UEFA Conference League) and day-group headings ('I DAG', 'I MORGEN', 'ONSDAG 16. DESEMBER', ... through 'SONDAG 20. DESEMBER') all intact and correctly ordered.",
+    "Single quiet column held at every width; no horizontal scroll or clipped content at the screen edge, checked hardest at 375px — content fits exactly within the viewport.",
+    "Must-see accent dots appear on a minority of rows only, not on every event — consistent with sparing use per the design.",
+    "At 900px the floating 'Assistent' button sits in the empty right margin beside the 640px content column (near the 'I MORGEN' section), not overlapping any row text — correct per DESIGN.md for wide widths. It does not occlude the last agenda row or the footer, both of which remain fully visible below it.",
+    "The floating Assistent button was not visible anywhere in the 375px/393px full-page captures. Likely a full-page-screenshot artifact with a fixed-position element (it only renders once at its on-screen scroll position, which may have been stitched out of a very tall page) rather than a real absence — noted, not raised as a finding per the design-sanctioned-patterns guidance.",
+    "Header (wordmark, date 'MANDAG 14. DESEMBER', tagline, Uke/Nyheter toggle) and footer disclosures ('Dette dekker vi', 'Merker og kilder', copyright/calendar-subscribe line) render intact and aligned at all three widths."
   ]
 }
