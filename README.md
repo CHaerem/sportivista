@@ -16,10 +16,10 @@ Kvoten er **konto-bred** (delt med interaktiv Claude-bruk) — samlet kvote-tryk
 
 | Vindu | Brukt | Detaljer |
 |---|---|---|
-| Uke (7d) | **16%** 🟢 | ↑ +1pp siste 24t · nullstilles 2026-12-14 |
-| Siste 7 dager | topp 18% · snitt 12% | 0t i sparemodus |
+| Uke (7d) | **0%** 🟢 | ↓ −16pp siste 24t · nullstilles 2026-12-21 |
+| Siste 7 dager | topp 16% · snitt 11% | 0t i sparemodus |
 
-<sub>Oppdatert 2026-12-13 20:01 UTC av `usage-monitor` · kilde: `docs/data/usage-summary.json` · [Self-throttling on quota](#self-throttling-on-quota)</sub>
+<sub>Oppdatert 2026-12-14 08:59 UTC av `usage-monitor` · kilde: `docs/data/usage-summary.json` · [Self-throttling on quota](#self-throttling-on-quota)</sub>
 <!-- STATUS:END -->
 
 ## What it is
