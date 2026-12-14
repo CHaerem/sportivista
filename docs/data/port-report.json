@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T09:23:44.792Z",
+  "generatedAt": "2026-12-14T00:42:57.021Z",
   "windowDays": 14,
   "ports": {
-    "coverage": "yellow",
+    "coverage": "red",
     "amendRate": "green",
     "silentStops": "yellow",
     "participantStatus": "green",
-    "contracts": "green"
+    "contracts": "red"
   },
   "basis": {
     "coverageAudit": true,
@@ -23,83 +23,76 @@
   "coverage": {
     "openGaps": 7,
     "bySeverity": {
-      "high": 0,
-      "medium": 6,
-      "low": 1
+      "high": 3,
+      "medium": 4,
+      "low": 0
     },
-    "oldestGapAgeDays": 30.93,
-    "escalatable": 2,
+    "oldestGapAgeDays": 31.57,
+    "escalatable": 6,
     "catalogMatched": 3,
-    "auditedAt": "2026-12-12T19:30:00Z",
+    "auditedAt": "2026-12-13T10:15:00Z",
     "gaps": [
       {
-        "interest": "Sjakk — FIDE World Rapid & Blitz Championships 2026 (Istanbul, 26.–30. des) HELT fraværende på tavla",
-        "severity": "medium",
-        "ageDays": 0.58,
-        "recurrences": 0,
-        "catalogMatched": true
-      },
-      {
         "interest": "Hopp — HOPPUKA / Four Hills Tournament (28. des–6. jan) HELT fraværende på tavla",
-        "severity": "medium",
-        "ageDays": 2.96,
-        "recurrences": 2,
+        "severity": "high",
+        "ageDays": 3.6,
+        "recurrences": 3,
         "catalogMatched": false
       },
       {
-        "interest": "Langrenn — TOUR DE SKI (~1.–6. jan innen horisont) fraværende på tavla",
-        "severity": "medium",
-        "ageDays": 2.96,
-        "recurrences": 2,
+        "interest": "Alpint — Bormio (Stelvio) menn utfor 28. des + Super-G 29. des + kvinnenes teknikk-helg fraværende på tavla",
+        "severity": "high",
+        "ageDays": 3.6,
+        "recurrences": 3,
         "catalogMatched": false
       },
       {
-        "interest": "Alpint — jul/nyttår-rennene (Bormio 28.–29. des + kvinnenes teknikk-helg + Zagreb nyttår) fraværende på tavla",
-        "severity": "medium",
-        "ageDays": 2.96,
-        "recurrences": 2,
+        "interest": "Langrenn — TOUR DE SKI (1.–6. jan innen horisont) fraværende på tavla",
+        "severity": "high",
+        "ageDays": 3.6,
+        "recurrences": 3,
         "catalogMatched": false
+      },
+      {
+        "interest": "Håndball — KVINNENES EHF EURO 2026 sluttspill (semifinaler 18. des + bronse/finale 20. des), Katowice — betinget norsk deltakelse",
+        "severity": "medium",
+        "ageDays": 4.72,
+        "recurrences": 4,
+        "catalogMatched": true
       },
       {
         "interest": "Håndball — NM-finalene menn (28. des) innenfor horisonten + uavklart VENUE",
         "severity": "medium",
-        "ageDays": 30.93,
-        "recurrences": 28,
+        "ageDays": 31.57,
+        "recurrences": 29,
         "catalogMatched": true
       },
       {
-        "interest": "Håndball — KVINNENES EHF EURO 2026 semifinaler (18. des) + bronse/finale (20. des), Katowice — betinget norsk deltakelse",
+        "interest": "Skiskyting — verdenscupen gjenopptas Pokljuka (nytt nyttårsstopp) 31. des–3. jan + Ruhpolding 5./6.–10. jan innen horisont",
         "severity": "medium",
-        "ageDays": 4.08,
+        "ageDays": 3.6,
         "recurrences": 3,
-        "catalogMatched": true
+        "catalogMatched": false
       },
       {
-        "interest": "Skiskyting — verdenscupen gjenopptas Pokljuka (nytt) 31. des–3. jan + Ruhpolding 5.–10. jan innen horisont",
-        "severity": "low",
-        "ageDays": 2.96,
-        "recurrences": 2,
-        "catalogMatched": false
+        "interest": "Sjakk — FIDE World Rapid & Blitz Championships 2026 (Istanbul, 26.–30. des) fraværende på tavla — entity-gate (Carlsen) uavklart",
+        "severity": "medium",
+        "ageDays": 1.22,
+        "recurrences": 1,
+        "catalogMatched": true
       }
     ]
   },
   "amendRate": {
-    "nearTermRate": 0.1,
-    "nearTermChecked": 10,
-    "nearTermAmended": 1,
-    "verifyRunAt": "2026-12-12T20:59:27.725Z",
+    "nearTermRate": 0,
+    "nearTermChecked": 17,
+    "nearTermAmended": 0,
+    "verifyRunAt": "2026-12-13T20:15:00Z",
     "windowRate": 0,
-    "windowChecks": 78,
+    "windowChecks": 83,
     "windowAmendments": 0,
     "windowCorrections": 3,
     "byDay": [
-      {
-        "date": "2026-11-29",
-        "checks": 4,
-        "amendments": 0,
-        "corrections": 0,
-        "rate": 0
-      },
       {
         "date": "2026-11-30",
         "checks": 5,
@@ -183,31 +176,38 @@
         "amendments": 0,
         "corrections": 0,
         "rate": 0
+      },
+      {
+        "date": "2026-12-13",
+        "checks": 9,
+        "amendments": 0,
+        "corrections": 0,
+        "rate": 0
       }
     ]
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-13T09:23:39.422Z",
+    "buildCheckedAt": "2026-12-14T00:42:53.499Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-13T08:59:30.435Z",
-    "manifestAgeHours": 0.4,
+    "manifestGeneratedAt": "2026-12-13T09:23:46.149Z",
+    "manifestAgeHours": 15.32,
     "staleFiles": [
       {
         "file": "f1.json",
         "sourceLastUpdated": "2026-12-06T11:14:28.532Z",
-        "ageHours": 166.15
+        "ageHours": 181.47
       },
       {
         "file": "tracked.json",
         "sourceLastUpdated": "2026-12-10T03:20:00Z",
-        "ageHours": 78.06
+        "ageHours": 93.38
       }
     ]
   },
   "participantStatus": {
-    "checkedAt": "2026-12-12T20:59:27.725Z",
-    "verifyAgeHours": 12.4,
+    "checkedAt": "2026-12-13T20:15:00Z",
+    "verifyAgeHours": 4.47,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -215,7 +215,22 @@
   "contracts": {
     "total": 9,
     "inSeason": 4,
-    "breached": [],
-    "generatedAt": "2026-12-13T09:23:44.791Z"
+    "breached": [
+      {
+        "id": "biathlon:world-cup",
+        "name": "IBU verdenscup skiskyting",
+        "upcoming": 0,
+        "minUpcoming": 1,
+        "horizonDays": 28
+      },
+      {
+        "id": "cross-country:world-cup",
+        "name": "FIS verdenscup langrenn",
+        "upcoming": 0,
+        "minUpcoming": 1,
+        "horizonDays": 28
+      }
+    ],
+    "generatedAt": "2026-12-14T00:42:57.021Z"
   }
 }
