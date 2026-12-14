@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:47:38.772Z",
+  "generatedAt": "2026-12-14T21:57:56.450Z",
   "windowDays": 14,
   "ports": {
     "coverage": "red",
@@ -21,64 +21,71 @@
     "coverageContracts": true
   },
   "coverage": {
-    "openGaps": 7,
+    "openGaps": 8,
     "bySeverity": {
-      "high": 3,
-      "medium": 4,
+      "high": 5,
+      "medium": 3,
       "low": 0
     },
-    "oldestGapAgeDays": 31.95,
+    "oldestGapAgeDays": 32.45,
     "escalatable": 6,
-    "catalogMatched": 3,
-    "auditedAt": "2026-12-13T10:15:00Z",
+    "catalogMatched": 6,
+    "auditedAt": "2026-12-14T10:30:00Z",
     "gaps": [
+      {
+        "interest": "Langrenn — TOUR DE SKI 2026/27 (1.–10. jan) fraværende på tavla — KONTRAKTBRUDD cross-country",
+        "severity": "high",
+        "ageDays": 4.48,
+        "recurrences": 4,
+        "catalogMatched": true
+      },
+      {
+        "interest": "Skiskyting — verdenscupen gjenopptas Pokljuka (nyttårsstopp) 31. des–3. jan + Ruhpolding 5./6.–10. jan — KONTRAKTBRUDD biathlon",
+        "severity": "high",
+        "ageDays": 4.48,
+        "recurrences": 4,
+        "catalogMatched": true
+      },
       {
         "interest": "Hopp — HOPPUKA / Four Hills Tournament (28. des–6. jan) HELT fraværende på tavla",
         "severity": "high",
-        "ageDays": 3.98,
-        "recurrences": 3,
+        "ageDays": 4.48,
+        "recurrences": 4,
         "catalogMatched": false
       },
       {
         "interest": "Alpint — Bormio (Stelvio) menn utfor 28. des + Super-G 29. des + kvinnenes teknikk-helg fraværende på tavla",
         "severity": "high",
-        "ageDays": 3.98,
-        "recurrences": 3,
-        "catalogMatched": false
-      },
-      {
-        "interest": "Langrenn — TOUR DE SKI (1.–6. jan innen horisont) fraværende på tavla",
-        "severity": "high",
-        "ageDays": 3.98,
-        "recurrences": 3,
-        "catalogMatched": false
-      },
-      {
-        "interest": "Håndball — KVINNENES EHF EURO 2026 sluttspill (semifinaler 18. des + bronse/finale 20. des), Katowice — betinget norsk deltakelse",
-        "severity": "medium",
-        "ageDays": 5.1,
+        "ageDays": 4.48,
         "recurrences": 4,
+        "catalogMatched": false
+      },
+      {
+        "interest": "Håndball — KVINNENES EHF EURO 2026 sluttspill (semifinaler 18. des + bronse/finale 20. des), Katowice — NÅ IMMINENT",
+        "severity": "high",
+        "ageDays": 5.6,
+        "recurrences": 5,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — NM-finalene menn (28. des) innenfor horisonten + uavklart VENUE",
         "severity": "medium",
-        "ageDays": 31.95,
-        "recurrences": 29,
+        "ageDays": 32.45,
+        "recurrences": 30,
         "catalogMatched": true
       },
       {
-        "interest": "Skiskyting — verdenscupen gjenopptas Pokljuka (nytt nyttårsstopp) 31. des–3. jan + Ruhpolding 5./6.–10. jan innen horisont",
+        "interest": "Sjakk — FIDE World Rapid & Blitz Championships 2026 (Istanbul, 26.–30. des) fraværende — entity-gate (Carlsen) uavklart",
         "severity": "medium",
-        "ageDays": 3.98,
-        "recurrences": 3,
-        "catalogMatched": false
+        "ageDays": 2.1,
+        "recurrences": 2,
+        "catalogMatched": true
       },
       {
-        "interest": "Sjakk — FIDE World Rapid & Blitz Championships 2026 (Istanbul, 26.–30. des) fraværende på tavla — entity-gate (Carlsen) uavklart",
+        "interest": "Tennis — Casper Ruuds sesongåpning 2027 (Hong Kong Open, 3.–10. jan) innen horisont — NY",
         "severity": "medium",
-        "ageDays": 1.6,
-        "recurrences": 1,
+        "ageDays": 0.48,
+        "recurrences": 0,
         "catalogMatched": true
       }
     ]
@@ -89,17 +96,10 @@
     "nearTermAmended": 0,
     "verifyRunAt": "2026-12-13T20:15:00Z",
     "windowRate": 0,
-    "windowChecks": 83,
+    "windowChecks": 78,
     "windowAmendments": 0,
-    "windowCorrections": 3,
+    "windowCorrections": 1,
     "byDay": [
-      {
-        "date": "2026-11-30",
-        "checks": 5,
-        "amendments": 0,
-        "corrections": 2,
-        "rate": 0
-      },
       {
         "date": "2026-12-02",
         "checks": 6,
@@ -188,26 +188,31 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-14T09:47:33.509Z",
+    "buildCheckedAt": "2026-12-14T21:57:53.266Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-14T00:42:58.571Z",
-    "manifestAgeHours": 9.08,
+    "manifestGeneratedAt": "2026-12-14T09:47:39.954Z",
+    "manifestAgeHours": 12.17,
     "staleFiles": [
       {
         "file": "f1.json",
         "sourceLastUpdated": "2026-12-06T11:14:28.532Z",
-        "ageHours": 190.55
+        "ageHours": 202.72
+      },
+      {
+        "file": "golf.json",
+        "sourceLastUpdated": "2026-12-13T09:22:48.393Z",
+        "ageHours": 36.59
       },
       {
         "file": "tracked.json",
         "sourceLastUpdated": "2026-12-10T03:20:00Z",
-        "ageHours": 102.46
+        "ageHours": 114.63
       }
     ]
   },
   "participantStatus": {
     "checkedAt": "2026-12-13T20:15:00Z",
-    "verifyAgeHours": 13.54,
+    "verifyAgeHours": 25.72,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -231,6 +236,6 @@
         "horizonDays": 28
       }
     ],
-    "generatedAt": "2026-12-14T09:47:38.771Z"
+    "generatedAt": "2026-12-14T21:57:56.450Z"
   }
 }
