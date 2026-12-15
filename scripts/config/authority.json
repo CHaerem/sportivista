@@ -1,6 +1,6 @@
 {
 	"$schema": "./authority.schema.json",
-	"updatedAt": "2026-11-09",
+	"updatedAt": "2026-12-15",
 	"notes": "WP-241 · Autoritetskartet: hvem SKAPER faktumet, per konkurranse på tavla. To kilder per event, fordi produktets to kjernefelt har to ulike skapere: TIDEN settes av arrangøren/ligaen/forbundet, KANALEN av kringkasteren selv. Id-ene peker inn i scripts/config/sources.json (WP-240) — registeret er sannheten om hvilket domene som ER arrangøren, og det er lookalike-vernet: da dette kartet ble seedet sto lookalike-domenet franceletour.com som evidens på en Tour de France-etappe, mens letour.fr (A.S.O., som faktisk lager ruta og starttidene) forekom NULL ganger i hele events.json. Research slår opp konkurransen her og går til autoriteten FØRST (scripts/agents/research.md); verify sjekker kanalen mot kringkasterens egen kilde (scripts/agents/verify.md); scripts/lib/provenance.js migrerer flat evidence til per-faktum-proveniens (WP-242) med det samme kartet. SEEDET 29.07.2026 med hver konkurranse som faktisk sto på tavla den dagen; kanal-valgene speiler .claude/skills/norwegian-rights (prioren) og tavlas verifiserte verdier. AI-VEDLIKEHOLDT som catalog.json: research utvider kartet når en ny konkurranse dekkes — alltid med arrangørens VIRKELIGE domene, registrert i sources.json først.",
 	"competitions": [
 		{
@@ -22,11 +22,19 @@
 			"channel": {
 				"options": [
 					{
+						"sourceId": "tv2",
+						"platform": "TV 2 Play"
+					},
+					{
+						"sourceId": "viaplay",
+						"platform": "Viaplay"
+					},
+					{
 						"sourceId": "nrk",
 						"platform": "NRK"
 					}
 				],
-				"note": "NRK holder norsk verdenscup-rettighet i alpint (NRK + nrk.no/TV)."
+				"note": "2026/27-rettighetene er delt PER RENN: TV 2 Play og Viaplay deler utlands-verdenscupen (per-renn-splitt), mens renn I NORGE (Kvitfjell m.fl.) + alpin-VM (Crans-Montana feb 2027) går til NRK. Den gamle flate NRK-mappingen var kun korrekt t.o.m. 2025/26 og tvang research/verify til å overstyre kanalen hvert utlandsrenn. Verifiser kanal per renn mot .claude/skills/norwegian-rights (bærer den verifiserte per-renn-tabellen) + TV 2s egen sesongpressemelding (kommunikasjon.ntb.no/pressemelding/19113452, «Slik blir vinteren på TV 2»). [verify per renn]"
 			},
 			"contract": {
 				"horizonDays": 28,
@@ -200,9 +208,13 @@
 					{
 						"sourceId": "nrk",
 						"platform": "NRK"
+					},
+					{
+						"sourceId": "tv2",
+						"platform": "TV 2"
 					}
 				],
-				"note": "NRK holder norsk verdenscup-rettighet i skiskyting."
+				"note": "NRK og TV 2 deler norsk verdenscup-rettighet i skiskyting t.o.m. 2030, delt HELG-FOR-HELG (begge frie kanaler; NRK radio dekker alt). Viaplay er IKKE i skiskyting. Den gamle flate «kun NRK»-mappingen var for grov. Verifiser kanal per helg mot .claude/skills/norwegian-rights (bærer den kjente 2026/27-splitten, f.eks. Kontiolahti/Holmenkollen TV 2, Hochfilzen/Pokljuka/Antholz/Östersund NRK) + NRKs/TV 2s egne program. [verify per helg]"
 			},
 			"contract": {
 				"horizonDays": 28,
@@ -382,9 +394,17 @@
 					{
 						"sourceId": "nrk",
 						"platform": "NRK"
+					},
+					{
+						"sourceId": "tv2",
+						"platform": "TV 2 Play"
+					},
+					{
+						"sourceId": "viaplay",
+						"platform": "Viaplay"
 					}
 				],
-				"note": "NRK holder norsk verdenscup-rettighet i langrenn."
+				"note": "Fra 2026/27 deler NRK, TV 2 og Viaplay norsk verdenscup-rettighet i langrenn, delt HELG-FOR-HELG: de norske stoppene (Beitostølen-åpningen, Granåsen/Trondheim, Holmenkollen) går til NRK, utlandsrundene fordeles mellom TV 2 Play og Viaplay. Den gamle flate NRK-mappingen var kun korrekt t.o.m. 2025/26 og tvang research/verify til å overstyre kanalen hvert utlandsrenn. Verifiser kanal per helg mot .claude/skills/norwegian-rights (bærer de kjente 2026/27-splittene, f.eks. Davos TV 2 / Wisła Viaplay) + TV 2s sesongpressemeldinger (kommunikasjon.ntb.no/pressemelding/18377092 + 19113452). [verify per helg]"
 			},
 			"contract": {
 				"horizonDays": 28,
