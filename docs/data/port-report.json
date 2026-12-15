@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:57:56.450Z",
+  "generatedAt": "2026-12-15T15:53:29.990Z",
   "windowDays": 14,
   "ports": {
     "coverage": "red",
@@ -27,7 +27,7 @@
       "medium": 3,
       "low": 0
     },
-    "oldestGapAgeDays": 32.45,
+    "oldestGapAgeDays": 33.2,
     "escalatable": 6,
     "catalogMatched": 6,
     "auditedAt": "2026-12-14T10:30:00Z",
@@ -35,56 +35,56 @@
       {
         "interest": "Langrenn — TOUR DE SKI 2026/27 (1.–10. jan) fraværende på tavla — KONTRAKTBRUDD cross-country",
         "severity": "high",
-        "ageDays": 4.48,
+        "ageDays": 5.23,
         "recurrences": 4,
         "catalogMatched": true
       },
       {
         "interest": "Skiskyting — verdenscupen gjenopptas Pokljuka (nyttårsstopp) 31. des–3. jan + Ruhpolding 5./6.–10. jan — KONTRAKTBRUDD biathlon",
         "severity": "high",
-        "ageDays": 4.48,
+        "ageDays": 5.23,
         "recurrences": 4,
         "catalogMatched": true
       },
       {
         "interest": "Hopp — HOPPUKA / Four Hills Tournament (28. des–6. jan) HELT fraværende på tavla",
         "severity": "high",
-        "ageDays": 4.48,
+        "ageDays": 5.23,
         "recurrences": 4,
         "catalogMatched": false
       },
       {
         "interest": "Alpint — Bormio (Stelvio) menn utfor 28. des + Super-G 29. des + kvinnenes teknikk-helg fraværende på tavla",
         "severity": "high",
-        "ageDays": 4.48,
+        "ageDays": 5.23,
         "recurrences": 4,
         "catalogMatched": false
       },
       {
         "interest": "Håndball — KVINNENES EHF EURO 2026 sluttspill (semifinaler 18. des + bronse/finale 20. des), Katowice — NÅ IMMINENT",
         "severity": "high",
-        "ageDays": 5.6,
+        "ageDays": 6.35,
         "recurrences": 5,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — NM-finalene menn (28. des) innenfor horisonten + uavklart VENUE",
         "severity": "medium",
-        "ageDays": 32.45,
+        "ageDays": 33.2,
         "recurrences": 30,
         "catalogMatched": true
       },
       {
         "interest": "Sjakk — FIDE World Rapid & Blitz Championships 2026 (Istanbul, 26.–30. des) fraværende — entity-gate (Carlsen) uavklart",
         "severity": "medium",
-        "ageDays": 2.1,
+        "ageDays": 2.85,
         "recurrences": 2,
         "catalogMatched": true
       },
       {
         "interest": "Tennis — Casper Ruuds sesongåpning 2027 (Hong Kong Open, 3.–10. jan) innen horisont — NY",
         "severity": "medium",
-        "ageDays": 0.48,
+        "ageDays": 1.22,
         "recurrences": 0,
         "catalogMatched": true
       }
@@ -92,11 +92,11 @@
   },
   "amendRate": {
     "nearTermRate": 0,
-    "nearTermChecked": 17,
+    "nearTermChecked": 18,
     "nearTermAmended": 0,
-    "verifyRunAt": "2026-12-13T20:15:00Z",
+    "verifyRunAt": "2026-12-14T23:10:00Z",
     "windowRate": 0,
-    "windowChecks": 78,
+    "windowChecks": 87,
     "windowAmendments": 0,
     "windowCorrections": 1,
     "byDay": [
@@ -183,36 +183,48 @@
         "amendments": 0,
         "corrections": 0,
         "rate": 0
+      },
+      {
+        "date": "2026-12-14",
+        "checks": 9,
+        "amendments": 0,
+        "corrections": 0,
+        "rate": 0
       }
     ]
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-14T21:57:53.266Z",
+    "buildCheckedAt": "2026-12-15T15:53:26.541Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-14T09:47:39.954Z",
-    "manifestAgeHours": 12.17,
+    "manifestGeneratedAt": "2026-12-14T21:57:57.514Z",
+    "manifestAgeHours": 17.93,
     "staleFiles": [
       {
         "file": "f1.json",
         "sourceLastUpdated": "2026-12-06T11:14:28.532Z",
-        "ageHours": 202.72
+        "ageHours": 220.65
       },
       {
         "file": "golf.json",
         "sourceLastUpdated": "2026-12-13T09:22:48.393Z",
-        "ageHours": 36.59
+        "ageHours": 54.51
+      },
+      {
+        "file": "meta.json",
+        "sourceLastUpdated": "2026-12-14T09:47:39Z",
+        "ageHours": 30.1
       },
       {
         "file": "tracked.json",
         "sourceLastUpdated": "2026-12-10T03:20:00Z",
-        "ageHours": 114.63
+        "ageHours": 132.56
       }
     ]
   },
   "participantStatus": {
-    "checkedAt": "2026-12-13T20:15:00Z",
-    "verifyAgeHours": 25.72,
+    "checkedAt": "2026-12-14T23:10:00Z",
+    "verifyAgeHours": 16.72,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -236,6 +248,6 @@
         "horizonDays": 28
       }
     ],
-    "generatedAt": "2026-12-14T21:57:56.450Z"
+    "generatedAt": "2026-12-15T15:53:29.990Z"
   }
 }
