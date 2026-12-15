@@ -37,7 +37,7 @@ jobs:
       # when true, so we never spend a Pages build on a no-op run.
       changed: ${{ steps.commit.outputs.changed }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           # app-version.json stempler «siste ios/-commit» via git log — en grunn
           # checkout gjør det til HEAD (enhver datacommit), som ga falske
