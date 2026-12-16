@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T15:47:52.094Z",
+  "generatedAt": "2026-12-16T22:54:07.346Z",
   "windowDays": 14,
   "ports": {
     "coverage": "red",
     "amendRate": "green",
     "silentStops": "yellow",
     "participantStatus": "green",
-    "contracts": "red"
+    "contracts": "green"
   },
   "basis": {
     "coverageAudit": true,
@@ -27,7 +27,7 @@
       "medium": 2,
       "low": 0
     },
-    "oldestGapAgeDays": 34.2,
+    "oldestGapAgeDays": 34.49,
     "escalatable": 7,
     "catalogMatched": 5,
     "auditedAt": "2026-12-16T15:05:00Z",
@@ -35,56 +35,56 @@
       {
         "interest": "Håndball — KVINNENES EHF EURO 2026 sluttspill (semifinaler 18. des + bronse/finale 20. des), Katowice — IMMINENT (~2 d ut), fremdeles IKKE boardet etter TO deep-eskaleringer",
         "severity": "high",
-        "ageDays": 7.35,
+        "ageDays": 7.64,
         "recurrences": 7,
         "catalogMatched": true
       },
       {
         "interest": "Langrenn — TOUR DE SKI 2026/27 (1.–10. jan) fraværende på tavla — KONTRAKTBRUDD cross-country",
         "severity": "high",
-        "ageDays": 6.23,
+        "ageDays": 6.52,
         "recurrences": 6,
         "catalogMatched": true
       },
       {
         "interest": "Skiskyting — verdenscupen gjenopptas Pokljuka 31. des–3. jan + Ruhpolding 5.–10. jan — KONTRAKTBRUDD biathlon",
         "severity": "high",
-        "ageDays": 6.23,
+        "ageDays": 6.52,
         "recurrences": 6,
         "catalogMatched": true
       },
       {
         "interest": "Hopp — HOPPUKA / Four Hills Tournament (28. des–6. jan) HELT fraværende på tavla",
         "severity": "high",
-        "ageDays": 6.23,
+        "ageDays": 6.52,
         "recurrences": 6,
         "catalogMatched": false
       },
       {
         "interest": "Alpint — Bormio (Stelvio) menn utfor 28. des + Super-G 29. des + kvinnenes teknikk-helg fraværende på tavla",
         "severity": "high",
-        "ageDays": 6.23,
+        "ageDays": 6.52,
         "recurrences": 6,
         "catalogMatched": false
       },
       {
         "interest": "Sjakk — FIDE World Rapid & Blitz Championships 2026 (Istanbul, 26.–30. des) fraværende — Carlsen regjerende dobbeltmester + navngitt av andrekilde",
         "severity": "high",
-        "ageDays": 3.85,
+        "ageDays": 4.14,
         "recurrences": 4,
         "catalogMatched": true
       },
       {
         "interest": "Håndball — NM-finalene menn (28. des) innen horisonten + uavklart VENUE",
         "severity": "medium",
-        "ageDays": 34.2,
+        "ageDays": 34.49,
         "recurrences": 32,
         "catalogMatched": false
       },
       {
         "interest": "Tennis — Casper Ruuds sesongåpning 2027 (Hong Kong Open, 3.–10. jan) innen horisont",
         "severity": "medium",
-        "ageDays": 2.22,
+        "ageDays": 2.52,
         "recurrences": 2,
         "catalogMatched": true
       }
@@ -92,11 +92,11 @@
   },
   "amendRate": {
     "nearTermRate": 0,
-    "nearTermChecked": 2,
+    "nearTermChecked": 4,
     "nearTermAmended": 0,
-    "verifyRunAt": "2026-12-16T01:27:11.484Z",
+    "verifyRunAt": "2026-12-16T16:12:00Z",
     "windowRate": 0,
-    "windowChecks": 85,
+    "windowChecks": 91,
     "windowAmendments": 0,
     "windowCorrections": 1,
     "byDay": [
@@ -186,7 +186,7 @@
       },
       {
         "date": "2026-12-16",
-        "checks": 4,
+        "checks": 10,
         "amendments": 0,
         "corrections": 0,
         "rate": 0
@@ -195,26 +195,26 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-16T15:47:50.317Z",
+    "buildCheckedAt": "2026-12-16T22:54:03.777Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-16T09:41:17.913Z",
-    "manifestAgeHours": 6.11,
+    "manifestGeneratedAt": "2026-12-16T15:47:53.488Z",
+    "manifestAgeHours": 7.1,
     "staleFiles": [
       {
         "file": "f1.json",
         "sourceLastUpdated": "2026-12-06T11:14:28.532Z",
-        "ageHours": 244.56
+        "ageHours": 251.66
       },
       {
         "file": "tracked.json",
         "sourceLastUpdated": "2026-12-10T03:20:00Z",
-        "ageHours": 156.46
+        "ageHours": 163.57
       }
     ]
   },
   "participantStatus": {
-    "checkedAt": "2026-12-16T01:27:11.484Z",
-    "verifyAgeHours": 14.34,
+    "checkedAt": "2026-12-16T16:12:00Z",
+    "verifyAgeHours": 6.7,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -222,22 +222,7 @@
   "contracts": {
     "total": 9,
     "inSeason": 4,
-    "breached": [
-      {
-        "id": "biathlon:world-cup",
-        "name": "IBU verdenscup skiskyting",
-        "upcoming": 0,
-        "minUpcoming": 1,
-        "horizonDays": 28
-      },
-      {
-        "id": "cross-country:world-cup",
-        "name": "FIS verdenscup langrenn",
-        "upcoming": 0,
-        "minUpcoming": 1,
-        "horizonDays": 28
-      }
-    ],
-    "generatedAt": "2026-12-16T15:47:52.094Z"
+    "breached": [],
+    "generatedAt": "2026-12-16T22:54:07.346Z"
   }
 }
