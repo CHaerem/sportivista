@@ -1,17 +1,16 @@
 {
-  "checkedAt": "2026-12-16T18:37:18Z",
+  "checkedAt": "2026-12-17T14:49:53Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "Match names fully readable at all three widths — no ellipsis truncation hiding a side or key info ('Castellón - Albacete', 'KAA Gent - Brann', 'Bayern Munich - Werder Bremen', 'Arsenal - Manchester United', '1. FC Union Berlin - TSG Hoffenheim' all render in full).",
-    "Channels shown are consistently Norwegian — 'TV 2 / TV 2 Play' or 'Viaplay' — on nearly every row; no FOX/ESPN/Sky or other foreign broadcaster spotted anywhere on the board.",
-    "National flags (alpine skiing/Copa del Rey nations, Andorra, Belgium) and club crests render as small icons, not broken-image boxes, across all three widths.",
-    "Round/competition labels present under each event (Copa del Rey 16-delsfinale, Premier League, La Liga, Serie A, Bundesliga, FIS verdenscup disciplines, UEFA Conference League, EHF EURO 2026) and day-group headings ('I DAG', 'I MORGEN', 'FREDAG 18. DESEMBER' through 'MANDAG 21. DESEMBER') all intact and correctly ordered.",
-    "Single quiet column held at every width; no horizontal scroll or clipped content at the screen edge, checked hardest at 375px — content fits exactly within the viewport.",
-    "Must-see accent dots appear on a minority of rows only (e.g. 'Real Ávila - Real Madrid', 'KAA Gent - Brann', 'Bournemouth - Coventry City', 'Liverpool - Tottenham Hotspur', 'Arsenal - Manchester United') — consistent with sparing use per the design.",
-    "The floating 'Assistent' button sits mid-agenda over an early row at all three widths (a fixed-position element frozen at its initial viewport position in the full-page capture) — by design (DESIGN.md § Hjelperen, WP-146 variant D) — and does not occlude the last agenda row or the footer, both fully visible and unobstructed further down. Not flagged.",
-    "Header (wordmark, date, 'Uke/Nyheter' toggle), the kveldsbrev headline block, 'DIREKTE NÅ' live section, and footer ('Vår neste opp', 'Dette dekker vi', 'Merker og kilder') all render intact and aligned at all three widths.",
-    "Could not fully verify at this resolution whether 'Reus FC Reddis - Real Sociedad' is the correct club name (unusual-looking name) — not a rendering issue (text is not truncated or clipped), flagging only as a data point worth a human's second look, not a visual-QA finding."
+    "Match names fully readable at all three widths — no ellipsis truncation hiding a side or key info ('KAA Gent - Brann', 'Granada - Athletic Club', 'Bayern Munich - Werder Bremen', '1. FC Union Berlin - TSG Hoffenheim', 'Arsenal - Manchester United' all render in full).",
+    "Channels shown are consistently Norwegian — 'TV 2 / TV 2 Play' or 'Viaplay' (several rows list both, e.g. 'TV 2 Play / Viaplay' for the alpine skiing/combined events) — on nearly every row; no FOX/ESPN/Sky or other foreign broadcaster spotted anywhere on the board.",
+    "National flags (alpine skiing nations, Andorra, Spain/Copa del Rey sides) and club crests render as small icons at all three widths, not broken-image boxes.",
+    "Round/competition labels present under each event (Copa del Rey 16-delsfinale, UEFA Conference League, EHF EURO 2026 semifinale, Premier League, La Liga, Serie A, Bundesliga, FIS verdenscup disciplines) and day-group headings ('I DAG', 'I MORGEN', 'LØRDAG 19. DESEMBER' through 'MANDAG 21. DESEMBER') all intact and correctly ordered.",
+    "Single quiet column held at every width; no horizontal scroll or clipped content at the screen edge, checked hardest at the 375px shot — content fits exactly within the viewport.",
+    "Must-see accent dots appear on a minority of rows only (e.g. 'Real Ávila - Real Madrid', 'KAA Gent - Brann', 'Individuell Gundersen', 'Manchester City - Hull City', 'Liverpool - Tottenham Hotspur') — consistent with sparing use per the design.",
+    "The floating 'Assistent' button is visible mid-agenda (over the 'I MORGEN' section) only in the 900px desktop capture, resting in the margin beside the 640px column there — by design (DESIGN.md § Hjelperen, WP-146 variant D) — and does not occlude the last agenda row or the footer, both fully visible further down. Not flagged.",
+    "Header (wordmark, date 'TORSDAG 17. DESEMBER', theme toggle, 'Uke/Nyheter' toggle), the kveldsbrev headline line ('Brann jager avansement borte mot Gent i kveld — i morgen håndball-EM-semifinale Norge-Frankrike'), and footer ('Neste opp' with Magnus Carlsen/Casper Ruud, 'Dette dekker vi', 'Merker og kilder') all render intact and aligned at all three widths."
   ]
 }
