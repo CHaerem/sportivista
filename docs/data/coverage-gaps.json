@@ -1,85 +1,8 @@
 {
-  "generatedAt": "2026-12-17T11:26:55.967Z",
-  "gapCount": 10,
+  "generatedAt": "2026-12-17T17:38:06.583Z",
+  "gapCount": 3,
   "anomalyCount": 3,
   "gaps": [
-    {
-      "kind": "entity",
-      "entity": "Hovland",
-      "type": "missing",
-      "imminent": false,
-      "headline": "Gjorde det Hovland aldri klarte",
-      "link": "https://www.tv2.no/a/19543719",
-      "feed": "tv2-sport",
-      "matchCount": 1,
-      "detectedAt": "2026-12-17T11:26:54.873Z"
-    },
-    {
-      "kind": "entity",
-      "entity": "Kristoffer Reitan",
-      "type": "missing",
-      "imminent": false,
-      "headline": "Gjorde det Hovland aldri klarte",
-      "link": "https://www.tv2.no/a/19543719",
-      "feed": "tv2-sport",
-      "matchCount": 1,
-      "detectedAt": "2026-12-17T11:26:54.873Z"
-    },
-    {
-      "kind": "entity",
-      "entity": "Reitan",
-      "type": "missing",
-      "imminent": false,
-      "headline": "Gjorde det Hovland aldri klarte",
-      "link": "https://www.tv2.no/a/19543719",
-      "feed": "tv2-sport",
-      "matchCount": 1,
-      "detectedAt": "2026-12-17T11:26:54.873Z"
-    },
-    {
-      "kind": "entity",
-      "entity": "Markus Rooth",
-      "type": "missing",
-      "imminent": false,
-      "headline": "Hyller influenserne: – Det bør vi applaudere",
-      "link": "https://www.tv2.no/a/19539784",
-      "feed": "tv2-sport",
-      "matchCount": 1,
-      "detectedAt": "2026-12-17T11:26:54.873Z"
-    },
-    {
-      "kind": "entity",
-      "entity": "Rooth",
-      "type": "missing",
-      "imminent": false,
-      "headline": "Hyller influenserne: – Det bør vi applaudere",
-      "link": "https://www.tv2.no/a/19539784",
-      "feed": "tv2-sport",
-      "matchCount": 1,
-      "detectedAt": "2026-12-17T11:26:54.873Z"
-    },
-    {
-      "kind": "entity",
-      "entity": "Champions League",
-      "type": "missing",
-      "imminent": false,
-      "headline": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
-      "link": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
-      "feed": "guardian-football",
-      "matchCount": 3,
-      "detectedAt": "2026-12-17T11:26:54.873Z"
-    },
-    {
-      "kind": "entity",
-      "entity": "Fotball-VM",
-      "type": "missing",
-      "imminent": false,
-      "headline": "Fifa skroter planer om ny VM-utvidelse",
-      "link": "https://www.tv2.no/a/19542606",
-      "feed": "tv2-sport",
-      "matchCount": 1,
-      "detectedAt": "2026-12-17T11:26:54.873Z"
-    },
     {
       "kind": "tracked-claim",
       "entity": "OBOS-ligaen 2026 (Lyn Oslo)",
@@ -90,7 +13,7 @@
       "claimedDate": "2027-07-17T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "obos-ligaen-2026",
-      "detectedAt": "2026-12-17T11:26:55.790Z"
+      "detectedAt": "2026-12-17T17:38:06.403Z"
     },
     {
       "kind": "tracked-claim",
@@ -102,7 +25,7 @@
       "claimedDate": "2027-07-19T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "eliteserien-2026",
-      "detectedAt": "2026-12-17T11:26:55.790Z"
+      "detectedAt": "2026-12-17T17:38:06.403Z"
     },
     {
       "kind": "tracked-claim",
@@ -114,32 +37,32 @@
       "claimedDate": "2027-07-25T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "f1-world-championship-2026",
-      "detectedAt": "2026-12-17T11:26:55.790Z"
+      "detectedAt": "2026-12-17T17:38:06.403Z"
     }
   ],
   "anomalies": [
     {
       "sport": "f1",
       "issue": "stale-retained",
-      "detail": "docs/data/f1.json has been served from retention for 31 consecutive run(s) — no fresh fetch in 11 day(s). The fetcher is producing nothing; the file only looks current because retainLastGood re-writes the last good copy.",
-      "consecutiveRetains": 31,
+      "detail": "docs/data/f1.json has been served from retention for 32 consecutive run(s) — no fresh fetch in 11 day(s). The fetcher is producing nothing; the file only looks current because retainLastGood re-writes the last good copy.",
+      "consecutiveRetains": 32,
       "staleDays": 11,
       "severity": "high",
-      "detectedAt": "2026-12-17T11:26:55.853Z"
+      "detectedAt": "2026-12-17T17:38:06.466Z"
     },
     {
       "sport": "esports",
       "issue": "file-empty",
       "detail": "docs/data/esports.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-17T11:26:55.853Z"
+      "detectedAt": "2026-12-17T17:38:06.466Z"
     },
     {
       "sport": "cycling",
       "issue": "file-empty",
       "detail": "docs/data/cycling.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-17T11:26:55.853Z"
+      "detectedAt": "2026-12-17T17:38:06.466Z"
     }
   ],
   "note": "Recall-biased mechanical detection — the coverage-critic and research agents triage these and cross-check the web. gaps: entity/sport in the news but missing or not imminent on the board (kind entity/sport), or a tracked.json reason that claims an upcoming event the board lacks (kind tracked-claim, RSS-independent). anomalies: a fetcher's own data looks unreliable — including `stale-retained`, a fetcher frozen on retainLastGood retention, which is reported even when the board looks covered. demand: distinct entities users publicly asked us to cover (open coverage-request issues), anonymous name+sport only — the research agent prioritises these when widening the catalog. kind contract-breach (WP-243): a wholesale-covered competition's pre-agreed coverage contract is broken (in season, fewer upcoming events than promised) — always high severity, treat as top priority and fill from the named authority."
