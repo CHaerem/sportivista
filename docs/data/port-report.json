@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T09:07:09.933Z",
+  "generatedAt": "2026-12-17T11:26:54.581Z",
   "windowDays": 14,
   "ports": {
-    "coverage": "red",
+    "coverage": "yellow",
     "amendRate": "green",
     "silentStops": "yellow",
     "participantStatus": "green",
@@ -21,72 +21,23 @@
     "coverageContracts": true
   },
   "coverage": {
-    "openGaps": 8,
+    "openGaps": 1,
     "bySeverity": {
-      "high": 6,
-      "medium": 2,
+      "high": 0,
+      "medium": 1,
       "low": 0
     },
-    "oldestGapAgeDays": 34.92,
-    "escalatable": 7,
-    "catalogMatched": 5,
-    "auditedAt": "2026-12-16T15:05:00Z",
+    "oldestGapAgeDays": 0.08,
+    "escalatable": 0,
+    "catalogMatched": 0,
+    "auditedAt": "2026-12-17T09:35:00Z",
     "gaps": [
       {
-        "interest": "Håndball — KVINNENES EHF EURO 2026 sluttspill (semifinaler 18. des + bronse/finale 20. des), Katowice — IMMINENT (~2 d ut), fremdeles IKKE boardet etter TO deep-eskaleringer",
-        "severity": "high",
-        "ageDays": 8.07,
-        "recurrences": 7,
-        "catalogMatched": true
-      },
-      {
-        "interest": "Langrenn — TOUR DE SKI 2026/27 (1.–10. jan) fraværende på tavla — KONTRAKTBRUDD cross-country",
-        "severity": "high",
-        "ageDays": 6.95,
-        "recurrences": 6,
-        "catalogMatched": true
-      },
-      {
-        "interest": "Skiskyting — verdenscupen gjenopptas Pokljuka 31. des–3. jan + Ruhpolding 5.–10. jan — KONTRAKTBRUDD biathlon",
-        "severity": "high",
-        "ageDays": 6.95,
-        "recurrences": 6,
-        "catalogMatched": true
-      },
-      {
-        "interest": "Hopp — HOPPUKA / Four Hills Tournament (28. des–6. jan) HELT fraværende på tavla",
-        "severity": "high",
-        "ageDays": 6.95,
-        "recurrences": 6,
-        "catalogMatched": false
-      },
-      {
-        "interest": "Alpint — Bormio (Stelvio) menn utfor 28. des + Super-G 29. des + kvinnenes teknikk-helg fraværende på tavla",
-        "severity": "high",
-        "ageDays": 6.95,
-        "recurrences": 6,
-        "catalogMatched": false
-      },
-      {
-        "interest": "Sjakk — FIDE World Rapid & Blitz Championships 2026 (Istanbul, 26.–30. des) fraværende — Carlsen regjerende dobbeltmester + navngitt av andrekilde",
-        "severity": "high",
-        "ageDays": 4.57,
-        "recurrences": 4,
-        "catalogMatched": true
-      },
-      {
-        "interest": "Håndball — NM-finalene menn (28. des) innen horisonten + uavklart VENUE",
+        "interest": "Alpint — FIS verdenscup JANUAR 2027 (Kranjska Gora, Flachau, Adelboden, Val di Fassa) fraværende; tavlas alpint stopper 29. des mens de andre vintergrenene er boardet inn i januar",
         "severity": "medium",
-        "ageDays": 34.92,
-        "recurrences": 32,
+        "ageDays": 0.08,
+        "recurrences": 0,
         "catalogMatched": false
-      },
-      {
-        "interest": "Tennis — Casper Ruuds sesongåpning 2027 (Hong Kong Open, 3.–10. jan) innen horisont",
-        "severity": "medium",
-        "ageDays": 2.94,
-        "recurrences": 2,
-        "catalogMatched": true
       }
     ]
   },
@@ -188,21 +139,21 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-17T09:07:06.585Z",
+    "buildCheckedAt": "2026-12-17T11:26:50.803Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-17T02:00:32.568Z",
-    "manifestAgeHours": 7.11,
+    "manifestGeneratedAt": "2026-12-17T09:07:13.487Z",
+    "manifestAgeHours": 2.33,
     "staleFiles": [
       {
         "file": "f1.json",
         "sourceLastUpdated": "2026-12-06T11:14:28.532Z",
-        "ageHours": 261.88
+        "ageHours": 264.21
       }
     ]
   },
   "participantStatus": {
     "checkedAt": "2026-12-16T16:12:00Z",
-    "verifyAgeHours": 16.92,
+    "verifyAgeHours": 19.25,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -211,6 +162,6 @@
     "total": 9,
     "inSeason": 4,
     "breached": [],
-    "generatedAt": "2026-12-17T09:07:09.932Z"
+    "generatedAt": "2026-12-17T11:26:54.580Z"
   }
 }
