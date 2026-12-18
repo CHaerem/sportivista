@@ -200,7 +200,12 @@
 .ev-where { color: var(--fg-2); white-space: nowrap; }
 .ev-where a { border-bottom: 1px dotted var(--fg-3); }
 .ev-where a:hover { border-bottom: 1px solid var(--accent); color: var(--accent); }
-.ev-where.unknown { color: var(--fg-3); }
+/* The honest "channel unknown" dash reads at the same quiet --fg-2 weight a real
+   channel name uses, not --fg-3: at 0.3 opacity the thin "–" glyph was effectively
+   invisible, so rows with no known channel looked like the channel had simply been
+   dropped rather than honestly marked unknown (visual-qa 2026-12-18). Still calm —
+   it is a single dash, the gentlest possible placeholder. */
+.ev-where.unknown { color: var(--fg-2); }
 .ev-where.tentative { color: var(--fg-3); font-style: italic; }
 .ev-where-more { color: var(--fg-3); font-size: 12px; margin-left: 3px; }
 

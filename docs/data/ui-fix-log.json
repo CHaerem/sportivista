@@ -1,10 +1,15 @@
 {
-	"runAt": "2026-12-17T14:49:53Z",
-	"action": "none",
-	"pr": null,
-	"fixed": [],
+	"runAt": "2026-12-18T15:44:00Z",
+	"action": "opened-pr",
+	"pr": "https://github.com/CHaerem/sportivista/pull/502",
+	"fixed": [
+		"Honest 'channel unknown' dash was imperceptible (375/900px): rows with no known channel (e.g. Mainz – Cologne, Fiorentina – Bologna) looked like the channel had been dropped rather than honestly marked unknown."
+	],
 	"notes": [
-		"visual-qa-log.json verdict is \"pass\" with an empty findings[] (checkedAt 2026-12-17T14:49:53Z) — no high/medium rendering issues to fix.",
-		"No open PR with head starting 'ui-autofix'. Exited cleanly without opening a PR per ui-fix.md 'When to act' rule 1."
+		"Root cause was rendering, not data: whereToWatch() already emits <span class=\"ev-where unknown\">–</span> for empty streaming, but .ev-where.unknown was coloured --fg-3 (0.3 opacity). At that opacity the thin '–' glyph is effectively invisible, so visual-qa (and a reader) sees the meta line just end after the league name.",
+		"Fix: one scoped CSS line — .ev-where.unknown now uses --fg-2 (the same quiet 'dempet' weight a real channel name uses) instead of --fg-3. Single dash, so it stays the gentlest possible placeholder; no layout/reflow change.",
+		"Verified at full resolution (dark): before = 'Bundesliga · –' with the dash nearly invisible; after = the dash reads at the same quiet weight as the league text. Channel rows (Sassuolo – Parma 'Serie A · Viaplay +1') are untouched — the rule only targets .ev-where.unknown.",
+		"No regression: full-page screenshots at 375/393/900 stay calm (single column, day groups, header/footer intact); no truncation, overflow, or foreign channels. npm test: 1555 passed.",
+		"The specific fixtures visual-qa named that had NO data at screenshot time (e.g. Augsburg – SC Paderborn 07) have since been backfilled with Norwegian channels by the research/verify loops — that half was a data-timing issue, not a UI bug. This PR addresses only the UI half: making the honest placeholder actually honest for the fixtures that genuinely have no known channel."
 	]
 }
