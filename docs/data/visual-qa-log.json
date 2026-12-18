@@ -1,16 +1,30 @@
 {
-  "checkedAt": "2026-12-17T14:49:53Z",
+  "checkedAt": "2026-12-18T14:39:12Z",
   "widths": [375, 393, 900],
-  "verdict": "pass",
-  "findings": [],
+  "verdict": "issues",
+  "findings": [
+    {
+      "width": 375,
+      "area": "agenda row — where to watch",
+      "issue": "Several non-Norwegian-league fixtures show no channel text at all (not even a faint '–'): e.g. Augsburg – SC Paderborn 07, Mainz – Cologne, SV Eversberg – Hamburg SV (Bundesliga), Fiorentina – Bologna (Serie A). Other rows in the same list for the same leagues correctly show a channel (e.g. Sassuolo – Parma shows 'Viaplay +1'), so this looks like missing data for specific fixtures rather than a league-wide gap — but visually the row just ends after the league name with no honest placeholder.",
+      "severity": "medium"
+    },
+    {
+      "width": 900,
+      "area": "agenda row — where to watch",
+      "issue": "Same gap visible at the 900px width: rows like Augsburg – SC Paderborn 07 and Mainz – Cologne end after the league name with no channel and no '–' placeholder, while sibling rows in the same league do show a channel.",
+      "severity": "medium"
+    }
+  ],
   "notes": [
-    "Match names fully readable at all three widths — no ellipsis truncation hiding a side or key info ('KAA Gent - Brann', 'Granada - Athletic Club', 'Bayern Munich - Werder Bremen', '1. FC Union Berlin - TSG Hoffenheim', 'Arsenal - Manchester United' all render in full).",
-    "Channels shown are consistently Norwegian — 'TV 2 / TV 2 Play' or 'Viaplay' (several rows list both, e.g. 'TV 2 Play / Viaplay' for the alpine skiing/combined events) — on nearly every row; no FOX/ESPN/Sky or other foreign broadcaster spotted anywhere on the board.",
-    "National flags (alpine skiing nations, Andorra, Spain/Copa del Rey sides) and club crests render as small icons at all three widths, not broken-image boxes.",
-    "Round/competition labels present under each event (Copa del Rey 16-delsfinale, UEFA Conference League, EHF EURO 2026 semifinale, Premier League, La Liga, Serie A, Bundesliga, FIS verdenscup disciplines) and day-group headings ('I DAG', 'I MORGEN', 'LØRDAG 19. DESEMBER' through 'MANDAG 21. DESEMBER') all intact and correctly ordered.",
-    "Single quiet column held at every width; no horizontal scroll or clipped content at the screen edge, checked hardest at the 375px shot — content fits exactly within the viewport.",
-    "Must-see accent dots appear on a minority of rows only (e.g. 'Real Ávila - Real Madrid', 'KAA Gent - Brann', 'Individuell Gundersen', 'Manchester City - Hull City', 'Liverpool - Tottenham Hotspur') — consistent with sparing use per the design.",
-    "The floating 'Assistent' button is visible mid-agenda (over the 'I MORGEN' section) only in the 900px desktop capture, resting in the margin beside the 640px column there — by design (DESIGN.md § Hjelperen, WP-146 variant D) — and does not occlude the last agenda row or the footer, both fully visible further down. Not flagged.",
-    "Header (wordmark, date 'TORSDAG 17. DESEMBER', theme toggle, 'Uke/Nyheter' toggle), the kveldsbrev headline line ('Brann jager avansement borte mot Gent i kveld — i morgen håndball-EM-semifinale Norge-Frankrike'), and footer ('Neste opp' with Magnus Carlsen/Casper Ruud, 'Dette dekker vi', 'Merker og kilder') all render intact and aligned at all three widths."
+    "Also reproduces at 393px (iPhone) — same fixtures, same missing channel text; not listed as a separate finding to avoid triplicate noise.",
+    "No truncation of team/athlete names at any width, including long names like 'Brighton & Hove Albion – Ipswich Town' and 'Nottingham Forest – Everton'.",
+    "All visible channels for shown fixtures are Norwegian (TV 2 Play, TV 2, Viaplay, Viaplay +1) — no FOX/ESPN/Sky spotted.",
+    "No horizontal scroll or clipped content at 375px; single quiet column holds at all three widths.",
+    "Must-see accent dots appear sparingly (handful of rows out of ~40), not on every row — consistent with DESIGN.md.",
+    "Flags/crests render as small icons next to each fixture; no broken-image placeholders observed.",
+    "Header, 'I DAG'/'I MORGEN'/day headings, 'DIREKTE NÅ' live banner, and footer ('Neste opp', 'Dette dekker vi', copyright) all intact and aligned at every width.",
+    "The floating Assistent button is visible only in the 900px screenshot, resting mid-agenda over the Lecce – Internazionale row — per DESIGN.md this is by-design and does not occlude the last row or footer, so not flagged. It did not appear in the 375/393 full-page captures, so overlap behaviour at those widths could not be assessed from these screenshots.",
+    "No cup/tournament round labels (e.g. 'Åttedelsfinale') needed in this window — all matches in view are league fixtures."
   ]
 }
