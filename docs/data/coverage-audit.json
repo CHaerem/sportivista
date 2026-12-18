@@ -1,68 +1,67 @@
 {
-  "auditedAt": "2026-12-17T09:35:00Z",
+  "auditedAt": "2026-12-18T09:45:00Z",
   "horizonDays": 28,
   "gaps": [
     {
-      "interest": "Alpint — FIS verdenscup JANUAR 2027 (Kranjska Gora, Flachau, Adelboden, Val di Fassa) fraværende; tavlas alpint stopper 29. des mens de andre vintergrenene er boardet inn i januar",
-      "whatsMissing": "Tavlas alpint stopper ved Bormio/Semmering 28.–29. des. Innen 28-d-horisonten (→ 14. jan) mangler HELE januar-åpningen av verdenscupen, web-bekreftet: MENN Kranjska Gora (SLO) storslalåm + slalåm 2.–3. jan, Adelboden (SUI) storslalåm + slalåm 9.–10. jan; KVINNER Flachau (AUT) teknikk-helg 4.–5. jan, Val di Fassa (ITA) utfor + Super-G 9.–10. jan. ~8+ renn, INGEN boardet. Påfallende fordi langrenn (Tour de Ski t.o.m. 10. jan), skiskyting (Pokljuka/Ruhpolding t.o.m. 10. jan) og hopp (Hoppuka t.o.m. 6. jan) ALLE er boardet inn i januar — kun alpint går mørkt etter 29. des.",
-      "why": "Pass B (horisont). Alpint er catalog-tier1 (wholesale) men har INGEN statisk fetcher — alt håndboardes av research. alpine:world-cup-kontrakten melder 'met' (upcoming 12) fordi des-rennene (Val Gardena/Alta Badia/Bormio t.o.m. 29. des) ligger på tavla — gulv, ikke completeness; fanger ikke at januar-rennene mangler. To-/tre-kilde-bekreftet i dag (snowbrains + iloveski + Wikipedia 2026–27-kalenderen). Kildene spriker på eksakt program/ukedag per renn → verify fester mot FIS. IKKE imminent (Kranjska Gora 16 d ut) og bak Christmas-klippen, derav MEDIUM, ikke high.",
+      "interest": "Kombinert (nordic) — FIS verdenscup JANUAR 2027 (Klingenthal 8.–10. jan, Otepää 14.–17. jan) fraværende; tavlas kombinert stopper ved Ramsau 19. des mens alle andre vintergrener er boardet inn i januar",
+      "whatsMissing": "Tavlas kombinert-verdenscup stopper HELT ved Ramsau (mass start 18. des + Gundersen 19. des). Innen 28-d-horisonten (→ 15. jan) mangler HELE januar-gjenopptakelsen: Klingenthal (GER) to individuelle renn menn+kvinner ~9.–10. jan, og Otepää (EST) individuell/compact/mass start 14.–17. jan. ~4+ renn, INGEN boardet. Nøyaktig samme mønster som gårsdagens (nå fylte) alpint-gap: alle de andre vintergrenene er boardet godt inn i januar (alpint t.o.m. 10. jan, langrenn Tour de Ski t.o.m. 10. jan, skiskyting t.o.m. 10. jan, hopp Hoppuka t.o.m. 6. jan) — kun KOMBINERT går helt mørkt etter 19. des.",
+      "why": "Pass B (horisont). Kombinert er catalog-tier1 (wholesale) men har INGEN statisk fetcher OG ingen authority.json contract-blokk → alt håndboardes av research runde-for-runde, så et januar-hull er usynlig for alle mekaniske signaler (ingen contract-breach kan fyre). Jule-/nyttårspausen mellom Ramsau (20. des) og Klingenthal (9. jan) er KORREKT fravær (ingen renn), men selve Klingenthal- og Otepää-helgene ligger innenfor horisonten og er uboardet. Tre-/fire-kilde-bekreftet i dag (snowtrex + allsportdb + eurosport.de + guide-ski) — konkurransedager Klingenthal ~9.–10. jan (én kilde 8.–10.), Otepää 14.–17. jan. IKKE imminent (Klingenthal ~22 d ut) og bak Christmas-klippen, derav MEDIUM, ikke high.",
       "corroboration": [
-        "https://snowbrains.com/2026-27-fis-alpine-world-cup-calendar-men/",
-        "https://www.iloveski.org/en/2026/10/07/2026-27-alpine-skiing-world-cup-calendar-dates/",
-        "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Alpine_Ski_World_Cup"
+        "https://www.snowtrex.co.uk/magazine/event/nordic-combined-world-cup/",
+        "https://allsportdb.com/Events/2027-FIS-Nordic-Combined-World-Cup-20499",
+        "https://www.eurosport.de/nordische-kombination/weltcup-6/zeitplan-kalender-ergebnisse.shtml"
       ],
-      "suggestedSource": "https://www.fis-ski.com/DB/alpine-skiing/calendar-results.html",
+      "suggestedSource": "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html",
       "severity": "medium",
-      "firstSeen": "2026-12-17T09:35:00Z",
+      "firstSeen": "2026-12-18T09:45:00Z",
       "recurrences": 0,
-      "note": "NY denne kjøringen (de seks høy-gapene fra 16.12 er alle boardet — se coveredWell). Board menn Kranjska Gora (2.–3. jan) + Adelboden (9.–10. jan) + kvinner Flachau (4.–5. jan) + Val di Fassa (9.–10. jan). Norsk kringkasting: TV 2 / Viaplay (abroad → IKKE NRK). verify fester eksakt program/klokkeslett + ukedag per renn (startstider 2026/27 ennå ikke endelig publisert; ikke kopier fjorårets). Wengen (15.–17. jan) + Cortina (15.–17. jan) så vidt utenfor 28-d-horisonten — fylles når de nærmer seg."
+      "note": "NY denne kjøringen (den forrige kjøringens eneste gap — alpint januar — er nå boardet og reverifisert; se coveredWell). Board Klingenthal (GER) menn+kvinner ~9.–10. jan + Otepää (EST) 14.–17. jan. Norsk kringkasting: TV 2 Play / Viaplay (abroad → IKKE NRK — tavlas egne Ramsau-events 18.–19. des bærer allerede 'TV 2 Play / Viaplay'; FIS-vintersportsrettighetene 2026/27 ligger hos TV 2/Viaplay, ikke NRK). verify fester eksakt program/klokkeslett + ukedag per renn (Klingenthal har værhistorikk for endret program — ikke kopier fjorårets startstider). Schonach (22.–24. jan) + Seefeld-triplet (28.–31. jan) så vidt utenfor horisonten — fylles når de nærmer seg."
     }
   ],
   "sourceIssues": [
     {
-      "source": "Statisk pipeline — ingen wholesale håndball-fetcher + ingen contract-floor (STRUKTURELT, carry-forward — akutt symptom LØST denne syklusen)",
-      "issue": "Håndball er catalog-tier1 (wholesale) men har INGEN statisk fetcher OG ingen authority.json contract-blokk → ALL håndball håndboardes runde-for-runde av research. Denne syklusen gikk det BRA: EHF EURO kvinner semi/finale (18.+20. des) + NM-finalene (28. des) er nå boardet (research fylte etter de gjentatte deep-eskaleringene). Men floor-garantien hviler fortsatt på at research treffer kadensen — en jule-miss her ville vært usynlig for alle mekaniske signaler.",
-      "impact": "Argument (MEDIUM, ikke lenger akutt) for en handball.no/eurohandball-fetcher ELLER authority.json contract-blokker for Elkjøp-ligaen (menn+kvinner) + EHF CL + mesterskap + NM-cupen. handball.no + tv2.no + vg.no alle reliabilitet 1.0 → høy-tillit-fetcher mulig. Self-repair/improve-sak.",
+      "source": "authority.json — MANGLENDE contract-floor for KOMBINERT (nordic) OG HOPP (ski jumping) (STRUKTURELT, carry-forward — nå med konkret symptom)",
+      "issue": "De tre vintergrenene med contract-blokk (alpint/skiskyting/langrenn) måles mekanisk og melder alle 'met'. Men KOMBINERT og HOPP har INGEN contract-blokk → intet mekanisk gulv. Denne syklusen ble kombinert-gapet (januar helt mørkt, se gaps) IKKE fanget av noe mekanisk signal — det dukket kun opp i coverage-critics horisont-scan. En contract-floor (samme des–feb-kjernesesong-mønster som de tre eksisterende FIS-kontraktene) ville fyrt et mekanisk brudd automatisk når en vintergren går stille i horisonten.",
+      "impact": "Argument (MEDIUM, styrket av konkret symptom denne kjøringen) for NYE authority.json contract-blokker for nordic-combined:world-cup + ski-jumping:world-cup (des–feb-kjerne, horizonDays 28, minUpcoming 1 — tåler julepausen som de tre eksisterende). Self-repair/improve-sak.",
       "severity": "medium"
     },
     {
-      "source": "authority.json — MANGLENDE contract-floor for HOPP (ski jumping), KOMBINERT (nordic) OG ALPINT-completeness (STRUKTURELT, carry-forward — akutt symptom LØST)",
-      "issue": "De tre vintergrenene med contract-blokk (alpint/skiskyting/langrenn) måles mekanisk, men alle melder 'met' denne kjøringen — floor ≠ completeness: alpint-kontrakten er 'met' (des-renn boardet) mens HELE januar-åpningen mangler (se gap). Hopp + kombinert (nordic) har INGEN contract-blokk → intet mekanisk gulv. Denne syklusen ble Hoppuka (28. des–6. jan) + kombinert-helgen (18.–19. des) likevel boardet av research — akutt symptom løst — men en contract-floor ville fanget en fremtidig stille jule-periode automatisk.",
-      "impact": "Argument (MEDIUM) for NYE authority.json contract-blokker for ski-jumping:world-cup + nordic-combined:world-cup (samme des–feb-kjernesesong-mønster som de tre eksisterende FIS-kontraktene), OG for at alpint-kontrakten/coverage-critic fanger januar-completeness (ikke bare des-gulvet). Self-repair/improve-sak.",
+      "source": "Statisk pipeline — ingen wholesale håndball-fetcher + ingen contract-floor (STRUKTURELT, carry-forward — akutt symptom fortsatt LØST)",
+      "issue": "Håndball er catalog-tier1 (wholesale) men har INGEN statisk fetcher OG ingen authority.json contract-blokk → ALL håndball håndboardes runde-for-runde av research. Denne syklusen går det BRA: EHF EURO kvinner semi/finale (18.+20. des) + NM-finalene (28. des) er boardet. Floor-garantien hviler fortsatt på at research treffer kadensen.",
+      "impact": "Argument (MEDIUM) for en handball.no/eurohandball-fetcher ELLER authority.json contract-blokker for Elkjøp-ligaen (menn+kvinner) + EHF CL + mesterskap + NM-cupen. handball.no + tv2.no + vg.no alle reliabilitet 1.0 → høy-tillit-fetcher mulig. Self-repair/improve-sak.",
       "severity": "medium"
     },
     {
-      "source": "f1.json (ESPN F1-fetcher) — stale-retained 30 kjøringer (carry-forward, off-season)",
-      "issue": "coverage-gaps anomali (high): f1.json servert fra retainLastGood i 30 påfølgende kjøringer (ingen fersk fetch på 10 dager) — fetcheren produserer ingenting, filen ser bare fersk ut fordi retention gjenskriver siste gode kopi (Abu Dhabi-finalen 6. des). INGEN recall-impact: F1 er korrekt off-season (ingen GP før mars 2027, f1-kontrakten 'off-season'). Men en fetcher som har sluttet å produsere er ødelagt uansett om tavla skjuler det.",
+      "source": "f1.json (ESPN F1-fetcher) — stale-retained 35 kjøringer (carry-forward, off-season)",
+      "issue": "coverage-gaps anomali (high): f1.json servert fra retainLastGood i 35 påfølgende kjøringer (ingen fersk fetch på 11 dager) — fetcheren produserer ingenting, filen ser bare fersk ut fordi retention gjenskriver siste gode kopi (Abu Dhabi-finalen 6. des). INGEN recall-impact: F1 er korrekt off-season (ingen GP før mars 2027, f1-kontrakten 'off-season'). Men en fetcher som har sluttet å produsere er ødelagt uansett om tavla skjuler det.",
       "impact": "Argument (MEDIUM) for self-repair: verifiser om ESPN F1-endepunktet faktisk returnerer tomt off-season (forventet) eller er ødelagt, og vurder om retainLastGood bør slutte å re-serve Abu Dhabi-data når sesongen er over. Ikke haster (off-season).",
       "severity": "medium"
     },
     {
-      "source": "chess.json + esports.json + cycling.json file-empty (coverage-gaps anomali, low) — korrekt fravær",
-      "issue": "chess.json tom (sjakk entity-gated — ingen fetcher produserer sjakk; Carlsens Rapid & Blitz Istanbul 26.+29. des er research-boardet). esports.json tom (PGL Major avsluttet 13. des → post-Major jule-lull; første tier-1 CS2 først medio januar: PGL Łódź-kvalik 4.–12. jan, BLAST Bounty Malta ~11.–24. jan, IEM Kraków 25. jan+). cycling.json tom (WorldTour-sesongen slutt til våren 2027). Alle low, ingen _retained-stempel → korrekt off-season/entity-gated fravær.",
+      "source": "esports.json + cycling.json file-empty (coverage-gaps anomali, low) — korrekt fravær",
+      "issue": "esports.json tom (PGL Major avsluttet 13. des → post-Major jule-lull; første tier-1 CS2 først medio januar: PGL Łódź-kvalik ~4.–12. jan, BLAST Bounty Malta ~11.–24. jan, IEM Kraków 25. jan+ — entity-gated, research/verify fyller de X-kunngjorte når catalog-org deltar). cycling.json tom (WorldTour-sesongen slutt til våren 2027). Begge low, ingen _retained-stempel → korrekt off-season/entity-gated fravær.",
       "impact": "Ingen handling nå. Argument (LAV, off-season) for en sykkel-fetcher/WorldTour-kontrakt før våren 2027. Haster ikke.",
       "severity": "low"
     }
   ],
   "coveredWell": [
-    "STOR SNUOPERASJON SIDEN 16.12: ALLE seks high-gapene fra gårsdagens audit er nå boardet og web-reverifisert i dag — research fylte den komplette jul/nyttår-vinterkalenderen etter de gjentatte deep-eskaleringene. Ingen high-gap gjenstår.",
-    "HÅNDBALL EHF EURO kvinner SLUTTSPILL (den tidligere mest akutte imminente high): semifinaler 18. des (Norge–Frankrike 17:45 CET + Tyskland–Ungarn 20:30 CET), bronse 20. des 15:15, finale 20. des 18:00 — ALLE boardet. Web-bekreftet: Norge, Tyskland og Ungarn er bekreftede semifinalister; kryss-bracketet (Norge I-1 vs Frankrike II-2, Tyskland II-1 vs Ungarn I-2) stemmer med sluttstillingen. verify fester endelig andre-semi-tid (off. billettside antyder 20:15 vs tavlas 20:30) + Frankrikes endelige plassering.",
-    "SJAKK Rapid & Blitz Istanbul (hurtig 26. des + lyn 29. des) boardet — FIDE + chess.com bekrefter Istanbul 26.–30. des OG at Carlsen (entity-gate) forsvarer BEGGE titler (toppseedet). Entity-gaten oppfylt → korrekt boardet.",
-    "LANGRENN Tour de Ski 2026/27 (1.–10. jan: Les Rousses, Oberstdorf, Val di Fiemme/Alpe Cermis) — alle 8 etapper boardet. cross-country:world-cup-kontrakten 'met' (upcoming 8).",
-    "SKISKYTING verdenscup gjenopptas boardet: Pokljuka (kortformat-debut 2.–3. jan) + Ruhpolding (6.–10. jan), 10 renn. Web-bekreftet: res. etter julepause er 2. jan (IKKE 31. des som gårsdagens note antydet). biathlon:world-cup-kontrakten 'met' (upcoming 10).",
-    "HOPP Hoppuka / Four Hills (menn Oberstdorf/Garmisch/Innsbruck/Bischofshofen 28. des–6. jan) + FØRSTE kvinne-Hoppuke — 10 renn boardet.",
-    "ALPINT imminent-vinduet (17.–21. des Val Gardena/Alta Badia) + Bormio/Semmering (28.–29. des) boardet (12 events). KOMBINERT 18.–19. des boardet (4 events). (Januar-completeness er det ene gjenværende gapet — se gaps.)",
-    "FOTBALL — 44 events innen horisont (PL/La Liga/Serie A/Bundesliga t.o.m. 21. des + Brann ECL MD6 Gent 17. des). Boxing Day-runden (26. des) ennå utenfor ESPN-fetcherens ~5–6-dagersvindu → fylles når den nærmer seg (ikke et gap).",
-    "TENNIS Casper Ruuds 2027-sesongåpning Hong Kong Open (4. jan) nå boardet (var medium-gap 16.12). verify fester norsk kanal + ATP-kalender-bekreftelse.",
-    "F1 / GOLF (DP+PGA) / SYKKEL / TENNIS-tour — kontraktene melder korrekt 'off-season'. ESPORTS post-Major jule-lull korrekt (ingen tier-1 CS2 før medio jan)."
+    "ALPINT januar-verdenscupen (gårsdagens eneste gap) ER NÅ BOARDET + reverifisert: menn Kranjska Gora (2.–3. jan) + Adelboden (9.–10. jan), kvinner Flachau (4.–5. jan) + Val di Fassa (9.–10. jan) — tavla har alpint t.o.m. 10. jan (20 events). Wengen/Cortina (15.–17. jan) så vidt utenfor horisonten, fylles på kadens.",
+    "HÅNDBALL EHF EURO kvinner SLUTTSPILL (dagens mest akutte imminente): semifinaler I DAG 18. des (Norge–Frankrike 16:45 + Tyskland–Ungarn 19:30 UTC), bronse + finale 20. des — ALLE boardet. NM-finalene (menn+kvinner 28. des) boardet.",
+    "SJAKK World Rapid & Blitz Istanbul (hurtig 26. des + lyn 29. des) boardet — Carlsen (entity-gate) forsvarer titlene (bekreftet via FIDE/chess.com + RSS 'Carlsen under press'). Entity-gaten oppfylt → korrekt boardet.",
+    "LANGRENN Tour de Ski 2026/27 (1.–10. jan) — alle 8 etapper boardet. cross-country:world-cup-kontrakten 'met'.",
+    "SKISKYTING verdenscup gjenopptas boardet: Pokljuka (2.–3. jan) + Ruhpolding (6.–10. jan), 10 renn. biathlon:world-cup-kontrakten 'met'.",
+    "HOPP Hoppuka / Four Hills (28. des–6. jan) + kvinne-renn — 10 renn boardet.",
+    "KOMBINERT imminent-helgen Ramsau (18.–19. des) boardet (4 events). (Januar-gjenopptakelsen er det ENE gapet — se gaps.)",
+    "FOTBALL — 40 events innen horisont (PL/La Liga/Serie A/Bundesliga t.o.m. 21. des). Boxing Day-runden (26. des, ~8 d ut) ennå utenfor ESPN-fetcherens ~5–6-dagersvindu → fylles når den nærmer seg (ikke et gap).",
+    "TENNIS Casper Ruuds 2027-sesongåpning Hong Kong Open (4. jan) boardet.",
+    "GOLF korrekt off-season INNEN horisonten: web-bekreftet i dag at PGA Tour (The Sentry flyttet til Torrey Pines 27.–30. jan; Hawaii-svingen/Sony Open KUTTET) og DP World Tour (Hero Dubai Desert Classic 21.–24. jan er første januar-event) begge gjenopptar ETTER 15. jan → ingen golf-gap i horisonten. F1/SYKKEL likeså off-season. ESPORTS post-Major jule-lull korrekt."
   ],
   "escalated": false,
   "notes": [
-    "Kjøring 2026-12-17T09:35Z (recall-audit). DRAMATISK forbedring fra 16.12: alle SEKS high-gaps (EHF EURO sluttspill, Tour de Ski, Pokljuka/skiskyting, Hoppuka, Bormio, Sjakk Istanbul) + de to medium (NM-finaler håndball, Ruud Hong Kong) er nå boardet. coverage-gaps melder NULL contract-breaches og NULL imminent/sport-gaps denne kjøringen; coverage-contracts.json: alle kontrakter 'met' eller korrekt 'off-season'. Ingen high-gap → INGEN eskalering (research har nettopp gjort den store fyllingen).",
-    "ENESTE gjenværende gap (MEDIUM): alpint går mørkt etter 29. des mens alle andre vintergrener er boardet inn i januar — januar-verdenscupen (Kranjska Gora 2.–3. jan, Flachau 4.–5. jan, Adelboden 9.–10. jan, Val di Fassa 9.–10. jan) er innen 28-d-horisont men uboardet. To-/tre-kilde-bekreftet. IKKE imminent (16+ d ut) + bak Christmas-klippen → medium, ikke high. Research fyller på kadens.",
-    "IMMINENT-VINDUET (17.–21. des) fullstendig dekket: fotball-helgerunder, alpint Val Gardena/Alta Badia, hopp Engelberg, kombinert, OG EHF EURO-sluttspillet (tidligere den akutte missen) — alt boardet og i dag reverifisert mot web.",
-    "WEB-REVERIFISERT i dag: (1) EHF EURO semifinalister (Norge/Tyskland/Ungarn bekreftet, kryss-bracket stemmer) + throw-off-tider; (2) Carlsen forsvarer begge titler i Istanbul 26.–30. des (entity-gate oppfylt); (3) skiskyting gjenopptas 2. jan (Pokljuka), IKKE 31. des; (4) ingen tier-1 CS2 før medio januar (esports-tomhet korrekt); (5) alpint januar-kalender (det nye gapet).",
-    "STRUKTURELLE RØTTER (nedgradert fra HIGH til MEDIUM — akutte symptomer løst denne syklusen, men argumentene består): (1) håndball uten fetcher/floor — EHF EURO + NM boardet reaktivt, men floor hviler på research-kadens; (2) hopp + kombinert uten contract-blokk + alpint-kontrakt måler kun des-gulv, ikke januar-completeness; (3) f1.json stale-retained 30 kjøringer (off-season, ingen recall-impact). Alle self-repair/improve-saker.",
-    "KORREKTE FRAVÆR / FEIL-FLAGG (ikke gap): coverage-gaps entity-'missing' (Hovland/Reitan/Rooth/rain/Eliteserien/Champions League/Fotball-VM/Tour de France/Il Lombardia/Håndball-EM) er alle retrospektive/ikke-imminente nyhetsomtaler uten kommende event → ikke recall-miss. tracked-claim OBOS/Eliteserien (jul 2027) + F1 (jul 2027) = utenfor horisont → korrekt fravær. chess/esports/cycling file-empty = entity-gated/off-season."
+    "Kjøring 2026-12-18T09:45Z (recall-audit). Rolig kjøring: gårsdagens eneste gap (alpint januar) er nå boardet + reverifisert, og alle SEKS high-gapene fra 16.12 består som boardet. coverage-contracts.json: alle kontrakter 'met' eller korrekt 'off-season' — NULL contract-breaches. coverage-gaps melder null imminent/sport-gaps. ÉN NY MEDIUM-gap: kombinert (nordic) går helt mørkt etter Ramsau 19. des mens januar-verdenscupen (Klingenthal ~9.–10. jan, Otepää 14.–17. jan) ligger innen horisont — samme mønster som gårsdagens alpint-gap. Ingen high-gap → INGEN eskalering.",
+    "IMMINENT-VINDUET (18.–22. des) fullstendig dekket: EHF EURO kvinner-sluttspillet (semifinaler i dag), fotball-helgerundene (PL/La Liga/Serie A/Bundesliga), alpint Val Gardena/Alta Badia Super-G/storslalåm/slalåm, hopp Engelberg HS140, kombinert Ramsau — alt boardet.",
+    "WEB-VERIFISERT i dag: (1) kombinert januar-kalender — Klingenthal ~9.–10. jan + Otepää 14.–17. jan, tre-/fire-kilde-bekreftet (det nye gapet); (2) GOLF resten av desember + tidlig januar ER off-season — PGA Sentry flyttet til 27.–30. jan @ Torrey Pines, Hawaii kuttet, DP World Tour første januar-event 21.–24. jan → golf-fraværet i horisonten er KORREKT, ikke et gap; (3) Carlsen forsvarer World Rapid & Blitz Istanbul 26.–30. des (entity-gate oppfylt).",
+    "STRUKTURELLE RØTTER (carry-forward): (1) kombinert + hopp uten authority.json contract-blokk → januar-blackout for kombinert var usynlig for alle mekaniske signaler (nå med konkret symptom — styrker argumentet for contract-floor); (2) håndball uten fetcher/floor — EHF EURO + NM boardet reaktivt, floor hviler på research-kadens; (3) f1.json stale-retained 35 kjøringer (off-season, ingen recall-impact). Alle self-repair/improve-saker.",
+    "KORREKTE FRAVÆR / FEIL-FLAGG (ikke gap): coverage-gaps entity-'missing' (Ingebrigtsen/Rosenborg/BLAST) er alle retrospektive/ikke-imminente nyhetsomtaler uten kommende event → ikke recall-miss. tracked-claim OBOS/Eliteserien (jul 2027) + F1 (jul 2027) = utenfor horisont → korrekt fravær. esports/cycling file-empty = entity-gated/off-season."
   ]
 }
