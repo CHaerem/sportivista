@@ -1,8 +1,41 @@
 {
-  "generatedAt": "2026-12-18T01:07:36.351Z",
-  "gapCount": 3,
+  "generatedAt": "2026-12-18T09:02:05.716Z",
+  "gapCount": 6,
   "anomalyCount": 3,
   "gaps": [
+    {
+      "kind": "entity",
+      "entity": "Ingebrigtsen",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Britisk stjerne om Ingebrigtsen: – En dyptliggende irritasjon",
+      "link": "https://www.tv2.no/a/19546113",
+      "feed": "tv2-sport",
+      "matchCount": 1,
+      "detectedAt": "2026-12-18T09:02:04.576Z"
+    },
+    {
+      "kind": "entity",
+      "entity": "Rosenborg",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Tomtesalg redder Rosenborg fra 50 millioner i underskudd",
+      "link": "https://www.tv2.no/a/19546983",
+      "feed": "tv2-sport",
+      "matchCount": 1,
+      "detectedAt": "2026-12-18T09:02:04.576Z"
+    },
+    {
+      "kind": "entity",
+      "entity": "BLAST",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Reagerer etter straffe: – Hadde ikke blitt blåst på treningene våre",
+      "link": "https://www.tv2.no/a/19546154",
+      "feed": "tv2-sport",
+      "matchCount": 1,
+      "detectedAt": "2026-12-18T09:02:04.576Z"
+    },
     {
       "kind": "tracked-claim",
       "entity": "OBOS-ligaen 2026 (Lyn Oslo)",
@@ -13,7 +46,7 @@
       "claimedDate": "2027-07-17T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "obos-ligaen-2026",
-      "detectedAt": "2026-12-18T01:07:34.228Z"
+      "detectedAt": "2026-12-18T09:02:05.517Z"
     },
     {
       "kind": "tracked-claim",
@@ -25,7 +58,7 @@
       "claimedDate": "2027-07-19T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "eliteserien-2026",
-      "detectedAt": "2026-12-18T01:07:34.228Z"
+      "detectedAt": "2026-12-18T09:02:05.517Z"
     },
     {
       "kind": "tracked-claim",
@@ -37,32 +70,32 @@
       "claimedDate": "2027-07-25T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "f1-world-championship-2026",
-      "detectedAt": "2026-12-18T01:07:34.228Z"
+      "detectedAt": "2026-12-18T09:02:05.517Z"
     }
   ],
   "anomalies": [
     {
       "sport": "f1",
       "issue": "stale-retained",
-      "detail": "docs/data/f1.json has been served from retention for 34 consecutive run(s) — no fresh fetch in 11 day(s). The fetcher is producing nothing; the file only looks current because retainLastGood re-writes the last good copy.",
-      "consecutiveRetains": 34,
+      "detail": "docs/data/f1.json has been served from retention for 35 consecutive run(s) — no fresh fetch in 11 day(s). The fetcher is producing nothing; the file only looks current because retainLastGood re-writes the last good copy.",
+      "consecutiveRetains": 35,
       "staleDays": 11,
       "severity": "high",
-      "detectedAt": "2026-12-18T01:07:34.267Z"
+      "detectedAt": "2026-12-18T09:02:05.557Z"
     },
     {
       "sport": "esports",
       "issue": "file-empty",
       "detail": "docs/data/esports.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-18T01:07:34.267Z"
+      "detectedAt": "2026-12-18T09:02:05.557Z"
     },
     {
       "sport": "cycling",
       "issue": "file-empty",
       "detail": "docs/data/cycling.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-18T01:07:34.267Z"
+      "detectedAt": "2026-12-18T09:02:05.557Z"
     }
   ],
   "note": "Recall-biased mechanical detection — the coverage-critic and research agents triage these and cross-check the web. gaps: entity/sport in the news but missing or not imminent on the board (kind entity/sport), or a tracked.json reason that claims an upcoming event the board lacks (kind tracked-claim, RSS-independent). anomalies: a fetcher's own data looks unreliable — including `stale-retained`, a fetcher frozen on retainLastGood retention, which is reported even when the board looks covered. demand: distinct entities users publicly asked us to cover (open coverage-request issues), anonymous name+sport only — the research agent prioritises these when widening the catalog. kind contract-breach (WP-243): a wholesale-covered competition's pre-agreed coverage contract is broken (in season, fewer upcoming events than promised) — always high severity, treat as top priority and fill from the named authority."
