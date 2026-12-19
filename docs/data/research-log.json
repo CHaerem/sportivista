@@ -1,22 +1,22 @@
 {
- "runAt": "2026-12-19T19:55:00Z",
+ "runAt": "2026-12-19T23:05:00Z",
  "tier": "standard",
- "eventsAdded": 18,
+ "eventsAdded": 0,
  "eventsRemoved": 0,
  "eventsModified": 0,
- "trackedDelta": "Trimmet premier-league-2026-27 reason fra runaway per-runde-logg (10,5 KB) til konsis gjeldende tilstand + oppdatert evidence (festlivtekst + all-380). Prependet denne kjøringens note + trimmet notes til 15. Bumpet lastUpdated. Ingen nye/fjernede tracked-oppføringer (katalogen dekket; ingen utløpte). nordic-combined-world-cup-2026-27 beholdt (Otepää allerede sporet som horisont).",
+ "trackedDelta": "Ingen nye/fjernede/endrede tracked-oppføringer. Bumpet lastUpdated + prependet denne no-op-kjøringens note (notes trimmet til 15). Katalogen fullt dekket, ingen utløpte oppføringer (19:55-kjøringen reconcilierte fullt ~3 t før).",
  "quality": {
   "pass": true,
-  "score": 95,
-  "failures": [
-   "Evidence-domain monoculture på de 18 PL-eventene (−5): alle siterer samme to domener (premierleague.com primær + footgoal.co aggregator) uten et tredje uavhengig korroborerende domene. Mild — primærkilden er autoritativ (premier-league.com), så risikoen er begrenset; verify/neste kjøring kan legge til en tredje korroborator."
-  ]
+  "score": 100,
+  "failures": []
  },
  "notes": [
-  "PRIMÆR (WP-243 HIGH contract-breach imminent): Premier League var det eneste brutte kontraktløftet (coverage-gaps 19:30Z: upcoming 5 < min 6 innen 14 d). Den statiske eng.1-fetcheren fyller kun ~5–6 d fram, så julerunden (26.–27. des) + nyttårsrunden (1.–2. jan) lå utenfor vinduet. BOARDET 18 PL ai-research-events (high) fra AUTORITETEN premier-league.com (offisiell festlivtekst, lest direkte): 2. juledag 26. des full 10-kamps runde over lør.+søn.; nyttårsrunden 1.–2. jan 8 bekreftede (de 2 TV-ubekreftede 2.-jan-kampene bevisst IKKE boardet). UK=GMT=UTC vintertid. Viaplay (eksklusiv norsk PL-rettighetshaver, authority.json). provenance.time basis=primary (premier-league), provenance.streaming basis=official (viaplay). Haaland navngitt på Newcastle–Man City.",
-  "HORISONT — KOMBINERT Otepää (EST) 14.–17. jan (MEDIUM coverage-audit-gap, carry-forward recurrences 1; den ene vintergrenen uten mekanisk contract-gulv): UNDERSØKT via delegert scout + web. IKKE BOARDET — FIS har IKKE publisert 2027-dag-for-dag-programmet, datoene spriker (Visit Estonia 15.–17. vs allsportdb 14.–17.), og programformatet er omstridt (tradisjonell Mass start/Gundersen/Compact vs ny «elimination race» som etusuora melder debuterer 17. jan). Ingen bekreftede starttider finnes. Per «en manglende event er bedre enn en feil» boardes den IKKE med gjettede tider — forblir sporet horisont-item for verify / senere kjøring når FIS fester 2027-tidtabellen. Norsk visning blir Viaplay (TV 2s vinter-pressemelding lister kombinert Otepää på Viaplay).",
-  "HORISONT — SKISKYTING Antholz/Anterselva (ITA) 14.–17. jan (LOW gap): ALLEREDE BOARDET av 14:45-kjøringen (6 renn). Uavhengig scout bekreftet de 6 renntidene (13:15/13:15/10:45/13:30/11:45/14:00 UTC) matcher tavla EKSAKT → ingen duplikat lagt til, kun korroborert. NRK (norsk skiskyting-VC 2026/27-halvdel).",
-  "KORREKTE FRAVÆR: golf/F1/WorldTour-sykkel off-season innen horisont (F1 til mars 2027, golf gjenopptas ~medio jan, sykkel til våren). esports post-PGL-Major jule-lull (CS2-januar BLAST Bounty ~11.–24. jan entity-gated, fylles når catalog-org bekreftes). Entity-gaps i coverage-gaps (Nora Mørk, Abdusattorov/Carlsen Speed Chess QF forbi 18. des, Rosenborg/RBK trenerbytte-rykter, Man City-resultat) alle retrospektive/ikke-imminente. f1.json stale-retained 44 kjøringer = off-season, ingen recall-impact (self-repair-sak).",
-  "VEDLIKEHOLD: trimmet den runaway PL-reason-loggen (10,5 KB → ~2 KB). tracked.json bærer flere slike bloated per-runde-reason-logger (elkjop-ligaen 23 KB, alpine 14 KB, casper-ruud 16 KB) — improve/self-repair-sak å trimme systematisk."
+  "ROLIG NO-OP. Kjøringen kom ~3 t etter 19:55Z-kjøringen som boardet hele PL-julerunden (26.–27. des, 10 kamper) + nyttårsrunden (1.–2. jan, 8 bekreftede) = 18 ai-research-events. Ingenting nytt å boarde på 3 timer.",
+  "KONTROLLERT coverage-contracts (22:45Z): INGEN brudd (breached: []). PL nå upcoming 23 (met) etter 19:55-boardingen; alpint 15 / skiskyting 14 / langrenn 8 alle met; F1/golf/tennis/Eliteserien/DP World Tour korrekt off-season. Tavla innen 28 d: football 37, alpine 15, biathlon 14, ski jumping 9, cross-country 8, handball 4, nordic 4, chess 2, tennis 1.",
+  "KONTROLLERT coverage-audit (09:20Z): kun 1 MEDIUM + 1 LOW gap, begge i vintergrenenes rolling-fill-hale 11.–17. jan. (a) SKISKYTING Antholz (12.–17. jan, LOW) — ALLEREDE boardet (6 renn, bekreftet av 19:55-kjøringen, tider matcher tavla eksakt, NRK). Ingen handling. (b) KOMBINERT Otepää (EST) 14.–17. jan (MEDIUM, carry-forward recurrences 1; den ene vintergrenen uten mekanisk contract-gulv) — RE-SJEKKET web i dag.",
+  "KOMBINERT Otepää RE-SJEKKET: FIS-basen har FORTSATT ikke publisert 2027-dag-for-dag-programmet (web-søk ga kun tidligere utgaver 2019–2026; ingen bekreftede 2027-starttider, og datoene spriker 14.–17. vs 15.–17.). IKKE boardet med gjettede tider — en manglende event er bedre enn en med feil tid. Forblir sporet horisont-item (tracked nordic-combined-world-cup-2026-27); verify/senere kjøring boarder når FIS fester 2027-tidtabellen. Norsk visning blir Viaplay (TV 2s vinter-pressemelding).",
+  "SCOUT 19:30Z quiet; RSS kun forbi-resultater/analyse (Nusa/Leipzig, Gakpo/Liverpool, PL-kommentar), ingen schedule/tid/venue/kanal-endring for kommende tavla-events, ingen broadcaster-kunngjøring, ingen 100 Thieves/rain-CS2-hint. Entity-gaps i coverage-gaps (rain, Man City) alle imminent=false / retrospektive resultatomtaler.",
+  "KORREKTE FRAVÆR: esports post-PGL-Major jule-lull (esports.json tom, LOW — CS2-januar BLAST Bounty ~11.–24. jan entity-gated, fylles når catalog-org bekreftes). WorldTour-sykkel off-season til våren 2027 (cycling.json tom, LOW). f1.json stale-retained 45 kjøringer / 13 d (mekanisk HIGH-anomali, men F1 korrekt off-season til mars 2027 → INGEN recall-impact; self-repair-sak: verifiser om ESPN F1-endepunktet er ødelagt eller bare tomt off-season).",
+  "STRUKTURELLE CARRY-FORWARD (self-repair/improve): (1) kombinert + hopp uten authority.json contract-blokk → kombinert-horisonthull usynlig for mekaniske signaler; (2) håndball uten wholesale-fetcher/contract-floor (EHF EURO-finale 20. des + NM-finaler 28. des boardet reaktivt); (3) tracked.json bærer flere bloated per-runde-reason-logger (elkjop-ligaen, alpine, casper-ruud) — trimmes systematisk."
  ]
 }
