@@ -1,24 +1,22 @@
 {
-  "runAt": "2026-12-19T14:45:00Z",
-  "tier": "standard",
-  "eventsAdded": 6,
-  "eventsRemoved": 0,
-  "eventsModified": 0,
-  "trackedDelta": "Oppdaterte biathlon-world-cup-2026-27 (reason + evidence: Antholz 14.–17. jan nå boardet, tidligere «neste runde»). Bumpet lastUpdated. Prependet denne kjøringens note + trimmet notes til 15. Ingen nye/fjernede tracked-oppføringer forøvrig (katalogen dekket; ingen utløpte pr. 19. des 14:45 — ehf-euro-2026 utløper 21. des, nm-sluttspillet 29. des, fide-world-rapid-blitz 31. des, alle gyldige).",
-  "quality": {
-    "pass": true,
-    "score": 95,
-    "failures": [
-      "Evidence-domain monoculture (−5, grader): de 6 Antholz-eventene startet med kun to evidensdomener (etusuora+proxcskiing). ADRESSERT i revisjonspass: la til biathlonworld.com/venue/ANT (bekrefter stopp/vindu) + NTB TV 2-pressemelding 19113452 (bekrefter NRK-kanal) → 4 domener per event."
-    ],
-    "note": "Uavhengig grader (fresh-context, leste rubrikk + faktiske filer): pass, 95. Ingen harde brudd. Write-time fact-check (fresh-context) bekreftet alle 6 Antholz-events (datoer/UTC-konvertering/NRK-kanal mot TV 2s sesongpressemelding). Grader-noten om evidens-monokultur løst i ett bundet revisjonspass (evidens utvidet fra 2 til 4 domener). Ikke re-gradet (passerte alt; revisjon var ren styrking, ingen korreksjon)."
-  },
-  "notes": [
-    "BOARDET Antholz-biathlon (IBU verdenscup skiskyting – Antholz, ITA, 6 events, MEDIUM) — fylte coverage-critics LOW rolling-fill-hale-gap fra 09:20-auditen (skiskyting stoppet ved Ruhpolding 10. jan; Antholz 14.–17. jan uboardet innen 28-d-horisont). Program+starttider fra to uavhengige kalenderkilder (etusuora+proxcskiing) som stemmer EKSAKT, + uavhengig fresh-context write-time fact-check (6/6 confirmed inkl. UTC-konvertering). Renn: to. 14. jan Ind. 20 km menn (13.15 UTC), fre. 15. jan Ind. 15 km kvinner (13.15 UTC), lør. 16. jan Single mixed (10.45 UTC) + Mixed stafett (13.30 UTC), søn. 17. jan Fellesstart menn (11.45 UTC) + kvinner (14.00 UTC). CET=UTC+1. KANAL NRK — bekreftet mot TV 2s egen sesongpressemelding (NTB 19113452: «skiskyting fra Antholz-Anterselva (NRK)»; per-helg-splitt, Ruhpolding/uke 1=TV 2, Antholz/uke 2=NRK). MEDIUM: tider fra sekundær kalenderkilde, >13 mnd ut (IBU kan justere) → provenance.time.basis=secondary, verify fester nær rennet. Evidens utvidet til 4 domener per grader-note.",
-    "OTEPÄÄ KOMBINERT (EST, 14.–17. jan, coverage-critic MEDIUM-gap) BEVISST IKKE boardet: web-verifisert i dag at FIS fortsatt ikke har publisert 2027-program/starttider OG aggregatorene spriker på selve datoene (allsportdb-liste 8.–10. jan vs event-/lokasjonsside 14.–17. jan; Otepää er også junior-VM-vert 18.–24. jan). En gjettet tid er verre enn et manglende event → boardes på cadence når arrangøren/FIS publiserer programmet. Allerede fanget i nordic-combined-world-cup-2026-27 tracked-entry. Alpint Wengen/Lauberhorn (15.–17. jan) i samme rolling-fill-hale, fylles på alpint-kadens.",
-    "RECALL-SIGNALER GJENNOMGÅTT: (1) coverage-audit 09:20 — ett MEDIUM (Otepää, deferred) + ett LOW (Antholz, boardet) gap, imminent-vinduet 19.–23. des fullstendig dekket. (2) coverage-contracts 10:27 — alle 'met' eller korrekt 'off-season', breached []. (3) coverage-gaps 10:27 — kun retrospektive entity-nyheter (Rosenborg/Molde trenerbytte-rykter = vinterpause, Uno-X overganger = WorldTour off-season) + far-future tracked-claims (OBOS/Eliteserien/F1 jul 2027 = utenfor horisont) + off-season-anomalier (f1 stale-retained 42 kjøringer off-season/ingen recall-impact, esports/cycling file-empty = entity-gated/off-season); ingen demand[]. (4) scout 14.12 quiet. (5) RSS: resultater/personell/overganger, ingen rute-/tid-/kanalendring, ingen CS2/100T-hint.",
-    "STEP 1 RECONCILE: katalogen dekket; alle alwaysTrack-/tier1-oppføringer har tracked-entry. Ingen utløpte å droppe. STEP 2.6 HORISONT-SCAN: ingen demand[]; ingen ny in-scope katalog-/demand-kandidat (Otepää alt tracked for cadence, Tata Steel Chess 15.–31. jan entity-gated alt tracked). STEP 2.8 REGISTRY-SVEIP: IKKE kjørt (standard 4-timers-kjøring, ikke deep-mandagssveip).",
-    "VALIDATE-EVENTS: 165 events, 3 errors = ALLE pre-eksisterende past-events (Hochfilzen/Wisła 5. des, nå >14 d forbi 14-d-grensen) — IKKE introdusert av denne kjøringen; den statiske pipelinen (build-events) prunes dem på neste bygg. To soft warnings (pre-eksisterende, ikke mine 6): WP-246 landing-page-URL på 21 nær-events; WP-242 svak tidsbasis på 1 high-conf event (Brann–Gent 17. des, fortid, prunes). tracked-schema + events-schema tester passerer.",
-    "STRUKTURELT FLAGG STÅR (self-repair/improve, carry-forward): (1) nordic-combined + ski-jumping mangler authority.json contract-blokk → Otepää-horisonthullet usynlig for mekaniske signaler 3. kjøring på rad (styrker contract-floor-argumentet). (2) håndball catalog-tier1 uten wholesale-fetcher/floor (EHF EURO + NM boardet reaktivt). (3) f1.json stale-retained 42 kjøringer (off-season, ingen recall-impact)."
+ "runAt": "2026-12-19T19:55:00Z",
+ "tier": "standard",
+ "eventsAdded": 18,
+ "eventsRemoved": 0,
+ "eventsModified": 0,
+ "trackedDelta": "Trimmet premier-league-2026-27 reason fra runaway per-runde-logg (10,5 KB) til konsis gjeldende tilstand + oppdatert evidence (festlivtekst + all-380). Prependet denne kjøringens note + trimmet notes til 15. Bumpet lastUpdated. Ingen nye/fjernede tracked-oppføringer (katalogen dekket; ingen utløpte). nordic-combined-world-cup-2026-27 beholdt (Otepää allerede sporet som horisont).",
+ "quality": {
+  "pass": true,
+  "score": 95,
+  "failures": [
+   "Evidence-domain monoculture på de 18 PL-eventene (−5): alle siterer samme to domener (premierleague.com primær + footgoal.co aggregator) uten et tredje uavhengig korroborerende domene. Mild — primærkilden er autoritativ (premier-league.com), så risikoen er begrenset; verify/neste kjøring kan legge til en tredje korroborator."
   ]
+ },
+ "notes": [
+  "PRIMÆR (WP-243 HIGH contract-breach imminent): Premier League var det eneste brutte kontraktløftet (coverage-gaps 19:30Z: upcoming 5 < min 6 innen 14 d). Den statiske eng.1-fetcheren fyller kun ~5–6 d fram, så julerunden (26.–27. des) + nyttårsrunden (1.–2. jan) lå utenfor vinduet. BOARDET 18 PL ai-research-events (high) fra AUTORITETEN premier-league.com (offisiell festlivtekst, lest direkte): 2. juledag 26. des full 10-kamps runde over lør.+søn.; nyttårsrunden 1.–2. jan 8 bekreftede (de 2 TV-ubekreftede 2.-jan-kampene bevisst IKKE boardet). UK=GMT=UTC vintertid. Viaplay (eksklusiv norsk PL-rettighetshaver, authority.json). provenance.time basis=primary (premier-league), provenance.streaming basis=official (viaplay). Haaland navngitt på Newcastle–Man City.",
+  "HORISONT — KOMBINERT Otepää (EST) 14.–17. jan (MEDIUM coverage-audit-gap, carry-forward recurrences 1; den ene vintergrenen uten mekanisk contract-gulv): UNDERSØKT via delegert scout + web. IKKE BOARDET — FIS har IKKE publisert 2027-dag-for-dag-programmet, datoene spriker (Visit Estonia 15.–17. vs allsportdb 14.–17.), og programformatet er omstridt (tradisjonell Mass start/Gundersen/Compact vs ny «elimination race» som etusuora melder debuterer 17. jan). Ingen bekreftede starttider finnes. Per «en manglende event er bedre enn en feil» boardes den IKKE med gjettede tider — forblir sporet horisont-item for verify / senere kjøring når FIS fester 2027-tidtabellen. Norsk visning blir Viaplay (TV 2s vinter-pressemelding lister kombinert Otepää på Viaplay).",
+  "HORISONT — SKISKYTING Antholz/Anterselva (ITA) 14.–17. jan (LOW gap): ALLEREDE BOARDET av 14:45-kjøringen (6 renn). Uavhengig scout bekreftet de 6 renntidene (13:15/13:15/10:45/13:30/11:45/14:00 UTC) matcher tavla EKSAKT → ingen duplikat lagt til, kun korroborert. NRK (norsk skiskyting-VC 2026/27-halvdel).",
+  "KORREKTE FRAVÆR: golf/F1/WorldTour-sykkel off-season innen horisont (F1 til mars 2027, golf gjenopptas ~medio jan, sykkel til våren). esports post-PGL-Major jule-lull (CS2-januar BLAST Bounty ~11.–24. jan entity-gated, fylles når catalog-org bekreftes). Entity-gaps i coverage-gaps (Nora Mørk, Abdusattorov/Carlsen Speed Chess QF forbi 18. des, Rosenborg/RBK trenerbytte-rykter, Man City-resultat) alle retrospektive/ikke-imminente. f1.json stale-retained 44 kjøringer = off-season, ingen recall-impact (self-repair-sak).",
+  "VEDLIKEHOLD: trimmet den runaway PL-reason-loggen (10,5 KB → ~2 KB). tracked.json bærer flere slike bloated per-runde-reason-logger (elkjop-ligaen 23 KB, alpine 14 KB, casper-ruud 16 KB) — improve/self-repair-sak å trimme systematisk."
+ ]
 }
