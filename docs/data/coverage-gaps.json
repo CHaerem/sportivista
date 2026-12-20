@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T15:57:01.437Z",
-  "gapCount": 6,
+  "generatedAt": "2026-12-20T19:49:05.839Z",
+  "gapCount": 8,
   "anomalyCount": 3,
   "gaps": [
     {
@@ -12,18 +12,18 @@
       "link": "https://www.bbc.co.uk/sport/football/articles/cw8dvd0yj970o?at_medium=RSS&amp;at_campaign=rss",
       "feed": "bbc-football",
       "matchCount": 1,
-      "detectedAt": "2026-12-20T15:57:00.354Z"
+      "detectedAt": "2026-12-20T19:49:03.516Z"
     },
     {
       "kind": "entity",
-      "entity": "Manchester City",
-      "type": "imminent",
-      "imminent": true,
-      "headline": "Manchester United v Tottenham, Manchester City 5-1 Everton: Women’s Super League – live",
-      "link": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
-      "feed": "guardian-football",
-      "matchCount": 3,
-      "detectedAt": "2026-12-20T15:57:00.354Z"
+      "entity": "RBK",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Cleverley avslører Solskjær-avtale",
+      "link": "https://www.tv2.no/a/19553345",
+      "feed": "tv2-sport",
+      "matchCount": 2,
+      "detectedAt": "2026-12-20T19:49:03.516Z"
     },
     {
       "kind": "entity",
@@ -34,7 +34,29 @@
       "link": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&amp;at_campaign=rss",
       "feed": "bbc-football",
       "matchCount": 1,
-      "detectedAt": "2026-12-20T15:57:00.354Z"
+      "detectedAt": "2026-12-20T19:49:03.516Z"
+    },
+    {
+      "kind": "entity",
+      "entity": "Tour de France",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Tadej Pogačar stopped by police on Coll de Rates after setting new Strava record",
+      "link": "https://www.cyclingnews.com/pro-cycling/tadej-pogacar-stopped-by-police-on-coll-de-rates-after-setting-new-strava-record/",
+      "feed": "cyclingnews",
+      "matchCount": 2,
+      "detectedAt": "2026-12-20T19:49:03.516Z"
+    },
+    {
+      "kind": "entity",
+      "entity": "Milan-San Remo",
+      "type": "missing",
+      "imminent": false,
+      "headline": "After 'rollercoaster of a season' in 2026, Noemi Rüegg aiming at 'biggest dream' of Milan-San Remo victory next year",
+      "link": "https://www.cyclingnews.com/pro-cycling/womens-cycling/after-rollercoaster-of-a-season-in-2026-noemi-ruegg-aiming-at-biggest-dream-of-milan-san-remo-victory-next-year/",
+      "feed": "cyclingnews",
+      "matchCount": 1,
+      "detectedAt": "2026-12-20T19:49:03.516Z"
     },
     {
       "kind": "tracked-claim",
@@ -46,7 +68,7 @@
       "claimedDate": "2027-07-17T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "obos-ligaen-2026",
-      "detectedAt": "2026-12-20T15:57:01.060Z"
+      "detectedAt": "2026-12-20T19:49:03.872Z"
     },
     {
       "kind": "tracked-claim",
@@ -58,7 +80,7 @@
       "claimedDate": "2027-07-19T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "eliteserien-2026",
-      "detectedAt": "2026-12-20T15:57:01.060Z"
+      "detectedAt": "2026-12-20T19:49:03.872Z"
     },
     {
       "kind": "tracked-claim",
@@ -70,7 +92,7 @@
       "claimedDate": "2027-07-25T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "f1-world-championship-2026",
-      "detectedAt": "2026-12-20T15:57:01.060Z"
+      "detectedAt": "2026-12-20T19:49:03.872Z"
     }
   ],
   "anomalies": [
@@ -79,21 +101,21 @@
       "issue": "file-empty",
       "detail": "docs/data/f1.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-20T15:57:01.098Z"
+      "detectedAt": "2026-12-20T19:49:03.891Z"
     },
     {
       "sport": "esports",
       "issue": "file-empty",
       "detail": "docs/data/esports.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-20T15:57:01.098Z"
+      "detectedAt": "2026-12-20T19:49:03.891Z"
     },
     {
       "sport": "cycling",
       "issue": "file-empty",
       "detail": "docs/data/cycling.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-20T15:57:01.098Z"
+      "detectedAt": "2026-12-20T19:49:03.891Z"
     }
   ],
   "note": "Recall-biased mechanical detection — the coverage-critic and research agents triage these and cross-check the web. gaps: entity/sport in the news but missing or not imminent on the board (kind entity/sport), or a tracked.json reason that claims an upcoming event the board lacks (kind tracked-claim, RSS-independent). anomalies: a fetcher's own data looks unreliable — including `stale-retained`, a fetcher frozen on retainLastGood retention, which is reported even when the board looks covered. demand: distinct entities users publicly asked us to cover (open coverage-request issues), anonymous name+sport only — the research agent prioritises these when widening the catalog. kind contract-breach (WP-243): a wholesale-covered competition's pre-agreed coverage contract is broken (in season, fewer upcoming events than promised) — always high severity, treat as top priority and fill from the named authority."
