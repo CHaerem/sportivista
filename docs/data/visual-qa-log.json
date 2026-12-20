@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-19T13:47:38Z",
+  "checkedAt": "2026-12-20T00:00:00Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "All three widths: single quiet column, day-grouped agenda (I DAG / I MORGEN / MANDAG), generous spacing, scannable — no cluttered grid.",
-    "No truncated match names at any width, incl. long names like 'SV Elversberg – Hamburg SV' and '1. FC Union Berlin – TSG Hoffenheim'; both sides of every fixture fully readable.",
-    "Every event shows a channel; all are Norwegian (Viaplay, TV 2 Play, TV 2 Direkte) — no FOX/ESPN/Sky seen. Unknown channels show an honest faint '–' (e.g. Fiorentina–Bologna, Torino–Cagliari, Venezia–Monza).",
-    "Round/competition labels render correctly for non-league events (Super-G kvinner (2), Storslalåm menn/kvinner, Hoppenn HS140, Individuell Gundersen).",
+    "All three widths: single quiet column, day-grouped agenda (I DAG / I MORGEN / LØRDAG / SØNDAG), generous spacing, scannable — no cluttered grid.",
+    "No truncated match names at any width, incl. long names like 'Brighton & Hove Albion – Ipswich Town' and '1. FC Union Berlin – TSG Hoffenheim'; both sides of every fixture fully readable (wraps to two lines on mobile, never clipped).",
+    "Every event shows a channel; all are Norwegian (Viaplay, TV 2 Play, TV 2 Direkte) — no FOX/ESPN/Sky seen.",
+    "Round/competition labels render correctly for non-league events (Storslalåm kvinner/menn, Hoppenn HS140 menn, Slalåm menn (nattrenn)), with 'FERDIG' status shown for finished alpine runs.",
     "National flags / club crests render as small icons next to each row — no broken-image placeholders observed.",
-    "Must-see accent dots used sparingly (~6 of ~30 rows per day), not on everything.",
-    "Floating Assistent button (bottom-trailing, sparkles) overlaps a mid-agenda row at both mobile and desktop widths — this is the DESIGN.md-sanctioned iOS 26 floating-button idiom, not flagged. Verified it does NOT occlude the last agenda/news row or the footer at any width.",
-    "Header, day headings, and footer (update timestamp, calendar subscribe, 'Merk og kilder', usage line) intact and aligned at all three widths.",
+    "Must-see accent dots used sparingly (~5 of ~24 rows on the busiest day), not on everything.",
+    "Floating Assistent button (bottom-trailing, sparkles) overlaps a mid-agenda row ('Fiorentina–Bologna'/'Brighton & Hove Albion–Ipswich Town' area depending on width) at both mobile and desktop widths — matches the DESIGN.md-sanctioned iOS 26 floating-button idiom; confirmed it does NOT occlude the last agenda row (Coventry City–Chelsea) or the footer at any width, so not flagged.",
+    "Header, day headings, and footer (update timestamp, 'Abonner i kalender', 'Dette dekker vi', 'Merker og kilder', AI-budsjett line) intact and aligned at all three widths.",
     "No horizontal scroll or clipped content observed at the 375px shot (hardest case checked first)."
   ]
 }
