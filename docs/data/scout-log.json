@@ -12,338 +12,74 @@
     "signals": []
   },
   {
-    "runAt": "2026-12-11T21:45:00Z",
+    "runAt": "2026-12-13T09:00:00Z",
     "verdict": "quiet",
-    "reason": "RSS (50 items, 21:41 UTC Dec 11): all past results & analysis (Davos cross-country/biathlon/ski-jumping/Nordic combined finalized—Klæbo won, Norway results; Trondheim Spektrum fire organizational impact on future venues; football Nations League/Women's World Cup draw; personnel/transfers/injuries without schedule impact—no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (6 gaps, 2 anomalies): F1 stale-retained 16 runs/5 days (HIGH anomaly, persisting, fetcher failure not new trigger), NM handball Final 4 (tracked-claim imminent Dec 28 but no NEW announcement in RSS), other tracked-claims far-future. cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 11 UTC): 0/2 before this run.",
+    "reason": "No NEW escalation-worthy signals. RSS (49 items, 08:59 UTC Dec 13): all past results (Davos cross-country/Nordic combined/biathlon/ski-jumping finalized—Heggen, Lindvik, Hagen, Kirkeeide wins; football Premier League/European cup reports, VAR analysis; speed skating Stavanger; handball EM ongoing—Norway beat Denmark finalized; MLS Cup news—all finalized past results, personnel updates, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Injuries (Timon Haugan ACL, Selma Henriksen back injury) without schedule impact on upcoming tracked events. Coverage gaps (9 gaps, 3 anomalies): World Chess Championship (tracked-claim, claimedDate 2026-12-13, imminent=true) ALREADY ESCALATED Dec 12 20:30 UTC—research agent notified yesterday, same gap persisting (multi-day championship, no NEW date/schedule announcement in today's RSS, no corroborating sign of imminent concrete event announcement). F1 stale-retained 19 runs / 6 days (HIGH anomaly, already escalated Dec 5-6, persisting, no new discovery). Other tracked-claims far-future (Casper Ruud Jan 18, Magnus Carlsen Jun 29, F1 Championship Jul 25, NM handball Dec 28). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 13 UTC): 0/2 before this run.",
     "signals": []
   },
   {
-    "runAt": "2026-12-06T22:28:52Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. F1 contract-breach (high, imminent) and Magnus Carlsen (imminent) already escalated 14:40:56 UTC today—same signals, unchanged gaps, persisting in coverage-audit but no breaking news in RSS (55 items, 22:14 UTC: all past results, personnel updates, biathlon/skiing/F1/football finalized; no schedule/time/venue changes, no broadcaster announcements, no 100 Thieves/rain CS2 match hints). Escalation cap Dec 6 UTC: 1/2 (already escalated once today).",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-05T21:50:32Z",
+    "runAt": "2026-12-12T20:30:00Z",
     "verdict": "escalate",
-    "reason": "Coverage gap: Premier League contract-breach (imminent=true, high severity, in-season). Board shows only 3 upcoming PL events within 14 days; coverage contract promises ≥6. Research agent should fill missing matches from premier-league authority. RSS (55 items, 21:50 UTC Dec 5): past match results (Brentford v City live, finalized PL/international matches, women's World Cup qualifier), personnel (Freyr Alexandersson/Swansea), injuries (Solberg ACL, without schedule impact), no schedule/time/venue/broadcaster changes to tracked upcoming events, no CS2 hints. Escalation cap Dec 5 UTC: 0/2 before this run.",
+    "reason": "Coverage gap: FIDE World Chess Championship 2026 (Gukesh – Sindarov) tracked-claim (claimedDate 2026-12-12 TODAY, imminent=true)—board shows zero matching event despite being a tracked interest claiming board coverage. This is a HIGH-PRIORITY imminent tracked-claim gap: the world championship is happening today. Research agent should verify event and add to board. RSS (15 items, 20:23 UTC Dec 12): all past match results & analysis (European football La Liga/Dortmund/PSG, Manchester City/Chelsea VAR drama, Liverpool/Leeds, Brentford/Fulham, Newcastle/Ipswich, Manchester City tax analysis, WSL Chelsea/London City, Saudi Arabia 2034 World Cup, Andy Burnham meetings—all finalized past results, personnel/organizational news, opinion pieces; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (9 gaps, 3 anomalies): FIDE World Chess Championship 2026 (tracked-claim, imminent=true, claimedDate 2026-12-12 today), Casper Ruud (tennis Jan 18), Magnus Carlsen (chess Jun 29), F1 Championship (Jul 25), NM handball (Dec 28)—Carlsen/Ruud/F1/handball far-future imminent=false. Entity gaps (Barça/Liverpool/Man City) all imminent=false. Anomalies: F1 stale-retained 18 runs / 6 days (HIGH, persisting, already escalated Dec 5-6, same gap), chess.json empty (LOW), cycling.json empty (LOW). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 12 UTC): 0/2 before this run.",
     "signals": [
-      "contract-breach-premier-league-imminent: 3 of ≥6 expected events within 14 days (high severity, in-season)"
+      "FIDE World Chess Championship 2026 (Gukesh – Sindarov): tracked-claim gap, imminent 2026-12-12 (today), no board event"
     ]
   },
   {
-    "runAt": "2026-11-29T21:36:00Z",
+    "runAt": "2026-12-11T10:15:00Z",
     "verdict": "quiet",
-    "reason": "RSS (14 items, 21:35 UTC Nov 29): all past match results & analysis (football 28–29 Nov—Arsenal/Man City draw, Barcelona/Deportivo, Bournemouth/Fulham, Liverpool/Everton, Tottenham/Sunderland, Crystal Palace/Hull, Swansea/Cardiff, England women call-up, Jude Bellingham red card/Real Madrid loss; Man Utd training ground protest—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (10 gaps, 3 anomalies): Alpine/Cross-country/Ski-jumping (imminent Nov 29) already escalated Nov 25 00:35 UTC—research agent notified. esports.json stale-retained 39 runs / 10 days (also pre-escalated Nov 27 23:15 UTC). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 29 UTC): 0/2 before this run.",
+    "reason": "No NEW escalation-worthy signals. RSS (21 items, 10:06 UTC Dec 10, latest available): all past match results & analysis (Arsenal/Real Madrid, Liverpool/Porto, Dortmund/Inter, all finalized Champions League Dec 9; Ligue 1 Lens/Bodø Glimt; F1 retrospective analysis 2026→2027; general sports news; Aftenposten/Guardian/BBC—all past results, personnel updates, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (7 gaps, 2 anomalies): F1 stale-retained 13 runs / 3 days (HIGH severity) already escalated Dec 6 14:40:56 UTC—same persisting gap, research agent active. Cycling.json empty (LOW severity, pre-existing). All tracked-claims far-future (Ruud 2027-01-18, Carlsen 2027-06-29, handball Dec 28, F1 2027-07-25): no imminent signals. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 11 UTC): 0/2 before this run.",
     "signals": []
   },
   {
-    "runAt": "2026-11-29T21:36:00Z",
+    "runAt": "2026-12-10T08:34:48.425Z",
     "verdict": "quiet",
-    "reason": "RSS (14 items, 21:35 UTC Nov 29): all past match results & analysis (football 28–29 Nov—Arsenal/Man City draw, Barcelona/Deportivo, Bournemouth/Fulham, Liverpool/Everton, Tottenham/Sunderland, Crystal Palace/Hull, Swansea/Cardiff, England women call-up, Jude Bellingham red card/Real Madrid loss; Man Utd training ground protest—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (10 gaps, 3 anomalies): Alpine/Cross-country/Ski-jumping (imminent Nov 29) already escalated Nov 25 00:35 UTC—research agent notified. esports.json stale-retained 39 runs / 10 days (also pre-escalated Nov 27 23:15 UTC). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 29 UTC): 0/2 before this run.",
+    "reason": "No NEW escalation-worthy signals. RSS (55 items, 08:02 UTC Dec 10): all past results (Champions League Dec 9, NHL), opinion pieces (Arsenal, F1 2027), personnel updates (managers). No schedule/time/venue changes to upcoming tracked events, no broadcaster announcements, no 100 Thieves/rain CS2 match hints. Coverage anomalies: F1 stale-retained (12 runs/3 days, HIGH) and cycling empty (LOW)—ongoing from earlier, unchanged gaps, already escalated Dec 5-6. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap Dec 10 UTC: 0/2.",
     "signals": []
   },
   {
-    "runAt": "2026-11-29T13:57:02.965Z",
+    "runAt": "2026-12-09T19:00:00Z",
     "verdict": "quiet",
-    "reason": "RSS (55 items, 13:57 UTC Nov 29): all match results & analysis (Merseyside derby draw, Ruka cross-country finalized, biathlon/alpine/F1 results, manager changes [Freyr Alexandersson/RBK], injuries [Oscar Bobb], cancelled events [alpine Super-G weather, kombinert hopprenn], Russian participation restriction in upcoming Granåsen World Cup [eligibility change, not schedule/venue/broadcaster signal]—all past results, personnel/organizational news, no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (10 gaps, 3 anomalies): Alpine/Cross-country/Ski-jumping (claimedDate Nov 29-Dec 1, imminent=true) already escalated Nov 25 00:35 UTC—research agent notified. esports.json stale-retained 38 consecutive runs / 10 days (also escalated Nov 27 23:15 UTC). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap Nov 29 UTC: 0/2 before this run.",
+    "reason": "No NEW escalation-worthy signals. RSS (34 items, 18:40 UTC Dec 9): past match results (Champions League finalized—Bayern/Slavia, Manchester City/Barcelona, Aston Villa/PSG), personnel updates (Christian Eriksen retirement, Mia Solberg withdrawal), racism allegation in chess-VM (organizational, no schedule impact)—all past results, personnel changes, no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints. Coverage gaps (7 gaps, 2 anomalies): F1 stale-retained (11 consecutive runs / 3 days, HIGH severity) already escalated Dec 6 14:40:56 UTC—same gap persisting, research agent active, no NEW discovery today. Magnus Carlsen (chess, 2027-06-29) and other tracked gaps all far-future imminent=false (soonest: handball NM-sluttspillet Dec 28, 19 days). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap Dec 9 UTC: 0/2 before this run.",
     "signals": []
   },
   {
-    "runAt": "2026-11-28T21:33:00Z",
+    "runAt": "2026-12-09T03:11:09Z",
     "verdict": "quiet",
-    "reason": "RSS (55 items, 21:31 UTC Nov 28): all past match results & analysis (Ruka cross-country sprint/relay finalized, Qatar F1 qualifying/Stenshorne F2 winning, alpine Super-G cancelled due to weather—a schedule change but not for a tracked event we have on board; handball/biathlon/cycling/opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (15 gaps, 3 anomalies): Imminent gaps (Alpine Nov 29, Cross-country Nov 29, Ski Jumping Nov 29) are the same ones escalated 14:30 UTC today (8 hours ago)—research agent already notified. esports.json stale-retained 35 consecutive runs / 9 days (now 1 more retention, same high-severity anomaly just escalated). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 28 UTC): 1/2 (Ruka/esports escalation at 14:30:23).",
+    "reason": "No NEW escalation-worthy signals. RSS (33 items, 03:11 UTC Dec 9): all past match results & analysis (Champions League finalized Dec 8—Bayern Munich 3-8 Slavia Prague, Barcelona/Man City, Aston Villa/PSG; Norway international match; personnel changes [Mia Solberg withdrawal], organizational news [Lillestrøm pyro suspension]—all past results, personnel/squad changes, no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (5 gaps, 1 anomaly): all imminent=false (Casper Ruud 2027-01-18, Magnus Carlsen 2027-06-29, F1 2027-07-25, NM-sluttspillet 2026-12-28—far-future, no immediate board gaps). F1 contract-breach already escalated Dec 6 14:40:56 UTC—same gap persists but is no longer flagged imminent by gap detector. Cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 9 UTC): 0/2 before this run.",
     "signals": []
   },
   {
-    "runAt": "2026-11-28T14:30:23.068Z",
+    "runAt": "2026-12-08T19:01:46.953Z",
+    "verdict": "quiet",
+    "reason": "RSS (11 items, 17:37 UTC Dec 8): all football news (World Cup results finalized, personnel/contract announcements, FA Cup draw, protest coverage, analyst opinion—all past results, transfers, no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements, no 100 Thieves/rain CS2 match hints). Coverage gaps (4 gaps, 1 anomaly): all non-imminent (Ruud 2027-01-18, Carlsen 2027-06-29, F1 2027-07-25, handball 2026-12-28—none imminent today). cycling.json empty (pre-existing, low severity). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 8 UTC): 0/2.",
+    "signals": []
+  },
+  {
+    "runAt": "2026-12-08T05:32:01.156Z",
+    "verdict": "quiet",
+    "reason": "RSS (35 items, 22:00 UTC Dec 7): all past match results & organizational news (Feyenoord injury, FA Cup third-round draw, Liverpool/Bezos ownership approval, football personnel changes, NHL injury—all past results, personnel/organizational changes, no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (4 gaps, 1 anomaly): Casper Ruud (tennis, Jan 18), Magnus Carlsen (chess, Jun 29), F1 (Jul 25) all far-future imminent=false; NM-sluttspillet handball (Dec 28) imminent=false from yesterday. Cycling empty (low severity, pre-existing). F1 contract-breach (imminent, high) already escalated Dec 6 14:40:56 UTC—same gap persisting, research agent active. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 8 UTC): 0/2 before this run.",
+    "signals": []
+  },
+  {
+    "runAt": "2026-12-07T16:38:30Z",
+    "verdict": "quiet",
+    "reason": "No NEW escalation-worthy signals. RSS (18 items, 16:38 UTC Dec 7): all past match results & organizational news (Lazio v Atalanta draw, Bezos/Liverpool approval, Pickford fine, Betis v Atlético result, Manchester City regulation—all finalized, personnel changes, no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Nations League headline (England to host finals if beat Norway March) is future contingent, not imminent schedule news. Coverage gaps (6 gaps, 1 anomaly): F1 World Championship contract-breach (high, imminent) already escalated Dec 6 14:40:56 UTC—same gap persisting, same research escalation active, no NEW signal today. Casper Ruud/Magnus Carlsen/NM-sluttspillet all imminent=false (far-future, already tracked). cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap Dec 7 UTC: 0/2 before this run.",
+    "signals": []
+  },
+  {
+    "runAt": "2026-12-06T14:40:56.241Z",
     "verdict": "escalate",
-    "reason": "Imminent tracked winter sports events (Ruka cross-country Nov 27–29 HAPPENING NOW, ski jumping Nov 29) show as imminent gaps but absent from board despite being tracked interests. RSS confirms Ruka results active. esports.json stale-retained 34 consecutive runs / 9 days (high severity).",
+    "reason": "F1 coverage contract-breach (imminent=true, high severity, in-season): board has 0 F1 events, contract promises ≥1 within 35 days. Magnus Carlsen (chess, tracked entity, imminent=today): claimed board coverage but zero event. RSS (39 items, 14:09 UTC Dec 6): all past results & analysis (Newcastle v Sunderland PL live, various finalized matches, transfer gossip, biathlon/skiing/cycling results, women's World Cup, injuries without schedule impact), no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints. Escalation cap Dec 6 UTC: 0/2 before this run.",
     "signals": [
-      "imminent tracked-claim: cross-country-world-cup-2026-27",
-      "imminent tracked-claim: ski-jumping-world-cup-2026-27",
-      "stale-retained esports fetcher anomaly (high severity)"
+      "contract-breach-formula1-imminent: 0 of ≥1 expected events within 35 days (high severity, in-season)",
+      "Magnus Carlsen (chess): tracked-claim gap, imminent 2026-12-06 (today), no board event"
     ]
   },
   {
-    "runAt": "2026-11-18T21:42:00Z",
+    "runAt": "2026-12-05T14:00:18Z",
     "verdict": "quiet",
-    "reason": "RSS (55 items, 21:42 UTC Nov 18): all match results & analysis (Nations League matches finalized Nov 15–17; Ingvild Flugstad Østberg retirement (personnel); Sola to NM handball final (result); Chelsea v PSG Women's Champions League live coverage; Total Chess ongoing (chess matches); Primož Roglič team announcement; Pochettino/Ryerson/various player analysis—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (14 gaps, 1 anomaly): entity gaps from chess (Firouzja/Giri/Caruana/Wesley So) imminent=false, Champions League imminent=true but live coverage not new announcement; tracked-claims all far-future (Casper Ruud 2027-01-18, Elkjøp-ligaen 2026-12-20, NM-sluttspillet 2026-12-28). cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 18 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-17T22:50:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (18 items, 22:46 UTC Nov 17): all match results & analysis (Nations League: Portugal/Wales, England/Spain finalized; WSL Chelsea finalized; contract extensions Declan Rice/Arsenal, Jürriën Timber; World Cup qualifying squad announcements; transfer speculation Pochettino USMNT/Man Utd, Frank Crystal Palace, Rooney memoir; Giggs podcast—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (3 gaps, 1 anomaly): all imminent=false (Casper Ruud 2027-01-18, Elkjøp-ligaen 2026-12-20, NM-sluttspillet 2026-12-28). cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 17 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-17T14:06:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (40 items, 14:05 UTC Nov 17): all past match results & analysis (Nations League: Denmark/Portugal, Norway/Wales finalized; WSL Chelsea/Man City women finalized; NWSL venue logistics; World Cup qualifying play-off squad announcements—Goodwin/Cox to England; manager hirings Pochettino/Frank—personnel changes, no schedule impact). Injury news: Klæbo thumb injury, withdraws from Beitostølen (skiing)—no skiing events on board, so no tracked event affected. No schedule/time/venue changes to tracked upcoming events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements. Coverage gaps (7 gaps, 1 anomaly): all imminent=false (Kristoffer Ventura/Wesley So/Nasjonsligaen far-future, Casper Ruud 2027-01-18, Elkjøp-ligaen/NM-sluttspillet Dec 2026). Entity gaps all imminent=false. cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 17 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-16T23:30:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (13 items, 23:11 UTC Nov 16): all past match results & analysis (Nations League: Switzerland/Scotland, England/Spain finalized Nov 15–16; WSL Chelsea analysis; Ronaldinho 46-yr Series C debut; Ireland Nations League analysis; NWSL venue/stadium logistics). Manager hirings (Pochettino/USMNT→Man Utd, Frank/Crystal Palace—personnel changes, no schedule impact). No schedule/time/venue changes to tracked upcoming events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements. Coverage gaps (5 gaps, 1 anomaly): all imminent=false (Casper Ruud far-future 2027-01-18, Elkjøp/NM handball far-future Dec, Spirit/Heroic from past coverage). Entity gaps imminent=false. cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 16 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-16T13:20:56Z",
-    "verdict": "quiet",
-    "reason": "RSS (55 items, 13:20 UTC Nov 16): all match results & analysis (England/Spain Nations League finalized, WSL Chelsea/Arsenal, cycling crash, Ronaldinho 46-yr comeback at Ravenna, biathlon team selection for IBU Cup, winter sports results, chess Carlsen Budapest, golf Austin Championship). Schedule note: Austin Championship (golf, inaugural new tournament, imminent=false) rain-rescheduled Sunday→Monday—not a tracked event we already list. Winter sports team selection (Hedegart to IBU Cup) is organizational/squad news, not new imminent event announcement. No schedule/time/venue changes to tracked upcoming events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements. Coverage gaps (10 gaps, 1 anomaly): Casper Ruud (tennis, tracked, claimedDate 2027-01-18, far-future imminent=false), Elkjøp-ligaen (claimedDate 2026-12-20), NM-sluttspillet (claimedDate 2026-12-28)—all far-future, already tracked Nov 14+. Entity gaps (Rooth/Kolstad/Spirit/Heroic/Nasjonsligaen—all imminent=false from past coverage). Vinteridrett sport gap imminent=true but organizational/squad selection, not concrete event. cycling.json empty (low severity, pre-existing). Escalation cap today (Nov 16 UTC): 0/2 before this run. No NEW concrete schedule/time/venue/streaming/broadcaster signal.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-15T20:15:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (13 items, 20:14 UTC Nov 15): all match results & live coverage (Spain v England Nations League live 7:45 PM GMT, Arsenal-Lionesses WSL draw, Andy Robertson milestone, Terry Butcher opinion, AFC Wimbledon investment story—all past results or opinion pieces). No schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements. Coverage gaps (6 gaps, 1 anomaly): Casper Ruud (tennis, tracked, imminent claimedDate 2026-11-15) already escalated Nov 14 18:40 UTC—research agent notified. OBOS-ligaen/Elkjøp-ligaen/NM-sluttspillet (all far-future Dec 2027, imminent=false). Entity gaps Spirit/Wimbledon (imminent=false, from past match coverage). cycling.json empty (low severity, pre-existing). Escalation cap today (Nov 15 UTC): 0/2 before this run. No NEW concrete schedule/time/venue/streaming/broadcaster signal.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-15T19:15:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (13 items, 19:14 UTC Nov 15): match results & live coverage (Spain v England Nations League live 7:45 PM GMT, Arsenal-Lionesses WSL draw, Andy Robertson/Scotland milestone, Terry Butcher opinion, AFC Wimbledon investment story—all past results or opinion pieces). No schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements. Coverage gaps (6 gaps, 1 anomaly): Casper Ruud (tennis, tracked, imminent claimedDate 2026-11-15) already escalated Nov 14 18:40 UTC—research agent notified. OBOS-ligaen/Elkjøp-ligaen/NM-sluttspillet (all far-future December 2027, imminent=false). Entity gaps Spirit/Wimbledon (imminent=false, from past match coverage). cycling.json empty (low severity, pre-existing). Escalation cap today (Nov 15 UTC): 0/2 before this run. No NEW concrete schedule/time/venue/streaming/broadcaster signal.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-15T12:28:37.124Z",
-    "verdict": "quiet",
-    "reason": "RSS (11 items, 12:28 UTC Nov 15): all football results & analysis from Nov 14 matches (Nations League Denmark 4-1 Portugal, Norway beat Wales, NWSL final Spirit beat Utah, Declan Rice/England, Spain racism, Man Utd hiring, Ronaldo tribute, Chelsea women WSL, Brazil/Japan/Argentina friendlies). No schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements. Coverage gaps (6 gaps, 1 anomaly): Casper Ruud (tennis, tracked, imminent claimedDate 2026-11-15) already escalated yesterday Nov 14 18:40 UTC—research agent notified. OBOS-ligaen/Elkjøp-ligaen/NM-sluttspillet (all far-future July/August/December 2027, imminent=false). Entity gaps Spirit/Wimbledon (imminent=false, from past match coverage). cycling.json empty (low severity, pre-existing). Escalation cap today (Nov 15 UTC): 0/2 before this run. No NEW concrete schedule/time/venue/streaming/broadcaster signal.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-14T21:57:22.394Z",
-    "verdict": "quiet",
-    "reason": "RSS (55 items, 21:56 UTC Nov 14): match results & live coverage (Norway v Wales Nations League finalized, Denmark v Portugal Nations League, NWSL final—Washington Spirit beat Utah, chess Magnus Carlsen at London Chess Classic, skiing/cycling/speed skating results, transfer gossip and analysis). No schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements. Coverage gaps (8 gaps, 1 anomaly): Casper Ruud (tennis, tracked, imminent=today) already escalated 18:40 UTC today—research agent notified. All other gaps imminent=false (entity gaps from live match coverage or far-future July/August 2027 tracked-claims). cycling.json empty (low severity, pre-existing). Escalation cap today (Nov 14 UTC): 2/2 (Carlsen at 01:02, Casper Ruud at 18:40)—cap reached. No NEW concrete schedule/time/venue/streaming/broadcaster signal beyond what's already been escalated.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-14T18:40:00.000Z",
-    "verdict": "escalate",
-    "reason": "Coverage gaps (Nov 14 18:40 UTC): IMMINENT TRACKED-CLAIM SIGNAL — Casper Ruud (tracked athlete, tennis): claimedDate 2026-11-14 (TODAY), imminent=true, tracked interest claiming board coverage but ZERO matching event on board. Tracked + imminent + missing = escalation-worthy. RSS (28 items, 17:38 UTC Nov 14): all match results & gossip (Norway v Wales Nations League ongoing, ski results, speed skating results, transfer chatter—no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements, no 100 Thieves/rain CS2 match hints). Escalation cap today (Nov 14 UTC) before this run: 1/2 (Carlsen at 01:02).",
-    "signals": [
-      "Casper Ruud (tennis): tracked-claim gap, imminent 2026-11-14 (today), no board event"
-    ]
-  },
-  {
-    "runAt": "2026-11-14T01:02:41.821Z",
-    "verdict": "escalate",
-    "reason": "Total Chess tournament (Budapest) ongoing w/ Magnus Carlsen: TWO headlines today (17:13, 19:30 UTC Nov 13) about Carlsen in tournament trouble. Tracked entity, imminent (matches happening now), concrete upcoming event missing from board. Escalation cap today (Nov 14 UTC): 0/2.",
-    "signals": [
-      "Magnus Carlsen / Total Chess (Budapest): ongoing tournament matches, tracked entity, in news, board missing events"
-    ]
-  },
-  {
-    "runAt": "2026-11-11T12:25:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (45 items, 12:24 UTC Nov 11): all personnel/squad changes (Tangvik Rosenborg interest, Strand Larsen forfall, Botheim replacement—transfer/injury gossip, no schedule/time changes), training news (Haaland/Ødegaard prep, Ullevaal snow/weather), transfer speculation (Pochettino USMNT/Manchester United—no schedule impact), match results (Inter v Manchester City women, Esbjerg handball finalized—past results, no schedule changes), organizational (Bodø/Glimt logo dispute, Carlsen chess tournament result). No schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements. Coverage gaps (10 gaps, 1 anomaly): all entity gaps imminent=false (Bodø/Glimt, Rosenborg, Man City from past coverage), all tracked-claims far-future July/August 2027 (imminent=false), cycling.json empty (low severity, pre-existing). High-severity contract-breaches (Eliteserien & PL imminent=true) pre-existing, already escalated Nov 9 13:36 UTC—research agent active. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 11 UTC): 0/2.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-09T23:17:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (30 items, 23:16 UTC Nov 9): match results & gossip (Carrick sacking, player management, injuries without schedule impact, O'Neill Nations League—all past news, no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements). NRK: Spitsov FIS clearance (organizational), Klinec retirement (personnel), stadium safety (organizational), Moesgaard tirade (existing event). NWSL: Spirit/Gotham venue logistics finalized (no NEW changes). No schedule/time/venue changes to existing tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements. Coverage gaps (12 gaps, 2 anomalies): Contract-breaches (Eliteserien & PL imminent=true, high-severity) already escalated 13:36 UTC today—research agent active. Entity gaps (Man City, Arsenal, Spirit, PL, Eliteserien, La Liga, Serie A—all imminent=false). Tracked-claims (all leagues far-future July/August 2027). Anomalies (esports/cycling empty—pre-existing, low severity). No NEW concrete schedule/time/venue/streaming/broadcaster signal since 13:36 escalation. Escalation cap today (Nov 9 UTC): 1/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-09T13:36:03Z",
-    "verdict": "escalate",
-    "reason": "Coverage gaps (Nov 9 13:36 UTC): TWO HIGH-SEVERITY contract-breaches detected, both imminent=true. (1) Eliteserien: 1 of ≥2 expected events within 14 days (in season, wholesale coverage promised) — board is missing ≥1 Eliteserien event. (2) Premier League: 0 of ≥6 expected events within 14 days (in season, wholesale coverage promised) — board is SEVERELY SHORT on PL events. Both marked imminent=true + high severity + in-season = broken coverage contracts. Research agent must fill these gaps urgently. RSS (32 items, 13:35 UTC Nov 9): all past results, personnel news, tribune safety (no schedule changes); no broadcaster announcements, no CS2 hints, no concrete imminent event updates beyond the contract breaches already detected. Escalation cap today (Nov 9 UTC): 0/2 before this run.",
-    "signals": [
-      "contract-breach-eliteserien-imminent: 1 of ≥2 expected events within 14 days",
-      "contract-breach-premier-league-imminent: 0 of ≥6 expected events within 14 days"
-    ]
-  },
-  {
-    "runAt": "2026-11-07T17:51:01Z",
-    "verdict": "quiet",
-    "reason": "RSS (47 items, 17:23 UTC Nov 7): all completed match results & analysis (Arsenal/Hull, Fulham/Newcastle, Nottingham/City, Leeds/Tottenham, WSL—no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements). Personnel/gossip (no schedule impact). No schedule/time/venue changes to existing tracked events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements. Coverage gaps (0 entity gaps, 1 low-severity anomaly): cycling.json empty (known, pre-existing). Vålerenga reschedule already escalated 00:18 UTC today (Nov 11 19:00 confirmed). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 7 UTC): 1/2 (one escalation at 00:18).",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-07T00:18:18Z",
-    "verdict": "escalate",
-    "reason": "RSS (55 items, 00:00 UTC Nov 7): SCHEDULE CHANGE SIGNAL — Vålerenga vs Kristiansund (Eliteserien, football, tracked Norwegian event) reschedule: originally Saturday Nov 9 16:00 → Monday Nov 11 19:00 (2-hour delay + day shift) due to 12-player sickness outbreak at Vålerenga. This is a concrete schedule/time change to an existing tracked event, affecting broadcast/streaming plans. Research agent should verify current board state and update if needed. No broadcaster announcement or other signals detected. Escalation cap today (Nov 7 UTC): 0/2 before this run.",
-    "signals": [
-      "Vålerenga vs Kristiansund (Eliteserien, Nov 9 16:00 → Nov 11 19:00): schedule/time change due to sickness"
-    ]
-  },
-  {
-    "runAt": "2026-11-06T01:47:51.155Z",
-    "verdict": "quiet",
-    "reason": "RSS (55 items, 01:20 UTC Nov 6): past match results & gossip (Botheim TMOTW Champions League, Europa League roundup, Lillestrøm Europe loss, Brann Europe draw—all finalized, no schedule/time/venue changes to upcoming tracked events). Norway hockey result (2-1 France), tennis/cycling coverage, handball news—all past results/coverage, no schedule changes. LIV Golf wind-down (organizational), Jesús de Miguel death & Spanish football pause (imminent organizational, no concrete upcoming reschedule announced yet). No schedule/time/venue changes to existing tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements. Coverage gaps (5 gaps, 1 anomaly): Mesterligaen/Europa League/Europaligaen (imminent=false, entity gaps from past match coverage), Giro/Vuelta (imminent=false, 2027 far-future speculation), cycling.json empty (low severity, known). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 6 UTC): 0/2.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-18T13:40:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (28 items, 13:39 UTC Nov 18): all match results & analysis (Nations League matches finalized Nov 17; Bayern comeback news; Zuccarello hockey goal; Carlsen chess refusal; transfer news JJ Gabriel; Infantino/Diallo FIFA candidacy—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (5 gaps, 1 anomaly): Lyn/Nasjonsligaen entity gaps already on board; Casper Ruud/Elkjøp/NM-sluttspillet all imminent=false, far-future (2027-01-18, 2026-12-20, 2026-12-28). cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 18 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-19T14:06:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (55 items, 14:06 UTC Nov 19): all match results & analysis (Nations League finalized Nov 15–17; Pozzovivo Giro announcement (future, May 2027); Tour Colombia 2027 (future announcement); Wales Women World Cup play-off squad (next month, not imminent); Kristine Stavås Skistad at Beitostølen (skiing season opener, organizational); injuries Klæbo/Jenssen/Slind—all past results, personnel changes, squad/organizational news; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (8 gaps, 1 anomaly): entity gaps (Spirit/Nasjonsligaen/F1/Giro—all imminent=false, old coverage), tracked-claims (Casper Ruud 2027-01-18, Elkjøp/NM handball Dec 2026, all imminent=false). cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 19 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-19T15:06:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (55 items, 15:06 UTC Nov 19): same signals as 14:06 run—all match results & analysis (Nations League finalized Nov 15–17; Pozzovivo/Giro/Tour Colombia future announcements; Wales WWC squad (next month, personnel change, not schedule change); Beitostølen skiing opener; injuries/withdrawals (Jenssen sick, Skistad/Slind news)—all past results, personnel changes, squad/organizational news; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (8 gaps, 1 anomaly): entity gaps/tracked-claims all imminent=false (Casper Ruud Jan 2027, handball Dec 2026, F1/Giro old coverage). cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 19 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-20T13:50:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (37 items, 13:48 UTC Nov 20): all match results & analysis (Nations League finalized Nov 15–17; Arsenal-Lyon past, Barcelona-Servette past; Beitostølen ski season opener results happening today; speed skating Obihiro result; chess Carlsen drama; transfer/contract news—all past results, personnel changes, organizational news; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (7 gaps, 1 anomaly): Nations League imminent=true likely refers to weekend matches already tracked; entity gaps imminent=false (Uno-X, Mesterligaen, Bislett old); tracked-claims all imminent=false far-future (Casper Ruud 2027-01-18, Elkjøp/NM handball Dec 2026). cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 20 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-20T21:40:32Z",
-    "verdict": "escalate",
-    "reason": "Coverage gaps (Nov 20 21:40 UTC): IMMINENT TRACKED-CLAIM SIGNAL — Magnus Carlsen (tracked athlete, chess): claimedDate 2026-11-21 (TOMORROW), imminent=true, tracked interest claiming board coverage but ZERO matching event on board. Tracked + imminent + missing = escalation-worthy. RSS (13 items, 21:40 UTC Nov 20): Premier League previews, NWSL final ticket pricing, Dele Alli training news, football lineups—all past results/opinion/personnel, no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints. Escalation cap today (Nov 20 UTC) before this run: 0/2.",
-    "signals": [
-      "Magnus Carlsen (chess): tracked-claim gap, imminent 2026-11-21 (tomorrow), no board event"
-    ]
-  },
-  {
-    "runAt": "2026-11-21T13:41:55.077Z",
-    "verdict": "quiet",
-    "reason": "RSS (55 items, 13:13 UTC Nov 21): all match results & analysis (Manchester City v Fulham live, Nations League finalized Nov 15–17, F1 Las Vegas qualifying results, Beitostølen skiing opener results, speed skating Obihiro results, chess Carlsen drama, transfer/contract news, various opinion pieces—all past results, personnel changes, organizational news; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (13 gaps, 1 anomaly): Magnus Carlsen tracked-claim (claimedDate 2026-11-21 today, imminent=true) ALREADY ESCALATED Nov 20 21:40 UTC—research agent notified. Other tracked-claims far-future (Casper Ruud 2027-01-18, Elkjøp-ligaen 2026-12-20, NM-sluttspillet 2026-12-28). Entity gaps all imminent=false (old coverage, future tournaments). cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal since yesterday's escalation. Escalation cap today (Nov 21 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-23T15:40:32Z",
-    "verdict": "escalate",
-    "reason": "Coverage gaps (Nov 23 15:40 UTC): HIGH-SEVERITY CONTRACT-BREACH SIGNAL — ATP/WTA Tour (tracked wholesale sport, in season): 0 of ≥1 expected events within 14 days (dekningskontrakt brutt). Imminent=true + high severity + in-season = broken coverage contract. Research agent must fill this gap urgently. RSS (35 items, 15:39 UTC Nov 23): all past match results & analysis (Nations League finalized Nov 15–17, Raya shoulder not serious, UK/Women's WWC hosts 2031/2035 long-term announcements, Ruka squad selection organizational, Barcelona Lamine Yamal injury one-match out, ATP Alcaraz finals past result, Lillestrøm/Liverpool/Hull past results—all past results, personnel changes, long-term announcements; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). No NEW imminent concrete event signal beyond the contract breach. Escalation cap today (Nov 23 UTC): 0/2 before this run.",
-    "signals": [
-      "ATP/WTA Tour (tennis): contract-breach imminent, 0 of ≥1 expected events within 14 days (in season, wholesale coverage promised)"
-    ]
-  },
-  {
-    "runAt": "2026-11-21T20:21:28Z",
-    "verdict": "escalate",
-    "reason": "Coverage gaps (Nov 21 20:21 UTC): HIGH-SEVERITY CONTRACT-BREACH — Premier League (football, wholesale-covered competition in season): 4 of ≥6 expected events within 14 days missing from board. This is a coverage-contract breach (WP-243 high severity, imminent=true). Board is significantly SHORT on Premier League events. Research agent must fill these gaps urgently. RSS (24 items, 20:21 UTC Nov 21): all match results & analysis (Arsenal/Newcastle, City/Fulham, Chelsea/Leeds, Bournemouth/Forest, Aston Villa/Sunderland, Coventry/Crystal Palace, Tottenham/Ipswich, Liverpool/Chelsea WSL finalized Nov 21; Harry Kane injury out months; transfer/personnel news—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements, no 100 Thieves/rain CS2 match hints). No OTHER escalation-worthy signals detected. Escalation cap today (Nov 21 UTC): 0/2 before this run.",
-    "signals": [
-      "contract-breach-premier-league-imminent: 4 of ≥6 expected events within 14 days (in season, wholesale coverage promised)"
-    ]
-  },
-  {
-    "runAt": "2026-11-22T00:00:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (24 items, Nov 21 20:21 UTC—using yesterday's data): all match results & analysis (Arsenal/Newcastle, City/Fulham, Chelsea/Leeds, Bournemouth/Forest, Aston Villa/Sunderland, Coventry/Crystal Palace, Tottenham/Ipswich, Liverpool/Chelsea WSL finalized Nov 21; Harry Kane ankle injury—out months; personnel/transfer news—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (from Nov 21 20:22 UTC, stale): Premier League contract breach (HIGH, imminent) ALREADY ESCALATED Nov 21 20:21 UTC—1 hour before gap detection, research agent active. Magnus Carlsen gap stale (claimedDate Nov 21 past, generated yesterday). Other entity gaps imminent=false. cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal detected. Escalation cap today (Nov 22 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-22T13:03:35Z",
-    "verdict": "escalate",
-    "reason": "Coverage gaps (Nov 22 13:03 UTC): IMMINENT TRACKED-CLAIM SIGNAL — Magnus Carlsen (tracked athlete, chess): claimedDate 2026-11-24 (Sunday, 2 days from now), imminent=true, tracked interest claiming board coverage but ZERO matching event on board. Tracked + imminent + missing = escalation-worthy. RSS (55 items, 13:03 UTC Nov 22): all past match results & analysis (Chelsea v Tottenham/Birmingham v Manchester United WSL live, ski racing results, speed skating Obihiro results, golf (rain delay RSM Classic), chess Carlsen drama (ongoing, not new event), handball, cycling, football news/analysis, transfer speculation—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). No OTHER escalation-worthy signals detected. Escalation cap today (Nov 22 UTC) before this run: 0/2.",
-    "signals": [
-      "Magnus Carlsen (chess): tracked-claim gap, imminent 2026-11-24 (Sunday, 2 days), no board event"
-    ]
-  },
-  {
-    "runAt": "2026-11-22T16:45:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (55 items, 16:45 UTC Nov 22): no NEW signals since 13:03 run. All items remain past match results, analysis, personnel changes, opinion pieces—no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming tracked events, no 100 Thieves/rain CS2 match hints. Golf RSM Classic rain delay (Nov 21) already observed, not a new announcement. Coverage gaps (stale since 13:06 UTC): Magnus Carlsen imminent gap already escalated 13:03; other gaps (Casper Ruud Jan 2027, handball tournaments Dec 2026) all far-future imminent=false. esports.json stale-retained (14 runs, 3 days) is a known mechanical issue, not new discovery. cycling.json empty (pre-existing low severity). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 22 UTC): 1/2 (Carlsen already escalated at 13:03), no additional escalation warranted.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-23T13:00:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (35 items, 20:34 UTC Nov 22): all past match results & analysis (Liverpool/Man Utd, Barcelona/Villarreal, Hull/Brighton, football/cricket/skiing results finalized Nov 22; Harry Kane injury—out months; Bruno Fernandes contract negotiations; Pochettino/Man Utd drama—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (Nov 22 20:34 UTC): Magnus Carlsen imminent gap (claimedDate Nov 24) RESOLVED—chess events now on board (Carlsen matches visible in events.json post-Nov-22-13:03-escalation). Premier League contract breach already escalated Nov 21 20:21 UTC—no NEW signals to re-escalate. esports.json stale-retained (15 runs, 3 days) pre-existing mechanical issue, not new discovery. cycling.json empty (pre-existing low severity). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 23 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-24T03:02:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (33 items, 02:44 UTC Nov 24): all match results & analysis (Brentford-Everton finalized Nov 23, Nations League Nov 15–17 finalized, Kristoffer Ventura PGA 2027 qualifying for future—no imminent impact, Ponsiluoma misses Ruka due to personal reasons—no schedule change, Hjelmeset selected for Ruka squad—organizational/squad news, not event schedule change). No schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints. Coverage gaps (10 gaps, 2 anomalies): Magnus Carlsen imminent=true claimedDate 2026-11-24 (stale from Nov 14 Total Chess escalation, no NEW Carlsen event in RSS), FIS langrenn imminent=true claimedDate 2026-11-24 (Ruka squad selected but no schedule change—event Nov 27-29 already tracked), Alpine/Langrenn gaps have no NEW news signal, esports stale-retained 20 runs/4 days (pre-existing anomaly, no NEW 100 Thieves/rain mention). Escalation cap today (Nov 24 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-24T15:31:16Z",
-    "verdict": "quiet",
-    "reason": "RSS (34 items, 15:30 UTC Nov 24): all past match results & analysis (Senegal AFCON appeal resolved past, Freddie Potts Brugge interview (personnel/opinion), Bodø/Glimt ice removal (operational news, no reschedule announced), Kvandal race withdrawal (organizational), Ventura PGA 2027 (future, no imminent impact), Carlsen vs Uzbek player article (chess coverage, no concrete imminent event announcement)—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (11 gaps, 2 anomalies): Magnus Carlsen imminent=true claimedDate 2026-11-24 (REPEAT from Nov 20 21:40/Nov 22 13:03 escalations, already notified research agent, no NEW RSS announcement to re-escalate), Alpine/Langrenn/Cross-country imminent=true gaps are pre-existing tracked-claims without NEW concrete event announcements in RSS. esports stale-retained 22 runs/5 days (pre-existing anomaly, coverage-critic runs weekly, no NEW discovery). cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 24 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-25T00:35:00Z",
-    "verdict": "escalate",
-    "reason": "Coverage gaps (Nov 25 00:35 UTC): THREE IMMINENT TRACKED-CLAIM SIGNALS — multiple winter sports season openers/key events missing from board. (1) FIS Alpine Ski World Cup 2026/27: tracked wholesale sport, claimedDate 2026-11-26 (TOMORROW), imminent=true, board lacks next scheduled Alpine event (Gurgl Nov 21-22 past; next venue unknown to board). (2) FIS verdenscup langrenn 2026/27: tracked wholesale sport, claimedDate 2026-11-29 (Sunday, 4 days), imminent=true, Ruka opening event missing (Finnish ski federation confirmed Russians cleared for Ruka opening this weekend per RSS item at 18:40 UTC Nov 24). (3) FIS verdenscup hopp 2026/27: tracked wholesale sport, claimedDate 2026-11-29 (Sunday, 4 days), imminent=true, board lacks next ski jumping event after Lillehammer Nov 20-22. All three are IMMINENT (claimedDate ≤ 4 days) + TRACKED (covered sports) + MISSING (no matching board events) = high-priority escalation. RSS (30 items, 00:19 UTC Nov 25): confirms Ruka opening is happening (Finnish ski federation clearance; crew/organizational). No broadcaster announcements or other signals, no 100 Thieves/rain CS2 hints. Escalation cap today (Nov 25 UTC): 0/2 before this run.",
-    "signals": [
-      "FIS Alpine Ski World Cup (claimedDate 2026-11-26 tomorrow): imminent, tracked, missing board event",
-      "FIS verdenscup langrenn / Ruka opening (claimedDate 2026-11-29): imminent, tracked, missing board event, confirmed in news",
-      "FIS verdenscup hopp (claimedDate 2026-11-29): imminent, tracked, missing board event"
-    ]
-  },
-  {
-    "runAt": "2026-11-25T15:17:32Z",
-    "verdict": "quiet",
-    "reason": "RSS (55 items, 15:16–15:17 UTC Nov 25): all past match results & analysis (Nations League finalized Nov 15–17, Champions League matches finalized Nov 24, trainer gossip Freyr/Swansea interest, RBK personnel news—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (11 gaps, 3 anomalies): Alpine World Cup (claimedDate 2026-11-26 tomorrow, imminent=true) ALREADY ESCALATED Nov 25 00:35 UTC—research agent notified. Cross-country/Ski-jumping (claimedDate 2026-11-29, imminent=true) ALREADY ESCALATED Nov 25 00:35 UTC—research agent notified. World Chess Championship gap already resolved (chess events on board as of Nov 22-23 escalations). Other entity gaps (RBK, Mesterligaen) imminent=false. esports stale-retained (25 runs, 6 days), chess.json empty, cycling.json empty—all pre-existing anomalies, no NEW discovery. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 25 UTC): 1/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-26T00:39:44.133Z",
-    "verdict": "quiet",
-    "reason": "RSS (37 items, 23:58 UTC Nov 25): all past match results & analysis (Champions League Lille 2-1 Bayern, Liverpool 3-0 Brugge, various finalized matches, U21 Euro seeding, biathlon/skiing/chess reports—all past results, personnel changes, organizational news; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (12 gaps, 3 anomalies): winter sports imminent gaps (Alpine Nov 26, Langrenn/Hopp Nov 29) already escalated Nov 25 00:35 UTC—research agent notified. esports stale-retained 26 runs/6 days (pre-existing fetcher health anomaly, coverage-critic triages weekly). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 26 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-26T15:45:51.182Z",
-    "verdict": "quiet",
-    "reason": "RSS (35 items, 14:42 UTC Nov 26): all past match results, personnel updates, transfer gossip—no schedule/time/venue changes or broadcaster announcements for tracked upcoming events. Coverage gaps: winter sports gaps (Alpine Nov 26, Cross-country/Ski jumping Nov 29) are intentional deferrals waiting for official start-time publication (research-log Nov 17 documents hard deadline ~Nov 24–26; today in expected window but no new announcement in RSS). Esports anomaly (HIGH stale-retained 28 runs, 7 days) is known issue tracked, but escalation gate itself broken (issue #430). No new escalation-worthy signal. Escalation cap today (Nov 26 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-27T00:35:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (11 items, 23:28 UTC Nov 26): all past match results & analysis (Champions League/Europa League reviews from Nov 25–26 matches, manager hirings, legal claims). Zero schedule/time/venue changes to upcoming tracked events, zero broadcaster announcements affecting upcoming events, zero 100 Thieves/rain CS2 match hints. Coverage gaps: winter sports imminent gaps (Alpine Gurgl Nov 21-22 [now past], Cross-country Ruka Nov 27-29, Ski jumping Nov 29) already escalated Nov 25 00:35 UTC—research agent notified, waiting for official start-time publications. Esports anomaly (HIGH stale-retained 29 runs, 7 days) is pre-existing mechanical issue, coverage-critic territory. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 27 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-27T14:40:10Z",
-    "verdict": "quiet",
-    "reason": "RSS (55 items, 14:40 UTC Nov 27): all past match results & analysis (Ruka cross-country race results Klæbo/Lowstrom Nov 27, Haaland Man City coverage, Manchester United contract extensions, Marseille-Levski violence aftermath, Ronny Deila job news, cycling gear reviews—all past results, personnel/transfer news, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (15 gaps, 3 anomalies): winter sports imminent gaps (Alpine Gurgl Nov 21-22 [now past], Cross-country Ruka Nov 27-29 [race happening now], Ski jumping Nov 29) already escalated Nov 25 00:35 UTC—research agent notified. Ruka race results confirm event is live but board already has events queued from Nov 25 escalation. Esports anomaly (HIGH stale-retained 31 runs, 8 days) pre-existing fetcher health issue, coverage-critic territory. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 27 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-11-27T23:15:00Z",
-    "verdict": "escalate",
-    "reason": "Coverage anomalies (Nov 27 23:15 UTC): HIGH-SEVERITY FETCHER BREAKDOWN — esports.json stale-retained for 32 consecutive runs (8 days). The fetcher is producing nothing; retainLastGood is re-serving the last good copy from Nov 19. This is a critical issue because esports.js covers 100 Thieves / rain CS2 matches (tracked entity, low-volume late-announced events easily missed). The fetcher health issue must be investigated — either fix the data source or document why it stopped producing. RSS (55 items, 14:40 UTC Nov 27): no NEW 100 Thieves/rain mentions, all past results & personnel news; no OTHER escalation-worthy signals detected beyond the fetcher breakdown. Escalation cap today (Nov 27 UTC) before this run: 0/2.",
-    "signals": [
-      "esports.json fetcher stale-retained 32 runs (8 days), HIGH severity: 100 Thieves/rain CS2 coverage at risk"
-    ]
-  },
-  {
-    "runAt": "2026-11-30T16:33:20Z",
-    "verdict": "quiet",
-    "reason": "RSS (52 items, 16:32 UTC Nov 30): all past match results & analysis (Arsenal-Manchester City draw Nov 28-29, Ligue 1, Serie A, Bundesliga, WSL, various opinion pieces—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (10 gaps, 3 anomalies): cross-country world cup imminent gap (claimedDate 2026-12-03, imminent=true) already escalated Nov 28 14:30 UTC—research agent notified. esports.json stale-retained 41 consecutive runs / 11 days (also escalated Nov 27 23:15 UTC). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 30 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-02T05:30:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (55 items, 05:22 UTC Dec 2): all past match results & analysis (Kyra Cooney-Cross Matildas, Bullish Wilkinson Wales Women, Arteta Arsenal/referees, Coventry-Ipswich match report, Scotland-Sweden Women 0-2, Norway beats Wales—all finalized matches from Nov 30–Dec 1, personnel updates, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (17 gaps, 3 anomalies): Alpine/Biathlon/Cross-country contract-breaches (HIGH imminent) already escalated Nov 25–28 UTC—research agent notified; persisting gaps indicate work in progress. esports.json stale-retained 44 runs / 12 days (escalated Nov 27 23:15 UTC). Tracked claims (Casper Ruud Jan 2027, World Chess Championship Dec 11, Magnus Carlsen June 2027, handball/ski events all future) are far-dated or already escalated. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 2 UTC): 0/2.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-03T06:09:46.514Z",
-    "verdict": "quiet",
-    "reason": "RSS (17 items, 06:09 UTC Dec 3): all past football match results & analysis (MLS playoffs roundup, European football Dec 2–3—Arsenal/Brentford draw, Barcelona/Atlético win, Newcastle/Man Utd result, Liverpool/Sunderland win, Man City/Leeds win, Chelsea/Palace comeback—all finalized past results, no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (12 gaps, 3 anomalies): Alpine/Biathlon/Cross-country contract-breaches (HIGH imminent) already escalated Nov 25–28 UTC—research agent notified; persisting gaps indicate work in progress, not new discovery. esports.json stale-retained 46 runs / 13 days (escalated Nov 27 23:15 UTC). Cycling/chess empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 3 UTC): 0/2.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-04T06:53:54.546Z",
-    "verdict": "quiet",
-    "reason": "RSS (8 items, 06:44 UTC Dec 4): all Guardian football analysis & results (Arsenal/Man City, Tottenham/Fulham, Manchester United analysis, transfer speculation, MLS opinion—all past match results and personnel changes; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements). Coverage gaps (12 gaps, 3 anomalies): High-severity contract-breaches (Alpine/Biathlon/Cross-country world cups, imminent=true) already escalated Nov 25 00:35 UTC & Nov 28 14:30 UTC—research agent notified. esports.json stale-retained 44+ consecutive runs (pre-escalated Nov 27 23:15 UTC). Anomalies chess/esports/cycling empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 4 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-04T15:40:00Z",
-    "verdict": "quiet",
-    "reason": "RSS (27 items, 15:39 UTC Dec 4): winter sports results (Granåsen cross-country races Nov 27–29 results live today—Klæbo/Lowstrom Nov 27, Nyenget 10km, Hedegart skishooting return, Ida Marie Hagen ski jumping win, biathlon sprint Vittozzi/Hjelmeset Kirkeeide close), Beaver Creek downhill cancelled (weather Nov 3)—all past results, live coverage happening now, personnel updates, training/organizational news; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (14 gaps, 3 anomalies, 15:39 UTC): High-severity contract-breaches (Alpine/Biathlon/Cross-country world cups, imminent=true) remain unfilled but already escalated Nov 25 00:35 UTC & Nov 28 14:30 UTC—research agent notified, same situation as 06:53 UTC this morning. No NEW escalation-worthy signal. Escalation cap today (Dec 4 UTC): 0/2 before this run.",
+    "reason": "RSS (55 items, 13:59 UTC Dec 5): live Premier League matches Chelsea v Liverpool / Man Utd v Coventry (man utd fans blocking team departure—operational/protest issue, NOT a schedule/time/venue change; match still at scheduled time 15:00 UTC), cross-country sprint results (Klæbo lost to Heggen—past results), ski jumping results (Midtskogen won), biathlon results (Hochfilzen, Karoline Knotten), F1 Abu Dhabi practice (on schedule), cycling transfers (Kuss/Gelders—personnel, no events)—all past results, operational news, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements. Coverage gaps (3 tracked-claims, 1 anomaly): Casper Ruud (tennis, Dec 20), Elkjøp-ligaen (handball, Dec 20), NM-sluttspillet (handball, Dec 28)—all far-future imminent=false. Cycling empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 5 UTC): 0/2 before this run.",
     "signals": []
   },
   {
@@ -357,160 +93,113 @@
     ]
   },
   {
-    "runAt": "2026-12-05T14:00:18Z",
+    "runAt": "2026-12-04T15:40:00Z",
     "verdict": "quiet",
-    "reason": "RSS (55 items, 13:59 UTC Dec 5): live Premier League matches Chelsea v Liverpool / Man Utd v Coventry (man utd fans blocking team departure—operational/protest issue, NOT a schedule/time/venue change; match still at scheduled time 15:00 UTC), cross-country sprint results (Klæbo lost to Heggen—past results), ski jumping results (Midtskogen won), biathlon results (Hochfilzen, Karoline Knotten), F1 Abu Dhabi practice (on schedule), cycling transfers (Kuss/Gelders—personnel, no events)—all past results, operational news, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements. Coverage gaps (3 tracked-claims, 1 anomaly): Casper Ruud (tennis, Dec 20), Elkjøp-ligaen (handball, Dec 20), NM-sluttspillet (handball, Dec 28)—all far-future imminent=false. Cycling empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 5 UTC): 0/2 before this run.",
+    "reason": "RSS (27 items, 15:39 UTC Dec 4): winter sports results (Granåsen cross-country races Nov 27–29 results live today—Klæbo/Lowstrom Nov 27, Nyenget 10km, Hedegart skishooting return, Ida Marie Hagen ski jumping win, biathlon sprint Vittozzi/Hjelmeset Kirkeeide close), Beaver Creek downhill cancelled (weather Nov 3)—all past results, live coverage happening now, personnel updates, training/organizational news; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (14 gaps, 3 anomalies, 15:39 UTC): High-severity contract-breaches (Alpine/Biathlon/Cross-country world cups, imminent=true) remain unfilled but already escalated Nov 25 00:35 UTC & Nov 28 14:30 UTC—research agent notified, same situation as 06:53 UTC this morning. No NEW escalation-worthy signal. Escalation cap today (Dec 4 UTC): 0/2 before this run.",
     "signals": []
   },
   {
-    "runAt": "2026-12-06T14:40:56.241Z",
+    "runAt": "2026-12-04T06:53:54.546Z",
+    "verdict": "quiet",
+    "reason": "RSS (8 items, 06:44 UTC Dec 4): all Guardian football analysis & results (Arsenal/Man City, Tottenham/Fulham, Manchester United analysis, transfer speculation, MLS opinion—all past match results and personnel changes; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints, no tracked-athlete imminent event announcements). Coverage gaps (12 gaps, 3 anomalies): High-severity contract-breaches (Alpine/Biathlon/Cross-country world cups, imminent=true) already escalated Nov 25 00:35 UTC & Nov 28 14:30 UTC—research agent notified. esports.json stale-retained 44+ consecutive runs (pre-escalated Nov 27 23:15 UTC). Anomalies chess/esports/cycling empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 4 UTC): 0/2 before this run.",
+    "signals": []
+  },
+  {
+    "runAt": "2026-12-03T06:09:46.514Z",
+    "verdict": "quiet",
+    "reason": "RSS (17 items, 06:09 UTC Dec 3): all past football match results & analysis (MLS playoffs roundup, European football Dec 2–3—Arsenal/Brentford draw, Barcelona/Atlético win, Newcastle/Man Utd result, Liverpool/Sunderland win, Man City/Leeds win, Chelsea/Palace comeback—all finalized past results, no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (12 gaps, 3 anomalies): Alpine/Biathlon/Cross-country contract-breaches (HIGH imminent) already escalated Nov 25–28 UTC—research agent notified; persisting gaps indicate work in progress, not new discovery. esports.json stale-retained 46 runs / 13 days (escalated Nov 27 23:15 UTC). Cycling/chess empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 3 UTC): 0/2.",
+    "signals": []
+  },
+  {
+    "runAt": "2026-12-02T05:30:00Z",
+    "verdict": "quiet",
+    "reason": "RSS (55 items, 05:22 UTC Dec 2): all past match results & analysis (Kyra Cooney-Cross Matildas, Bullish Wilkinson Wales Women, Arteta Arsenal/referees, Coventry-Ipswich match report, Scotland-Sweden Women 0-2, Norway beats Wales—all finalized matches from Nov 30–Dec 1, personnel updates, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (17 gaps, 3 anomalies): Alpine/Biathlon/Cross-country contract-breaches (HIGH imminent) already escalated Nov 25–28 UTC—research agent notified; persisting gaps indicate work in progress. esports.json stale-retained 44 runs / 12 days (escalated Nov 27 23:15 UTC). Tracked claims (Casper Ruud Jan 2027, World Chess Championship Dec 11, Magnus Carlsen June 2027, handball/ski events all future) are far-dated or already escalated. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 2 UTC): 0/2.",
+    "signals": []
+  },
+  {
+    "runAt": "2026-11-30T16:33:20Z",
+    "verdict": "quiet",
+    "reason": "RSS (52 items, 16:32 UTC Nov 30): all past match results & analysis (Arsenal-Manchester City draw Nov 28-29, Ligue 1, Serie A, Bundesliga, WSL, various opinion pieces—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (10 gaps, 3 anomalies): cross-country world cup imminent gap (claimedDate 2026-12-03, imminent=true) already escalated Nov 28 14:30 UTC—research agent notified. esports.json stale-retained 41 consecutive runs / 11 days (also escalated Nov 27 23:15 UTC). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 30 UTC): 0/2 before this run.",
+    "signals": []
+  },
+  {
+    "runAt": "2026-11-27T23:15:00Z",
     "verdict": "escalate",
-    "reason": "F1 coverage contract-breach (imminent=true, high severity, in-season): board has 0 F1 events, contract promises ≥1 within 35 days. Magnus Carlsen (chess, tracked entity, imminent=today): claimed board coverage but zero event. RSS (39 items, 14:09 UTC Dec 6): all past results & analysis (Newcastle v Sunderland PL live, various finalized matches, transfer gossip, biathlon/skiing/cycling results, women's World Cup, injuries without schedule impact), no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints. Escalation cap Dec 6 UTC: 0/2 before this run.",
+    "reason": "Coverage anomalies (Nov 27 23:15 UTC): HIGH-SEVERITY FETCHER BREAKDOWN — esports.json stale-retained for 32 consecutive runs (8 days). The fetcher is producing nothing; retainLastGood is re-serving the last good copy from Nov 19. This is a critical issue because esports.js covers 100 Thieves / rain CS2 matches (tracked entity, low-volume late-announced events easily missed). The fetcher health issue must be investigated — either fix the data source or document why it stopped producing. RSS (55 items, 14:40 UTC Nov 27): no NEW 100 Thieves/rain mentions, all past results & personnel news; no OTHER escalation-worthy signals detected beyond the fetcher breakdown. Escalation cap today (Nov 27 UTC) before this run: 0/2.",
     "signals": [
-      "contract-breach-formula1-imminent: 0 of ≥1 expected events within 35 days (high severity, in-season)",
-      "Magnus Carlsen (chess): tracked-claim gap, imminent 2026-12-06 (today), no board event"
+      "esports.json fetcher stale-retained 32 runs (8 days), HIGH severity: 100 Thieves/rain CS2 coverage at risk"
     ]
   },
   {
-    "runAt": "2026-12-07T16:38:30Z",
+    "runAt": "2026-11-27T14:40:10Z",
     "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (18 items, 16:38 UTC Dec 7): all past match results & organizational news (Lazio v Atalanta draw, Bezos/Liverpool approval, Pickford fine, Betis v Atlético result, Manchester City regulation—all finalized, personnel changes, no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Nations League headline (England to host finals if beat Norway March) is future contingent, not imminent schedule news. Coverage gaps (6 gaps, 1 anomaly): F1 World Championship contract-breach (high, imminent) already escalated Dec 6 14:40:56 UTC—same gap persisting, same research escalation active, no NEW signal today. Casper Ruud/Magnus Carlsen/NM-sluttspillet all imminent=false (far-future, already tracked). cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap Dec 7 UTC: 0/2 before this run.",
+    "reason": "RSS (55 items, 14:40 UTC Nov 27): all past match results & analysis (Ruka cross-country race results Klæbo/Lowstrom Nov 27, Haaland Man City coverage, Manchester United contract extensions, Marseille-Levski violence aftermath, Ronny Deila job news, cycling gear reviews—all past results, personnel/transfer news, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (15 gaps, 3 anomalies): winter sports imminent gaps (Alpine Gurgl Nov 21-22 [now past], Cross-country Ruka Nov 27-29 [race happening now], Ski jumping Nov 29) already escalated Nov 25 00:35 UTC—research agent notified. Ruka race results confirm event is live but board already has events queued from Nov 25 escalation. Esports anomaly (HIGH stale-retained 31 runs, 8 days) pre-existing fetcher health issue, coverage-critic territory. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 27 UTC): 0/2 before this run.",
     "signals": []
   },
   {
-    "runAt": "2026-12-08T05:32:01.156Z",
+    "runAt": "2026-11-25T15:17:32Z",
     "verdict": "quiet",
-    "reason": "RSS (35 items, 22:00 UTC Dec 7): all past match results & organizational news (Feyenoord injury, FA Cup third-round draw, Liverpool/Bezos ownership approval, football personnel changes, NHL injury—all past results, personnel/organizational changes, no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (4 gaps, 1 anomaly): Casper Ruud (tennis, Jan 18), Magnus Carlsen (chess, Jun 29), F1 (Jul 25) all far-future imminent=false; NM-sluttspillet handball (Dec 28) imminent=false from yesterday. Cycling empty (low severity, pre-existing). F1 contract-breach (imminent, high) already escalated Dec 6 14:40:56 UTC—same gap persisting, research agent active. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 8 UTC): 0/2 before this run.",
+    "reason": "RSS (55 items, 15:16–15:17 UTC Nov 25): all past match results & analysis (Nations League finalized Nov 15–17, Champions League matches finalized Nov 24, trainer gossip Freyr/Swansea interest, RBK personnel news—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (11 gaps, 3 anomalies): Alpine World Cup (claimedDate 2026-11-26 tomorrow, imminent=true) ALREADY ESCALATED Nov 25 00:35 UTC—research agent notified. Cross-country/Ski-jumping (claimedDate 2026-11-29, imminent=true) ALREADY ESCALATED Nov 25 00:35 UTC—research agent notified. World Chess Championship gap already resolved (chess events on board as of Nov 22-23 escalations). Other entity gaps (RBK, Mesterligaen) imminent=false. esports stale-retained (25 runs, 6 days), chess.json empty, cycling.json empty—all pre-existing anomalies, no NEW discovery. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 25 UTC): 1/2 before this run.",
     "signals": []
   },
   {
-    "runAt": "2026-12-08T19:01:46.953Z",
-    "verdict": "quiet",
-    "reason": "RSS (11 items, 17:37 UTC Dec 8): all football news (World Cup results finalized, personnel/contract announcements, FA Cup draw, protest coverage, analyst opinion—all past results, transfers, no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements, no 100 Thieves/rain CS2 match hints). Coverage gaps (4 gaps, 1 anomaly): all non-imminent (Ruud 2027-01-18, Carlsen 2027-06-29, F1 2027-07-25, handball 2026-12-28—none imminent today). cycling.json empty (pre-existing, low severity). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 8 UTC): 0/2.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-09T03:11:09Z",
-    "verdict": "quiet",
-    "reason": "RSS (33 items, 03:11 UTC Dec 9): all past match results & analysis (Champions League finalized Dec 8—Bayern Munich 3-8 Slavia Prague, Barcelona/Man City, Aston Villa/PSG; Norway international match; personnel changes [Mia Solberg withdrawal], organizational news [Lillestrøm pyro suspension]—all past results, personnel/squad changes, no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (5 gaps, 1 anomaly): all imminent=false (Casper Ruud 2027-01-18, Magnus Carlsen 2027-06-29, F1 2027-07-25, NM-sluttspillet 2026-12-28—far-future, no immediate board gaps). F1 contract-breach already escalated Dec 6 14:40:56 UTC—same gap persists but is no longer flagged imminent by gap detector. Cycling.json empty (low severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 9 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-09T19:00:00Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (34 items, 18:40 UTC Dec 9): past match results (Champions League finalized—Bayern/Slavia, Manchester City/Barcelona, Aston Villa/PSG), personnel updates (Christian Eriksen retirement, Mia Solberg withdrawal), racism allegation in chess-VM (organizational, no schedule impact)—all past results, personnel changes, no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints. Coverage gaps (7 gaps, 2 anomalies): F1 stale-retained (11 consecutive runs / 3 days, HIGH severity) already escalated Dec 6 14:40:56 UTC—same gap persisting, research agent active, no NEW discovery today. Magnus Carlsen (chess, 2027-06-29) and other tracked gaps all far-future imminent=false (soonest: handball NM-sluttspillet Dec 28, 19 days). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap Dec 9 UTC: 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-10T08:34:48.425Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (55 items, 08:02 UTC Dec 10): all past results (Champions League Dec 9, NHL), opinion pieces (Arsenal, F1 2027), personnel updates (managers). No schedule/time/venue changes to upcoming tracked events, no broadcaster announcements, no 100 Thieves/rain CS2 match hints. Coverage anomalies: F1 stale-retained (12 runs/3 days, HIGH) and cycling empty (LOW)—ongoing from earlier, unchanged gaps, already escalated Dec 5-6. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap Dec 10 UTC: 0/2.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-11T10:15:00Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (21 items, 10:06 UTC Dec 10, latest available): all past match results & analysis (Arsenal/Real Madrid, Liverpool/Porto, Dortmund/Inter, all finalized Champions League Dec 9; Ligue 1 Lens/Bodø Glimt; F1 retrospective analysis 2026→2027; general sports news; Aftenposten/Guardian/BBC—all past results, personnel updates, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (7 gaps, 2 anomalies): F1 stale-retained 13 runs / 3 days (HIGH severity) already escalated Dec 6 14:40:56 UTC—same persisting gap, research agent active. Cycling.json empty (LOW severity, pre-existing). All tracked-claims far-future (Ruud 2027-01-18, Carlsen 2027-06-29, handball Dec 28, F1 2027-07-25): no imminent signals. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 11 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-12T20:30:00Z",
+    "runAt": "2026-11-25T00:35:00Z",
     "verdict": "escalate",
-    "reason": "Coverage gap: FIDE World Chess Championship 2026 (Gukesh – Sindarov) tracked-claim (claimedDate 2026-12-12 TODAY, imminent=true)—board shows zero matching event despite being a tracked interest claiming board coverage. This is a HIGH-PRIORITY imminent tracked-claim gap: the world championship is happening today. Research agent should verify event and add to board. RSS (15 items, 20:23 UTC Dec 12): all past match results & analysis (European football La Liga/Dortmund/PSG, Manchester City/Chelsea VAR drama, Liverpool/Leeds, Brentford/Fulham, Newcastle/Ipswich, Manchester City tax analysis, WSL Chelsea/London City, Saudi Arabia 2034 World Cup, Andy Burnham meetings—all finalized past results, personnel/organizational news, opinion pieces; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (9 gaps, 3 anomalies): FIDE World Chess Championship 2026 (tracked-claim, imminent=true, claimedDate 2026-12-12 today), Casper Ruud (tennis Jan 18), Magnus Carlsen (chess Jun 29), F1 Championship (Jul 25), NM handball (Dec 28)—Carlsen/Ruud/F1/handball far-future imminent=false. Entity gaps (Barça/Liverpool/Man City) all imminent=false. Anomalies: F1 stale-retained 18 runs / 6 days (HIGH, persisting, already escalated Dec 5-6, same gap), chess.json empty (LOW), cycling.json empty (LOW). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 12 UTC): 0/2 before this run.",
+    "reason": "Coverage gaps (Nov 25 00:35 UTC): THREE IMMINENT TRACKED-CLAIM SIGNALS — multiple winter sports season openers/key events missing from board. (1) FIS Alpine Ski World Cup 2026/27: tracked wholesale sport, claimedDate 2026-11-26 (TOMORROW), imminent=true, board lacks next scheduled Alpine event (Gurgl Nov 21-22 past; next venue unknown to board). (2) FIS verdenscup langrenn 2026/27: tracked wholesale sport, claimedDate 2026-11-29 (Sunday, 4 days), imminent=true, Ruka opening event missing (Finnish ski federation confirmed Russians cleared for Ruka opening this weekend per RSS item at 18:40 UTC Nov 24). (3) FIS verdenscup hopp 2026/27: tracked wholesale sport, claimedDate 2026-11-29 (Sunday, 4 days), imminent=true, board lacks next ski jumping event after Lillehammer Nov 20-22. All three are IMMINENT (claimedDate ≤ 4 days) + TRACKED (covered sports) + MISSING (no matching board events) = high-priority escalation. RSS (30 items, 00:19 UTC Nov 25): confirms Ruka opening is happening (Finnish ski federation clearance; crew/organizational). No broadcaster announcements or other signals, no 100 Thieves/rain CS2 hints. Escalation cap today (Nov 25 UTC): 0/2 before this run.",
     "signals": [
-      "FIDE World Chess Championship 2026 (Gukesh – Sindarov): tracked-claim gap, imminent 2026-12-12 (today), no board event"
+      "FIS Alpine Ski World Cup (claimedDate 2026-11-26 tomorrow): imminent, tracked, missing board event",
+      "FIS verdenscup langrenn / Ruka opening (claimedDate 2026-11-29): imminent, tracked, missing board event, confirmed in news",
+      "FIS verdenscup hopp (claimedDate 2026-11-29): imminent, tracked, missing board event"
     ]
   },
   {
-    "runAt": "2026-12-13T09:00:00Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (49 items, 08:59 UTC Dec 13): all past results (Davos cross-country/Nordic combined/biathlon/ski-jumping finalized—Heggen, Lindvik, Hagen, Kirkeeide wins; football Premier League/European cup reports, VAR analysis; speed skating Stavanger; handball EM ongoing—Norway beat Denmark finalized; MLS Cup news—all finalized past results, personnel updates, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Injuries (Timon Haugan ACL, Selma Henriksen back injury) without schedule impact on upcoming tracked events. Coverage gaps (9 gaps, 3 anomalies): World Chess Championship (tracked-claim, claimedDate 2026-12-13, imminent=true) ALREADY ESCALATED Dec 12 20:30 UTC—research agent notified yesterday, same gap persisting (multi-day championship, no NEW date/schedule announcement in today's RSS, no corroborating sign of imminent concrete event announcement). F1 stale-retained 19 runs / 6 days (HIGH anomaly, already escalated Dec 5-6, persisting, no new discovery). Other tracked-claims far-future (Casper Ruud Jan 18, Magnus Carlsen Jun 29, F1 Championship Jul 25, NM handball Dec 28). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 13 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-14T00:42:58.398Z",
+    "runAt": "2026-11-23T15:40:32Z",
     "verdict": "escalate",
-    "reason": "Coverage gap: FIDE World Chess Championship 2026 (Gukesh – Sindarov) tracked-claim (claimedDate 2026-12-15 TOMORROW, imminent=true)—board shows zero matching event despite being a tracked interest claiming board coverage. NEW signal: claimedDate advanced from 2026-12-12 (escalated yesterday Dec 12 20:30 UTC) to 2026-12-15 tomorrow — the championship is now 1 day away and board still lacks it. This is escalation-worthy: concrete upcoming event, tracked interest, imminent, missing. High-severity contract breaches (IBU biathlon, FIS langrenn) are pre-existing from Nov 25–Dec 4 escalations, persisting but not NEW today. RSS (38 items, 00:42 UTC Dec 14): all past results & analysis (Arsenal/Bournemouth, Lazio/Roma, Barcelona, Bayern/Hoffenheim; football Nations League/Women's World Cup; Harry Kane BBC award; Bodø/Glimt ligamester; HamKam/Sandefjord kvalik—all past results, organizational news, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements, no 100 Thieves/rain CS2 match hints). F1 stale-retained 21 runs / 7 days (HIGH, persisting anomaly already escalated). No OTHER NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap Dec 14 UTC: 0/2 before this run.",
+    "reason": "Coverage gaps (Nov 23 15:40 UTC): HIGH-SEVERITY CONTRACT-BREACH SIGNAL — ATP/WTA Tour (tracked wholesale sport, in season): 0 of ≥1 expected events within 14 days (dekningskontrakt brutt). Imminent=true + high severity + in-season = broken coverage contract. Research agent must fill this gap urgently. RSS (35 items, 15:39 UTC Nov 23): all past match results & analysis (Nations League finalized Nov 15–17, Raya shoulder not serious, UK/Women's WWC hosts 2031/2035 long-term announcements, Ruka squad selection organizational, Barcelona Lamine Yamal injury one-match out, ATP Alcaraz finals past result, Lillestrøm/Liverpool/Hull past results—all past results, personnel changes, long-term announcements; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). No NEW imminent concrete event signal beyond the contract breach. Escalation cap today (Nov 23 UTC): 0/2 before this run.",
     "signals": [
-      "FIDE World Chess Championship 2026 (Gukesh – Sindarov): tracked-claim gap, imminent 2026-12-15 (tomorrow), no board event"
+      "ATP/WTA Tour (tennis): contract-breach imminent, 0 of ≥1 expected events within 14 days (in season, wholesale coverage promised)"
     ]
   },
   {
-    "runAt": "2026-12-16T01:31:28.236Z",
+    "runAt": "2026-11-22T16:45:00Z",
     "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (9 items, 00:54 UTC Dec 16): all past results & analysis (Barcelona bus attack, PL financial rules opinion, Man City/Bradford Carabao result, VAR analysis, early goals analysis, Ekitiké injury, Spurs preview, Thomas Frank opinion, NRK article—all past match coverage, personnel changes, organizational news; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (10 gaps, 4 anomalies): High-severity contract-breaches (IBU biathlon imminent, FIS langrenn imminent) pre-existing from Dec 4-5 escalations, persisting but not NEW signals today. F1 stale-retained (25 runs / 9 days, HIGH anomaly, already escalated Dec 5-6, persisting, no NEW discovery). Other tracked-claims far-future (Casper Ruud Jan 18, Magnus Carlsen Jun 29, F1 Championship Jul 25, NM handball Dec 28). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 16 UTC): 0/2 before this run.",
+    "reason": "RSS (55 items, 16:45 UTC Nov 22): no NEW signals since 13:03 run. All items remain past match results, analysis, personnel changes, opinion pieces—no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming tracked events, no 100 Thieves/rain CS2 match hints. Golf RSM Classic rain delay (Nov 21) already observed, not a new announcement. Coverage gaps (stale since 13:06 UTC): Magnus Carlsen imminent gap already escalated 13:03; other gaps (Casper Ruud Jan 2027, handball tournaments Dec 2026) all far-future imminent=false. esports.json stale-retained (14 runs, 3 days) is a known mechanical issue, not new discovery. cycling.json empty (pre-existing low severity). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Nov 22 UTC): 1/2 (Carlsen already escalated at 13:03), no additional escalation warranted.",
     "signals": []
   },
   {
-    "runAt": "2026-12-16T10:00:00Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (10 items, 15:47 UTC Dec 16): all past football match results & organizational news (Arsenal/Newcastle/West Ham/MLS/Liverpool/Man United/sports quizzes/Barcelona/Prince William/Man City Carabao—all finalized past results, personnel changes, organizational news; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (10 gaps, 4 anomalies, Dec 16 15:47 UTC): High-severity contract-breaches (IBU biathlon imminent, FIS langrenn imminent) pre-existing from Dec 4-5 escalations, persisting but not NEW signals today. F1 stale-retained 27 runs / 10 days (HIGH anomaly, already escalated Dec 5-6, persisting, no NEW discovery). Tracked-claims all far-future imminent=false (Ruud Jan 18, Carlsen Jun 29, F1 Championship Jul 25, handball Dec 28). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 16 UTC): 0/2 before this run.",
-    "signals": []
+    "runAt": "2026-11-22T13:03:35Z",
+    "verdict": "escalate",
+    "reason": "Coverage gaps (Nov 22 13:03 UTC): IMMINENT TRACKED-CLAIM SIGNAL — Magnus Carlsen (tracked athlete, chess): claimedDate 2026-11-24 (Sunday, 2 days from now), imminent=true, tracked interest claiming board coverage but ZERO matching event on board. Tracked + imminent + missing = escalation-worthy. RSS (55 items, 13:03 UTC Nov 22): all past match results & analysis (Chelsea v Tottenham/Birmingham v Manchester United WSL live, ski racing results, speed skating Obihiro results, golf (rain delay RSM Classic), chess Carlsen drama (ongoing, not new event), handball, cycling, football news/analysis, transfer speculation—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). No OTHER escalation-worthy signals detected. Escalation cap today (Nov 22 UTC) before this run: 0/2.",
+    "signals": [
+      "Magnus Carlsen (chess): tracked-claim gap, imminent 2026-11-24 (Sunday, 2 days), no board event"
+    ]
   },
   {
-    "runAt": "2026-12-16T22:54:10.542Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (49 items, 22:53 UTC Dec 16): all past match results & analysis (Arsenal/Inter Champions League 6-1, Liverpool/Bournemouth Carabao, Crystal Palace/Sunderland Carabao, Manchester City Women/Austria Vienna, PSG Intercontinental Cup, cycling team kit reviews, Mjøndalen club proposal, Arsenal Women coach hire—all finalized past results, personnel/organizational news, opinion pieces; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Norway vs Frankrike handball EM semifinal (Friday upcoming) already tracked imminent. Coverage gaps (13 gaps, 3 anomalies, Dec 16 22:54 UTC): F1 stale-retained 28 runs / 10 days (HIGH anomaly, already escalated Dec 5-6, persisting, no NEW discovery). High-severity contract-breaches (IBU biathlon, FIS langrenn) pre-existing from earlier escalations, persisting but not NEW signals today. All tracked-claims far-future imminent=false (Ruud Jan 18, Carlsen Jun 29, F1 Championship Jul 25, handball finals Dec 28, leagues Jul 2027). Entity gaps imminent=false. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 16 UTC): 0/2 before this run.",
-    "signals": []
+    "runAt": "2026-11-21T20:21:28Z",
+    "verdict": "escalate",
+    "reason": "Coverage gaps (Nov 21 20:21 UTC): HIGH-SEVERITY CONTRACT-BREACH — Premier League (football, wholesale-covered competition in season): 4 of ≥6 expected events within 14 days missing from board. This is a coverage-contract breach (WP-243 high severity, imminent=true). Board is significantly SHORT on Premier League events. Research agent must fill these gaps urgently. RSS (24 items, 20:21 UTC Nov 21): all match results & analysis (Arsenal/Newcastle, City/Fulham, Chelsea/Leeds, Bournemouth/Forest, Aston Villa/Sunderland, Coventry/Crystal Palace, Tottenham/Ipswich, Liverpool/Chelsea WSL finalized Nov 21; Harry Kane injury out months; transfer/personnel news—all past results, personnel changes, opinion pieces; no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements, no 100 Thieves/rain CS2 match hints). No OTHER escalation-worthy signals detected. Escalation cap today (Nov 21 UTC): 0/2 before this run.",
+    "signals": [
+      "contract-breach-premier-league-imminent: 4 of ≥6 expected events within 14 days (in season, wholesale coverage promised)"
+    ]
   },
   {
-    "runAt": "2026-12-17T11:26:31.547Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (34 items, latest ~11:26 UTC Dec 17): all past results & gossip (transfer rumours ManU/Simakan, women's Champions League results, F1 Autosport Top 50 retrospectives, football personnel/gossip, Fleetwood Carabao Cup, Brighton striker interview—all finalized past results, personnel changes, opinion pieces; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (10 gaps, 3 anomalies): entity gaps (Hovland/Reitan/Rooth/Champions League/Fotball-VM all imminent=false), tracked-claims (OBOS-ligaen/Eliteserien/F1 Championship 2026 all far-future Jul 2027, imminent=false). F1 stale-retained 31 runs / 11 days (HIGH anomaly, already escalated Dec 5-6, persisting, no NEW discovery). esports.json empty (LOW), cycling.json empty (LOW)—all pre-existing. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 17 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-17T17:38:06.583Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (14 items, latest 17:37 UTC Dec 17): all past results & gossip (Brad Friedel interview, Paul Ince legal news, League Cup quarter-finals coverage, Man United analysis, VAR discussion, Lenna Gunning-Williams comeback story, Simakan transfer rumour, Fleetwood giantkilling hunt, Brighton player interview, BBC/Guardian football coverage—all finalized past results, personnel/organizational changes, opinion pieces; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (3 gaps, 3 anomalies, 17:38 UTC): entity gaps (OBOS-ligaen/Eliteserien/F1 Championship 2026 tracked-claims, all far-future 2027-07, imminent=false). F1 stale-retained 32 runs / 11 days (HIGH anomaly, already escalated Dec 5-6, persisting, no NEW discovery). esports.json empty (LOW), cycling.json empty (LOW)—all pre-existing. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 17 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-17T21:46:25Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (16 items, latest 21:46 UTC Dec 17): all past match results & analysis (Carabao Cup/Conference League live, football transfers/injuries, opinion pieces—no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (3 gaps, 3 anomalies, 21:46 UTC): OBOS-ligaen/Eliteserien/F1 Championship tracked-claims all far-future 2027-07-17/19/25, imminent=false. F1 stale-retained 33 runs / 11 days (HIGH anomaly, already escalated Dec 5-6, persisting, no NEW discovery today). esports.json/cycling.json empty (LOW, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 17 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-18T10:56:08.934Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (17 items, 10:56 UTC Dec 18): all past match results & analysis (Guardian PL live update & previews, MLS Cup finalists feature stories, Conference League phase finale results—Panathinaikos/Brighton/Ajax qualified; football personnel/transfers—no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (3 gaps, 3 anomalies, 10:56 UTC): OBOS-ligaen/Eliteserien/F1 Championship tracked-claims all far-future 2027-07-17/19/25, imminent=false. F1 stale-retained 36 runs / 11 days (HIGH anomaly, already escalated Dec 5-6, persisting, no NEW discovery). esports.json empty (LOW), cycling.json empty (LOW)—all pre-existing. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 18 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-18T16:37:00Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (14 items, 16:36 UTC Dec 18): all past results & analysis (football news, personnel/transfers—Pochettino/USMNT, Roberto Martinez hiring, Rashford analysis, Nusa/Leipzig, Friedel/Shrewsbury, Paul Ince charged—all past coverage, no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (3 gaps, 3 anomalies, 16:37 UTC): F1 stale-retained 37 runs / 12 days (HIGH anomaly, already escalated Dec 5-6, persisting, no NEW discovery). esports.json empty (LOW), cycling.json empty (LOW)—all pre-existing. All tracked-claims far-future (OBOS-ligaen Jul 17 2027, Eliteserien Jul 19 2027, F1 Championship Jul 25 2027, imminent=false). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 18 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-18T20:56:15.160Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (29 items, 20:56 UTC Dec 18): all past results & analysis (Lazio v Frosinone 6-2 finalized, Premier League weekend previews, football Nations League/Women's World Cup/personnel transfers—Tom Cleverley Rosenborg coaching news, Molde new coach, Roberto Martinez USMNT, Endrick Real Madrid departure, handball EM Norway v France semifinal ongoing (Katowice), cross-country (Timon Haugan fall, Calle Halfvarsson Tour de Ski result), chess (Magnus Carlsen under pressure), cycling (Kristiansen exit Uno-X), all past results, personnel changes, organizational news; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (8 gaps, 3 anomalies, Dec 18 20:56 UTC): F1 stale-retained 38 runs / 12 days (HIGH anomaly, already escalated Dec 5-6, persisting 12+ days, same signal, no NEW discovery). esports.json empty (LOW), cycling.json empty (LOW)—pre-existing. All tracked-claims far-future (OBOS-ligaen/Eliteserien/F1 Championship Jul 2027, imminent=false). Entity gaps (Rosenborg/Molde/Brann/Uno-X/Conference League) all imminent=false, all coaching/personnel noise. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 18 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-19T00:08:00Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (27 items, 00:05 UTC Dec 19): all past match results & analysis (Guardian Premier League news/team analysis, Manchester United Pochettino/Rashford, European football—Lazio 6-2 Frosinone, Bayern/Werder Bremen; Personnel/transfers—Roberto Martinez USMNT, Nick Cushing Arsenal Women, Tom Cleverley Rosenborg, various player interviews/analysis; Chess—Speed Chess Championship live (Carlsen vs Abdusattorov quarterfinals CURRENT, not future announcement); Cycling—team moves/training prep (Pogačar goals, Jorgenson Giro, etc.), Opinion pieces—all past results, personnel changes, interview/opinion pieces; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (3 gaps, 3 anomalies, 00:06 UTC): F1 stale-retained 39 runs / 12 days (HIGH anomaly, already escalated Dec 5-6, persisting, no NEW discovery). esports.json empty (LOW), cycling.json empty (LOW)—pre-existing. All tracked-claims far-future (OBOS-ligaen Jul 17 2027, Eliteserien Jul 19 2027, F1 Championship Jul 25 2027, imminent=false). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 19 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-19T10:27:36Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (27 items, 10:27 UTC Dec 19): all past match results & analysis (Guardian Premier League live update, Nottingham Forest interview, Manchester United Pochettino analysis; personnel/transfers—Tom Cleverley Rosenborg coaching, Molde new coach, Nick Cushing Arsenal Women, Roberto Martinez USMNT, various player interviews/analysis—all past results, personnel changes, opinion pieces; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (6 gaps, 3 anomalies, 10:28 UTC): Rosenborg/Molde/Uno-X entity gaps are all coaching/personnel changes (noise, not schedule-related). F1 stale-retained 42 runs / 12 days (HIGH anomaly, already escalated Dec 5-6, persisting, no NEW discovery today). esports.json empty (LOW), cycling.json empty (LOW)—pre-existing. All tracked-claims far-future (OBOS-ligaen Jul 17 2027, Eliteserien Jul 19 2027, F1 Championship Jul 25 2027, imminent=false). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 19 UTC): 0/2 before this run.",
-    "signals": []
-  },
-  {
-    "runAt": "2026-12-19T15:40:43Z",
-    "verdict": "quiet",
-    "reason": "No NEW escalation-worthy signals. RSS (13 items, 15:40 UTC Dec 19): all past match results & analysis (Guardian Premier League news, Manchester United Pochettino/Rashford analysis, European football—Lazio 6-2 Frosinone, Bayern/Werder Bremen; Personnel/transfers—Roberto Martinez USMNT, Nick Cushing Arsenal Women, Tom Cleverley Rosenborg; Opinion pieces—all past results, personnel changes, opinion pieces; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (3 gaps, 3 anomalies, 15:41 UTC): F1 stale-retained 43 runs / 13 days (HIGH anomaly, already escalated Dec 5-6, persisting, no NEW discovery). esports.json empty (LOW), cycling.json empty (LOW)—pre-existing. All tracked-claims far-future (OBOS-ligaen Jul 17 2027, Eliteserien Jul 19 2027, F1 Championship Jul 25 2027, imminent=false). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 19 UTC): 0/2 before this run.",
-    "signals": []
+    "runAt": "2026-11-20T21:40:32Z",
+    "verdict": "escalate",
+    "reason": "Coverage gaps (Nov 20 21:40 UTC): IMMINENT TRACKED-CLAIM SIGNAL — Magnus Carlsen (tracked athlete, chess): claimedDate 2026-11-21 (TOMORROW), imminent=true, tracked interest claiming board coverage but ZERO matching event on board. Tracked + imminent + missing = escalation-worthy. RSS (13 items, 21:40 UTC Nov 20): Premier League previews, NWSL final ticket pricing, Dele Alli training news, football lineups—all past results/opinion/personnel, no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints. Escalation cap today (Nov 20 UTC) before this run: 0/2.",
+    "signals": [
+      "Magnus Carlsen (chess): tracked-claim gap, imminent 2026-11-21 (tomorrow), no board event"
+    ]
   },
   {
     "runAt": "2026-12-19T22:45:13.942Z",
     "verdict": "quiet",
     "reason": "No NEW escalation-worthy signals. RSS (14 items, 22:45 UTC Dec 19): all past match results & analysis (Steve McClarer manager news, European football Leverkusen/Milan/Arsenal-Man Utd preview, Haaland/Gakpo/Rangers/Bournemouth/Leeds/Newcastle/Mary Earps/Vancouver Whitecaps/Xaver Schlager—all finalized past results, personnel changes, opinion pieces; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (5 gaps, 3 anomalies, 22:45 UTC): entity gaps (rain/Man City) imminent=false (sports gossip/past coverage, not imminent schedule signals); tracked-claims (OBOS-ligaen Jul 17 2027, Eliteserien Jul 19 2027, F1 Championship Jul 25 2027) all far-future imminent=false. F1 stale-retained 45 runs / 13 days (HIGH anomaly, already escalated Dec 5-6, persisting 13+ days, same signal, no NEW discovery). esports.json empty (LOW), cycling.json empty (LOW)—all pre-existing. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 19 UTC): 0/2 before this run.",
+    "signals": []
+  },
+  {
+    "runAt": "2026-12-20T10:35:00Z",
+    "verdict": "quiet",
+    "reason": "No NEW escalation-worthy signals. RSS (48 items, latest ~10:34 UTC Dec 20): all past match results & analysis (Arsenal v Man Utd buildup for Sunday, Gakpo Liverpool 2 goals, Haaland Man City double, Lindvik ski jump win, speed chess Carlsen beats Abdusattorov, cycling races, women's cycling/skiing results—all finalized past results, personnel updates, opinion pieces; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (11 gaps, 3 anomalies, Dec 20 10:35 UTC): F1 stale-retained 48 runs / 13 days (HIGH anomaly, already escalated Dec 5-6, persisting, no NEW discovery). All tracked-claims far-future imminent=false (OBOS-ligaen Jul 17 2027, Eliteserien Jul 19 2027, F1 Championship Jul 25 2027). Entity gaps all imminent=false (old coverage/sports gossip). esports.json empty (LOW), cycling.json empty (LOW)—pre-existing. No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 20 UTC): 0/2 before this run.",
     "signals": []
   }
 ]
