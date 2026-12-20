@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:55:47.234Z",
+  "generatedAt": "2026-12-20T10:35:19.035Z",
   "windowDays": 14,
   "ports": {
     "coverage": "yellow",
@@ -21,30 +21,37 @@
     "coverageContracts": true
   },
   "coverage": {
-    "openGaps": 2,
+    "openGaps": 3,
     "bySeverity": {
       "high": 0,
-      "medium": 1,
+      "medium": 2,
       "low": 1
     },
-    "oldestGapAgeDays": 1.97,
+    "oldestGapAgeDays": 2.03,
     "escalatable": 0,
-    "catalogMatched": 1,
-    "auditedAt": "2026-12-19T09:20:00Z",
+    "catalogMatched": 3,
+    "auditedAt": "2026-12-20T09:30:00Z",
     "gaps": [
       {
-        "interest": "Kombinert (nordic) — FIS verdenscup Otepää (EST) 14.–17. jan 2027 fraværende; tavlas kombinert stopper ved Klingenthal 10. jan mens Otepää-helgen ligger innen 28-d-horisonten (→ 16. jan)",
+        "interest": "Hopp (ski jumping) — FIS verdenscup januar 2027 fraværende etter Hoppuka; tavlas hopp stopper ved Bischofshofen 6. jan mens tre VC-helger ligger i horisonten (→ 18. jan)",
         "severity": "medium",
-        "ageDays": 1.97,
-        "recurrences": 1,
+        "ageDays": 0.05,
+        "recurrences": 0,
         "catalogMatched": true
       },
       {
-        "interest": "Skiskyting — IBU verdenscup Antholz (ITA) 12.–17. jan 2027 fraværende; tavlas skiskyting stopper ved Ruhpolding 10. jan",
+        "interest": "Kombinert (nordic) — FIS verdenscup Otepää (EST) 14.–17. jan 2027 fraværende; tavlas kombinert stopper ved Klingenthal 10. jan",
+        "severity": "medium",
+        "ageDays": 2.03,
+        "recurrences": 2,
+        "catalogMatched": true
+      },
+      {
+        "interest": "Sjakk — Tata Steel Chess Masters 2027 (Wijk aan Zee) 15./16.–31. jan fraværende; tavlas sjakk stopper ved Carlsen Istanbul 29. des",
         "severity": "low",
-        "ageDays": 0.98,
+        "ageDays": 0.05,
         "recurrences": 0,
-        "catalogMatched": false
+        "catalogMatched": true
       }
     ]
   },
@@ -153,21 +160,21 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-20T08:55:44.533Z",
+    "buildCheckedAt": "2026-12-20T10:35:15.718Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-20T00:20:40.022Z",
-    "manifestAgeHours": 8.59,
+    "manifestGeneratedAt": "2026-12-20T08:55:48.480Z",
+    "manifestAgeHours": 1.66,
     "staleFiles": [
       {
         "file": "f1.json",
         "sourceLastUpdated": "2026-12-06T11:14:28.532Z",
-        "ageHours": 333.69
+        "ageHours": 335.35
       }
     ]
   },
   "participantStatus": {
     "checkedAt": "2026-12-19T10:56:56.091Z",
-    "verifyAgeHours": 21.98,
+    "verifyAgeHours": 23.64,
     "corrections": 1,
     "unresolved": 0,
     "signals": [
@@ -178,6 +185,6 @@
     "total": 9,
     "inSeason": 4,
     "breached": [],
-    "generatedAt": "2026-12-20T08:55:47.234Z"
+    "generatedAt": "2026-12-20T10:35:19.035Z"
   }
 }
