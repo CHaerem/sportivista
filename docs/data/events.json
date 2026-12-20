@@ -1,53 +1,5 @@
 [
   {
-    "sport": "handball",
-    "tournament": "Elkjøp-ligaen",
-    "title": "Kristiansand TH – Kolstad",
-    "time": "2026-12-06T15:00:00Z",
-    "endTime": null,
-    "venue": "Aquarama, Kristiansand",
-    "norwegian": true,
-    "homeTeam": "Kristiansand TH",
-    "awayTeam": "Kolstad",
-    "norwegianPlayers": [],
-    "participants": [],
-    "streaming": [
-      {
-        "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-06T02:50:00Z",
-    "confidence": "high",
-    "evidence": [
-      "catalog.json#tier1",
-      "catalog.json#tier2.teams",
-      "https://www.betexplorer.com/handball/team/kolstad/rTWbl2mC/fixtures/",
-      "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "handballforbundet",
-        "url": "https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/topphandball/handball-pa-tv/",
-        "basis": "primary",
-        "retrievedAt": "2026-12-06T02:50:00Z",
-        "note": "handball.no (NHF, kommende runde) + betexplorer enige: tid i CET (UTC+1 i desember). Uavhengig write-time fact-check confirmed. Verify firmer mot handball.no-terminlisten."
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no",
-        "basis": "official",
-        "retrievedAt": "2026-12-06T02:50:00Z",
-        "note": "TV 2 har norsk toppseries rettigheter 2026/27 — alle kamper på TV 2 Play (authority.json handball:elkjop-ligaen)."
-      }
-    },
-    "summary": "Kristiansand TH møter Kolstad i Elkjøp-ligaen (øverste norske herrehåndball). Kolstad er tracked katalog-klubb.\n\nNorsk visning: TV 2 Play (alle seriekamper). Håndball har ingen statisk fetcher → research håndboarder runde for runde.",
-    "id": "9980803f1a9c",
-    "awayTeamEntityId": "kolstad-handball"
-  },
-  {
     "sport": "alpine",
     "tournament": "FIS verdenscup alpint – Beaver Creek (Birds of Prey)",
     "title": "Storslalåm menn",
@@ -3001,41 +2953,6 @@
       "https://www.suedtirol.com/event/165/ski-weltcup-alta-badia",
       "https://www.redbull.com/ch-de/ski-weltcup-kalender"
     ]
-  },
-  {
-    "sport": "football",
-    "tournament": "Serie A",
-    "title": "Bologna at Fiorentina",
-    "time": "2026-12-20T11:30:00.000Z",
-    "endTime": null,
-    "venue": "Stadio Artemio Franchi",
-    "meta": "Serie A",
-    "norwegian": false,
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://www.tvkampen.com/kamp/fiorentina-bologna-1899174",
-        "urlKind": "deep"
-      },
-      {
-        "platform": "Eurosport Norge",
-        "url": "https://www.tvkampen.com/kamp/fiorentina-bologna-1899174",
-        "urlKind": "deep"
-      }
-    ],
-    "participants": [],
-    "norwegianPlayers": [],
-    "totalPlayers": null,
-    "link": null,
-    "status": null,
-    "featuredGroups": [],
-    "homeTeam": "Fiorentina",
-    "awayTeam": "Bologna",
-    "isFavorite": false,
-    "round": null,
-    "id": "1761dbf7dd30",
-    "homeTeamEntityId": "fiorentina",
-    "awayTeamEntityId": "bologna"
   },
   {
     "sport": "football",
@@ -6477,6 +6394,58 @@
     "id": "6476a34ffee1"
   },
   {
+    "sport": "ski jumping",
+    "tournament": "FIS verdenscup hopp – Ljubno",
+    "title": "Hopprenn HS94 kvinner",
+    "time": "2027-01-09T13:30:00Z",
+    "endTime": "2027-01-09T15:00:00Z",
+    "venue": "Skakalni center Savina (HS94), Ljubno ob Savinji, Slovenia",
+    "norwegian": true,
+    "norwegianPlayers": [
+      {
+        "name": "Anna Odine Strøm"
+      },
+      {
+        "name": "Eirin Maria Kvandal"
+      },
+      {
+        "name": "Silje Opseth"
+      }
+    ],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-20T11:00:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup",
+      "https://etusuora.com/en/ski-jumping/world-cup",
+      "https://www.eventim.si/en/artist/ljubno/"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://etusuora.com/en/ski-jumping/world-cup",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-20T11:00:00Z"
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-20T11:00:00Z"
+      }
+    },
+    "summary": "Verdenscupen i hopp fortsetter etter Hoppuka med kvinnenes normalbakke-renn i Ljubno.\n\nFørste norske verdenscupstopp i det nye året for hoppkvinnene (Strøm, Kvandal, Opseth). Starttid er foreløpig (FIS har ikke publisert det offisielle 2026/27-startprogrammet) — verify fester eksakt tid og kanal nærmere rennet.",
+    "participants": [],
+    "id": "d1a12305a2b0"
+  },
+  {
     "sport": "nordic",
     "tournament": "FIS verdenscup kombinert — Klingenthal",
     "title": "Individuell Gundersen (kvinner)",
@@ -6816,6 +6785,58 @@
     "id": "33ad1efdb1d7"
   },
   {
+    "sport": "ski jumping",
+    "tournament": "FIS verdenscup hopp – Ljubno",
+    "title": "Hopprenn HS94 kvinner",
+    "time": "2027-01-10T13:30:00Z",
+    "endTime": "2027-01-10T15:00:00Z",
+    "venue": "Skakalni center Savina (HS94), Ljubno ob Savinji, Slovenia",
+    "norwegian": true,
+    "norwegianPlayers": [
+      {
+        "name": "Anna Odine Strøm"
+      },
+      {
+        "name": "Eirin Maria Kvandal"
+      },
+      {
+        "name": "Silje Opseth"
+      }
+    ],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-20T11:00:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup",
+      "https://etusuora.com/en/ski-jumping/world-cup",
+      "https://www.eventim.si/en/artist/ljubno/"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://etusuora.com/en/ski-jumping/world-cup",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-20T11:00:00Z"
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-20T11:00:00Z"
+      }
+    },
+    "summary": "Andre og siste dag av kvinnenes verdenscupstopp i Ljubno (Savina HS94).\n\nStarttid foreløpig fra FIS-kalenderaggregat — verify låser eksakt tid og norsk kanal (TV 2/Viaplay deler utenlands-FIS-hopp 2026/27).",
+    "participants": [],
+    "id": "cd243f56696b"
+  },
+  {
     "sport": "biathlon",
     "tournament": "IBU verdenscup skiskyting – Ruhpolding",
     "title": "Jaktstart menn",
@@ -6911,6 +6932,58 @@
     "participants": []
   },
   {
+    "sport": "ski jumping",
+    "tournament": "FIS verdenscup hopp – Zhangjiakou",
+    "title": "Hopprenn HS140 kvinner",
+    "time": "2027-01-15T07:30:00Z",
+    "endTime": "2027-01-15T09:00:00Z",
+    "venue": "Snow Ruyi (HS140), Zhangjiakou, Kina",
+    "norwegian": true,
+    "norwegianPlayers": [
+      {
+        "name": "Anna Odine Strøm"
+      },
+      {
+        "name": "Eirin Maria Kvandal"
+      },
+      {
+        "name": "Silje Opseth"
+      }
+    ],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-20T11:00:00Z",
+    "confidence": "low",
+    "evidence": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup",
+      "https://etusuora.com/en/ski-jumping/world-cup",
+      "https://www.snow-online.com/skimag/fis-ski-jumping-world-cup-schedule-dates-and-venues.htm"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://etusuora.com/en/ski-jumping/world-cup",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-20T11:00:00Z"
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-20T11:00:00Z"
+      }
+    },
+    "summary": "Verdenscupen i hopp gjester den olympiske storbakken Snow Ruyi i Zhangjiakou — kvinnenes individuelle storbakkerenn.\n\nKina-rennene kjøres på europeisk formiddag (~08.30 CET / 15.30 lokal). Starttid er UBEKREFTET (FIS har ikke publisert 2026/27-startlisten) og hviler på ett kalenderaggregat + fjorårets mønster → low. Verify fester eksakt tid og kanal.",
+    "participants": [],
+    "id": "6bd4ad3b6436"
+  },
+  {
     "sport": "biathlon",
     "tournament": "IBU verdenscup skiskyting – Antholz",
     "venue": "Antholz-Anterselva, Italia",
@@ -6952,6 +7025,58 @@
     "id": "ea2270337938",
     "participants": [],
     "norwegianPlayers": []
+  },
+  {
+    "sport": "ski jumping",
+    "tournament": "FIS verdenscup hopp – Zhangjiakou",
+    "title": "Hopprenn HS140 kvinner",
+    "time": "2027-01-16T07:30:00Z",
+    "endTime": "2027-01-16T09:00:00Z",
+    "venue": "Snow Ruyi (HS140), Zhangjiakou, Kina",
+    "norwegian": true,
+    "norwegianPlayers": [
+      {
+        "name": "Anna Odine Strøm"
+      },
+      {
+        "name": "Eirin Maria Kvandal"
+      },
+      {
+        "name": "Silje Opseth"
+      }
+    ],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-20T11:00:00Z",
+    "confidence": "low",
+    "evidence": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup",
+      "https://etusuora.com/en/ski-jumping/world-cup",
+      "https://www.snow-online.com/skimag/fis-ski-jumping-world-cup-schedule-dates-and-venues.htm"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://etusuora.com/en/ski-jumping/world-cup",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-20T11:00:00Z"
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-20T11:00:00Z"
+      }
+    },
+    "summary": "Andre dag av kvinnenes storbakke-verdenscup i Zhangjiakou (Snow Ruyi HS140).\n\nStarttid ~08.30 CET (15.30 lokal) er foreløpig og UBEKREFTET fra FIS → low. Verify låser eksakt tid og norsk kanal.",
+    "participants": [],
+    "id": "d103f9d1f510"
   },
   {
     "sport": "biathlon",
@@ -7050,6 +7175,55 @@
     "participants": []
   },
   {
+    "sport": "ski jumping",
+    "tournament": "FIS verdenscup hopp – Zakopane",
+    "title": "Lagkonkurranse HS140 menn",
+    "time": "2027-01-16T15:00:00Z",
+    "endTime": "2027-01-16T17:00:00Z",
+    "venue": "Wielka Krokiew (HS140), Zakopane, Polen",
+    "norwegian": true,
+    "norwegianPlayers": [
+      {
+        "name": "Marius Lindvik"
+      },
+      {
+        "name": "Johann André Forfang"
+      }
+    ],
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-20T11:00:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup",
+      "https://etusuora.com/en/ski-jumping/world-cup",
+      "https://www.snowtrex.co.uk/magazine/events/ski-jumping-world-cup/"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://etusuora.com/en/ski-jumping/world-cup",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-20T11:00:00Z"
+      },
+      "streaming": {
+        "sourceId": "viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-20T11:00:00Z"
+      }
+    },
+    "summary": "Sesongens andre lagkonkurranse for herrene, på den tradisjonsrike Wielka Krokiew i Zakopane.\n\nNorge med Lindvik og Forfang i et av verdenscupens heteste publikumsstevner. Starttid foreløpig (16.00 CET) fra FIS-aggregat — verify fester eksakt tid og kanal.",
+    "participants": [],
+    "id": "a6e824f89796"
+  },
+  {
     "sport": "biathlon",
     "tournament": "IBU verdenscup skiskyting – Antholz",
     "venue": "Antholz-Anterselva, Italia",
@@ -7141,281 +7315,6 @@
     "norwegianPlayers": []
   },
   {
-    "sport": "golf",
-    "tournament": "DP World Tour",
-    "title": "Hero Dubai Desert Classic",
-    "time": "2027-01-21T05:00:00.000Z",
-    "endTime": "2027-01-24T20:00:00.000Z",
-    "venue": "TBD",
-    "meta": "DP World Tour",
-    "norwegian": false,
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "participants": [],
-    "norwegianPlayers": [],
-    "totalPlayers": null,
-    "link": null,
-    "status": null,
-    "featuredGroups": [],
-    "homeTeam": null,
-    "awayTeam": null,
-    "isFavorite": false,
-    "round": null,
-    "id": "7bc357aaf84e"
-  },
-  {
-    "sport": "ski jumping",
-    "tournament": "FIS verdenscup hopp – Ljubno",
-    "title": "Hopprenn HS94 kvinner",
-    "time": "2027-01-09T13:30:00Z",
-    "endTime": "2027-01-09T15:00:00Z",
-    "venue": "Skakalni center Savina (HS94), Ljubno ob Savinji, Slovenia",
-    "norwegian": true,
-    "norwegianPlayers": [
-      {
-        "name": "Anna Odine Strøm"
-      },
-      {
-        "name": "Eirin Maria Kvandal"
-      },
-      {
-        "name": "Silje Opseth"
-      }
-    ],
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-20T11:00:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup",
-      "https://etusuora.com/en/ski-jumping/world-cup",
-      "https://www.eventim.si/en/artist/ljubno/"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://etusuora.com/en/ski-jumping/world-cup",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-20T11:00:00Z"
-      },
-      "streaming": {
-        "sourceId": "viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-20T11:00:00Z"
-      }
-    },
-    "summary": "Verdenscupen i hopp fortsetter etter Hoppuka med kvinnenes normalbakke-renn i Ljubno.\n\nFørste norske verdenscupstopp i det nye året for hoppkvinnene (Strøm, Kvandal, Opseth). Starttid er foreløpig (FIS har ikke publisert det offisielle 2026/27-startprogrammet) — verify fester eksakt tid og kanal nærmere rennet."
-  },
-  {
-    "sport": "ski jumping",
-    "tournament": "FIS verdenscup hopp – Ljubno",
-    "title": "Hopprenn HS94 kvinner",
-    "time": "2027-01-10T13:30:00Z",
-    "endTime": "2027-01-10T15:00:00Z",
-    "venue": "Skakalni center Savina (HS94), Ljubno ob Savinji, Slovenia",
-    "norwegian": true,
-    "norwegianPlayers": [
-      {
-        "name": "Anna Odine Strøm"
-      },
-      {
-        "name": "Eirin Maria Kvandal"
-      },
-      {
-        "name": "Silje Opseth"
-      }
-    ],
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-20T11:00:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup",
-      "https://etusuora.com/en/ski-jumping/world-cup",
-      "https://www.eventim.si/en/artist/ljubno/"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://etusuora.com/en/ski-jumping/world-cup",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-20T11:00:00Z"
-      },
-      "streaming": {
-        "sourceId": "viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-20T11:00:00Z"
-      }
-    },
-    "summary": "Andre og siste dag av kvinnenes verdenscupstopp i Ljubno (Savina HS94).\n\nStarttid foreløpig fra FIS-kalenderaggregat — verify låser eksakt tid og norsk kanal (TV 2/Viaplay deler utenlands-FIS-hopp 2026/27)."
-  },
-  {
-    "sport": "ski jumping",
-    "tournament": "FIS verdenscup hopp – Zhangjiakou",
-    "title": "Hopprenn HS140 kvinner",
-    "time": "2027-01-15T07:30:00Z",
-    "endTime": "2027-01-15T09:00:00Z",
-    "venue": "Snow Ruyi (HS140), Zhangjiakou, Kina",
-    "norwegian": true,
-    "norwegianPlayers": [
-      {
-        "name": "Anna Odine Strøm"
-      },
-      {
-        "name": "Eirin Maria Kvandal"
-      },
-      {
-        "name": "Silje Opseth"
-      }
-    ],
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-20T11:00:00Z",
-    "confidence": "low",
-    "evidence": [
-      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup",
-      "https://etusuora.com/en/ski-jumping/world-cup",
-      "https://www.snow-online.com/skimag/fis-ski-jumping-world-cup-schedule-dates-and-venues.htm"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://etusuora.com/en/ski-jumping/world-cup",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-20T11:00:00Z"
-      },
-      "streaming": {
-        "sourceId": "viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-20T11:00:00Z"
-      }
-    },
-    "summary": "Verdenscupen i hopp gjester den olympiske storbakken Snow Ruyi i Zhangjiakou — kvinnenes individuelle storbakkerenn.\n\nKina-rennene kjøres på europeisk formiddag (~08.30 CET / 15.30 lokal). Starttid er UBEKREFTET (FIS har ikke publisert 2026/27-startlisten) og hviler på ett kalenderaggregat + fjorårets mønster → low. Verify fester eksakt tid og kanal."
-  },
-  {
-    "sport": "ski jumping",
-    "tournament": "FIS verdenscup hopp – Zhangjiakou",
-    "title": "Hopprenn HS140 kvinner",
-    "time": "2027-01-16T07:30:00Z",
-    "endTime": "2027-01-16T09:00:00Z",
-    "venue": "Snow Ruyi (HS140), Zhangjiakou, Kina",
-    "norwegian": true,
-    "norwegianPlayers": [
-      {
-        "name": "Anna Odine Strøm"
-      },
-      {
-        "name": "Eirin Maria Kvandal"
-      },
-      {
-        "name": "Silje Opseth"
-      }
-    ],
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-20T11:00:00Z",
-    "confidence": "low",
-    "evidence": [
-      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup",
-      "https://etusuora.com/en/ski-jumping/world-cup",
-      "https://www.snow-online.com/skimag/fis-ski-jumping-world-cup-schedule-dates-and-venues.htm"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://etusuora.com/en/ski-jumping/world-cup",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-20T11:00:00Z"
-      },
-      "streaming": {
-        "sourceId": "viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-20T11:00:00Z"
-      }
-    },
-    "summary": "Andre dag av kvinnenes storbakke-verdenscup i Zhangjiakou (Snow Ruyi HS140).\n\nStarttid ~08.30 CET (15.30 lokal) er foreløpig og UBEKREFTET fra FIS → low. Verify låser eksakt tid og norsk kanal."
-  },
-  {
-    "sport": "ski jumping",
-    "tournament": "FIS verdenscup hopp – Zakopane",
-    "title": "Lagkonkurranse HS140 menn",
-    "time": "2027-01-16T15:00:00Z",
-    "endTime": "2027-01-16T17:00:00Z",
-    "venue": "Wielka Krokiew (HS140), Zakopane, Polen",
-    "norwegian": true,
-    "norwegianPlayers": [
-      {
-        "name": "Marius Lindvik"
-      },
-      {
-        "name": "Johann André Forfang"
-      }
-    ],
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-20T11:00:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup",
-      "https://etusuora.com/en/ski-jumping/world-cup",
-      "https://www.snowtrex.co.uk/magazine/events/ski-jumping-world-cup/"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://etusuora.com/en/ski-jumping/world-cup",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-20T11:00:00Z"
-      },
-      "streaming": {
-        "sourceId": "viaplay",
-        "url": "https://viaplay.no/no-no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-20T11:00:00Z"
-      }
-    },
-    "summary": "Sesongens andre lagkonkurranse for herrene, på den tradisjonsrike Wielka Krokiew i Zakopane.\n\nNorge med Lindvik og Forfang i et av verdenscupens heteste publikumsstevner. Starttid foreløpig (16.00 CET) fra FIS-aggregat — verify fester eksakt tid og kanal."
-  },
-  {
     "sport": "ski jumping",
     "tournament": "FIS verdenscup hopp – Zakopane",
     "title": "Hopprenn HS140 menn",
@@ -7460,6 +7359,36 @@
         "retrievedAt": "2026-12-20T11:00:00Z"
       }
     },
-    "summary": "Herrenes individuelle storbakkerenn i Zakopane — et av verdenscupens mest folkekjære arrangementer.\n\nMarius Lindvik (vant Engelberg 19. des) og Johann André Forfang i den norske troppen. Starttid 16.00 CET er den kanoniske Zakopane-luka, foreløpig fra FIS-aggregat → verify fester eksakt tid og norsk kanal."
+    "summary": "Herrenes individuelle storbakkerenn i Zakopane — et av verdenscupens mest folkekjære arrangementer.\n\nMarius Lindvik (vant Engelberg 19. des) og Johann André Forfang i den norske troppen. Starttid 16.00 CET er den kanoniske Zakopane-luka, foreløpig fra FIS-aggregat → verify fester eksakt tid og norsk kanal.",
+    "participants": [],
+    "id": "3f8fbb2e9c4e"
+  },
+  {
+    "sport": "golf",
+    "tournament": "DP World Tour",
+    "title": "Hero Dubai Desert Classic",
+    "time": "2027-01-21T05:00:00.000Z",
+    "endTime": "2027-01-24T20:00:00.000Z",
+    "venue": "TBD",
+    "meta": "DP World Tour",
+    "norwegian": false,
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": null,
+    "awayTeam": null,
+    "isFavorite": false,
+    "round": null,
+    "id": "7bc357aaf84e"
   }
 ]

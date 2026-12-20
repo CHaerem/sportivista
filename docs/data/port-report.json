@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:35:19.035Z",
+  "generatedAt": "2026-12-20T15:57:00.117Z",
   "windowDays": 14,
   "ports": {
     "coverage": "yellow",
@@ -27,7 +27,7 @@
       "medium": 2,
       "low": 1
     },
-    "oldestGapAgeDays": 2.03,
+    "oldestGapAgeDays": 2.26,
     "escalatable": 0,
     "catalogMatched": 3,
     "auditedAt": "2026-12-20T09:30:00Z",
@@ -35,43 +35,36 @@
       {
         "interest": "Hopp (ski jumping) — FIS verdenscup januar 2027 fraværende etter Hoppuka; tavlas hopp stopper ved Bischofshofen 6. jan mens tre VC-helger ligger i horisonten (→ 18. jan)",
         "severity": "medium",
-        "ageDays": 0.05,
+        "ageDays": 0.27,
         "recurrences": 0,
         "catalogMatched": true
       },
       {
         "interest": "Kombinert (nordic) — FIS verdenscup Otepää (EST) 14.–17. jan 2027 fraværende; tavlas kombinert stopper ved Klingenthal 10. jan",
         "severity": "medium",
-        "ageDays": 2.03,
+        "ageDays": 2.26,
         "recurrences": 2,
         "catalogMatched": true
       },
       {
         "interest": "Sjakk — Tata Steel Chess Masters 2027 (Wijk aan Zee) 15./16.–31. jan fraværende; tavlas sjakk stopper ved Carlsen Istanbul 29. des",
         "severity": "low",
-        "ageDays": 0.05,
+        "ageDays": 0.27,
         "recurrences": 0,
         "catalogMatched": true
       }
     ]
   },
   "amendRate": {
-    "nearTermRate": 0.18,
-    "nearTermChecked": 11,
-    "nearTermAmended": 2,
-    "verifyRunAt": "2026-12-19T10:56:56.091Z",
+    "nearTermRate": 0,
+    "nearTermChecked": 10,
+    "nearTermAmended": 0,
+    "verifyRunAt": "2026-12-20T11:02:15.440Z",
     "windowRate": 0,
-    "windowChecks": 72,
+    "windowChecks": 73,
     "windowAmendments": 0,
     "windowCorrections": 1,
     "byDay": [
-      {
-        "date": "2026-12-06",
-        "checks": 6,
-        "amendments": 0,
-        "corrections": 0,
-        "rate": 0
-      },
       {
         "date": "2026-12-07",
         "checks": 5,
@@ -155,36 +148,41 @@
         "amendments": 0,
         "corrections": 0,
         "rate": 0
+      },
+      {
+        "date": "2026-12-20",
+        "checks": 7,
+        "amendments": 0,
+        "corrections": 0,
+        "rate": 0
       }
     ]
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-20T10:35:15.718Z",
+    "buildCheckedAt": "2026-12-20T15:56:58.116Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-20T08:55:48.480Z",
-    "manifestAgeHours": 1.66,
+    "manifestGeneratedAt": "2026-12-20T10:35:22.987Z",
+    "manifestAgeHours": 5.36,
     "staleFiles": [
       {
         "file": "f1.json",
         "sourceLastUpdated": "2026-12-06T11:14:28.532Z",
-        "ageHours": 335.35
+        "ageHours": 340.71
       }
     ]
   },
   "participantStatus": {
-    "checkedAt": "2026-12-19T10:56:56.091Z",
-    "verifyAgeHours": 23.64,
-    "corrections": 1,
+    "checkedAt": "2026-12-20T11:02:15.440Z",
+    "verifyAgeHours": 4.91,
+    "corrections": 0,
     "unresolved": 0,
-    "signals": [
-      "Ingen hendelser fjernet. Ingen in-progress golf/tennis/sykkel i vinduet, så ingen WP-95 eksistens-sjekk av enkeltutøvere var aktuell."
-    ]
+    "signals": []
   },
   "contracts": {
     "total": 9,
     "inSeason": 4,
     "breached": [],
-    "generatedAt": "2026-12-20T10:35:19.035Z"
+    "generatedAt": "2026-12-20T15:57:00.117Z"
   }
 }
