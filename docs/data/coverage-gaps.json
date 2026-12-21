@@ -1,8 +1,52 @@
 {
-  "generatedAt": "2026-12-21T09:58:02.421Z",
-  "gapCount": 5,
+  "generatedAt": "2026-12-21T12:34:50.188Z",
+  "gapCount": 9,
   "anomalyCount": 3,
   "gaps": [
+    {
+      "kind": "entity",
+      "entity": "Rosenborg",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Måper: – Har enorme baller",
+      "link": "https://www.tv2.no/a/19553632",
+      "feed": "tv2-sport",
+      "matchCount": 2,
+      "detectedAt": "2026-12-21T12:34:49.529Z"
+    },
+    {
+      "kind": "entity",
+      "entity": "Formula 1",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Red Bull explains the key factors to its 2026 F1 turnaround",
+      "link": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=uk",
+      "feed": "autosport-f1",
+      "matchCount": 1,
+      "detectedAt": "2026-12-21T12:34:49.529Z"
+    },
+    {
+      "kind": "entity",
+      "entity": "Håndball-EM",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Avviser Norges protest",
+      "link": "https://www.tv2.no/a/19556033",
+      "feed": "tv2-sport",
+      "matchCount": 1,
+      "detectedAt": "2026-12-21T12:34:49.529Z"
+    },
+    {
+      "kind": "entity",
+      "entity": "Handball-EM",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Avviser Norges protest",
+      "link": "https://www.tv2.no/a/19556033",
+      "feed": "tv2-sport",
+      "matchCount": 1,
+      "detectedAt": "2026-12-21T12:34:49.529Z"
+    },
     {
       "kind": "tracked-claim",
       "entity": "OBOS-ligaen 2026 (Lyn Oslo)",
@@ -13,7 +57,7 @@
       "claimedDate": "2027-07-17T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "obos-ligaen-2026",
-      "detectedAt": "2026-12-21T09:58:00.712Z"
+      "detectedAt": "2026-12-21T12:34:50.035Z"
     },
     {
       "kind": "tracked-claim",
@@ -25,7 +69,7 @@
       "claimedDate": "2027-07-19T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "eliteserien-2026",
-      "detectedAt": "2026-12-21T09:58:00.712Z"
+      "detectedAt": "2026-12-21T12:34:50.035Z"
     },
     {
       "kind": "tracked-claim",
@@ -37,7 +81,7 @@
       "claimedDate": "2027-08-22T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "serie-a-2026-27",
-      "detectedAt": "2026-12-21T09:58:00.712Z"
+      "detectedAt": "2026-12-21T12:34:50.035Z"
     },
     {
       "kind": "tracked-claim",
@@ -49,7 +93,7 @@
       "claimedDate": "2027-08-28T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "bundesliga-2026-27",
-      "detectedAt": "2026-12-21T09:58:00.712Z"
+      "detectedAt": "2026-12-21T12:34:50.035Z"
     },
     {
       "kind": "tracked-claim",
@@ -61,7 +105,7 @@
       "claimedDate": "2027-07-25T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "f1-world-championship-2026",
-      "detectedAt": "2026-12-21T09:58:00.712Z"
+      "detectedAt": "2026-12-21T12:34:50.035Z"
     }
   ],
   "anomalies": [
@@ -70,21 +114,21 @@
       "issue": "file-empty",
       "detail": "docs/data/f1.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-21T09:58:00.745Z"
+      "detectedAt": "2026-12-21T12:34:50.052Z"
     },
     {
       "sport": "esports",
       "issue": "file-empty",
       "detail": "docs/data/esports.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-21T09:58:00.745Z"
+      "detectedAt": "2026-12-21T12:34:50.052Z"
     },
     {
       "sport": "cycling",
       "issue": "file-empty",
       "detail": "docs/data/cycling.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-21T09:58:00.745Z"
+      "detectedAt": "2026-12-21T12:34:50.052Z"
     }
   ],
   "note": "Recall-biased mechanical detection — the coverage-critic and research agents triage these and cross-check the web. gaps: entity/sport in the news but missing or not imminent on the board (kind entity/sport), or a tracked.json reason that claims an upcoming event the board lacks (kind tracked-claim, RSS-independent). anomalies: a fetcher's own data looks unreliable — including `stale-retained`, a fetcher frozen on retainLastGood retention, which is reported even when the board looks covered. demand: distinct entities users publicly asked us to cover (open coverage-request issues), anonymous name+sport only — the research agent prioritises these when widening the catalog. kind contract-breach (WP-243): a wholesale-covered competition's pre-agreed coverage contract is broken (in season, fewer upcoming events than promised) — always high severity, treat as top priority and fill from the named authority."

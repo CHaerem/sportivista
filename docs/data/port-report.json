@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T09:57:59.489Z",
+  "generatedAt": "2026-12-21T12:34:49.358Z",
   "windowDays": 14,
   "ports": {
-    "coverage": "yellow",
+    "coverage": "red",
     "amendRate": "green",
     "silentStops": "green",
     "participantStatus": "green",
@@ -21,36 +21,43 @@
     "coverageContracts": true
   },
   "coverage": {
-    "openGaps": 3,
+    "openGaps": 4,
     "bySeverity": {
-      "high": 0,
-      "medium": 2,
-      "low": 1
+      "high": 1,
+      "medium": 1,
+      "low": 2
     },
-    "oldestGapAgeDays": 3.01,
-    "escalatable": 0,
-    "catalogMatched": 3,
-    "auditedAt": "2026-12-20T09:30:00Z",
+    "oldestGapAgeDays": 3.12,
+    "escalatable": 1,
+    "catalogMatched": 4,
+    "auditedAt": "2026-12-21T10:20:00Z",
     "gaps": [
       {
-        "interest": "Hopp (ski jumping) — FIS verdenscup januar 2027 fraværende etter Hoppuka; tavlas hopp stopper ved Bischofshofen 6. jan mens tre VC-helger ligger i horisonten (→ 18. jan)",
+        "interest": "Kombinert (nordic) — FIS verdenscup Otepää (EST) 14.–17. jan 2027 fraværende; tavlas kombinert stopper ved Klingenthal 10. jan",
+        "severity": "high",
+        "ageDays": 3.12,
+        "recurrences": 3,
+        "catalogMatched": true
+      },
+      {
+        "interest": "Serie A 2026/27 (fotball) — hele januar-opptakten fraværende; tavla har PL + La Liga men INGEN Serie A, selv om Serie A gjenopptas allerede 2.–3. jan",
         "severity": "medium",
-        "ageDays": 1.02,
+        "ageDays": 0.09,
         "recurrences": 0,
         "catalogMatched": true
       },
       {
-        "interest": "Kombinert (nordic) — FIS verdenscup Otepää (EST) 14.–17. jan 2027 fraværende; tavlas kombinert stopper ved Klingenthal 10. jan",
-        "severity": "medium",
-        "ageDays": 3.01,
-        "recurrences": 2,
+        "interest": "Bundesliga 2026/27 (fotball) — Rückrunde-opptakten fraværende; tavla har ingen Bundesliga selv om ligaen gjenopptas MD15 fredag 8. jan",
+        "severity": "low",
+        "ageDays": 0.09,
+        "recurrences": 0,
         "catalogMatched": true
       },
       {
         "interest": "Sjakk — Tata Steel Chess Masters 2027 (Wijk aan Zee) 15./16.–31. jan fraværende; tavlas sjakk stopper ved Carlsen Istanbul 29. des",
         "severity": "low",
-        "ageDays": 1.02,
-        "recurrences": 0,
+        "ageDays": 1.13,
+        "recurrences": 1,
         "catalogMatched": true
       }
     ]
@@ -160,15 +167,15 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-21T09:57:57.105Z",
+    "buildCheckedAt": "2026-12-21T12:34:46.616Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-21T00:52:34.186Z",
-    "manifestAgeHours": 9.09,
+    "manifestGeneratedAt": "2026-12-21T09:58:02.623Z",
+    "manifestAgeHours": 2.61,
     "staleFiles": []
   },
   "participantStatus": {
     "checkedAt": "2026-12-20T11:02:15.440Z",
-    "verifyAgeHours": 22.93,
+    "verifyAgeHours": 25.54,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -177,6 +184,6 @@
     "total": 9,
     "inSeason": 4,
     "breached": [],
-    "generatedAt": "2026-12-21T09:57:59.489Z"
+    "generatedAt": "2026-12-21T12:34:49.358Z"
   }
 }
