@@ -4196,6 +4196,53 @@
     "id": "30846c622ee0"
   },
   {
+    "sport": "football",
+    "tournament": "Serie A",
+    "title": "Genoa at Cagliari",
+    "time": "2027-01-02T11:30:00Z",
+    "endTime": "2027-01-02T13:30:00Z",
+    "homeTeam": "Cagliari",
+    "awayTeam": "Genoa",
+    "norwegian": false,
+    "norwegianPlayers": [],
+    "streaming": [
+      {
+        "platform": "VG+ Sport",
+        "url": "https://vgpluss.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "lega-serie-a",
+        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
+      },
+      "streaming": {
+        "sourceId": "vg",
+        "url": "https://vgpluss.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
+      }
+    },
+    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Cagliari mot Genoa.\n\nSpilles lørdag 2. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
+    "id": "beeda1cc7f87",
+    "participants": [],
+    "homeTeamEntityId": "cagliari",
+    "awayTeamEntityId": "genoa"
+  },
+  {
     "sport": "cross-country",
     "tournament": "FIS verdenscup langrenn – Tour de Ski (Les Rousses)",
     "title": "20 km fellesstart klassisk (menn/kvinner)",
@@ -4381,6 +4428,100 @@
     "participants": [],
     "norwegianPlayers": [],
     "id": "82e2ee90ed4a"
+  },
+  {
+    "sport": "football",
+    "tournament": "Serie A",
+    "title": "Lazio at Fiorentina",
+    "time": "2027-01-02T14:00:00Z",
+    "endTime": "2027-01-02T16:00:00Z",
+    "homeTeam": "Fiorentina",
+    "awayTeam": "Lazio",
+    "norwegian": false,
+    "norwegianPlayers": [],
+    "streaming": [
+      {
+        "platform": "VG+ Sport",
+        "url": "https://vgpluss.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "lega-serie-a",
+        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
+      },
+      "streaming": {
+        "sourceId": "vg",
+        "url": "https://vgpluss.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
+      }
+    },
+    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Fiorentina mot Lazio.\n\nSpilles lørdag 2. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
+    "id": "1fe04ceda5a6",
+    "participants": [],
+    "homeTeamEntityId": "fiorentina",
+    "awayTeamEntityId": "lazio"
+  },
+  {
+    "sport": "football",
+    "tournament": "Serie A",
+    "title": "Venezia at Torino",
+    "time": "2027-01-02T14:00:00Z",
+    "endTime": "2027-01-02T16:00:00Z",
+    "homeTeam": "Torino",
+    "awayTeam": "Venezia",
+    "norwegian": false,
+    "norwegianPlayers": [],
+    "streaming": [
+      {
+        "platform": "VG+ Sport",
+        "url": "https://vgpluss.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "lega-serie-a",
+        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
+      },
+      "streaming": {
+        "sourceId": "vg",
+        "url": "https://vgpluss.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
+      }
+    },
+    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Torino mot Venezia.\n\nSpilles lørdag 2. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
+    "id": "4aa2726b5804",
+    "participants": [],
+    "homeTeamEntityId": "torino",
+    "awayTeamEntityId": "venezia"
   },
   {
     "sport": "football",
@@ -4624,6 +4765,53 @@
   },
   {
     "sport": "football",
+    "tournament": "Serie A",
+    "title": "Frosinone at Roma",
+    "time": "2027-01-02T17:00:00Z",
+    "endTime": "2027-01-02T19:00:00Z",
+    "homeTeam": "Roma",
+    "awayTeam": "Frosinone",
+    "norwegian": false,
+    "norwegianPlayers": [],
+    "streaming": [
+      {
+        "platform": "VG+ Sport",
+        "url": "https://vgpluss.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "lega-serie-a",
+        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
+      },
+      "streaming": {
+        "sourceId": "vg",
+        "url": "https://vgpluss.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
+      }
+    },
+    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Roma mot Frosinone.\n\nSpilles lørdag 2. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
+    "id": "81052098bd2b",
+    "participants": [],
+    "homeTeamEntityId": "as-roma",
+    "awayTeamEntityId": "frosinone"
+  },
+  {
+    "sport": "football",
     "tournament": "Premier League",
     "title": "Aston Villa at AFC Bournemouth",
     "time": "2027-01-02T17:30:00Z",
@@ -4669,6 +4857,53 @@
     "homeTeamEntityId": "afc-bournemouth",
     "awayTeamEntityId": "aston-villa",
     "id": "50d44f243548"
+  },
+  {
+    "sport": "football",
+    "tournament": "Serie A",
+    "title": "Milan at Monza",
+    "time": "2027-01-02T19:45:00Z",
+    "endTime": "2027-01-02T21:45:00Z",
+    "homeTeam": "Monza",
+    "awayTeam": "Milan",
+    "norwegian": false,
+    "norwegianPlayers": [],
+    "streaming": [
+      {
+        "platform": "VG+ Sport",
+        "url": "https://vgpluss.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "lega-serie-a",
+        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
+      },
+      "streaming": {
+        "sourceId": "vg",
+        "url": "https://vgpluss.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
+      }
+    },
+    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Monza mot Milan.\n\nSpilles lørdag 2. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
+    "id": "40e8ddfede3e",
+    "participants": [],
+    "homeTeamEntityId": "monza",
+    "awayTeamEntityId": "ac-milan"
   },
   {
     "sport": "football",
@@ -4827,6 +5062,53 @@
     "id": "e837a966e040"
   },
   {
+    "sport": "football",
+    "tournament": "Serie A",
+    "title": "Sassuolo at Inter",
+    "time": "2027-01-03T11:30:00Z",
+    "endTime": "2027-01-03T13:30:00Z",
+    "homeTeam": "Inter",
+    "awayTeam": "Sassuolo",
+    "norwegian": false,
+    "norwegianPlayers": [],
+    "streaming": [
+      {
+        "platform": "VG+ Sport",
+        "url": "https://vgpluss.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "lega-serie-a",
+        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
+      },
+      "streaming": {
+        "sourceId": "vg",
+        "url": "https://vgpluss.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
+      }
+    },
+    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Inter mot Sassuolo.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
+    "id": "164480cab306",
+    "participants": [],
+    "homeTeamEntityId": "internazionale",
+    "awayTeamEntityId": "sassuolo"
+  },
+  {
     "sport": "cross-country",
     "tournament": "FIS verdenscup langrenn – Tour de Ski (Les Rousses)",
     "title": "15 km jaktstart fri (menn/kvinner)",
@@ -4967,6 +5249,100 @@
   },
   {
     "sport": "football",
+    "tournament": "Serie A",
+    "title": "Lecce at Como",
+    "time": "2027-01-03T14:00:00Z",
+    "endTime": "2027-01-03T16:00:00Z",
+    "homeTeam": "Como",
+    "awayTeam": "Lecce",
+    "norwegian": false,
+    "norwegianPlayers": [],
+    "streaming": [
+      {
+        "platform": "VG+ Sport",
+        "url": "https://vgpluss.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "lega-serie-a",
+        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
+      },
+      "streaming": {
+        "sourceId": "vg",
+        "url": "https://vgpluss.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
+      }
+    },
+    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Como mot Lecce.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
+    "id": "cdce34520b36",
+    "participants": [],
+    "homeTeamEntityId": "como",
+    "awayTeamEntityId": "lecce"
+  },
+  {
+    "sport": "football",
+    "tournament": "Serie A",
+    "title": "Atalanta at Udinese",
+    "time": "2027-01-03T14:00:00Z",
+    "endTime": "2027-01-03T16:00:00Z",
+    "homeTeam": "Udinese",
+    "awayTeam": "Atalanta",
+    "norwegian": false,
+    "norwegianPlayers": [],
+    "streaming": [
+      {
+        "platform": "VG+ Sport",
+        "url": "https://vgpluss.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "lega-serie-a",
+        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
+      },
+      "streaming": {
+        "sourceId": "vg",
+        "url": "https://vgpluss.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
+      }
+    },
+    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Udinese mot Atalanta.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
+    "id": "8fd218e2f2a6",
+    "participants": [],
+    "homeTeamEntityId": "udinese",
+    "awayTeamEntityId": "atalanta"
+  },
+  {
+    "sport": "football",
     "tournament": "La Liga",
     "endTime": null,
     "norwegian": false,
@@ -5012,6 +5388,100 @@
     "id": "e01051075939",
     "homeTeamEntityId": "real-madrid",
     "awayTeamEntityId": "getafe"
+  },
+  {
+    "sport": "football",
+    "tournament": "Serie A",
+    "title": "Napoli at Parma",
+    "time": "2027-01-03T17:00:00Z",
+    "endTime": "2027-01-03T19:00:00Z",
+    "homeTeam": "Parma",
+    "awayTeam": "Napoli",
+    "norwegian": false,
+    "norwegianPlayers": [],
+    "streaming": [
+      {
+        "platform": "VG+ Sport",
+        "url": "https://vgpluss.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "lega-serie-a",
+        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
+      },
+      "streaming": {
+        "sourceId": "vg",
+        "url": "https://vgpluss.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
+      }
+    },
+    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Parma mot Napoli.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
+    "id": "81cc6084bb9f",
+    "participants": [],
+    "homeTeamEntityId": "parma",
+    "awayTeamEntityId": "napoli"
+  },
+  {
+    "sport": "football",
+    "tournament": "Serie A",
+    "title": "Juventus at Bologna",
+    "time": "2027-01-03T19:45:00Z",
+    "endTime": "2027-01-03T21:45:00Z",
+    "homeTeam": "Bologna",
+    "awayTeam": "Juventus",
+    "norwegian": false,
+    "norwegianPlayers": [],
+    "streaming": [
+      {
+        "platform": "VG+ Sport",
+        "url": "https://vgpluss.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier2.tournaments",
+      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "lega-serie-a",
+        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
+      },
+      "streaming": {
+        "sourceId": "vg",
+        "url": "https://vgpluss.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
+      }
+    },
+    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Bologna mot Juventus.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
+    "id": "dfa379013165",
+    "participants": [],
+    "homeTeamEntityId": "bologna",
+    "awayTeamEntityId": "juventus"
   },
   {
     "sport": "tennis",
@@ -6342,6 +6812,131 @@
     "id": "6bd4ad3b6436"
   },
   {
+    "sport": "nordic",
+    "tournament": "FIS verdenscup kombinert — Otepää",
+    "title": "Mass start (menn)",
+    "time": "2027-01-15T11:00:00Z",
+    "endTime": "2027-01-15T12:30:00Z",
+    "venue": "Tehvandi Sports Center, Otepää",
+    "norwegian": false,
+    "norwegianPlayers": [
+      {
+        "name": "Jarl Magnus Riiber",
+        "entityId": "jarl-magnus-riiber"
+      },
+      {
+        "name": "Jørgen Graabak",
+        "entityId": "jorgen-graabak"
+      },
+      {
+        "name": "Jens Luraas Oftebro"
+      }
+    ],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      },
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier1",
+      "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
+      "https://visitestonia.com/en/fis-nordic-combined-world-cup-stage-in-otepaa",
+      "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
+        "basis": "primary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Senior FIS verdenscup kombinert, Otepää (Tehvandi Sports Center, EST). Dato/format/kjønn bekreftet mot FIS' egen nyhetsartikkel (utslagsrace-debuten søn. 17. jan, menn+kvinner) + Visit Estonia (15.–17. jan: mass start → individuell Gundersen → compact/utslagsrace) + uavhengig fresh-context write-time fact-check. EKSAKTE STARTTIDER IKKE PUBLISERT ENNÅ — tiden her er et typisk verdenscup-slot (EET=UTC+2), IKKE en bekreftet starttid → confidence MEDIUM, verify MÅ feste eksakt tid + rekkefølge/ukedag per renn mot FIS når 2027-programmet publiseres. NB: FIS Nordic Junior-VM i Otepää 18.–24. jan er en SEPARAT ikke-overlappende begivenhet; allsportdbs «14. jan» er trolig trening/prolog (konkurransedagene 15.–17.). Tidligere kjøringer holdt dette som usikkert pga. FIS DB-kalenderens lag — nå løst av FIS-nyheten + Visit Estonia."
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "FIS verdenscup kombinert UTENFOR Norge 2026/27 deles TV 2 + Viaplay (NRK kun norske renn). Per-helg-kanal (TV 2 vs Viaplay) for Otepää ennå ikke allokert → verify firmer plattform + deep-lenke."
+      }
+    },
+    "summary": "Herrenes mass start (Compact) i kombinert, første konkurransedag i Otepää (Tehvandi, Estland) — langrennsstart samlet, deretter hopp fra normalbakken som avgjør.\n\nFIS verdenscup-stoppet i Otepää går 15.–17. jan 2027. Norske kandidater: Jørgen Graabak, Jens Luraas Oftebro.\n\nNorsk visning: TV 2 Play / Viaplay (utlands-FIS deles). EKSAKT STARTTID IKKE PUBLISERT — verify låser tiden mot FIS.",
+    "id": "5582bebaf218"
+  },
+  {
+    "sport": "nordic",
+    "tournament": "FIS verdenscup kombinert — Otepää",
+    "title": "Mass start (kvinner)",
+    "time": "2027-01-15T12:30:00Z",
+    "endTime": "2027-01-15T14:00:00Z",
+    "venue": "Tehvandi Sports Center, Otepää",
+    "norwegian": false,
+    "norwegianPlayers": [
+      {
+        "name": "Ida Marie Hagen",
+        "entityId": "ida-marie-hagen"
+      },
+      {
+        "name": "Gyda Westvold Hansen",
+        "entityId": "gyda-westvold-hansen"
+      },
+      {
+        "name": "Mari Leinan Lund",
+        "entityId": "mari-leinan-lund"
+      }
+    ],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      },
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier1",
+      "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
+      "https://visitestonia.com/en/fis-nordic-combined-world-cup-stage-in-otepaa",
+      "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
+        "basis": "primary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Senior FIS verdenscup kombinert, Otepää (Tehvandi Sports Center, EST). Dato/format/kjønn bekreftet mot FIS' egen nyhetsartikkel (utslagsrace-debuten søn. 17. jan, menn+kvinner) + Visit Estonia (15.–17. jan: mass start → individuell Gundersen → compact/utslagsrace) + uavhengig fresh-context write-time fact-check. EKSAKTE STARTTIDER IKKE PUBLISERT ENNÅ — tiden her er et typisk verdenscup-slot (EET=UTC+2), IKKE en bekreftet starttid → confidence MEDIUM, verify MÅ feste eksakt tid + rekkefølge/ukedag per renn mot FIS når 2027-programmet publiseres. NB: FIS Nordic Junior-VM i Otepää 18.–24. jan er en SEPARAT ikke-overlappende begivenhet; allsportdbs «14. jan» er trolig trening/prolog (konkurransedagene 15.–17.). Tidligere kjøringer holdt dette som usikkert pga. FIS DB-kalenderens lag — nå løst av FIS-nyheten + Visit Estonia."
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "FIS verdenscup kombinert UTENFOR Norge 2026/27 deles TV 2 + Viaplay (NRK kun norske renn). Per-helg-kanal (TV 2 vs Viaplay) for Otepää ennå ikke allokert → verify firmer plattform + deep-lenke."
+      }
+    },
+    "summary": "Kvinnenes mass start (Compact) i kombinert, første konkurransedag i Otepää (Tehvandi, Estland).\n\nFIS verdenscup-stoppet i Otepää går 15.–17. jan 2027. Norske medaljekandidater: Ida Marie Hagen (regjerende sammenlagtvinner), Gyda Westvold Hansen, Mari Leinan Lund.\n\nNorsk visning: TV 2 Play / Viaplay. EKSAKT STARTTID IKKE PUBLISERT — verify låser tiden mot FIS.",
+    "id": "ac08762e6e4d"
+  },
+  {
     "sport": "biathlon",
     "tournament": "IBU verdenscup skiskyting – Antholz",
     "venue": "Antholz-Anterselva, Italia",
@@ -6437,6 +7032,68 @@
     "id": "d103f9d1f510"
   },
   {
+    "sport": "nordic",
+    "tournament": "FIS verdenscup kombinert — Otepää",
+    "title": "Individuell Gundersen (menn)",
+    "time": "2027-01-16T10:30:00Z",
+    "endTime": "2027-01-16T12:00:00Z",
+    "venue": "Tehvandi Sports Center, Otepää",
+    "norwegian": false,
+    "norwegianPlayers": [
+      {
+        "name": "Jarl Magnus Riiber",
+        "entityId": "jarl-magnus-riiber"
+      },
+      {
+        "name": "Jørgen Graabak",
+        "entityId": "jorgen-graabak"
+      },
+      {
+        "name": "Jens Luraas Oftebro"
+      }
+    ],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      },
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier1",
+      "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
+      "https://visitestonia.com/en/fis-nordic-combined-world-cup-stage-in-otepaa",
+      "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
+        "basis": "primary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Senior FIS verdenscup kombinert, Otepää (Tehvandi Sports Center, EST). Dato/format/kjønn bekreftet mot FIS' egen nyhetsartikkel (utslagsrace-debuten søn. 17. jan, menn+kvinner) + Visit Estonia (15.–17. jan: mass start → individuell Gundersen → compact/utslagsrace) + uavhengig fresh-context write-time fact-check. EKSAKTE STARTTIDER IKKE PUBLISERT ENNÅ — tiden her er et typisk verdenscup-slot (EET=UTC+2), IKKE en bekreftet starttid → confidence MEDIUM, verify MÅ feste eksakt tid + rekkefølge/ukedag per renn mot FIS når 2027-programmet publiseres. NB: FIS Nordic Junior-VM i Otepää 18.–24. jan er en SEPARAT ikke-overlappende begivenhet; allsportdbs «14. jan» er trolig trening/prolog (konkurransedagene 15.–17.). Tidligere kjøringer holdt dette som usikkert pga. FIS DB-kalenderens lag — nå løst av FIS-nyheten + Visit Estonia."
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "FIS verdenscup kombinert UTENFOR Norge 2026/27 deles TV 2 + Viaplay (NRK kun norske renn). Per-helg-kanal (TV 2 vs Viaplay) for Otepää ennå ikke allokert → verify firmer plattform + deep-lenke."
+      }
+    },
+    "summary": "Herrenes individuelle Gundersen i kombinert, andre konkurransedag i Otepää — hopp fra normalbakken om formiddagen, deretter langrenn der startrekkefølgen settes av hoppresultatet.\n\nFIS verdenscup-stoppet i Otepää går 15.–17. jan 2027. Norske kandidater: Jørgen Graabak, Jens Luraas Oftebro.\n\nNorsk visning: TV 2 Play / Viaplay. EKSAKT STARTTID IKKE PUBLISERT — verify låser tiden mot FIS.",
+    "id": "b9fbde9d62b6"
+  },
+  {
     "sport": "biathlon",
     "tournament": "IBU verdenscup skiskyting – Antholz",
     "venue": "Antholz-Anterselva, Italia",
@@ -6483,6 +7140,69 @@
     },
     "id": "dfdce166f3ea",
     "participants": []
+  },
+  {
+    "sport": "nordic",
+    "tournament": "FIS verdenscup kombinert — Otepää",
+    "title": "Individuell Gundersen (kvinner)",
+    "time": "2027-01-16T12:00:00Z",
+    "endTime": "2027-01-16T13:30:00Z",
+    "venue": "Tehvandi Sports Center, Otepää",
+    "norwegian": false,
+    "norwegianPlayers": [
+      {
+        "name": "Ida Marie Hagen",
+        "entityId": "ida-marie-hagen"
+      },
+      {
+        "name": "Gyda Westvold Hansen",
+        "entityId": "gyda-westvold-hansen"
+      },
+      {
+        "name": "Mari Leinan Lund",
+        "entityId": "mari-leinan-lund"
+      }
+    ],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      },
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier1",
+      "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
+      "https://visitestonia.com/en/fis-nordic-combined-world-cup-stage-in-otepaa",
+      "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
+        "basis": "primary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Senior FIS verdenscup kombinert, Otepää (Tehvandi Sports Center, EST). Dato/format/kjønn bekreftet mot FIS' egen nyhetsartikkel (utslagsrace-debuten søn. 17. jan, menn+kvinner) + Visit Estonia (15.–17. jan: mass start → individuell Gundersen → compact/utslagsrace) + uavhengig fresh-context write-time fact-check. EKSAKTE STARTTIDER IKKE PUBLISERT ENNÅ — tiden her er et typisk verdenscup-slot (EET=UTC+2), IKKE en bekreftet starttid → confidence MEDIUM, verify MÅ feste eksakt tid + rekkefølge/ukedag per renn mot FIS når 2027-programmet publiseres. NB: FIS Nordic Junior-VM i Otepää 18.–24. jan er en SEPARAT ikke-overlappende begivenhet; allsportdbs «14. jan» er trolig trening/prolog (konkurransedagene 15.–17.). Tidligere kjøringer holdt dette som usikkert pga. FIS DB-kalenderens lag — nå løst av FIS-nyheten + Visit Estonia."
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "FIS verdenscup kombinert UTENFOR Norge 2026/27 deles TV 2 + Viaplay (NRK kun norske renn). Per-helg-kanal (TV 2 vs Viaplay) for Otepää ennå ikke allokert → verify firmer plattform + deep-lenke."
+      }
+    },
+    "summary": "Kvinnenes individuelle Gundersen i kombinert, andre konkurransedag i Otepää.\n\nFIS verdenscup-stoppet i Otepää går 15.–17. jan 2027. Norske medaljekandidater: Ida Marie Hagen, Gyda Westvold Hansen, Mari Leinan Lund.\n\nNorsk visning: TV 2 Play / Viaplay. EKSAKT STARTTID IKKE PUBLISERT — verify låser tiden mot FIS.",
+    "id": "50ec7f93ca01"
   },
   {
     "sport": "biathlon",
@@ -6582,6 +7302,68 @@
     "id": "a6e824f89796"
   },
   {
+    "sport": "nordic",
+    "tournament": "FIS verdenscup kombinert — Otepää",
+    "title": "Individuell utslagsrace (menn)",
+    "time": "2027-01-17T11:00:00Z",
+    "endTime": "2027-01-17T12:30:00Z",
+    "venue": "Tehvandi Sports Center, Otepää",
+    "norwegian": false,
+    "norwegianPlayers": [
+      {
+        "name": "Jarl Magnus Riiber",
+        "entityId": "jarl-magnus-riiber"
+      },
+      {
+        "name": "Jørgen Graabak",
+        "entityId": "jorgen-graabak"
+      },
+      {
+        "name": "Jens Luraas Oftebro"
+      }
+    ],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      },
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier1",
+      "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
+      "https://visitestonia.com/en/fis-nordic-combined-world-cup-stage-in-otepaa",
+      "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
+        "basis": "primary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Senior FIS verdenscup kombinert, Otepää (Tehvandi Sports Center, EST). Dato/format/kjønn bekreftet mot FIS' egen nyhetsartikkel (utslagsrace-debuten søn. 17. jan, menn+kvinner) + Visit Estonia (15.–17. jan: mass start → individuell Gundersen → compact/utslagsrace) + uavhengig fresh-context write-time fact-check. EKSAKTE STARTTIDER IKKE PUBLISERT ENNÅ — tiden her er et typisk verdenscup-slot (EET=UTC+2), IKKE en bekreftet starttid → confidence MEDIUM, verify MÅ feste eksakt tid + rekkefølge/ukedag per renn mot FIS når 2027-programmet publiseres. NB: FIS Nordic Junior-VM i Otepää 18.–24. jan er en SEPARAT ikke-overlappende begivenhet; allsportdbs «14. jan» er trolig trening/prolog (konkurransedagene 15.–17.). Tidligere kjøringer holdt dette som usikkert pga. FIS DB-kalenderens lag — nå løst av FIS-nyheten + Visit Estonia."
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "FIS verdenscup kombinert UTENFOR Norge 2026/27 deles TV 2 + Viaplay (NRK kun norske renn). Per-helg-kanal (TV 2 vs Viaplay) for Otepää ennå ikke allokert → verify firmer plattform + deep-lenke."
+      }
+    },
+    "summary": "Herrenes individuelle utslagsrace i kombinert — den NYE utslagsformatet har verdenscup-premiere i Otepää. 30 utøvere per kjønn hopper én gang (ingen stilpoeng), deretter tre langrennsrunder på 1,5 km der feltet skjæres ned: 30 → 20 → 10 → vinner i direkte spurt.\n\nTredje og siste konkurransedag i Otepää (Tehvandi, Estland). Norske kandidater: Jørgen Graabak, Jens Luraas Oftebro.\n\nNorsk visning: TV 2 Play / Viaplay. EKSAKT STARTTID IKKE PUBLISERT — verify låser tiden mot FIS.",
+    "id": "1b9c91a9c260"
+  },
+  {
     "sport": "biathlon",
     "tournament": "IBU verdenscup skiskyting – Antholz",
     "venue": "Antholz-Anterselva, Italia",
@@ -6628,6 +7410,69 @@
     },
     "id": "55a186d0276b",
     "participants": []
+  },
+  {
+    "sport": "nordic",
+    "tournament": "FIS verdenscup kombinert — Otepää",
+    "title": "Individuell utslagsrace (kvinner)",
+    "time": "2027-01-17T12:00:00Z",
+    "endTime": "2027-01-17T13:30:00Z",
+    "venue": "Tehvandi Sports Center, Otepää",
+    "norwegian": false,
+    "norwegianPlayers": [
+      {
+        "name": "Ida Marie Hagen",
+        "entityId": "ida-marie-hagen"
+      },
+      {
+        "name": "Gyda Westvold Hansen",
+        "entityId": "gyda-westvold-hansen"
+      },
+      {
+        "name": "Mari Leinan Lund",
+        "entityId": "mari-leinan-lund"
+      }
+    ],
+    "participants": [],
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      },
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-21T18:05:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier1",
+      "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
+      "https://visitestonia.com/en/fis-nordic-combined-world-cup-stage-in-otepaa",
+      "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "fis",
+        "url": "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
+        "basis": "primary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "Senior FIS verdenscup kombinert, Otepää (Tehvandi Sports Center, EST). Dato/format/kjønn bekreftet mot FIS' egen nyhetsartikkel (utslagsrace-debuten søn. 17. jan, menn+kvinner) + Visit Estonia (15.–17. jan: mass start → individuell Gundersen → compact/utslagsrace) + uavhengig fresh-context write-time fact-check. EKSAKTE STARTTIDER IKKE PUBLISERT ENNÅ — tiden her er et typisk verdenscup-slot (EET=UTC+2), IKKE en bekreftet starttid → confidence MEDIUM, verify MÅ feste eksakt tid + rekkefølge/ukedag per renn mot FIS når 2027-programmet publiseres. NB: FIS Nordic Junior-VM i Otepää 18.–24. jan er en SEPARAT ikke-overlappende begivenhet; allsportdbs «14. jan» er trolig trening/prolog (konkurransedagene 15.–17.). Tidligere kjøringer holdt dette som usikkert pga. FIS DB-kalenderens lag — nå løst av FIS-nyheten + Visit Estonia."
+      },
+      "streaming": {
+        "sourceId": "tv2",
+        "url": "https://play.tv2.no/sport",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-21T18:05:00Z",
+        "note": "FIS verdenscup kombinert UTENFOR Norge 2026/27 deles TV 2 + Viaplay (NRK kun norske renn). Per-helg-kanal (TV 2 vs Viaplay) for Otepää ennå ikke allokert → verify firmer plattform + deep-lenke."
+      }
+    },
+    "summary": "Kvinnenes individuelle utslagsrace i kombinert — den nye utslagsformatet med verdenscup-premiere i Otepää (30 → 20 → 10 → vinner). Menns og kvinners heat veksler.\n\nTredje og siste konkurransedag i Otepää (Tehvandi, Estland). Norske medaljekandidater: Ida Marie Hagen, Gyda Westvold Hansen, Mari Leinan Lund.\n\nNorsk visning: TV 2 Play / Viaplay. EKSAKT STARTTID IKKE PUBLISERT — verify låser tiden mot FIS.",
+    "id": "52dfd02d51f2"
   },
   {
     "sport": "biathlon",
@@ -6748,805 +7593,5 @@
     "isFavorite": false,
     "round": null,
     "id": "7bc357aaf84e"
-  },
-  {
-    "sport": "nordic",
-    "tournament": "FIS verdenscup kombinert — Otepää",
-    "title": "Mass start (menn)",
-    "time": "2027-01-15T11:00:00Z",
-    "endTime": "2027-01-15T12:30:00Z",
-    "venue": "Tehvandi Sports Center, Otepää",
-    "norwegian": false,
-    "norwegianPlayers": [
-      {
-        "name": "Jarl Magnus Riiber"
-      },
-      {
-        "name": "Jørgen Graabak"
-      },
-      {
-        "name": "Jens Luraas Oftebro"
-      }
-    ],
-    "participants": [],
-    "streaming": [
-      {
-        "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      },
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier1",
-      "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
-      "https://visitestonia.com/en/fis-nordic-combined-world-cup-stage-in-otepaa",
-      "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
-        "basis": "primary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Senior FIS verdenscup kombinert, Otepää (Tehvandi Sports Center, EST). Dato/format/kjønn bekreftet mot FIS' egen nyhetsartikkel (utslagsrace-debuten søn. 17. jan, menn+kvinner) + Visit Estonia (15.–17. jan: mass start → individuell Gundersen → compact/utslagsrace) + uavhengig fresh-context write-time fact-check. EKSAKTE STARTTIDER IKKE PUBLISERT ENNÅ — tiden her er et typisk verdenscup-slot (EET=UTC+2), IKKE en bekreftet starttid → confidence MEDIUM, verify MÅ feste eksakt tid + rekkefølge/ukedag per renn mot FIS når 2027-programmet publiseres. NB: FIS Nordic Junior-VM i Otepää 18.–24. jan er en SEPARAT ikke-overlappende begivenhet; allsportdbs «14. jan» er trolig trening/prolog (konkurransedagene 15.–17.). Tidligere kjøringer holdt dette som usikkert pga. FIS DB-kalenderens lag — nå løst av FIS-nyheten + Visit Estonia."
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "FIS verdenscup kombinert UTENFOR Norge 2026/27 deles TV 2 + Viaplay (NRK kun norske renn). Per-helg-kanal (TV 2 vs Viaplay) for Otepää ennå ikke allokert → verify firmer plattform + deep-lenke."
-      }
-    },
-    "summary": "Herrenes mass start (Compact) i kombinert, første konkurransedag i Otepää (Tehvandi, Estland) — langrennsstart samlet, deretter hopp fra normalbakken som avgjør.\n\nFIS verdenscup-stoppet i Otepää går 15.–17. jan 2027. Norske kandidater: Jørgen Graabak, Jens Luraas Oftebro.\n\nNorsk visning: TV 2 Play / Viaplay (utlands-FIS deles). EKSAKT STARTTID IKKE PUBLISERT — verify låser tiden mot FIS.",
-    "id": "5582bebaf218"
-  },
-  {
-    "sport": "nordic",
-    "tournament": "FIS verdenscup kombinert — Otepää",
-    "title": "Mass start (kvinner)",
-    "time": "2027-01-15T12:30:00Z",
-    "endTime": "2027-01-15T14:00:00Z",
-    "venue": "Tehvandi Sports Center, Otepää",
-    "norwegian": false,
-    "norwegianPlayers": [
-      {
-        "name": "Ida Marie Hagen"
-      },
-      {
-        "name": "Gyda Westvold Hansen"
-      },
-      {
-        "name": "Mari Leinan Lund"
-      }
-    ],
-    "participants": [],
-    "streaming": [
-      {
-        "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      },
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier1",
-      "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
-      "https://visitestonia.com/en/fis-nordic-combined-world-cup-stage-in-otepaa",
-      "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
-        "basis": "primary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Senior FIS verdenscup kombinert, Otepää (Tehvandi Sports Center, EST). Dato/format/kjønn bekreftet mot FIS' egen nyhetsartikkel (utslagsrace-debuten søn. 17. jan, menn+kvinner) + Visit Estonia (15.–17. jan: mass start → individuell Gundersen → compact/utslagsrace) + uavhengig fresh-context write-time fact-check. EKSAKTE STARTTIDER IKKE PUBLISERT ENNÅ — tiden her er et typisk verdenscup-slot (EET=UTC+2), IKKE en bekreftet starttid → confidence MEDIUM, verify MÅ feste eksakt tid + rekkefølge/ukedag per renn mot FIS når 2027-programmet publiseres. NB: FIS Nordic Junior-VM i Otepää 18.–24. jan er en SEPARAT ikke-overlappende begivenhet; allsportdbs «14. jan» er trolig trening/prolog (konkurransedagene 15.–17.). Tidligere kjøringer holdt dette som usikkert pga. FIS DB-kalenderens lag — nå løst av FIS-nyheten + Visit Estonia."
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "FIS verdenscup kombinert UTENFOR Norge 2026/27 deles TV 2 + Viaplay (NRK kun norske renn). Per-helg-kanal (TV 2 vs Viaplay) for Otepää ennå ikke allokert → verify firmer plattform + deep-lenke."
-      }
-    },
-    "summary": "Kvinnenes mass start (Compact) i kombinert, første konkurransedag i Otepää (Tehvandi, Estland).\n\nFIS verdenscup-stoppet i Otepää går 15.–17. jan 2027. Norske medaljekandidater: Ida Marie Hagen (regjerende sammenlagtvinner), Gyda Westvold Hansen, Mari Leinan Lund.\n\nNorsk visning: TV 2 Play / Viaplay. EKSAKT STARTTID IKKE PUBLISERT — verify låser tiden mot FIS.",
-    "id": "ac08762e6e4d"
-  },
-  {
-    "sport": "nordic",
-    "tournament": "FIS verdenscup kombinert — Otepää",
-    "title": "Individuell Gundersen (menn)",
-    "time": "2027-01-16T10:30:00Z",
-    "endTime": "2027-01-16T12:00:00Z",
-    "venue": "Tehvandi Sports Center, Otepää",
-    "norwegian": false,
-    "norwegianPlayers": [
-      {
-        "name": "Jarl Magnus Riiber"
-      },
-      {
-        "name": "Jørgen Graabak"
-      },
-      {
-        "name": "Jens Luraas Oftebro"
-      }
-    ],
-    "participants": [],
-    "streaming": [
-      {
-        "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      },
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier1",
-      "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
-      "https://visitestonia.com/en/fis-nordic-combined-world-cup-stage-in-otepaa",
-      "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
-        "basis": "primary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Senior FIS verdenscup kombinert, Otepää (Tehvandi Sports Center, EST). Dato/format/kjønn bekreftet mot FIS' egen nyhetsartikkel (utslagsrace-debuten søn. 17. jan, menn+kvinner) + Visit Estonia (15.–17. jan: mass start → individuell Gundersen → compact/utslagsrace) + uavhengig fresh-context write-time fact-check. EKSAKTE STARTTIDER IKKE PUBLISERT ENNÅ — tiden her er et typisk verdenscup-slot (EET=UTC+2), IKKE en bekreftet starttid → confidence MEDIUM, verify MÅ feste eksakt tid + rekkefølge/ukedag per renn mot FIS når 2027-programmet publiseres. NB: FIS Nordic Junior-VM i Otepää 18.–24. jan er en SEPARAT ikke-overlappende begivenhet; allsportdbs «14. jan» er trolig trening/prolog (konkurransedagene 15.–17.). Tidligere kjøringer holdt dette som usikkert pga. FIS DB-kalenderens lag — nå løst av FIS-nyheten + Visit Estonia."
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "FIS verdenscup kombinert UTENFOR Norge 2026/27 deles TV 2 + Viaplay (NRK kun norske renn). Per-helg-kanal (TV 2 vs Viaplay) for Otepää ennå ikke allokert → verify firmer plattform + deep-lenke."
-      }
-    },
-    "summary": "Herrenes individuelle Gundersen i kombinert, andre konkurransedag i Otepää — hopp fra normalbakken om formiddagen, deretter langrenn der startrekkefølgen settes av hoppresultatet.\n\nFIS verdenscup-stoppet i Otepää går 15.–17. jan 2027. Norske kandidater: Jørgen Graabak, Jens Luraas Oftebro.\n\nNorsk visning: TV 2 Play / Viaplay. EKSAKT STARTTID IKKE PUBLISERT — verify låser tiden mot FIS.",
-    "id": "b9fbde9d62b6"
-  },
-  {
-    "sport": "nordic",
-    "tournament": "FIS verdenscup kombinert — Otepää",
-    "title": "Individuell Gundersen (kvinner)",
-    "time": "2027-01-16T12:00:00Z",
-    "endTime": "2027-01-16T13:30:00Z",
-    "venue": "Tehvandi Sports Center, Otepää",
-    "norwegian": false,
-    "norwegianPlayers": [
-      {
-        "name": "Ida Marie Hagen"
-      },
-      {
-        "name": "Gyda Westvold Hansen"
-      },
-      {
-        "name": "Mari Leinan Lund"
-      }
-    ],
-    "participants": [],
-    "streaming": [
-      {
-        "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      },
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier1",
-      "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
-      "https://visitestonia.com/en/fis-nordic-combined-world-cup-stage-in-otepaa",
-      "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
-        "basis": "primary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Senior FIS verdenscup kombinert, Otepää (Tehvandi Sports Center, EST). Dato/format/kjønn bekreftet mot FIS' egen nyhetsartikkel (utslagsrace-debuten søn. 17. jan, menn+kvinner) + Visit Estonia (15.–17. jan: mass start → individuell Gundersen → compact/utslagsrace) + uavhengig fresh-context write-time fact-check. EKSAKTE STARTTIDER IKKE PUBLISERT ENNÅ — tiden her er et typisk verdenscup-slot (EET=UTC+2), IKKE en bekreftet starttid → confidence MEDIUM, verify MÅ feste eksakt tid + rekkefølge/ukedag per renn mot FIS når 2027-programmet publiseres. NB: FIS Nordic Junior-VM i Otepää 18.–24. jan er en SEPARAT ikke-overlappende begivenhet; allsportdbs «14. jan» er trolig trening/prolog (konkurransedagene 15.–17.). Tidligere kjøringer holdt dette som usikkert pga. FIS DB-kalenderens lag — nå løst av FIS-nyheten + Visit Estonia."
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "FIS verdenscup kombinert UTENFOR Norge 2026/27 deles TV 2 + Viaplay (NRK kun norske renn). Per-helg-kanal (TV 2 vs Viaplay) for Otepää ennå ikke allokert → verify firmer plattform + deep-lenke."
-      }
-    },
-    "summary": "Kvinnenes individuelle Gundersen i kombinert, andre konkurransedag i Otepää.\n\nFIS verdenscup-stoppet i Otepää går 15.–17. jan 2027. Norske medaljekandidater: Ida Marie Hagen, Gyda Westvold Hansen, Mari Leinan Lund.\n\nNorsk visning: TV 2 Play / Viaplay. EKSAKT STARTTID IKKE PUBLISERT — verify låser tiden mot FIS.",
-    "id": "50ec7f93ca01"
-  },
-  {
-    "sport": "nordic",
-    "tournament": "FIS verdenscup kombinert — Otepää",
-    "title": "Individuell utslagsrace (menn)",
-    "time": "2027-01-17T11:00:00Z",
-    "endTime": "2027-01-17T12:30:00Z",
-    "venue": "Tehvandi Sports Center, Otepää",
-    "norwegian": false,
-    "norwegianPlayers": [
-      {
-        "name": "Jarl Magnus Riiber"
-      },
-      {
-        "name": "Jørgen Graabak"
-      },
-      {
-        "name": "Jens Luraas Oftebro"
-      }
-    ],
-    "participants": [],
-    "streaming": [
-      {
-        "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      },
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier1",
-      "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
-      "https://visitestonia.com/en/fis-nordic-combined-world-cup-stage-in-otepaa",
-      "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
-        "basis": "primary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Senior FIS verdenscup kombinert, Otepää (Tehvandi Sports Center, EST). Dato/format/kjønn bekreftet mot FIS' egen nyhetsartikkel (utslagsrace-debuten søn. 17. jan, menn+kvinner) + Visit Estonia (15.–17. jan: mass start → individuell Gundersen → compact/utslagsrace) + uavhengig fresh-context write-time fact-check. EKSAKTE STARTTIDER IKKE PUBLISERT ENNÅ — tiden her er et typisk verdenscup-slot (EET=UTC+2), IKKE en bekreftet starttid → confidence MEDIUM, verify MÅ feste eksakt tid + rekkefølge/ukedag per renn mot FIS når 2027-programmet publiseres. NB: FIS Nordic Junior-VM i Otepää 18.–24. jan er en SEPARAT ikke-overlappende begivenhet; allsportdbs «14. jan» er trolig trening/prolog (konkurransedagene 15.–17.). Tidligere kjøringer holdt dette som usikkert pga. FIS DB-kalenderens lag — nå løst av FIS-nyheten + Visit Estonia."
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "FIS verdenscup kombinert UTENFOR Norge 2026/27 deles TV 2 + Viaplay (NRK kun norske renn). Per-helg-kanal (TV 2 vs Viaplay) for Otepää ennå ikke allokert → verify firmer plattform + deep-lenke."
-      }
-    },
-    "summary": "Herrenes individuelle utslagsrace i kombinert — den NYE utslagsformatet har verdenscup-premiere i Otepää. 30 utøvere per kjønn hopper én gang (ingen stilpoeng), deretter tre langrennsrunder på 1,5 km der feltet skjæres ned: 30 → 20 → 10 → vinner i direkte spurt.\n\nTredje og siste konkurransedag i Otepää (Tehvandi, Estland). Norske kandidater: Jørgen Graabak, Jens Luraas Oftebro.\n\nNorsk visning: TV 2 Play / Viaplay. EKSAKT STARTTID IKKE PUBLISERT — verify låser tiden mot FIS.",
-    "id": "1b9c91a9c260"
-  },
-  {
-    "sport": "nordic",
-    "tournament": "FIS verdenscup kombinert — Otepää",
-    "title": "Individuell utslagsrace (kvinner)",
-    "time": "2027-01-17T12:00:00Z",
-    "endTime": "2027-01-17T13:30:00Z",
-    "venue": "Tehvandi Sports Center, Otepää",
-    "norwegian": false,
-    "norwegianPlayers": [
-      {
-        "name": "Ida Marie Hagen"
-      },
-      {
-        "name": "Gyda Westvold Hansen"
-      },
-      {
-        "name": "Mari Leinan Lund"
-      }
-    ],
-    "participants": [],
-    "streaming": [
-      {
-        "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/sport",
-        "urlKind": "landing"
-      },
-      {
-        "platform": "Viaplay",
-        "url": "https://viaplay.no",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier1",
-      "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
-      "https://visitestonia.com/en/fis-nordic-combined-world-cup-stage-in-otepaa",
-      "https://www.fis-ski.com/DB/nordic-combined/calendar-results.html"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "fis",
-        "url": "https://www.fis-ski.com/nordic-combined/news/2026-27/nordic-combined-s-elimination-race-set-for-world-cup-premiere-in-otepaeae",
-        "basis": "primary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Senior FIS verdenscup kombinert, Otepää (Tehvandi Sports Center, EST). Dato/format/kjønn bekreftet mot FIS' egen nyhetsartikkel (utslagsrace-debuten søn. 17. jan, menn+kvinner) + Visit Estonia (15.–17. jan: mass start → individuell Gundersen → compact/utslagsrace) + uavhengig fresh-context write-time fact-check. EKSAKTE STARTTIDER IKKE PUBLISERT ENNÅ — tiden her er et typisk verdenscup-slot (EET=UTC+2), IKKE en bekreftet starttid → confidence MEDIUM, verify MÅ feste eksakt tid + rekkefølge/ukedag per renn mot FIS når 2027-programmet publiseres. NB: FIS Nordic Junior-VM i Otepää 18.–24. jan er en SEPARAT ikke-overlappende begivenhet; allsportdbs «14. jan» er trolig trening/prolog (konkurransedagene 15.–17.). Tidligere kjøringer holdt dette som usikkert pga. FIS DB-kalenderens lag — nå løst av FIS-nyheten + Visit Estonia."
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "FIS verdenscup kombinert UTENFOR Norge 2026/27 deles TV 2 + Viaplay (NRK kun norske renn). Per-helg-kanal (TV 2 vs Viaplay) for Otepää ennå ikke allokert → verify firmer plattform + deep-lenke."
-      }
-    },
-    "summary": "Kvinnenes individuelle utslagsrace i kombinert — den nye utslagsformatet med verdenscup-premiere i Otepää (30 → 20 → 10 → vinner). Menns og kvinners heat veksler.\n\nTredje og siste konkurransedag i Otepää (Tehvandi, Estland). Norske medaljekandidater: Ida Marie Hagen, Gyda Westvold Hansen, Mari Leinan Lund.\n\nNorsk visning: TV 2 Play / Viaplay. EKSAKT STARTTID IKKE PUBLISERT — verify låser tiden mot FIS.",
-    "id": "52dfd02d51f2"
-  },
-  {
-    "sport": "football",
-    "tournament": "Serie A",
-    "title": "Genoa at Cagliari",
-    "time": "2027-01-02T11:30:00Z",
-    "endTime": "2027-01-02T13:30:00Z",
-    "homeTeam": "Cagliari",
-    "awayTeam": "Genoa",
-    "norwegian": false,
-    "norwegianPlayers": [],
-    "streaming": [
-      {
-        "platform": "VG+ Sport",
-        "url": "https://vgpluss.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "lega-serie-a",
-        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
-      },
-      "streaming": {
-        "sourceId": "vg",
-        "url": "https://vgpluss.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
-      }
-    },
-    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Cagliari mot Genoa.\n\nSpilles lørdag 2. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
-    "id": "beeda1cc7f87"
-  },
-  {
-    "sport": "football",
-    "tournament": "Serie A",
-    "title": "Lazio at Fiorentina",
-    "time": "2027-01-02T14:00:00Z",
-    "endTime": "2027-01-02T16:00:00Z",
-    "homeTeam": "Fiorentina",
-    "awayTeam": "Lazio",
-    "norwegian": false,
-    "norwegianPlayers": [],
-    "streaming": [
-      {
-        "platform": "VG+ Sport",
-        "url": "https://vgpluss.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "lega-serie-a",
-        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
-      },
-      "streaming": {
-        "sourceId": "vg",
-        "url": "https://vgpluss.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
-      }
-    },
-    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Fiorentina mot Lazio.\n\nSpilles lørdag 2. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
-    "id": "1fe04ceda5a6"
-  },
-  {
-    "sport": "football",
-    "tournament": "Serie A",
-    "title": "Venezia at Torino",
-    "time": "2027-01-02T14:00:00Z",
-    "endTime": "2027-01-02T16:00:00Z",
-    "homeTeam": "Torino",
-    "awayTeam": "Venezia",
-    "norwegian": false,
-    "norwegianPlayers": [],
-    "streaming": [
-      {
-        "platform": "VG+ Sport",
-        "url": "https://vgpluss.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "lega-serie-a",
-        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
-      },
-      "streaming": {
-        "sourceId": "vg",
-        "url": "https://vgpluss.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
-      }
-    },
-    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Torino mot Venezia.\n\nSpilles lørdag 2. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
-    "id": "4aa2726b5804"
-  },
-  {
-    "sport": "football",
-    "tournament": "Serie A",
-    "title": "Frosinone at Roma",
-    "time": "2027-01-02T17:00:00Z",
-    "endTime": "2027-01-02T19:00:00Z",
-    "homeTeam": "Roma",
-    "awayTeam": "Frosinone",
-    "norwegian": false,
-    "norwegianPlayers": [],
-    "streaming": [
-      {
-        "platform": "VG+ Sport",
-        "url": "https://vgpluss.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "lega-serie-a",
-        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
-      },
-      "streaming": {
-        "sourceId": "vg",
-        "url": "https://vgpluss.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
-      }
-    },
-    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Roma mot Frosinone.\n\nSpilles lørdag 2. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
-    "id": "81052098bd2b"
-  },
-  {
-    "sport": "football",
-    "tournament": "Serie A",
-    "title": "Milan at Monza",
-    "time": "2027-01-02T19:45:00Z",
-    "endTime": "2027-01-02T21:45:00Z",
-    "homeTeam": "Monza",
-    "awayTeam": "Milan",
-    "norwegian": false,
-    "norwegianPlayers": [],
-    "streaming": [
-      {
-        "platform": "VG+ Sport",
-        "url": "https://vgpluss.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "lega-serie-a",
-        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
-      },
-      "streaming": {
-        "sourceId": "vg",
-        "url": "https://vgpluss.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
-      }
-    },
-    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Monza mot Milan.\n\nSpilles lørdag 2. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
-    "id": "40e8ddfede3e"
-  },
-  {
-    "sport": "football",
-    "tournament": "Serie A",
-    "title": "Sassuolo at Inter",
-    "time": "2027-01-03T11:30:00Z",
-    "endTime": "2027-01-03T13:30:00Z",
-    "homeTeam": "Inter",
-    "awayTeam": "Sassuolo",
-    "norwegian": false,
-    "norwegianPlayers": [],
-    "streaming": [
-      {
-        "platform": "VG+ Sport",
-        "url": "https://vgpluss.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "lega-serie-a",
-        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
-      },
-      "streaming": {
-        "sourceId": "vg",
-        "url": "https://vgpluss.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
-      }
-    },
-    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Inter mot Sassuolo.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
-    "id": "164480cab306"
-  },
-  {
-    "sport": "football",
-    "tournament": "Serie A",
-    "title": "Lecce at Como",
-    "time": "2027-01-03T14:00:00Z",
-    "endTime": "2027-01-03T16:00:00Z",
-    "homeTeam": "Como",
-    "awayTeam": "Lecce",
-    "norwegian": false,
-    "norwegianPlayers": [],
-    "streaming": [
-      {
-        "platform": "VG+ Sport",
-        "url": "https://vgpluss.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "lega-serie-a",
-        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
-      },
-      "streaming": {
-        "sourceId": "vg",
-        "url": "https://vgpluss.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
-      }
-    },
-    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Como mot Lecce.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
-    "id": "cdce34520b36"
-  },
-  {
-    "sport": "football",
-    "tournament": "Serie A",
-    "title": "Atalanta at Udinese",
-    "time": "2027-01-03T14:00:00Z",
-    "endTime": "2027-01-03T16:00:00Z",
-    "homeTeam": "Udinese",
-    "awayTeam": "Atalanta",
-    "norwegian": false,
-    "norwegianPlayers": [],
-    "streaming": [
-      {
-        "platform": "VG+ Sport",
-        "url": "https://vgpluss.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "lega-serie-a",
-        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
-      },
-      "streaming": {
-        "sourceId": "vg",
-        "url": "https://vgpluss.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
-      }
-    },
-    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Udinese mot Atalanta.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
-    "id": "8fd218e2f2a6"
-  },
-  {
-    "sport": "football",
-    "tournament": "Serie A",
-    "title": "Napoli at Parma",
-    "time": "2027-01-03T17:00:00Z",
-    "endTime": "2027-01-03T19:00:00Z",
-    "homeTeam": "Parma",
-    "awayTeam": "Napoli",
-    "norwegian": false,
-    "norwegianPlayers": [],
-    "streaming": [
-      {
-        "platform": "VG+ Sport",
-        "url": "https://vgpluss.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "lega-serie-a",
-        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
-      },
-      "streaming": {
-        "sourceId": "vg",
-        "url": "https://vgpluss.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
-      }
-    },
-    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Parma mot Napoli.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
-    "id": "81cc6084bb9f"
-  },
-  {
-    "sport": "football",
-    "tournament": "Serie A",
-    "title": "Juventus at Bologna",
-    "time": "2027-01-03T19:45:00Z",
-    "endTime": "2027-01-03T21:45:00Z",
-    "homeTeam": "Bologna",
-    "awayTeam": "Juventus",
-    "norwegian": false,
-    "norwegianPlayers": [],
-    "streaming": [
-      {
-        "platform": "VG+ Sport",
-        "url": "https://vgpluss.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "lega-serie-a",
-        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
-      },
-      "streaming": {
-        "sourceId": "vg",
-        "url": "https://vgpluss.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
-      }
-    },
-    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Bologna mot Juventus.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
-    "id": "dfa379013165"
   }
 ]
