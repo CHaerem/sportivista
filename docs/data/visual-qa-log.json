@@ -1,17 +1,16 @@
 {
-  "checkedAt": "2026-12-20T00:00:00Z",
+  "checkedAt": "2026-12-21T00:00:00.000Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "All three widths: single quiet column, day-grouped agenda (I DAG / I MORGEN / LØRDAG / SØNDAG), generous spacing, scannable — no cluttered grid.",
-    "No truncated match names at any width, incl. long names like 'Brighton & Hove Albion – Ipswich Town' and '1. FC Union Berlin – TSG Hoffenheim'; both sides of every fixture fully readable (wraps to two lines on mobile, never clipped).",
-    "Every event shows a channel; all are Norwegian (Viaplay, TV 2 Play, TV 2 Direkte) — no FOX/ESPN/Sky seen.",
-    "Round/competition labels render correctly for non-league events (Storslalåm kvinner/menn, Hoppenn HS140 menn, Slalåm menn (nattrenn)), with 'FERDIG' status shown for finished alpine runs.",
-    "National flags / club crests render as small icons next to each row — no broken-image placeholders observed.",
-    "Must-see accent dots used sparingly (~5 of ~24 rows on the busiest day), not on everything.",
-    "Floating Assistent button (bottom-trailing, sparkles) overlaps a mid-agenda row ('Fiorentina–Bologna'/'Brighton & Hove Albion–Ipswich Town' area depending on width) at both mobile and desktop widths — matches the DESIGN.md-sanctioned iOS 26 floating-button idiom; confirmed it does NOT occlude the last agenda row (Coventry City–Chelsea) or the footer at any width, so not flagged.",
-    "Header, day headings, and footer (update timestamp, 'Abonner i kalender', 'Dette dekker vi', 'Merker og kilder', AI-budsjett line) intact and aligned at all three widths.",
-    "No horizontal scroll or clipped content observed at the 375px shot (hardest case checked first)."
+    "All channels shown are Norwegian (TV 2, TV 2 Play, Viaplay, Viaplay +1, TV 2 Direkte +1) — no foreign broadcasters at any width.",
+    "Match names render in full, wrapping to a second line rather than truncating (e.g. 'Newcastle United – Manchester City', 'Fulham – Brighton & Hove Albion') — no hidden-info truncation.",
+    "Club crests/flags render as small icons; no broken-image placeholders seen.",
+    "No horizontal scroll or clipped content at 375px, 393px, or 900px. Header, day headings ('I DAG', 'LØRDAG 26. DESEMBER', ...), 'Neste opp', 'Dette dekker vi' disclosure, and footer all intact and aligned.",
+    "Must-see accent dots used sparingly (3 of ~15 visible rows: Hull City–Liverpool, Newcastle–Man City, Crystal Palace–Arsenal), not on every row.",
+    "Floating 'Assistent' button: at 900px it sits in the empty margin beside the 640px column, overlapping nothing. At 375px/393px it overlaps a mid-agenda row (icon-only at narrow widths, text+icon at 900px) — per DESIGN.md this is the sanctioned floating-button idiom, not a finding. Confirmed it does not occlude the last agenda row or the footer at any width.",
+    "Footer surfaces a live data-freshness note ('Dataene er ~5t gamle — oppdatering kan ha stoppet') and the AI-budsjett line — both informational, not visual bugs.",
+    "Could not assess interactive states (hover/tap, expanded detail sheet, theme toggle result) from static full-page screenshots."
   ]
 }
