@@ -41,6 +41,8 @@ known URL per broadcaster and won't clobber it with the generic landing.
 - Champions League → **TV 2 Play** [solid]
 - Europa League + Conference League → **Viaplay** [solid] (UEFA-klubbrettighetene i Norge t.o.m. 2030/31: kun CL er TV 2s — presse.viaplaygroup.no + tvkampen.com; verifisert 2026-07-27. Viaplay/TV 2-fellesavtalen gjør enkeltkamper også tilgjengelige på TV 2 Play, og norske klubbers tidlige kvalikkamper kan ha egne fri-sublisenser, f.eks. VG TV. Speiler `scripts/lib/norwegian-rights.js`, som ble rettet i #417)
 - OBOS-ligaen + Eliteserien → **TV 2 Play** [solid]
+- Serie A → **VG+ Sport** [verify] (Schibsted holds the Nordic Serie A rights — TV4 in Sweden, VG+ in Norway; established across prior research runs against VG's own announcement + tvkampen, and the «Paramount+» hit is the US rightsholder, a market mix-up. NB: a 2026-12-21 independent fact-check could NOT re-confirm the Norwegian holder from any Norwegian source — `[verify per match]` against a Norwegian TV guide before trusting the channel; the coverage-critic once suggested the alternative TV 2 Play / Max.)
+- Bundesliga → **Viaplay** [solid] (Viaplay Group holds the Norwegian Bundesliga rights t.o.m. 2028/29 — Viaplay's own press release; single matches also surface on TV 2 Play «Mer fotball», TV 2 secondary. Used on the boarded Bundesliga ai-research events.)
 - FIFA World Cup 2026 → **NRK + TV 2** (shared, per-match split) [verify per match]
 - Cross-check every football entry against `docs/data/tv-listings.json` when present.
 
