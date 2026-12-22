@@ -87,6 +87,7 @@ two majors; Viaplay keeps the other two majors + DP World Tour. Verified 2026-07
 - Other UCI races → [verify per event]
 
 ## Handball
+- **NM-cupen (Norgesmesterskapet), senior finals** → **TV 2 (TV 2 Direkte / TV 2 Play)** [solid] (Norges Håndballforbunds eget finaleoppslag oppgir at begge seniorfinalene sendes på TV 2 Direkte; junior­finalene på TV 2 Sport 2. Bekreftet 2026-12-22 for NM-finalene i Oslo Spektrum 28.12.2026 (Byåsen–Sola kvinner kl 16.00, Bergen–Elverum menn kl 19.00). NHF/TV 2/MyGame samarbeider om produksjon og visning.)
 - EHF EURO (EM) + IHF World Championship (VM), women & men → **TV 2 / TV 2 Play and Viaplay / TV3 share, split per match** [verify per match] (from December 2026 TV 2 and Viaplay jointly hold the Norwegian EM/VM handball rights, dividing the championship day-by-day / match-by-match; NRK carries it on radio only. Confirmed 2026-11-28 against VG's official sendeskjema + tvkampen.com + allente.no for Women's EHF EURO 2026. Known split for Norway's women's group B opener: **Norge–Romania 4 Dec → Viaplay (linear TV3)**, **Norge–Sveits 6 Dec → TV 2**, **Nord-Makedonia–Norge 8 Dec → Viaplay/TV3**; the final → TV 2. Always `[verify per match]` — the TV2/Viaplay allocation is per fixture, so check VG's schedule or tvkampen per match before trusting a channel.)
 
 ## Chess
