@@ -1,16 +1,15 @@
 {
-  "checkedAt": "2026-12-21T00:00:00.000Z",
+  "checkedAt": "2026-12-22T00:00:00.000Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "All channels shown are Norwegian (TV 2, TV 2 Play, Viaplay, Viaplay +1, TV 2 Direkte +1) — no foreign broadcasters at any width.",
-    "Match names render in full, wrapping to a second line rather than truncating (e.g. 'Newcastle United – Manchester City', 'Fulham – Brighton & Hove Albion') — no hidden-info truncation.",
-    "Club crests/flags render as small icons; no broken-image placeholders seen.",
-    "No horizontal scroll or clipped content at 375px, 393px, or 900px. Header, day headings ('I DAG', 'LØRDAG 26. DESEMBER', ...), 'Neste opp', 'Dette dekker vi' disclosure, and footer all intact and aligned.",
-    "Must-see accent dots used sparingly (3 of ~15 visible rows: Hull City–Liverpool, Newcastle–Man City, Crystal Palace–Arsenal), not on every row.",
-    "Floating 'Assistent' button: at 900px it sits in the empty margin beside the 640px column, overlapping nothing. At 375px/393px it overlaps a mid-agenda row (icon-only at narrow widths, text+icon at 900px) — per DESIGN.md this is the sanctioned floating-button idiom, not a finding. Confirmed it does not occlude the last agenda row or the footer at any width.",
-    "Footer surfaces a live data-freshness note ('Dataene er ~5t gamle — oppdatering kan ha stoppet') and the AI-budsjett line — both informational, not visual bugs.",
-    "Could not assess interactive states (hover/tap, expanded detail sheet, theme toggle result) from static full-page screenshots."
+    "Match names fully readable at all widths, no truncation (e.g. 'Fulham – Brighton & Hove Albion' wraps to two lines cleanly).",
+    "All events show a Norwegian channel (Viaplay +1, TV 2 Play +1, TV 2 Direkte +1) — no foreign broadcasters seen.",
+    "Club crests render correctly for Premier League rows (Aston Villa, Everton, Fulham, Ipswich, Tottenham, Hull, Newcastle, Coventry, Man Utd, Crystal Palace); non-football sports (alpine, hopp, håndball) use a generic sport icon, no broken-image placeholders.",
+    "No horizontal scroll or clipped content at any width, including 375px.",
+    "Must-see accent dots used sparingly (3 of ~10 Premier League rows this week).",
+    "Header, day headings, 'Neste opp', 'Dette dekker vi', 'Merker og kilder' and footer all intact and aligned at all widths.",
+    "Floating Assistent button overlaps a mid-agenda row at 375/393px and sits in the empty right margin at 900px — both are DESIGN.md-sanctioned, neither occludes the last agenda row or the footer."
   ]
 }
