@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:52:18.753Z",
+  "generatedAt": "2026-12-22T12:24:06.837Z",
   "gapCount": 6,
   "anomalyCount": 3,
   "gaps": [
@@ -12,7 +12,7 @@
       "link": "https://www.theguardian.com/football/2026/dec/21/patrik-schick-bayer-leverkusen-eintracht-frankfurt-top-of-bundesliga",
       "feed": "guardian-football",
       "matchCount": 1,
-      "detectedAt": "2026-12-22T09:52:17.999Z"
+      "detectedAt": "2026-12-22T12:24:05.878Z"
     },
     {
       "kind": "tracked-claim",
@@ -24,7 +24,7 @@
       "claimedDate": "2027-07-17T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "obos-ligaen-2026",
-      "detectedAt": "2026-12-22T09:52:18.582Z"
+      "detectedAt": "2026-12-22T12:24:06.633Z"
     },
     {
       "kind": "tracked-claim",
@@ -36,7 +36,7 @@
       "claimedDate": "2027-07-19T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "eliteserien-2026",
-      "detectedAt": "2026-12-22T09:52:18.582Z"
+      "detectedAt": "2026-12-22T12:24:06.633Z"
     },
     {
       "kind": "tracked-claim",
@@ -48,7 +48,7 @@
       "claimedDate": "2027-08-28T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "bundesliga-2026-27",
-      "detectedAt": "2026-12-22T09:52:18.582Z"
+      "detectedAt": "2026-12-22T12:24:06.633Z"
     },
     {
       "kind": "tracked-claim",
@@ -60,7 +60,7 @@
       "claimedDate": "2027-07-25T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "f1-world-championship-2026",
-      "detectedAt": "2026-12-22T09:52:18.582Z"
+      "detectedAt": "2026-12-22T12:24:06.633Z"
     },
     {
       "kind": "tracked-claim",
@@ -72,7 +72,7 @@
       "claimedDate": "2027-09-09T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "kolstad-ehf-champions-league-2026-27",
-      "detectedAt": "2026-12-22T09:52:18.582Z"
+      "detectedAt": "2026-12-22T12:24:06.633Z"
     }
   ],
   "anomalies": [
@@ -81,21 +81,21 @@
       "issue": "file-empty",
       "detail": "docs/data/f1.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-22T09:52:18.609Z"
+      "detectedAt": "2026-12-22T12:24:06.668Z"
     },
     {
       "sport": "esports",
       "issue": "file-empty",
       "detail": "docs/data/esports.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-22T09:52:18.609Z"
+      "detectedAt": "2026-12-22T12:24:06.668Z"
     },
     {
       "sport": "cycling",
       "issue": "file-empty",
       "detail": "docs/data/cycling.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-22T09:52:18.609Z"
+      "detectedAt": "2026-12-22T12:24:06.668Z"
     }
   ],
   "note": "Recall-biased mechanical detection — the coverage-critic and research agents triage these and cross-check the web. gaps: entity/sport in the news but missing or not imminent on the board (kind entity/sport), or a tracked.json reason that claims an upcoming event the board lacks (kind tracked-claim, RSS-independent). anomalies: a fetcher's own data looks unreliable — including `stale-retained`, a fetcher frozen on retainLastGood retention, which is reported even when the board looks covered. demand: distinct entities users publicly asked us to cover (open coverage-request issues), anonymous name+sport only — the research agent prioritises these when widening the catalog. kind contract-breach (WP-243): a wholesale-covered competition's pre-agreed coverage contract is broken (in season, fewer upcoming events than promised) — always high severity, treat as top priority and fill from the named authority."
