@@ -1,15 +1,17 @@
 {
-  "checkedAt": "2026-12-22T00:00:00.000Z",
+  "checkedAt": "2026-12-23T00:00:00.000Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "Match names fully readable at all widths, no truncation (e.g. 'Fulham – Brighton & Hove Albion' wraps to two lines cleanly).",
-    "All events show a Norwegian channel (Viaplay +1, TV 2 Play +1, TV 2 Direkte +1) — no foreign broadcasters seen.",
-    "Club crests render correctly for Premier League rows (Aston Villa, Everton, Fulham, Ipswich, Tottenham, Hull, Newcastle, Coventry, Man Utd, Crystal Palace); non-football sports (alpine, hopp, håndball) use a generic sport icon, no broken-image placeholders.",
-    "No horizontal scroll or clipped content at any width, including 375px.",
-    "Must-see accent dots used sparingly (3 of ~10 Premier League rows this week).",
-    "Header, day headings, 'Neste opp', 'Dette dekker vi', 'Merker og kilder' and footer all intact and aligned at all widths.",
-    "Floating Assistent button overlaps a mid-agenda row at 375/393px and sits in the empty right margin at 900px — both are DESIGN.md-sanctioned, neither occludes the last agenda row or the footer."
+    "Match names fully readable at all widths, no truncation to an ellipsis (e.g. 'Fulham – Brighton & Hove Albion', 'Tottenham Hotspur – Bournemouth' wrap to two lines cleanly instead of clipping).",
+    "Every event shows a Norwegian channel (Viaplay / Viaplay +1, TV 2 Play +1, TV 2 Direkte +1) or an honest '–'; no foreign broadcasters seen.",
+    "Club crests render correctly for all Premier League rows (Aston Villa, Everton, Fulham, Ipswich, Tottenham, Hull, Newcastle, Coventry, Man Utd, Crystal Palace, Brighton, Man City, Liverpool, Chelsea, Arsenal, Nottingham Forest, Brentford, Bournemouth, Sunderland, Leeds); no broken-image icons. Non-football sports (alpine, hopp, håndball) use a generic sport icon, consistent and intentional.",
+    "Round/competition labels show correctly ('NM-finalen håndball 2026', 'FIS verdenscup alpint kvinner – Dachstein West/Gosau').",
+    "No horizontal scroll or clipped content at any width, including the 375px shot.",
+    "Must-see accent dots used sparingly (4 of ~17 agenda rows across the window), not on everything.",
+    "Header, 'Kveldsbrifen' headline, day headings, 'Neste opp', 'Dette dekker vi', 'Merker og kilder' disclosures and footer (freshness note + AI-budsjett line) all intact and aligned at all three widths.",
+    "Floating Assistent button overlaps a mid-agenda row ('Hull City – Liverpool') at 375/393px and sits in the empty right margin beside the 640px column at 900px — both are DESIGN.md-sanctioned per § Hjelperen; it does not occlude the last agenda row (Everton – Manchester City, Tirsdag 29. desember) or the footer at any width, so no finding raised.",
+    "Footer honestly shows 'Dataene er ~3 t gamle — oppdatering kan ha stoppet' — a visible, truthful freshness warning rather than silently stale data."
   ]
 }
