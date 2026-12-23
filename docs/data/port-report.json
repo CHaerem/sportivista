@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T09:26:05.976Z",
+  "generatedAt": "2026-12-23T11:59:49.211Z",
   "windowDays": 14,
   "ports": {
-    "coverage": "green",
+    "coverage": "red",
     "amendRate": "red",
     "silentStops": "yellow",
     "participantStatus": "green",
@@ -21,28 +21,35 @@
     "coverageContracts": true
   },
   "coverage": {
-    "openGaps": 2,
+    "openGaps": 3,
     "bySeverity": {
-      "high": 0,
-      "medium": 0,
-      "low": 2
+      "high": 1,
+      "medium": 1,
+      "low": 1
     },
-    "oldestGapAgeDays": 3,
-    "escalatable": 0,
-    "catalogMatched": 2,
-    "auditedAt": "2026-12-22T10:35:00Z",
+    "oldestGapAgeDays": 3.1,
+    "escalatable": 1,
+    "catalogMatched": 3,
+    "auditedAt": "2026-12-23T10:40:00Z",
     "gaps": [
       {
-        "interest": "Bundesliga 2026/27 (fotball) — Rückrunde-opptakten fortsatt fraværende; tavla har PL + La Liga + NÅ Serie A, men fremdeles 0 Bundesliga",
-        "severity": "low",
-        "ageDays": 1.96,
-        "recurrences": 1,
+        "interest": "Håndball-VM 2027 for herrer (Tyskland 13.–31. jan) — Norge (gruppe E, Kiel) HELT fraværende fra tavla",
+        "severity": "high",
+        "ageDays": 0.06,
+        "recurrences": 0,
         "catalogMatched": true
       },
       {
-        "interest": "Sjakk — Tata Steel Chess Masters 2027 (Wijk aan Zee) 15./16. jan fraværende; tavlas sjakk stopper ved Carlsen Istanbul 29. des",
+        "interest": "Sjakk — Tata Steel Chess Masters 2027 (Wijk aan Zee) 16. jan fraværende; tavlas sjakk stopper ved Carlsen Istanbul 29. des",
+        "severity": "medium",
+        "ageDays": 3.1,
+        "recurrences": 3,
+        "catalogMatched": true
+      },
+      {
+        "interest": "Bundesliga 2026/27 (fotball) — Rückrunde-gjenopptakelsen fortsatt fraværende; tavla har PL + La Liga + Serie A, men 0 Bundesliga",
         "severity": "low",
-        "ageDays": 3,
+        "ageDays": 2.07,
         "recurrences": 2,
         "catalogMatched": true
       }
@@ -153,21 +160,21 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-23T09:26:03.690Z",
+    "buildCheckedAt": "2026-12-23T11:59:46.759Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-23T01:55:03.060Z",
-    "manifestAgeHours": 7.52,
+    "manifestGeneratedAt": "2026-12-23T09:26:07.337Z",
+    "manifestAgeHours": 2.56,
     "staleFiles": [
       {
         "file": "tennis.json",
         "sourceLastUpdated": "2026-12-20T23:02:09.646Z",
-        "ageHours": 58.4
+        "ageHours": 60.96
       }
     ]
   },
   "participantStatus": {
     "checkedAt": "2026-12-22T12:58:56Z",
-    "verifyAgeHours": 20.45,
+    "verifyAgeHours": 23.01,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -176,6 +183,6 @@
     "total": 9,
     "inSeason": 4,
     "breached": [],
-    "generatedAt": "2026-12-23T09:26:05.976Z"
+    "generatedAt": "2026-12-23T11:59:49.210Z"
   }
 }

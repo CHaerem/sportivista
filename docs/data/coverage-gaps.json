@@ -1,8 +1,41 @@
 {
-  "generatedAt": "2026-12-23T09:26:07.129Z",
-  "gapCount": 7,
+  "generatedAt": "2026-12-23T11:59:52.410Z",
+  "gapCount": 12,
   "anomalyCount": 3,
   "gaps": [
+    {
+      "kind": "entity",
+      "entity": "Bodø/Glimt",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Slik spilles Eliteserien 2027",
+      "link": "https://www.tv2.no/a/19558967",
+      "feed": "tv2-sport",
+      "matchCount": 2,
+      "detectedAt": "2026-12-23T11:59:49.404Z"
+    },
+    {
+      "kind": "entity",
+      "entity": "Glimt",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Slik spilles Eliteserien 2027",
+      "link": "https://www.tv2.no/a/19558967",
+      "feed": "tv2-sport",
+      "matchCount": 2,
+      "detectedAt": "2026-12-23T11:59:49.404Z"
+    },
+    {
+      "kind": "entity",
+      "entity": "Rosenborg",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Slik spilles Eliteserien 2027",
+      "link": "https://www.tv2.no/a/19558967",
+      "feed": "tv2-sport",
+      "matchCount": 2,
+      "detectedAt": "2026-12-23T11:59:49.404Z"
+    },
     {
       "kind": "entity",
       "entity": "Brann",
@@ -11,8 +44,8 @@
       "headline": "Scotland forward Davidson to join Tottenham",
       "link": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&amp;at_campaign=rss",
       "feed": "bbc-football",
-      "matchCount": 3,
-      "detectedAt": "2026-12-23T09:26:06.276Z"
+      "matchCount": 4,
+      "detectedAt": "2026-12-23T11:59:49.404Z"
     },
     {
       "kind": "entity",
@@ -22,8 +55,30 @@
       "headline": "Scotland forward Davidson to join Tottenham",
       "link": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&amp;at_campaign=rss",
       "feed": "bbc-football",
-      "matchCount": 3,
-      "detectedAt": "2026-12-23T09:26:06.276Z"
+      "matchCount": 2,
+      "detectedAt": "2026-12-23T11:59:49.404Z"
+    },
+    {
+      "kind": "entity",
+      "entity": "Eliteserien",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Slik spilles Eliteserien 2027",
+      "link": "https://www.tv2.no/a/19558967",
+      "feed": "tv2-sport",
+      "matchCount": 2,
+      "detectedAt": "2026-12-23T11:59:49.404Z"
+    },
+    {
+      "kind": "entity",
+      "entity": "BLAST",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Magicshine Monteer 8000S Galaxy V2.0 review: Fantastic winter trail illumination",
+      "link": "https://www.cyclingnews.com/cycling-kit-accessories/magicshine-monteer-8000s-galaxy-v2-review/",
+      "feed": "cyclingnews",
+      "matchCount": 1,
+      "detectedAt": "2026-12-23T11:59:49.404Z"
     },
     {
       "kind": "tracked-claim",
@@ -35,7 +90,7 @@
       "claimedDate": "2027-07-17T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "obos-ligaen-2026",
-      "detectedAt": "2026-12-23T09:26:06.904Z"
+      "detectedAt": "2026-12-23T11:59:50.097Z"
     },
     {
       "kind": "tracked-claim",
@@ -47,7 +102,7 @@
       "claimedDate": "2027-07-19T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "eliteserien-2026",
-      "detectedAt": "2026-12-23T09:26:06.904Z"
+      "detectedAt": "2026-12-23T11:59:50.097Z"
     },
     {
       "kind": "tracked-claim",
@@ -59,7 +114,7 @@
       "claimedDate": "2027-08-28T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "bundesliga-2026-27",
-      "detectedAt": "2026-12-23T09:26:06.904Z"
+      "detectedAt": "2026-12-23T11:59:50.097Z"
     },
     {
       "kind": "tracked-claim",
@@ -71,7 +126,7 @@
       "claimedDate": "2027-07-25T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "f1-world-championship-2026",
-      "detectedAt": "2026-12-23T09:26:06.904Z"
+      "detectedAt": "2026-12-23T11:59:50.097Z"
     },
     {
       "kind": "tracked-claim",
@@ -83,7 +138,7 @@
       "claimedDate": "2027-09-09T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "kolstad-ehf-champions-league-2026-27",
-      "detectedAt": "2026-12-23T09:26:06.904Z"
+      "detectedAt": "2026-12-23T11:59:50.097Z"
     }
   ],
   "anomalies": [
@@ -92,21 +147,21 @@
       "issue": "file-empty",
       "detail": "docs/data/f1.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-23T09:26:06.939Z"
+      "detectedAt": "2026-12-23T11:59:50.122Z"
     },
     {
       "sport": "esports",
       "issue": "file-empty",
       "detail": "docs/data/esports.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-23T09:26:06.939Z"
+      "detectedAt": "2026-12-23T11:59:50.122Z"
     },
     {
       "sport": "cycling",
       "issue": "file-empty",
       "detail": "docs/data/cycling.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-23T09:26:06.939Z"
+      "detectedAt": "2026-12-23T11:59:50.122Z"
     }
   ],
   "note": "Recall-biased mechanical detection — the coverage-critic and research agents triage these and cross-check the web. gaps: entity/sport in the news but missing or not imminent on the board (kind entity/sport), or a tracked.json reason that claims an upcoming event the board lacks (kind tracked-claim, RSS-independent). anomalies: a fetcher's own data looks unreliable — including `stale-retained`, a fetcher frozen on retainLastGood retention, which is reported even when the board looks covered. demand: distinct entities users publicly asked us to cover (open coverage-request issues), anonymous name+sport only — the research agent prioritises these when widening the catalog. kind contract-breach (WP-243): a wholesale-covered competition's pre-agreed coverage contract is broken (in season, fewer upcoming events than promised) — always high severity, treat as top priority and fill from the named authority."
