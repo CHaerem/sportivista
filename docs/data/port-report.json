@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:42:46.385Z",
+  "generatedAt": "2026-12-24T12:06:59.736Z",
   "windowDays": 14,
   "ports": {
     "coverage": "red",
@@ -21,36 +21,43 @@
     "coverageContracts": true
   },
   "coverage": {
-    "openGaps": 3,
+    "openGaps": 4,
     "bySeverity": {
       "high": 1,
-      "medium": 1,
-      "low": 1
+      "medium": 3,
+      "low": 0
     },
-    "oldestGapAgeDays": 4.01,
-    "escalatable": 1,
-    "catalogMatched": 3,
-    "auditedAt": "2026-12-23T10:40:00Z",
+    "oldestGapAgeDays": 4.11,
+    "escalatable": 2,
+    "catalogMatched": 4,
+    "auditedAt": "2026-12-24T09:50:00Z",
     "gaps": [
       {
-        "interest": "Håndball-VM 2027 for herrer (Tyskland 13.–31. jan) — Norge (gruppe E, Kiel) HELT fraværende fra tavla",
+        "interest": "Håndball-VM 2027 for herrer (Tyskland 13.–31. jan) — Norge (gruppe E, Kiel) fortsatt HELT fraværende fra tavla",
         "severity": "high",
-        "ageDays": 0.96,
+        "ageDays": 1.06,
+        "recurrences": 1,
+        "catalogMatched": true
+      },
+      {
+        "interest": "Tennis — Australian Open 2027 (Melbourne, hovedtrekning fra søn. 17. jan) + Casper Ruud fraværende; tavlas tennis stopper ved Hong Kong Open 4. jan",
+        "severity": "medium",
+        "ageDays": 0.1,
         "recurrences": 0,
         "catalogMatched": true
       },
       {
         "interest": "Sjakk — Tata Steel Chess Masters 2027 (Wijk aan Zee) 16. jan fraværende; tavlas sjakk stopper ved Carlsen Istanbul 29. des",
         "severity": "medium",
-        "ageDays": 4.01,
-        "recurrences": 3,
+        "ageDays": 4.11,
+        "recurrences": 4,
         "catalogMatched": true
       },
       {
-        "interest": "Bundesliga 2026/27 (fotball) — Rückrunde-gjenopptakelsen fortsatt fraværende; tavla har PL + La Liga + Serie A, men 0 Bundesliga",
-        "severity": "low",
-        "ageDays": 2.97,
-        "recurrences": 2,
+        "interest": "Bundesliga 2026/27 (fotball) — Rückrunde-gjenopptakelsen 8. jan fortsatt fraværende; tavla har PL + La Liga + Serie A, men 0 Bundesliga",
+        "severity": "medium",
+        "ageDays": 3.07,
+        "recurrences": 3,
         "catalogMatched": true
       }
     ]
@@ -160,26 +167,26 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-24T09:42:43.878Z",
+    "buildCheckedAt": "2026-12-24T12:06:58.001Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-24T02:07:50.157Z",
-    "manifestAgeHours": 7.58,
+    "manifestGeneratedAt": "2026-12-24T09:42:47.619Z",
+    "manifestAgeHours": 2.4,
     "staleFiles": [
       {
         "file": "tennis.json",
         "sourceLastUpdated": "2026-12-20T23:02:09.646Z",
-        "ageHours": 82.68
+        "ageHours": 85.08
       },
       {
         "file": "tracked.json",
         "sourceLastUpdated": "2026-12-23T00:30:00Z",
-        "ageHours": 33.21
+        "ageHours": 35.62
       }
     ]
   },
   "participantStatus": {
     "checkedAt": "2026-12-23T14:30:00Z",
-    "verifyAgeHours": 19.21,
+    "verifyAgeHours": 21.62,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -188,6 +195,6 @@
     "total": 9,
     "inSeason": 4,
     "breached": [],
-    "generatedAt": "2026-12-24T09:42:46.385Z"
+    "generatedAt": "2026-12-24T12:06:59.735Z"
   }
 }
