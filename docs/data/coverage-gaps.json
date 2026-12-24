@@ -1,40 +1,18 @@
 {
-  "generatedAt": "2026-12-24T19:23:13.161Z",
-  "gapCount": 7,
+  "generatedAt": "2026-12-24T23:54:19.729Z",
+  "gapCount": 5,
   "anomalyCount": 4,
   "gaps": [
     {
       "kind": "entity",
-      "entity": "Aryan Tari",
+      "entity": "Champions League",
       "type": "missing",
-      "imminent": false,
-      "headline": "Tari wins Szmetan-Giardelli Masters, Oro and Granda tie for second place",
-      "link": "https://en.chessbase.com/post/szmetan-giardelli-masters-2026-report",
-      "feed": "chessbase",
+      "imminent": true,
+      "headline": "Premier League: 10 things to look out for this weekend",
+      "link": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+      "feed": "guardian-football",
       "matchCount": 1,
-      "detectedAt": "2026-12-24T19:23:10.859Z"
-    },
-    {
-      "kind": "entity",
-      "entity": "Tari",
-      "type": "missing",
-      "imminent": false,
-      "headline": "Tari wins Szmetan-Giardelli Masters, Oro and Granda tie for second place",
-      "link": "https://en.chessbase.com/post/szmetan-giardelli-masters-2026-report",
-      "feed": "chessbase",
-      "matchCount": 1,
-      "detectedAt": "2026-12-24T19:23:10.859Z"
-    },
-    {
-      "kind": "entity",
-      "entity": "Tour de France",
-      "type": "missing",
-      "imminent": false,
-      "headline": "'Crazy atmosphere gives you an extra shot of adrenaline' - Junior women's Pan-Am and US cyclo-cross champion mounts charge for world titles",
-      "link": "https://www.cyclingnews.com/pro-cycling/emerging-talents/crazy-atmosphere-gives-you-an-extra-shot-of-adrenaline-junior-womens-pan-am-and-us-cyclo-cross-champion-mounts-charge-for-world-titles/",
-      "feed": "cyclingnews",
-      "matchCount": 1,
-      "detectedAt": "2026-12-24T19:23:10.859Z"
+      "detectedAt": "2026-12-24T23:54:18.611Z"
     },
     {
       "kind": "tracked-claim",
@@ -46,7 +24,7 @@
       "claimedDate": "2027-07-17T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "obos-ligaen-2026",
-      "detectedAt": "2026-12-24T19:23:11.535Z"
+      "detectedAt": "2026-12-24T23:54:19.530Z"
     },
     {
       "kind": "tracked-claim",
@@ -58,7 +36,7 @@
       "claimedDate": "2027-07-19T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "eliteserien-2026",
-      "detectedAt": "2026-12-24T19:23:11.535Z"
+      "detectedAt": "2026-12-24T23:54:19.530Z"
     },
     {
       "kind": "tracked-claim",
@@ -70,7 +48,7 @@
       "claimedDate": "2027-07-25T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "f1-world-championship-2026",
-      "detectedAt": "2026-12-24T19:23:11.535Z"
+      "detectedAt": "2026-12-24T23:54:19.530Z"
     },
     {
       "kind": "tracked-claim",
@@ -82,39 +60,39 @@
       "claimedDate": "2027-09-09T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "kolstad-ehf-champions-league-2026-27",
-      "detectedAt": "2026-12-24T19:23:11.535Z"
+      "detectedAt": "2026-12-24T23:54:19.530Z"
     }
   ],
   "anomalies": [
     {
       "sport": "tennis",
       "issue": "stale-retained",
-      "detail": "docs/data/tennis.json has been served from retention for 18 consecutive run(s) — no fresh fetch in 3 day(s). The fetcher is producing nothing; the file only looks current because retainLastGood re-writes the last good copy, and the board hides it because another source covers this sport.",
-      "consecutiveRetains": 18,
-      "staleDays": 3,
+      "detail": "docs/data/tennis.json has been served from retention for 19 consecutive run(s) — no fresh fetch in 4 day(s). The fetcher is producing nothing; the file only looks current because retainLastGood re-writes the last good copy, and the board hides it because another source covers this sport.",
+      "consecutiveRetains": 19,
+      "staleDays": 4,
       "severity": "high",
-      "detectedAt": "2026-12-24T19:23:11.561Z"
+      "detectedAt": "2026-12-24T23:54:19.566Z"
     },
     {
       "sport": "f1",
       "issue": "file-empty",
       "detail": "docs/data/f1.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-24T19:23:11.561Z"
+      "detectedAt": "2026-12-24T23:54:19.566Z"
     },
     {
       "sport": "esports",
       "issue": "file-empty",
       "detail": "docs/data/esports.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-24T19:23:11.561Z"
+      "detectedAt": "2026-12-24T23:54:19.566Z"
     },
     {
       "sport": "cycling",
       "issue": "file-empty",
       "detail": "docs/data/cycling.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-24T19:23:11.561Z"
+      "detectedAt": "2026-12-24T23:54:19.566Z"
     }
   ],
   "note": "Recall-biased mechanical detection — the coverage-critic and research agents triage these and cross-check the web. gaps: entity/sport in the news but missing or not imminent on the board (kind entity/sport), or a tracked.json reason that claims an upcoming event the board lacks (kind tracked-claim, RSS-independent). anomalies: a fetcher's own data looks unreliable — including `stale-retained`, a fetcher frozen on retainLastGood retention, which is reported even when the board looks covered. demand: distinct entities users publicly asked us to cover (open coverage-request issues), anonymous name+sport only — the research agent prioritises these when widening the catalog. kind contract-breach (WP-243): a wholesale-covered competition's pre-agreed coverage contract is broken (in season, fewer upcoming events than promised) — always high severity, treat as top priority and fill from the named authority."
