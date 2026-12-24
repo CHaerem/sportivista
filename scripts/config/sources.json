@@ -1847,6 +1847,43 @@
 			"notes": "Nevnt eksplisitt i COMMERCIAL.md som en av aggregatorene som står der A.S.O. skulle stått."
 		},
 		{
+			"id": "ihf",
+			"name": "International Handball Federation (IHF)",
+			"publisher": "International Handball Federation",
+			"url": "https://www.ihf.info",
+			"endpoints": [
+				"https://www.ihf.info"
+			],
+			"role": "primary",
+			"status": "in-use",
+			"authorityFor": [
+				"handball:world-championship"
+			],
+			"facts": [
+				"schedule",
+				"start-time",
+				"results",
+				"standings",
+				"entry-list"
+			],
+			"terms": {
+				"automatedAccess": "unknown",
+				"basis": "not-found",
+				"attributionRequired": null,
+				"reviewedAt": "2026-12-24"
+			},
+			"tdmReservation": {
+				"status": "unknown",
+				"checkedAt": "2026-12-24"
+			},
+			"robots": {
+				"allowsOurPaths": null,
+				"checkedAt": "2026-12-24"
+			},
+			"calibrationKey": "ihf.info",
+			"notes": "Registrert av research 2026-12-24 (deep-tier) da herre-VM 2027 (Tyskland, Norge i gruppe E Kiel) ble boardet — IHF er ARRANGØREN av VM og primærkilde på kampoppsett/avkast (match-schedule-confirmed-nyheten + kamp-PDF). Co-autoritet for Norges kamper: handballforbundet (handball.no). Vilkår/robots/TDM ikke gjennomgått ennå (unknown) — den ærlige tilstanden til feltet er sjekket, ikke gjettet."
+		},
+		{
 			"id": "il-lombardia",
 			"name": "Il Lombardia",
 			"publisher": "RCS Sport / RCS MediaGroup",
@@ -3053,6 +3090,79 @@
 			"rateLimit": "Crawl-delay: 10 (robots.txt)",
 			"calibrationKey": "swissopengstaad.ch",
 			"notes": "Turneringsarrangørens egen side — riktig kilde for banetider."
+		},
+		{
+			"id": "tata-steel-chess",
+			"name": "Tata Steel Chess Tournament",
+			"publisher": "Tata Steel Chess Tournament",
+			"url": "https://tatasteelchess.com",
+			"endpoints": [
+				"https://tatasteelchess.com"
+			],
+			"role": "primary",
+			"status": "candidate",
+			"authorityFor": [
+				"chess:tata-steel"
+			],
+			"facts": [
+				"schedule",
+				"start-time",
+				"results",
+				"entry-list"
+			],
+			"terms": {
+				"automatedAccess": "unknown",
+				"basis": "not-found",
+				"attributionRequired": null,
+				"reviewedAt": "2026-12-24"
+			},
+			"tdmReservation": {
+				"status": "unknown",
+				"checkedAt": "2026-12-24"
+			},
+			"robots": {
+				"allowsOurPaths": null,
+				"checkedAt": "2026-12-24"
+			},
+			"calibrationKey": "tatasteelchess.com",
+			"notes": "Registrert av research 2026-12-24 da Tata Steel Masters 2027 (Wijk aan Zee, 16.–31. jan) ble boardet — arrangørens egen side er primærkilde på rundeprogram/avkast. KANDIDAT: ved denne kjøringen var tatasteelchess.com utilgjengelig (sertifikatfeil), så feltet ble fylt sekundært fra ChessBase; verify/neste kjøring bekrefter mot arrangøren. Vilkår/robots/TDM ikke gjennomgått (unknown)."
+		},
+		{
+			"id": "tennis-australia",
+			"name": "Tennis Australia (Australian Open)",
+			"publisher": "Tennis Australia",
+			"url": "https://ausopen.com",
+			"endpoints": [
+				"https://ausopen.com",
+				"https://www.melbournepark.com.au"
+			],
+			"role": "primary",
+			"status": "candidate",
+			"authorityFor": [
+				"tennis:australian-open"
+			],
+			"facts": [
+				"schedule",
+				"start-time",
+				"results",
+				"entry-list"
+			],
+			"terms": {
+				"automatedAccess": "unknown",
+				"basis": "not-found",
+				"attributionRequired": null,
+				"reviewedAt": "2026-12-24"
+			},
+			"tdmReservation": {
+				"status": "unknown",
+				"checkedAt": "2026-12-24"
+			},
+			"robots": {
+				"allowsOurPaths": null,
+				"checkedAt": "2026-12-24"
+			},
+			"calibrationKey": "ausopen.com",
+			"notes": "Registrert av research 2026-12-24 da Australian Open 2027 (Melbourne, hovedtrekning fra 17. jan) ble boardet — Tennis Australia er arrangør og primærkilde på program/avkast (ausopen.com + melbournepark.com.au). KANDIDAT: turneringsstarten hentet fra Melbourne Parks offisielle event-side; eksakte kamptider (inkl. Casper Ruuds førsterunde) settes ved trekningen 14. jan → verify fester. Vilkår/robots/TDM ikke gjennomgått (unknown)."
 		},
 		{
 			"id": "the-fa",

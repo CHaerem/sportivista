@@ -330,6 +330,29 @@
 			}
 		},
 		{
+			"id": "chess:tata-steel",
+			"name": "Tata Steel Chess (Masters/Challengers)",
+			"sport": "chess",
+			"match": [
+				"tata steel"
+			],
+			"time": {
+				"sourceIds": [
+					"tata-steel-chess"
+				],
+				"note": "Tata Steel Chess Tournament (tatasteelchess.com) er arrangør og primærkilde på rundeprogram. Masters-rundene starter tradisjonelt 14:00 CET (sisterunde tidligere). 2027-utgaven (89.): 16.–31. jan, Masters åpner 16. jan. Da dette kartet ble oppdatert var arrangørsiden midlertidig utilgjengelig (sertifikatfeil) → rundetid hentet sekundært fra ChessBase; verify bekrefter mot arrangøren."
+			},
+			"channel": {
+				"options": [
+					{
+						"sourceId": "tata-steel-chess",
+						"platform": "Tata Steel Chess (offisiell strøm)",
+						"note": "Arrangørens egen gratissending (self-streamende arrangør → basis primary), speilet på Chess.com/YouTube (registerets chess-com er aggregator og kan ikke bære kanalen, jf. chess:olympiad-mønsteret). Ingen norsk TV-rettighet for en Carlsen-fri utgave; Carlsen-vinkelen mangler i 2027."
+					}
+				]
+			}
+		},
+		{
 			"id": "chess:total-chess",
 			"name": "Total Chess World Championship",
 			"sport": "chess",
@@ -1274,6 +1297,62 @@
 					}
 				],
 				"note": "TV 2 har den norske toppseriens rettigheter for 2026/27 (handball.no: «Alle kamper kan ses på TV 2 Play, utvalgte på lineære kanaler»). IKKE Viaplay/TV3 — det gjaldt tidligere sesonger; det separate Viaplay↔TV 2-samarbeidet dekker mesterskap/CL, ikke den nasjonale serien."
+			}
+		},
+		{
+			"id": "handball:world-championship",
+			"name": "IHF verdensmesterskap håndball (menn + kvinner)",
+			"sport": "handball",
+			"match": [
+				"ihf world championship",
+				"håndball-vm",
+				"handball-vm",
+				"world men's handball championship",
+				"world women's handball championship"
+			],
+			"time": {
+				"sourceIds": [
+					"ihf",
+					"handballforbundet"
+				],
+				"note": "IHF (ihf.info) arrangerer VM og publiserer kampoppsettet/avkasttidene (match-schedule-nyhet + kamp-PDF) — primærkilde på tid. For Norges kamper er handballforbundet (handball.no) co-autoritet. NB: IHF oppgir avspark i LOKAL vertstid; VM 2027 spilles i Tyskland (CET), så 18:00/20:30 CET gjelder gruppe E i Kiel — konverter eksplisitt (CET = UTC+1 i januar)."
+			},
+			"channel": {
+				"options": [
+					{
+						"sourceId": "tv2",
+						"platform": "TV 2 Play",
+						"note": "Fra des. 2026 deler TV 2/TV 2 Play og Viaplay/TV3 de norske EM/VM-rettighetene, fordelt kamp-for-kamp (handball.no/Allente)."
+					},
+					{
+						"sourceId": "viaplay",
+						"platform": "Viaplay"
+					}
+				],
+				"note": "Delt TV 2 ↔ Viaplay/TV3 fra des. 2026 — list begge til kampens kanal er bekreftet. NRK kun radio. [verify per kamp]"
+			}
+		},
+		{
+			"id": "tennis:australian-open",
+			"name": "Australian Open (tennis Grand Slam)",
+			"sport": "tennis",
+			"match": [
+				"australian open"
+			],
+			"time": {
+				"sourceIds": [
+					"tennis-australia"
+				],
+				"note": "Tennis Australia arrangerer; ausopen.com + melbournepark.com.au publiserer program/order of play. Hovedtrekningen fra søndag 17. jan 2027 (åpningsuke 11.–16. jan, trekning 14. jan). Dag 1-dagsesjon starter ~11:00 AEDT (UTC+11) = 00:00 UTC. Enkeltspilleres kamptider settes ved trekningen."
+			},
+			"channel": {
+				"options": [
+					{
+						"sourceId": "discovery-plus-no",
+						"platform": "Discovery+ / Max"
+					}
+				],
+				"note": "Grand Slam i Norge på Discovery+/Max (WBD/Eurosport) — norwegian-rights-skillen [solid]. Merk: ATP/WTA-TOUREN ellers er TV 2s i Norge, men majorene avviker → Grand Slam = Discovery/Max."
 			}
 		},
 		{
