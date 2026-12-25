@@ -1,17 +1,18 @@
 {
-  "checkedAt": "2026-12-24T15:20:40Z",
+  "checkedAt": "2026-12-25T15:26:45Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "All Premier League rows (Aston Villa – Leeds United, Everton – Sunderland, Fulham – Brighton & Hove Albion, Ipswich Town – Brentford, Tottenham Hotspur – Bournemouth, Hull City – Liverpool, Newcastle United – Manchester City, Coventry City – Chelsea, Manchester United – Nottingham Forest, Crystal Palace – Arsenal, etc.) render fully at 375px with no truncation or ellipsis.",
-    "Every event shows a Norwegian channel (Viaplay, TV 2 Play, TV 2 Direkte, with honest +1 annotations) — no foreign broadcasters seen.",
-    "Times are clearly formatted; event sublabels (FIS verdenscup alpint, Hopprenn HS137/HS142, NM-finalen håndball 2026) read correctly with venue/location detail.",
-    "Club/sport icons render as solid glyphs — no broken-image boxes.",
-    "No horizontal scroll or edge clipping at 375px (checked hardest) or 393px; single quiet column, generous spacing, day headings and footer intact.",
-    "Must-see accent dots used sparingly (a handful of evening/marquee fixtures), not on every row.",
-    "At 375/393px the floating Assistent button overlaps a mid-agenda row (Hull City – Liverpool) — this is the DESIGN.md-sanctioned floating-button idiom (agenda scrolls under the button), not a finding. It does not occlude the last agenda row (Hoppprenn HS142 kvinner) or the footer.",
-    "At 900px the Assistent button sits cleanly in the margin beside the 640px column, overlapping nothing.",
-    "Footer at all widths shows a freshness note ('Dataene er ~3t gamle – oppdatering kan ha stoppet') and AI-budsjett line — rendered correctly, not a layout issue; a data-freshness signal for self-repair, not visual QA."
+    "Match names render fully at 375/393px with no truncation or ellipsis — long fixtures (Fulham – Brighton & Hove Albion, Tottenham Hotspur – Bournemouth) wrap cleanly onto a second line instead of clipping.",
+    "Every event shows a Norwegian channel (Viaplay +1, TV 2 Play +1, TV 2 Direkte +1) — no foreign broadcasters (FOX/ESPN/Sky) seen on any row at any width.",
+    "Times are clearly formatted (13:30, 16:00, …); ski/alpine/hopp sublabels (FIS verdenscup alpint, Hopprenn HS137/HS142, NM-finalen håndball 2026) include venue detail and read correctly.",
+    "Club crests render as real logo images (Hull City, Newcastle, Coventry, Man Utd, Crystal Palace, etc.); non-football AI-research events (ski/alpine/hopp) use a plain snowflake glyph as a generic sport placeholder, not a broken-image box — correct, and those rows correctly carry the small ⓘ AI-research provenance icon. A Norwegian flag glyph renders correctly on the cross-country \"Sprint klassisk\" row.",
+    "No horizontal scroll or edge clipping at 375px (checked hardest) or 393px; single quiet column, generous spacing, day headings (SØNDAG 27. DESEMBER, etc.) and footer all intact and aligned.",
+    "Must-see accent dots appear on only a handful of marquee/evening fixtures per day, not on every row — sparing as designed.",
+    "At 375/393px the floating Assistent button (sparkle icon, no text at this width) rests over a mid-agenda row (e.g. Hull City – Liverpool, or Hoppprenn HS137 kvinner depending on scroll/capture position) — this is the DESIGN.md-sanctioned floating-button idiom (agenda/news scrolls under the button) and not a finding. Confirmed it never covers the last agenda row or the footer at any width captured.",
+    "At 900px the Assistent button shows its full '+ Assistent' label and sits in the empty margin beside the 640px column, overlapping nothing.",
+    "Footer shows a freshness note ('Dataene er ~3t gamle – oppdatering kan ha stoppet') and an AI-budsjett line at all widths — rendered correctly; a data-freshness signal for self-repair, not a visual-qa issue.",
+    "No cup/tournament fixtures were on the board this run (all football rows are Premier League), so the round-label rendering (e.g. \"Åttedelsfinale\") could not be assessed this time."
   ]
 }
