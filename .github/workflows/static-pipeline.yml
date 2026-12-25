@@ -45,7 +45,7 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-node@v5
         with:
-          node-version: "22"
+          node-version: "26"
       - run: npm ci
       - run: mkdir -p docs/data
       # WP-248: publiserings-ferskhetsvakt — sammenlikner den LIVE sidens
