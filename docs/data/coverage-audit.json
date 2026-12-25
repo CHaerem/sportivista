@@ -1,120 +1,87 @@
 {
-  "auditedAt": "2026-12-24T09:50:00Z",
+  "auditedAt": "2026-12-25T10:30:00Z",
   "horizonDays": 28,
   "gaps": [
     {
-      "interest": "Håndball-VM 2027 for herrer (Tyskland 13.–31. jan) — Norge (gruppe E, Kiel) fortsatt HELT fraværende fra tavla",
-      "whatsMissing": "Tavla har 0 håndball etter NM-finalene 28. des og NULL VM-kamp. IHFs 30. herre-VM spilles i Tyskland 13.–31. jan 2027; innledende runde 13.–19. jan (München/Stuttgart/Kiel/Magdeburg). Norge er i GRUPPE E i Kiel sammen med Sverige, Hellas og Qatar (IHF-trekningen i München bekreftet). Norges tre gruppespillkamper (Norge–Qatar ~tor 14. jan, Norge–Hellas ~lør 16. jan, Norge–Sverige ~man 18. jan) ligger ALLE innenfor 28-d-horisonten (→ 20./21. jan) og er uboardet. Også åpningen 13. jan og hele innledende runde mangler. (Eksakt kamprekkefølge/avkast per Kiel-kamp + norsk rettighetshaver må festes mot handball2027.com / ihf.info-PDF — IHF forbeholder seg retten til å endre oppsettet.)",
-      "why": "Pass B (horisont), carry-forward fra 23. des. Håndball er catalog-tier1 (wholesale); Sagosen (+ Mørk på kvinnesiden) er tier2-entiteter. Et STORT mesterskap Norge spiller i, hele innledende runde fraværende innen horisont — fordi håndball IKKE har noen statisk fetcher eller authority.json contract-floor (ALL håndball håndboardes av research). I DAG re-bekreftet mot ihf.info (offisiell: 13.–31. jan, innledende runde 13.–19. jan, gruppe E Sverige/Norge i Kiel) + handball.no (Norges Håndballforbund = named authority, kalibrering 1.0). HIGH: viktig, mesterskapet åpner 13. jan + Norges første kamp innen ~3 uker (innenfor horisont), to-kilde-bekreftet (federasjon + IHF), tier1 wholesale. STÅR uboardet dagen etter forrige eskalering → re-eskaleres.",
+      "interest": "Alpint — hele den klassiske midtjanuar-helgen (menn Wengen/Lauberhorn + kvinner Cortina d'Ampezzo) 15.–17. jan 2027 fraværende; tavlas alpint stopper ved Adelboden/St. Anton 9.–10. jan",
+      "whatsMissing": "Tavla har 0 alpint etter 10. jan. Men den 97. Lauberhorn-helgen i Wengen — alpint-sesongens flaggskip-klassiker — går 15.–17. jan 2027: Super-G fre. 15. jan (1. omgang 12:30), utfor lør. 16. jan (12:30), slalåm søn. 17. jan (1. omgang 10:00, 2. omgang 13:00). PARALLELT kjører kvinnenes verdenscup Cortina d'Ampezzo (utfor/super-G) samme helg 15.–17. jan. ALLE disse ligger INNENFOR 28-d-horisonten (→ 22. jan) og er HELT uboardet. Det er altså en komplett marquee-verdenscup-helg (menn + kvinner) som mangler, ikke bare enkeltløp.",
+      "why": "Pass B (horisont). Alpint er catalog-tier1 (wholesale) OG har en authority.json contract-blokk — men kontrakten (minUpcoming 1 innen 28 d) er 'met' (upcoming 12) selv om denne helgen mangler, fordi gulvet kun garanterer at tavla ikke er helt stille, ikke at en flaggskip-helg er komplett. Completeness er coverage-critic sin jobb, ikke gulvets. I DAG to-kilde-bekreftet: lauberhorn.ch (arrangørens offisielle løpsplan, sist oppdatert 22.10.2026, billetter i salg) + FIS/snowbrains 2026/27-kvinnekalender (Cortina 15.–17. jan). MEDIUM (ikke high): helgen ligger ~21–23 d ut (ikke imminent-vinduet), og research fyller alpint pålitelig på kadens — men Lauberhorn er en av sesongens aller viktigste helger, hullet er rent (tavla tom etter 10. jan) og to-kilde-bekreftet, så den skal løftes nå før den forsvinner under contract-'met'-radaren.",
       "corroboration": [
-        "https://www.ihf.info/media-center/news/match-schedule-confirmed-2027-ihf-mens-world-championship",
-        "https://www.handball.no/nyheter/2026/06/handballgutta-apner-mot-sverige-hellas-og-qatar-i-vm/"
+        "https://www.lauberhorn.ch/en/races/",
+        "https://snowbrains.com/2026-27-fis-alpine-world-cup-calendar-women/"
       ],
-      "suggestedSource": "https://www.handball.no/nyheter/2026/06/handballgutta-apner-mot-sverige-hellas-og-qatar-i-vm/",
-      "authority": "Norges Håndballforbund (handball.no) + IHF (ihf.info)",
-      "severity": "high",
-      "firstSeen": "2026-12-23T10:40:00Z",
-      "recurrences": 1,
-      "note": "Board minst Norges tre gruppespillkamper (Qatar ~14. jan, Hellas ~16. jan, Sverige ~18. jan) — håndball er tier1, så ideelt hele innledende runde innen horisont (13.–19. jan). Eksakt avkast per Kiel-kamp festes mot ihf.info-kampoppsett-PDF / handball2027.com. Norsk kringkasting IKKE bekreftet: TV 2 holder EHF-rettighetene (EURO/CL), mens IHF-VM i Norden de siste årene har ligget hos Viaplay — verify MÅ feste rettighetshaver + eksakte avkasttider per kamp (streaming tom til da). Sterkeste argument for en handball.no/eurohandball-fetcher ELLER authority.json contract-blokker (se sourceIssues)."
-    },
-    {
-      "interest": "Tennis — Australian Open 2027 (Melbourne, hovedtrekning fra søn. 17. jan) + Casper Ruud fraværende; tavlas tennis stopper ved Hong Kong Open 4. jan",
-      "whatsMissing": "Tavla har NULL tennis etter Casper Ruuds sesongåpning Hong Kong Open (4. jan). Årets første Grand Slam, Australian Open 2027 (Melbourne Park), har HOVEDTREKNINGEN fra søndag 17. jan t.o.m. 31. jan (finaler 30.–31. jan; opptaksuke 11.–16. jan; trekning tor. 14. jan). Første runde (17.–19. jan) ligger INNENFOR 28-d-horisonten (→ 20./21. jan) og er HELT uboardet. Casper Ruud (katalog-tier2-athlete) spiller — hans AO-åpningskamp (og opptakten United Cup/Adelaide medio jan) mangler også.",
-      "why": "Pass B (horisont). Australian Open er catalog-tier2.tournaments (tennis admitteres via majors + navn); Casper Ruud er tier2.athlete → dobbelt admissible. I DAG web-bekreftet at hovedtrekningen starter søn. 17. jan (Melbourne Park offisielle event-side + tennismajors), altså INNENFOR horisonten — oppgradert fra gårsdagens WATCH til et reelt MEDIUM-hull nå som startdato er festet innen horisont. MEDIUM (ikke high): AO-åpningen ligger på horisontkanten (~24 d ut), research fyller majors pålitelig på kadens, og eksakt norsk kanal (Eurosport/Discovery+/evt. TV 2) + Ruuds nøyaktige kamptid er ikke satt før selve trekningen 14. jan. Mekanisk MISSET: tennis:tour-kontrakten står 'off-season' i sen des/tidlig jan (regulærtouren tar pause etter finalene) OG tennis har ingen statisk fetcher (tennis.json stale-retained 16 kjøringer) → intet mekanisk gulv fanger majoren.",
-      "corroboration": [
-        "https://www.melbournepark.com.au/event/australian-open-2027/",
-        "https://www.tennismajors.com/australian-open-news/australian-open-2027-dates-draw-tickets-and-opening-week-schedule-868098.html"
-      ],
-      "suggestedSource": "https://ausopen.com/",
-      "authority": "ausopen.com (Tennis Australia) + atptour.com (Ruuds kampprogram)",
+      "suggestedSource": "https://www.lauberhorn.ch/en/races/",
+      "authority": "lauberhorn.ch (arrangør, menn Wengen) + fis-ski.com (FIS alpint-kalender, kvinner Cortina)",
       "severity": "medium",
-      "firstSeen": "2026-12-24T09:50:00Z",
+      "firstSeen": "2026-12-25T10:30:00Z",
       "recurrences": 0,
-      "note": "Board Ruuds AO-åpningskamp + evt. opptakt (United Cup / Adelaide / Brisbane ~medio jan) når innen fyll-vinduet; hele AO-hovedtrekningen 17.–31. jan er tier2-admissible. Norsk kringkasting festes av verify (AO i Norden historisk Eurosport/Discovery+/TV 2 — ikke bekreftet i dag, streaming tom til da). Research bør feste Ruuds eksakte første kamp etter trekningen 14. jan."
+      "note": "Board menn Wengen Super-G 15. jan + utfor 16. jan + slalåm 17. jan, OG kvinner Cortina utfor/super-G 15.–17. jan, når innen fyll-vinduet. Norsk kringkasting: alpint i Norden ligger på NRK (utfor/super-G/teknisk) — verify fester eksakte avkasttider + kanal. Eksakte kvinne-disipliner/tider festes mot fis-ski.com (kalenderen er provisorisk; St. Anton forlot kvinnekalenderen, Cortina overtok midtjanuar-slotten)."
     },
     {
-      "interest": "Sjakk — Tata Steel Chess Masters 2027 (Wijk aan Zee) 16. jan fraværende; tavlas sjakk stopper ved Carlsen Istanbul 29. des",
-      "whatsMissing": "Tavla har sjakk t.o.m. Carlsens Sjakk-VM hurtig/lyn Istanbul (26. + 29. des). NESTE katalog-sjakkevent, den 89. Tata Steel Chess (Wijk aan Zee 15.–31. jan 2027, Masters-seksjonen åpner 16. jan, sisterunde 31. jan), er HELT uboardet. Masters' første runde (16. jan) ligger på selve horisontkanten (→ 20./21. jan). Web-bekreftet (carry-forward): ChessBase + tatasteelchess.com gir 15.–31. jan, Masters åpner 16. jan. 14-GM-feltet inkluderer FLERE katalog-tier2-entiteter (Abdusattorov forsvarende mester, Wesley So, Arjun Erigaisi, Firouzja, Keymer, Giri, Aronian) → turneringen er entity-admissible.",
-      "why": "Pass B (horisont). Tata Steel Chess er catalog-tier2.tournaments (sjakk entity-gated, men turneringen OG flere deltakere er katalog-entiteter → admissible). Masters-åpningen 16. jan innenfor horisonten, og sjakk-tavla er tom etter 29. des. Grunnalvorlighet LOW (Masters starter ~23 d ut på horisontkanten, Carlsen — den norske/eier-vinkelen — spiller IKKE i det bekreftede feltet, og sjakk har sterk research-kadens). Ble bumpet LOW→MEDIUM 23. des (recurrences 3, recall-exhaustion). I dag recurrences 4, uendret/uboardet — forblir MEDIUM (ett-klasses-bumpen alt anvendt).",
+      "interest": "Golf — PGA Tour-sesongåpningen The American Express (La Quinta) 21.–24. jan 2027 fraværende; tavlas golf har kun DP World Tours Dubai Desert Classic 21. jan",
+      "whatsMissing": "Tavla har én golf-oppføring i horisonten: Hero Dubai Desert Classic (DP World Tour) 21. jan. PGA Tours KALENDERÅRS-ÅPNING 2027 er The American Express på PGA West, La Quinta, California, 21.–24. jan (full-field event). Den ligger på selve horisontkanten (21. jan = ~27 d ut, innenfor 28-d-horisonten) og er uboardet. MERK: 2027-kalenderen droppet Hawaii-svingen (Sentry flyttet til Torrey Pines 27.–30. jan; Sony Open/Kapalua fjernet), så det finnes INGEN PGA Tour-event før The American Express 21. jan — tavla er korrekt tom på PGA-siden t.o.m. 20. jan.",
+      "why": "Pass B (horisont, ytterkant). Golf er catalog-tier1 (wholesale), så PGA Tours sesongåpning hører hjemme på tavla. I DAG web-bekreftet mot pgatour.com/cbssports: 2027-sesongen åpner med The American Express 21.–24. jan. LOW (ikke medium): (a) den norske/eier-vinkelen — Viktor Hovland (tier2-athlete) — spiller typisk Dubai Desert Classic i januar, som ER boardet samme dato; (b) hullet ligger på horisontkanten; (c) golf:pga-tour-kontrakten (21-d horisont) står korrekt 'off-season' nå (AmEx 27 d ut) men flipper in-season ~1. jan og fyrer da mekanisk et gulv hvis AmEx fortsatt mangler. Flagges likevel for completeness: tier1 wholesale-golf skal ha PGA-åpningen, ikke bare DP World Tour-eventet.",
       "corroboration": [
-        "https://en.chessbase.com/post/tata-steel-chess-2027-announcement",
-        "https://tatasteelchess.com/en/event-program/masters-challengers-1"
+        "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship",
+        "https://www.cbssports.com/golf/news/pga-tour-2027-schedule"
       ],
-      "suggestedSource": "https://tatasteelchess.com/en/event-program/masters-challengers-1",
-      "severity": "medium",
-      "firstSeen": "2026-12-20T09:30:00Z",
-      "recurrences": 4,
-      "severityBumpedFor": "recurred unaddressed (low→medium, bump satt 23. des ved recurrences 3)",
-      "note": "Board Tata Steel Masters åpningsrunde(r) når innen fyll-vinduet: hele turneringen 15.–31. jan, Masters' første runde 16. jan. Streaming typisk chess.com / Tata Steel offisiell stream + Eurosport; verify fester. Carlsen spiller ikke — turneringen admitteres på de øvrige katalog-entitetene i feltet."
-    },
-    {
-      "interest": "Bundesliga 2026/27 (fotball) — Rückrunde-gjenopptakelsen 8. jan fortsatt fraværende; tavla har PL + La Liga + Serie A, men 0 Bundesliga",
-      "whatsMissing": "Tavla har 0 Bundesliga-kamper i hele 28-d-horisonten. Bundesliga gjenopptas etter vinterpausen med MD15 FREDAG 8. jan 2027 (8.–10. jan), deretter MD16 + MD17 (~15.–17. jan, på horisontkanten). MD15 (8.–10. jan) ~15–17 d ut, INNENFOR horisont. I DAG web-bekreftet mot bundesliga.com + BVB/FC Bayern (gjenopptakelse 8. jan, Bayern borte mot M'gladbach lør. 9. jan).",
-      "why": "Pass B (horisont). Bundesliga er catalog-tier2.tournaments (admissible, bredt dekket). Des–7. jan korrekt tomt (tysk vinterpause ~3 uker). Hullet er 8. jan og framover, uboardet. recurrences 3 (sett 21., 22., 23. OG 24. des) ⇒ recall-exhaustion-regelen krysses: bumpes LOW → MEDIUM så perennial-hullet kan nå escalerings-pathen i stedet for å kalsifisere. Asymmetri: nå den ENESTE topp-5-ligaen helt fraværende mens PL/La Liga/Serie A er dekket — samme strukturelle rot (ESPN-fetcheren dekker kun esp.1 wholesale, se sourceIssues).",
-      "corroboration": [
-        "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15",
-        "https://www.bvb.de/de/en/news/news-overview/news.html/2025/11/6/New-Bundesliga-season-to-start-on-28-August-2026.html"
-      ],
-      "suggestedSource": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15",
-      "severity": "medium",
-      "firstSeen": "2026-12-21T10:20:00Z",
-      "recurrences": 3,
-      "severityBumpedFor": "recurred 3 runs unaddressed (low→medium)",
-      "note": "Board Bundesliga MD15 (8.–10. jan) + MD16 + MD17 (15.–17. jan) når innen fyll-vinduet. Norsk kringkasting: Viaplay. Januar-avsparkstider festes mot bundesliga.com (DFL setter dem)."
+      "suggestedSource": "https://www.pgatour.com/schedule",
+      "authority": "pgatour.com (PGA Tour = named authority for turneringens dato/felt)",
+      "severity": "low",
+      "firstSeen": "2026-12-25T10:30:00Z",
+      "recurrences": 0,
+      "note": "Board The American Express 21.–24. jan når innen fyll-vinduet (golf:pga-tour-kontrakten vil uansett fange den ~1. jan når 21-d-horisonten dekker 21. jan). Norsk kringkasting: PGA Tour i Norden = Discovery+/TV 2 (verify fester). Ikke hastende — Hovland dekket av Dubai, og mekanisk gulv tar den snart."
     }
   ],
   "sourceIssues": [
     {
-      "source": "Statisk pipeline — INGEN wholesale håndball-fetcher + INGEN authority.json contract-floor (STRUKTURELT, carry-forward)",
-      "issue": "Håndball er catalog-tier1 (wholesale) men har INGEN statisk fetcher OG ingen contract-blokk → ALL håndball er avhengig av at research håndboarder den. Det eksponerer en KONKRET STOR miss: herre-VM i Tyskland (13.–31. jan, Norge i gruppe E Kiel) står fortsatt helt uboardet to dager på rad. De tre FIS-vintergrenene med contract-blokk fanges mekanisk; håndball har intet gulv, så et helt verdensmesterskap kan gli under radaren.",
-      "impact": "STERKT argument (HIGH, konkret demonstrert) for self-repair/improve: enten en handball.no/eurohandball-fetcher (handball.no + tv2.no + vg.no alle kalibrering 1.0 → høy-tillit-fetcher mulig) ELLER authority.json contract-blokker for de store håndball-konkurransene (IHF-VM m+k, EHF EURO, REMA 1000/Elkjøp-ligaen, EHF CL, NM). Et contract-floor ville fyrt et 'contract-breach'-HIGH-hull automatisk da VM nærmet seg, uavhengig av research-flaks.",
-      "severity": "high"
-    },
-    {
-      "source": "Statisk pipeline — tennis har ingen fetcher + tennis:tour-kontrakten står 'off-season' i tidlig januar → Australian Open-majoren fanges IKKE mekanisk (STRUKTURELT, NY)",
-      "issue": "tennis.json er stale-retained 16 kjøringer (coverage-gaps-anomali HIGH mekanisk) — det finnes ingen produserende tennis-fetcher; all tennis håndboardes av research. Samtidig står tennis:tour-kontrakten 'off-season' fra sen november til ~medio januar (regulærtouren tar pause etter finalene). Resultatet: årets FØRSTE Grand Slam (Australian Open, hovedtrekning fra 17. jan) har INTET mekanisk gulv — verken fetcher eller kontrakt fyrer når en major dukker opp i januar-horisonten. I dag ble AO-hullet kun fanget av menneske-pass B + web, ikke av mekanikken.",
-      "impact": "Argument (MEDIUM) for improve: en authority.json contract-blokk for tennis MAJORS (AO ~medio jan, Roland-Garros mai/juni, Wimbledon juli, US Open aug/sep) med months som dekker majorvinduet — slik at en Grand Slam i horisonten fyrer et mekanisk gulv uavhengig av research-kadens. Alternativt at tennis:tour-kontrakten får et januar-majorvindu. tennis.json stale-retained er korrekt så lenge tennis er research-drevet, men betyr at AO ikke kommer fra en fetcher.",
-      "severity": "medium"
-    },
-    {
-      "source": "Statisk pipeline — ESPN-fetcheren dekker kun esp.1 (La Liga) wholesale; ITA Serie A + GER Bundesliga har ingen fetcher (STRUKTURELT, carry-forward)",
-      "issue": "Av de store europeiske ligaene dekker ESPN-fetcheren kun La Liga (esp.1) wholesale + ~5–6 d fram. Serie A og Bundesliga må research-håndboardes runde-for-runde. Serie As nyttårsrunde (MD17 2.–3. jan) ER boardet, men Bundesligas 8.-jan-gjenopptakelse står fortsatt uboardet → Bundesliga nå eneste topp-5-liga fraværende i horisonten.",
-      "impact": "Argument (MEDIUM) for self-repair/improve: legg ita.1 + ger.1 i ESPN-fetcheren (scripts/fetch/) for varig wholesale-dekning. ESPN-endepunktene finnes allerede (samme struktur som eng.1/esp.1).",
-      "severity": "medium"
-    },
-    {
-      "source": "authority.json — MANGLENDE contract-floor for KOMBINERT (nordic) OG HOPP (ski jumping) (STRUKTURELT, carry-forward)",
-      "issue": "De tre vintergrenene med contract-blokk (alpint/skiskyting/langrenn) måles mekanisk. KOMBINERT og HOPP har fortsatt INGEN contract-blokk → intet mekanisk gulv. I dag gikk det godt (både hopp og kombinert ER fylt av research: hopp firebakkers-halen + Ljubno/Zhangjiakou/Zakopane, kombinert Klingenthal 9.–10. jan + Otepää 15.–17. jan), men det hviler på research-flaks.",
-      "impact": "Argument (LOW–MEDIUM) for NYE authority.json contract-blokker for nordic-combined:world-cup + ski-jumping:world-cup (samme des–feb-kjernesesong-mønster som de tre eksisterende FIS-kontraktene).",
+      "source": "rss-digest.json — kun 10 elementer i dag, ALLE guardian-football; norske feeder (NRK/VG/TV 2) fraværende",
+      "issue": "rss-digest.json krympet fra 23 (24. des) til 10 (25. des), og alle 10 er guardian-football — ingen norske sport-feeder (NRK, VG, TV 2) representert. Det svekker entity-gap-mekanikken (coverage-gaps' nyhets-signal er nesten utelukkende engelsk fotball i dag), så en norsk nå-hendelse ville ikke dukke opp i RSS-signalet. Delvis forklarlig med 1. juledag (norske redaksjoner stille), men gårsdagens audit noterte også en krymp (23→17), så mønsteret overvåkes.",
+      "impact": "Argument (LOW–MEDIUM) for self-repair/scout: verifiser at RSS-fetcheren faktisk henter de 14 feedene (ikke bare guardian) og at de norske feedene ikke er døde/endret. Hvis feedene bare er stille pga. jul, normaliser forventet etter 2. nyttårsdag. Coverage-critic kompenserte i dag ved å web-verifisere direkte mot offisielle kalendere i stedet for å stole på RSS.",
       "severity": "low"
     },
     {
-      "source": "f1.json + tennis.json stale-retained; esports/cycling file-empty (carry-forward, off-season)",
-      "issue": "coverage-gaps anomalier: f1.json servert fra retainLastGood mange kjøringer (low); tennis.json stale-retained 16 kjøringer (mekanisk high, men se tennis-sourceIssue over — dekket av research, ikke fetcher). esports.json + cycling.json file-empty. INGEN recall-impact innen horisont for f1/esports/cycling (korrekt off-season: F1 ingen GP før mars 2027, WorldTour-sykkel vår, CS2 post-Major jule-lull).",
-      "impact": "Argument (LOW) for self-repair: vurder om retainLastGood bør slutte å re-serve død off-season-data. Ikke haster. Ingen handling på esports/cycling file-empty (korrekt).",
+      "source": "Statisk pipeline — INGEN wholesale håndball-fetcher + INGEN authority.json contract-floor (STRUKTURELT, carry-forward — men den konkrete missen ER fylt i dag)",
+      "issue": "Håndball er catalog-tier1 (wholesale) men har INGEN statisk fetcher OG ingen contract-blokk → ALL håndball er avhengig av at research håndboarder den. I DAG gikk det godt: herre-VM 2027 (Tyskland) Norges gruppe E (Kiel) er NÅ fullt boardet — alle seks gruppe E-kamper (Qatar–Norge 14. jan, Hellas–Norge 16. jan, Norge–Sverige 18. jan + Hellas–Sverige/Sverige–Qatar/Qatar–Hellas) ligger på tavla med høy confidence og kanal. Research-eskaleringen fra 23.–24. des VIRKET. Men den strukturelle risikoen består: at et helt verdensmesterskap kun ble boardet via gjentatt HIGH-eskalering, ikke et mekanisk gulv.",
+      "impact": "Fortsatt STERKT argument (nedjustert til MEDIUM nå som den konkrete missen er løst) for self-repair/improve: en handball.no/eurohandball-fetcher (handball.no + tv2.no + vg.no alle kalibrering 1.0) ELLER authority.json contract-blokker for de store håndball-konkurransene (IHF-VM m+k, EHF EURO, REMA 1000/Elkjøp-ligaen, EHF CL, NM). Et contract-floor ville fyrt automatisk neste gang et mesterskap nærmer seg, uavhengig av research-eskaleringsflaks.",
+      "severity": "medium"
+    },
+    {
+      "source": "Statisk pipeline — tennis + ita.1/ger.1 mangler fetcher (STRUKTURELT, carry-forward — begge konkrete misser ER fylt i dag)",
+      "issue": "Carry-forward fra 24. des, nå med begge konkrete misser LØST: (a) tennis har ingen fetcher (tennis.json stale-retained 21 kjøringer) + tennis:tour-kontrakten står 'off-season' i januar → Australian Open-majoren fanges ikke mekanisk, MEN AO 17.–31. jan ER nå boardet av research (hovedtrekningen-placeholder). (b) ESPN-fetcheren dekker kun esp.1 (La Liga) wholesale → Serie A + Bundesliga research-håndboardes, MEN Bundesliga MD15 (8. jan) + MD16 (9.–10. jan) ER nå boardet. De strukturelle argumentene (authority.json contract-blokk for tennis-majors; ita.1 + ger.1 i ESPN-fetcheren) består for varig mekanisk dekning.",
+      "impact": "Argument (MEDIUM) for improve: tennis-major-contract-blokk (AO ~medio jan, RG mai/juni, Wimbledon juli, US Open aug/sep) + ita.1/ger.1 i ESPN-fetcheren (scripts/fetch/). ESPN-endepunktene finnes allerede (samme struktur som eng.1/esp.1). Ikke hastende — research dekket begge i denne runden.",
+      "severity": "medium"
+    },
+    {
+      "source": "authority.json — contract-'met' garanterer IKKE completeness av en flaggskip-helg (alpint, demonstrert i dag)",
+      "issue": "alpint:world-cup-kontrakten er 'met' (upcoming 12) selv om hele den klassiske midtjanuar-helgen (Wengen Lauberhorn menn + Cortina kvinner 15.–17. jan) mangler fra tavla. Gulvet (minUpcoming 1 innen 28 d) måler kun at tavla ikke er helt stille, ikke at en marquee-helg er komplett. Det er BY DESIGN (schemaet advarer mot aggressive gulv), men betyr at completeness-hull i wholesale-vintergrener må fanges av coverage-critic/coverage-gaps, ikke av kontrakten.",
+      "impact": "Ingen kontrakt-endring anbefalt (å kreve completeness ville gi falske brudd på ragged sesongkanter). Dette er en PÅMINNELSE om at coverage-critic sin Pass B er det eneste sikkerhetsnettet for completeness innen wholesale-vintergrener — se alpint-gapet over.",
+      "severity": "low"
+    },
+    {
+      "source": "f1/esports/cycling file-empty + f1/tennis stale-retained (carry-forward, off-season — ingen recall-impact)",
+      "issue": "coverage-gaps anomalier: tennis.json stale-retained 21 kjøringer (mekanisk high, men dekket av research — AO boardet); f1.json file-empty/retained; esports.json + cycling.json file-empty. INGEN recall-impact innen horisont: F1 korrekt off-season (neste GP mars 2027), WorldTour-sykkel åpner ~medio/sen jan (Tour Down Under ~19.–24. jan på horisontkanten — Uno-X-deltakelse uviss, overvåkes), CS2 post-Major jule-lull.",
+      "impact": "Argument (LOW) for self-repair: vurder om retainLastGood bør slutte å re-serve død off-season-data (kosmetisk). Ingen handling på esports/cycling/f1 file-empty (korrekt off-season).",
       "severity": "low"
     }
   ],
   "coveredWell": [
-    "IMMINENT-VINDUET (24.–28. des) DEKKET: 24.–25. des korrekt stille (jul). 26. des: full PL Boxing Day-runde (Liverpool–Hull, Man City–Newcastle, Bournemouth–Tottenham m.fl., 7 kamper, static) + Carlsens Sjakk-VM hurtigsjakk Istanbul. 27. des: PL (Chelsea–Coventry, Nottingham Forest–Man United, Arsenal–Crystal Palace). 28. des: alpint (Bormio utfor menn, Semmering storslalåm kvinner), hopp HS137 kvinner, håndball NM-finaler m+k. Ingen manglende imminent event.",
-    "KONTRAKTER: coverage-contracts.json har 0 brudd (breached: []). PL 'met' (upcoming 28), alpint/skiskyting/langrenn alle 'met' midtvinters. F1/golf(DP+PGA)/Eliteserien/tennis:tour korrekt off-season innen horisont.",
-    "ALPINT nyttårshelgene boardet: Bormio menn + Semmering kvinner 28.–29. des, videre t.o.m. Adelboden/Kranjska Gora 9.–10. jan + nattrenn Flachau/Zagreb 4.–5. jan.",
-    "BIATHLON Oberhof/Antholz-blokka boardet t.o.m. 17. jan (sprint/stafett/jaktstart/individuell/single mixed/mixed/fellesstart). Julepausen korrekt.",
-    "LANGRENN Tour de Ski 2026/27 (Les Rousses 1.–3. jan, Oberstdorf 5.–6. jan, Val di Fiemme 8.–10. jan inkl. Final Climb Alpe Cermis 10. jan) — alle etapper boardet.",
-    "HOPP firebakkers-halen (Oberstdorf/Garmisch Neujahrsspringen t.o.m. 6. jan) + KVINNER Ljubno/Zhangjiakou (15.–16. jan) + MENN Zakopane (lag 16. jan + individuelt 17. jan) boardet. KOMBINERT Klingenthal 9.–10. jan + Otepää 15.–17. jan (inkl. utslagsrace 17. jan) boardet.",
-    "FOTBALL Boxing Day + 27.–30. des midtukerunde + nyttårsrunden boardet: PL 29.–30. des + 1.–3. jan, La Liga (Barcelona–Espanyol, Getafe–Real Madrid), Serie A MD17 (full 10-kamps runde 2.–3. jan). PL-kontrakt 'met'.",
-    "SJAKK Carlsen Sjakk-VM hurtig 26. des + lyn 29. des Istanbul boardet. HÅNDBALL NM-finalene m+k 28. des boardet. TENNIS Casper Ruuds sesongåpning Hong Kong Open 4. jan boardet (streaming tom — verify fester). GOLF Hero Dubai Desert Classic 21. jan (DP World Tour-åpningen) boardet (horisontkant)."
+    "IMMINENT-VINDUET (25.–29. des) FULLT DEKKET: 25. des korrekt stille (1. juledag). 26. des: full PL Boxing Day-runde (Liverpool–Hull, Man City–Newcastle, Bournemouth–Tottenham, Leeds–Aston Villa, Sunderland–Everton, Brighton–Fulham, Brentford–Ipswich — 7 kamper, static) + Carlsens Sjakk-VM hurtigsjakk Istanbul. 27. des: PL (Chelsea–Coventry, Forest–Man United, Arsenal–Crystal Palace). 28. des: alpint Bormio utfor/Semmering storslalåm, hopp HS137 kvinner, håndball NM-finaler m+k. 29. des: alpint, hopp HS137 menn, PL midtukerunde, Carlsens Sjakk-VM lynsjakk. Ingen manglende imminent event.",
+    "GÅRSDAGENS 4 HULL ALLE LUKKET (research-eskalering + kadens virket): (1) HÅNDBALL-VM herrer — Norges gruppe E (Kiel) fullt boardet, alle 6 kamper 14.–18. jan med kanal; (2) AUSTRALIAN OPEN 2027 — hovedtrekningen 17. jan boardet; (3) TATA STEEL Masters — runde 1 16. jan boardet (+ MOVE Cup Carlsen 19. jan); (4) BUNDESLIGA — MD15 8. jan (Mainz–Dortmund) + MD16/øvre ligatrinn 9.–10. jan (Bayern–M'gladbach m.fl.) boardet.",
+    "KONTRAKTER: coverage-contracts.json 0 brudd (breached: []). PL 'met' (upcoming 28), alpint (12)/skiskyting (16)/langrenn (8) alle 'met' midtvinters. F1/golf(DP+PGA)/Eliteserien/tennis:tour korrekt off-season innen sine horisonter.",
+    "BIATHLON Oberhof + Ruhpolding/Antholz-blokka boardet t.o.m. 17. jan (sprint/stafett/jaktstart/individuell/single mixed/mixed/fellesstart). Julepausen korrekt.",
+    "LANGRENN Tour de Ski 2026/27 (Les Rousses 1.–3. jan, Oberstdorf 5.–6. jan, Val di Fiemme 8.–10. jan inkl. Final Climb Alpe Cermis 10. jan) — alle etapper boardet. 11.–21. jan korrekt tomt (reell kalenderpause; neste verdenscup Engadin 22.–24. jan på horisontkanten).",
+    "HOPP firebakkers-halen (Oberstdorf/Garmisch Neujahrsspringen + Innsbruck/Bischofshofen t.o.m. 6. jan) + kvinner Ljubno 9.–10. jan + mix/menn lag + individuelt 15.–17. jan boardet. KOMBINERT Otepää/Klingenthal-blokka 9.–17. jan (inkl. utslagsrace) boardet.",
+    "FOTBALL Boxing Day + 29.–30. des midtukerunde + nyttårsrunden boardet: PL 29.–30. des + 1.–3. jan, La Liga (Barcelona–Espanyol, Getafe–Real Madrid), Serie A MD17 (full 10-kamps runde 2.–3. jan), Bundesliga MD15–16 8.–10. jan. PL-kontrakt 'met'.",
+    "SJAKK Carlsen Sjakk-VM hurtig 26. des + lyn 29. des Istanbul + Tata Steel Masters 16. jan + MOVE Cup 19. jan boardet. TENNIS Casper Ruuds bekreftede januar-program (Hong Kong Open 4. jan + Australian Open 17. jan) begge boardet — ingen United Cup for Ruud i 2027 (web-bekreftet mot hans egen 7-event-liste). GOLF Hero Dubai Desert Classic 21. jan (Hovland-vinkelen) boardet."
   ],
-  "escalated": true,
+  "escalated": false,
   "notes": [
-    "Kjøring 2026-12-24T09:50Z (recall-audit). ÉN HIGH-severity gap (håndball-VM herrer, carry-forward uboardet) → RE-ESKALERT 'deep' via escalate.request-sentinel (research fyller med Fable 5-tier). Max 1 eskalering/kjøring brukt.",
-    "HIGH (carry-forward, recurrences 1): HÅNDBALL-VM HERRER 2027 (Tyskland 13.–31. jan). Norge i gruppe E (Kiel) m/ Sverige/Hellas/Qatar — innledende runde 13.–19. jan, Norges tre kamper innen horisont, STÅR HELT uboardet dagen etter forrige eskalering. Re-bekreftet ihf.info (offisiell) + handball.no (federasjon/authority).",
-    "MEDIUM (NY, oppgradert fra gårsdagens WATCH): AUSTRALIAN OPEN 2027 (Melbourne, hovedtrekning fra søn. 17. jan t.o.m. 31. jan). Casper Ruud (tier2-athlete) + tier2-major. Første runde 17.–19. jan INNENFOR horisont; tavla har 0 tennis etter Hong Kong Open 4. jan. Startdato festet mot Melbourne Park + tennismajors. Mekanisk MISSET (tennis:tour off-season i jan + ingen tennis-fetcher) — se sourceIssue.",
-    "MEDIUM (bumpet fra low, recurrences 3): BUNDESLIGA Rückrunde MD15 FRE 8. jan (bundesliga.com/BVB/Bayern-bekreftet), innenfor horisont, uboardet. recall-exhaustion-regelen krysset (sett 21.–24. des) → low→medium. Eneste topp-5-liga fraværende mens PL/La Liga/Serie A dekket → styrker ESPN-fetcher-saken (ita.1 + ger.1).",
-    "MEDIUM (carry-forward, recurrences 4): TATA STEEL CHESS Masters 16. jan (15.–31. jan hele turneringen). Carlsen spiller IKKE, men feltet har flere katalog-entiteter (Abdusattorov forsvarende, Wesley So, Erigaisi, Firouzja, Keymer, Giri, Aronian). Bump low→medium satt 23. des (recurrences 3); forblir medium.",
-    "KORREKTE FRAVÆR / FEIL-FLAGG (ikke gap): KONTRAKTER 0 brudd. GOLF off-season innen horisont (PGA Tour åpner The American Express 21.–24. jan; DP World Tour Dubai Desert Classic 21. jan ER boardet). coverage-gaps tracked-claim OBOS/Eliteserien/F1/Bundesliga-2026-27/Kolstad-EHF-oppføringene har alle claimedDate jul–sept 2027 (NESTE sesong, parset fra reason-tekst) = langt utenfor horisont → korrekt fravær. coverage-gaps entity-gap 'RBK' + 'Tour de France' er overgangsrykte/cyclocross-overskrifter, ikke nå-event-signal → ikke reelle event-hull. esports/cycling/f1 file-empty + f1/tennis stale-retained = korrekt off-season / research-drevet.",
-    "STRUKTURELL ROT (self-repair/improve, prioritert): (1) HÅNDBALL uten fetcher/contract-floor → VM nær under radaren (HIGH, konkret demonstrert 2 dager på rad); (2) TENNIS uten fetcher + tennis:tour off-season i jan → AO-majoren fanges ikke mekanisk (MEDIUM, NY); (3) ESPN-fetcheren kun esp.1 → Bundesliga uboardet (MEDIUM); (4) kombinert + hopp uten contract-floor (LOW, begge fylt i dag); (5) f1/tennis stale-retained (LOW, off-season/research-drevet).",
-    "RSS: rss-digest.json tilbake på 23 elementer i dag (fra 17 i går) med den norske tv2-sport-feeden tilstede igjen — gårsdagens krympe-bekymring delvis bedret. Overvåkes videre.",
-    "WATCH (ikke gap ennå): La Liga giornata 18 + Serie A MD18 + PL-runden ~16.–17. jan (alle >14 d / rolling-fill, fylles på kadens når ESPN-vinduet/research treffer); CS2 medio januar (BLAST/IEM-kvalik, entity-gated); norsk REMA 1000/Elkjøp-håndball-liga januar-gjenopptakelse (klubbspillere på VM → trolig pause); Ruuds AO-opptakt (United Cup/Adelaide ~medio jan) festes med AO-trekningen 14. jan."
+    "Kjøring 2026-12-25T10:30Z (recall-audit, 1. juledag). INGEN HIGH-severity gap i dag → INGEN eskalering (per kontrakt: eskaler kun ved ≥1 high-gap). Gårsdagens ENESTE high (håndball-VM herrer) ble boardet etter forrige eskalering — eskaleringssløyfen virket.",
+    "MEDIUM (NY, recurrences 0): ALPINT 15.–17. jan — hele den klassiske midtjanuar-helgen mangler: menn Wengen/Lauberhorn (Super-G 15., utfor 16., slalåm 17.) + kvinner Cortina d'Ampezzo (utfor/super-G). Tavla har 0 alpint etter Adelboden/St. Anton 10. jan. To-kilde-bekreftet (lauberhorn.ch + FIS/snowbrains). Alpint er tier1 wholesale; contract-'met' fanger ikke completeness av en flaggskip-helg.",
+    "LOW (NY, recurrences 0): GOLF The American Express (PGA Tour-sesongåpning 2027) 21.–24. jan, La Quinta. Horisontkant; Hovland-vinkelen dekket av Dubai Desert Classic (boardet samme dato); golf:pga-tour-kontrakten (21-d) fanger den mekanisk ~1. jan. Web-bekreftet: 2027 droppet Hawaii-svingen, så AmEx ER sesongåpningen (ingen PGA-event før 21. jan).",
+    "KORREKTE FRAVÆR / FEIL-FLAGG (ikke gap): (1) LANGRENN 11.–21. jan tomt = reell kalenderpause (web-bekreftet: neste verdenscup Engadin 22.–24. jan). (2) TENNIS Ruuds AO-opptakt — web-bekreftet at Ruuds eneste bekreftede januar-event FØR AO er Hong Kong Open (boardet); ingen United Cup; Adelaide = kun eksibisjon vs Djokovic 12. jan, ikke turneringsdeltakelse → ingen hull. (3) coverage-gaps tracked-claim OBOS/Eliteserien/F1/Kolstad-EHF: claimedDate jul–sept 2027 (neste sesong) = utenfor horisont → korrekt. (4) coverage-gaps entity-gap 'Champions League' fra Guardian 'PL 10 things this weekend' = PL-overskrift, CL i vinterpause (knockout fra feb) → ikke nå-event-signal. (5) f1/esports/cycling file-empty + f1/tennis stale-retained = korrekt off-season/research-drevet.",
+    "STRUKTURELL ROT (self-repair/improve): (1) HÅNDBALL uten fetcher/contract-floor (MEDIUM, nedjustert — VM nå boardet, men hvilte på eskalering); (2) tennis-major + ita.1/ger.1 contract/fetcher (MEDIUM, begge misser fylt i dag); (3) RSS-digest tynn/kun guardian-football i dag (LOW–MEDIUM, overvåk om norske feeder er døde eller bare jule-stille); (4) contract-'met' garanterer ikke flaggskip-helg-completeness (LOW, alpint demonstrerte det); (5) retainLastGood re-serve av død off-season-data (LOW, kosmetisk).",
+    "WATCH (ikke gap ennå): alpint Kitzbühel (22.–24. jan) + kvinner Kronplatz 19. jan / Jasná 23.–24. jan på/utenfor horisontkanten (fylles på kadens); langrenn Engadin 22.–24. jan (horisontkant); CS2 medio/sen januar (BLAST/IEM-kvalik, entity-gated); sykkel Tour Down Under ~19.–24. jan (Uno-X-deltakelse uviss); The Sentry (PGA, Torrey Pines) 27.–30. jan (utenfor horisont); håndball-VM hovedrunde (Norge ~21.–26. jan, avhenger av gruppespill-resultat → kan ikke boardes ennå); norsk REMA 1000/Elkjøp-håndball januar-gjenopptakelse (klubbspillere på VM → trolig pause)."
   ]
 }
