@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:56:14.485Z",
+  "generatedAt": "2026-12-25T18:18:10.686Z",
   "windowDays": 14,
   "ports": {
     "coverage": "yellow",
@@ -27,7 +27,7 @@
       "medium": 1,
       "low": 1
     },
-    "oldestGapAgeDays": 0.06,
+    "oldestGapAgeDays": 0.33,
     "escalatable": 0,
     "catalogMatched": 1,
     "auditedAt": "2026-12-25T10:30:00Z",
@@ -35,14 +35,14 @@
       {
         "interest": "Alpint — hele den klassiske midtjanuar-helgen (menn Wengen/Lauberhorn + kvinner Cortina d'Ampezzo) 15.–17. jan 2027 fraværende; tavlas alpint stopper ved Adelboden/St. Anton 9.–10. jan",
         "severity": "medium",
-        "ageDays": 0.06,
+        "ageDays": 0.33,
         "recurrences": 0,
         "catalogMatched": false
       },
       {
         "interest": "Golf — PGA Tour-sesongåpningen The American Express (La Quinta) 21.–24. jan 2027 fraværende; tavlas golf har kun DP World Tours Dubai Desert Classic 21. jan",
         "severity": "low",
-        "ageDays": 0.06,
+        "ageDays": 0.33,
         "recurrences": 0,
         "catalogMatched": true
       }
@@ -50,11 +50,11 @@
   },
   "amendRate": {
     "nearTermRate": 0,
-    "nearTermChecked": 10,
+    "nearTermChecked": 2,
     "nearTermAmended": 0,
-    "verifyRunAt": "2026-12-24T12:44:30.581Z",
+    "verifyRunAt": "2026-12-25T12:28:24.268Z",
     "windowRate": 0,
-    "windowChecks": 78,
+    "windowChecks": 80,
     "windowAmendments": 0,
     "windowCorrections": 2,
     "byDay": [
@@ -148,26 +148,33 @@
         "amendments": 0,
         "corrections": 0,
         "rate": 0
+      },
+      {
+        "date": "2026-12-25",
+        "checks": 2,
+        "amendments": 0,
+        "corrections": 0,
+        "rate": 0
       }
     ]
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-25T11:56:12.973Z",
+    "buildCheckedAt": "2026-12-25T18:18:08.322Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-25T09:44:46.384Z",
-    "manifestAgeHours": 2.19,
+    "manifestGeneratedAt": "2026-12-25T11:56:16.046Z",
+    "manifestAgeHours": 6.37,
     "staleFiles": [
       {
         "file": "tennis.json",
         "sourceLastUpdated": "2026-12-20T23:02:09.646Z",
-        "ageHours": 108.9
+        "ageHours": 115.27
       }
     ]
   },
   "participantStatus": {
-    "checkedAt": "2026-12-24T12:44:30.581Z",
-    "verifyAgeHours": 23.2,
+    "checkedAt": "2026-12-25T12:28:24.268Z",
+    "verifyAgeHours": 5.83,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -176,6 +183,6 @@
     "total": 9,
     "inSeason": 4,
     "breached": [],
-    "generatedAt": "2026-12-25T11:56:14.485Z"
+    "generatedAt": "2026-12-25T18:18:10.685Z"
   }
 }

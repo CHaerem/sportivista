@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-25T11:56:15.857Z",
-  "gapCount": 5,
+  "generatedAt": "2026-12-25T18:18:11.904Z",
+  "gapCount": 7,
   "anomalyCount": 4,
   "gaps": [
+    {
+      "kind": "entity",
+      "entity": "Spirit",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Spirit bench zont1x",
+      "link": "https://www.hltv.org/news/46312/spirit-bench-zont1x",
+      "feed": "hltv",
+      "matchCount": 1,
+      "detectedAt": "2026-12-25T18:18:10.912Z"
+    },
     {
       "kind": "entity",
       "entity": "Champions League",
@@ -12,7 +23,18 @@
       "link": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
       "feed": "guardian-football",
       "matchCount": 1,
-      "detectedAt": "2026-12-25T11:56:14.728Z"
+      "detectedAt": "2026-12-25T18:18:10.912Z"
+    },
+    {
+      "kind": "entity",
+      "entity": "Paris-Roubaix",
+      "type": "missing",
+      "imminent": false,
+      "headline": "The best photos of 2026 – The Cyclingnews team select the images that defined this season",
+      "link": "https://www.cyclingnews.com/pro-cycling/the-best-photos-of-2026-the-cyclingnews-team-select-the-images-that-defined-this-season/",
+      "feed": "cyclingnews",
+      "matchCount": 1,
+      "detectedAt": "2026-12-25T18:18:10.912Z"
     },
     {
       "kind": "tracked-claim",
@@ -24,7 +46,7 @@
       "claimedDate": "2027-07-17T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "obos-ligaen-2026",
-      "detectedAt": "2026-12-25T11:56:15.647Z"
+      "detectedAt": "2026-12-25T18:18:11.607Z"
     },
     {
       "kind": "tracked-claim",
@@ -36,7 +58,7 @@
       "claimedDate": "2027-07-19T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "eliteserien-2026",
-      "detectedAt": "2026-12-25T11:56:15.647Z"
+      "detectedAt": "2026-12-25T18:18:11.607Z"
     },
     {
       "kind": "tracked-claim",
@@ -48,7 +70,7 @@
       "claimedDate": "2027-07-25T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "f1-world-championship-2026",
-      "detectedAt": "2026-12-25T11:56:15.647Z"
+      "detectedAt": "2026-12-25T18:18:11.607Z"
     },
     {
       "kind": "tracked-claim",
@@ -60,39 +82,39 @@
       "claimedDate": "2027-09-09T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "kolstad-ehf-champions-league-2026-27",
-      "detectedAt": "2026-12-25T11:56:15.647Z"
+      "detectedAt": "2026-12-25T18:18:11.607Z"
     }
   ],
   "anomalies": [
     {
       "sport": "tennis",
       "issue": "stale-retained",
-      "detail": "docs/data/tennis.json has been served from retention for 22 consecutive run(s) — no fresh fetch in 4 day(s). The fetcher is producing nothing; the file only looks current because retainLastGood re-writes the last good copy, and the board hides it because another source covers this sport.",
-      "consecutiveRetains": 22,
+      "detail": "docs/data/tennis.json has been served from retention for 23 consecutive run(s) — no fresh fetch in 4 day(s). The fetcher is producing nothing; the file only looks current because retainLastGood re-writes the last good copy, and the board hides it because another source covers this sport.",
+      "consecutiveRetains": 23,
       "staleDays": 4,
       "severity": "high",
-      "detectedAt": "2026-12-25T11:56:15.683Z"
+      "detectedAt": "2026-12-25T18:18:11.633Z"
     },
     {
       "sport": "f1",
       "issue": "file-empty",
       "detail": "docs/data/f1.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-25T11:56:15.683Z"
+      "detectedAt": "2026-12-25T18:18:11.633Z"
     },
     {
       "sport": "esports",
       "issue": "file-empty",
       "detail": "docs/data/esports.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-25T11:56:15.683Z"
+      "detectedAt": "2026-12-25T18:18:11.633Z"
     },
     {
       "sport": "cycling",
       "issue": "file-empty",
       "detail": "docs/data/cycling.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-25T11:56:15.683Z"
+      "detectedAt": "2026-12-25T18:18:11.633Z"
     }
   ],
   "note": "Recall-biased mechanical detection — the coverage-critic and research agents triage these and cross-check the web. gaps: entity/sport in the news but missing or not imminent on the board (kind entity/sport), or a tracked.json reason that claims an upcoming event the board lacks (kind tracked-claim, RSS-independent). anomalies: a fetcher's own data looks unreliable — including `stale-retained`, a fetcher frozen on retainLastGood retention, which is reported even when the board looks covered. demand: distinct entities users publicly asked us to cover (open coverage-request issues), anonymous name+sport only — the research agent prioritises these when widening the catalog. kind contract-breach (WP-243): a wholesale-covered competition's pre-agreed coverage contract is broken (in season, fewer upcoming events than promised) — always high severity, treat as top priority and fill from the named authority."
