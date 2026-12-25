@@ -1,22 +1,25 @@
 {
-	"runAt": "2026-12-24T18:45:00Z",
+	"runAt": "2026-12-25T00:35:00Z",
 	"tier": "standard",
-	"eventsAdded": 0,
-	"eventsRemoved": 55,
+	"eventsAdded": 1,
+	"eventsRemoved": 0,
 	"eventsModified": 1,
-	"trackedDelta": "Ingen katalog-/entitetsendringer. Prependet kjøringens vedlikeholdsnote (notes cap 15, droppet eldste), lastUpdated → 18:45Z. 11:45Z-deep-kjøringen gjorde full reconcile 7 t tidligere; ingen utracket tier2-entitet eller utløpt oppføring oppdaget.",
+	"trackedDelta": "Ingen katalog-endringer. Oppdaterte magnus-carlsen (ny next-fixture: MOVE Cup Barcelona 19.–20. jan, prependet reason + la til ChessBase-evidens). Prependet kjøringens note (notes cap 15), lastUpdated → 00:35Z.",
 	"quality": {
 		"pass": true,
-		"score": 90,
-		"grader": "self (maintenance run — ingen ny event-research å gradere mot research-rubric; uavhengig grader-subagent utelatt for 0-nye-events-kjøring, i tråd med fail-open/kostnadsbevisst)",
-		"failures": []
+		"score": 91,
+		"grader": "independent fresh-context grader-subagent (research-rubric.md); én bundet revisjonspass anvendt",
+		"failures": [],
+		"revision": "Grader-pass 1 (score 60) HARD-FAILET check 6 (summary↔streaming) på et PRE-EKSISTERENDE hopprenn (Ljubno HS94 kvinner, 10. jan, idx 94): streaming [Viaplay] mens summary navnga TV 2 ('TV 2/Viaplay deler utenlands-FIS-hopp'). Rettet i én bundet pass — summary omskrevet til 'verify låser eksakt tid og norsk kanal nærmere rennet' (ingen kanal navngitt, matcher søster-eventet idx 80). Re-gradert: pass true, score 91, ingen gjenstående contradiction."
 	},
 	"notes": [
-		"VEDLIKEHOLDSKJØRING (standard-tier, jul, tor. 24. des ~19:45 CET). Ingen nye events boardet: tavla ble omfattende oppdatert av 11:45Z-deep-kjøringen (alle 4 coverage-audit-hull boardet), og ingen nye signaler siden.",
-		"RYDDET 55 forbigangne ai-research-events (10.–21. des): ferdige vinterrenn (alpint/skiskyting/langrenn/kombinert/hopp), EHF EURO 2026 kvinner-sluttspillet (semi/bronse/finale), PGL Major Singapore (kvart→finale), Sjakk-VM Gukesh–Sindarov (parti 13/14), Conference League Brann (Braga/Gent), Elkjøp-ligaen Kolstad. build-events bevarer ai-research-events uten forbi-event-filter, så disse hopet seg opp; 3 (10. des) hadde nettopp krysset validate-events sitt 14-dagers forbi-event-hardfeil (exit 1) kl ~18:44Z, resten rullet mot samme feil dag for dag. Board 178→123, validate-events 0 errors etterpå.",
-		"FIKSET Australian Open 2027 summary↔streaming-advarsel: prosa «Norsk visning: Discovery+/Max» → «Discovery+ / Eurosport» så den matcher streaming[] (Discovery+/Eurosport). Eksakt 2027-branding/Ruud-kamp settes av verify etter AO-trekningen 14. jan.",
-		"SJEKKET uten funn: RSS (8 elementer, jule-lull — kun Guardian-fotball past-resultater/analyse, ingen tids-/venue-/kanal-/kringkaster-endringer, ingen 100 Thieves/rain CS2-hint). coverage-gaps.json (4 tracked-claim-hull alle NESTE sesong jul–sept 2027, utenfor horisont → korrekt fravær; anomalier f1/esports/cycling file-empty + tennis stale-retained = korrekt off-season/research-drevet). coverage-audit.json (09:50Z) sine 4 hull (håndball-VM gruppe E, Bundesliga spilledag 15, AO-markør, Tata Steel runde 1) ALLE boardet av 11:45Z-kjøringen. Horisont innen 28 d godt dekket (fotball PL/La Liga/Serie A/Bundesliga, alle vintergrener, håndball-VM, tennis, sjakk, golf Dubai 21. jan).",
-		"HORISONT-SCAN: ingen nye katalog-kandidater. Alt innen ~4 uker enten dekket eller sporet; ingen ny norsk/internasjonal gjennombrudds-entitet i RSS-lullet.",
-		"STRUKTUR-FLAGG (self-repair/improve): build-events.js bevarer ai-research-events UTEN et forbi-event-filter (kun live-now/sticky-grace for STATISKE events, grein (a) bevarer ai-research ubetinget), så håndboardede events forblir på tavla til en agent rydder dem manuelt eller de treffer validate-events sitt 14-dagers-gulv og feller pipelinen (exit 1). I dag felte 3 slike kjøringen til jeg ryddet. Argument for at build-events dropper ai-research-events hvis endTime < now − grace-vindu (14 d, samme konstant som validate GRACE_WINDOW_MS) ved rebuild — da trenger ikke research å rydde manuelt og pipelinen feller ikke på naturlig aldring."
+		"KJØRING 2026-12-25T00:35Z (standard-tier, 1. juledag ~01:35 CET). Rolig romjulskjøring. Boardet ÉN ny event: MOVE Cup Barcelona (19.–20. jan 2027) — Magnus Carlsens neste bekreftede turnering etter hurtig/lyn-VM i Istanbul (26.+29. des). Topp-hurtigsjakk, 8 GM, €300 000 matchet av MOVE Foundation, knockout-finale. Sjakk er entity-gated; eventet resolver via Carlsen (tier2.athlete). MEDIUM: dato to-kilde-bekreftet (ChessBase + Chess.com) + uavhengig write-time fact-check (confirmed), men ingen arrangør-primærside hentet, rundetider ikke publisert (avkast konservativ 14:00 CET-anker), og kringkasting ikke kunngjort → streaming tom.",
+		"COVERAGE-AUDIT ALLEREDE FYLT: 24. des-auditens (09:50Z) fire hull var alle boardet av forrige kjøring (18:45Z) FØR denne: håndball-VM gruppe E (Norge–Qatar/Hellas/Sverige 14./16./18. jan, Kiel, Sagosen navngitt, high), Tata Steel Masters R1 (16. jan), Bundesliga MD15 (full runde 8.–10. jan) og Australian Open 2027 (hovedtrekning fra 17. jan, Ruud). Ingen av disse re-boardet.",
+		"WRITE-TIME FACT-CHECK (fersk-kontekst subagent, MOVE Cup): CONFIRMED — dato 19.–20. jan (+ veldedig hand-and-brain 18. jan), Barcelona, rapid, Carlsen bekreftet førstespiller, streaming genuint ikke kunngjort, rundetider ikke publisert. Freshness-enrichment anvendt: fire co-spillere nå bekreftet (Nakamura, Caruana, Praggnanandhaa, Duda) lagt i summary.",
+		"VERIFY-FLAGG: (1) norsk håndball-VM-kanal per kamp — IHFs kringkasterliste oppgir Viaplay for Norge (TV2 kun Danmark), men tavla har i dag TV 2 Play + Viaplay delt; verify fester rettighetshaver + eksakte avkasttider per Kiel-kamp. (2) MOVE Cup rundetider + norsk visning når arrangøren publiserer. (3) Ruuds eksakte AO-åpningskamp etter trekningen 14. jan.",
+		"SJEKKET UTEN FUNN: 100 Thieves CS2 — ingen januar-kamp annonsert (post-Major jule-lull, Liquipedia tomt) = korrekt fravær, ikke et hull. RSS jule-lull (past-resultater/analyse/overgangsrykter, ingen tids-/venue-/kanal-endringer, ingen rain-CS2-hint). coverage-gaps tracked-claim-hull alle NESTE sesong (jul–sept 2027) utenfor horisont. coverage-contracts 0 brudd (breached: []) — alpint/skiskyting/langrenn alle 'met' midtvinters, F1/golf/Eliteserien/tennis:tour korrekt off-season.",
+		"HORISONT-SCAN (Step 2.6): ingen nye katalog-kandidater innen ~4 uker. Alt dekket eller sporet; ingen ny norsk/internasjonal gjennombrudds-entitet i RSS-lullet. Ingen demand[] i coverage-gaps.json denne kjøringen.",
+		"BUNDET REVISJON (fra grader): rettet en summary↔streaming-contradiction på PRE-EKSISTERENDE hopprenn Ljubno HS94 kvinner 10. jan (idx 94) — summary navnga TV 2 mens streaming var [Viaplay]; omskrevet til å utsette kanalvalget til verify uten å navngi kringkaster. Søster-eventet idx 80 (Ljubno 9. jan) hadde allerede riktig form. Øvrige tomme-streaming alpint/hopp-events (utenfor 7-d) nevner TV 2/Viaplay-splitten i prosa med '–'-chip = ærlig plassholder, ikke contradiction.",
+		"REGISTRY: ikke reconciled (ikke deep-tier/mandag-sweep)."
 	]
 }
