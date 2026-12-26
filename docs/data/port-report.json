@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:26:13.224Z",
+  "generatedAt": "2026-12-26T17:17:33.983Z",
   "windowDays": 14,
   "ports": {
     "coverage": "yellow",
@@ -27,7 +27,7 @@
       "medium": 1,
       "low": 1
     },
-    "oldestGapAgeDays": 0.04,
+    "oldestGapAgeDays": 0.28,
     "escalatable": 0,
     "catalogMatched": 0,
     "auditedAt": "2026-12-26T10:35:00Z",
@@ -35,14 +35,14 @@
       {
         "interest": "Alpint — Kitzbühel/Hahnenkamm (menn) 22.–24. jan 2027 fraværende; tavlas alpint stopper ved Wengen/Cortina 15.–17. jan",
         "severity": "medium",
-        "ageDays": 0.04,
+        "ageDays": 0.28,
         "recurrences": 0,
         "catalogMatched": false
       },
       {
         "interest": "Langrenn — FIS verdenscup Engadin (Sveits) 22.–24. jan 2027 fraværende; tavlas langrenn stopper ved Tour de Ski-finalen 10. jan",
         "severity": "low",
-        "ageDays": 0.04,
+        "ageDays": 0.28,
         "recurrences": 0,
         "catalogMatched": false
       }
@@ -50,13 +50,13 @@
   },
   "amendRate": {
     "nearTermRate": 0,
-    "nearTermChecked": 2,
+    "nearTermChecked": 16,
     "nearTermAmended": 0,
-    "verifyRunAt": "2026-12-25T12:28:24.268Z",
+    "verifyRunAt": "2026-12-26T11:52:00Z",
     "windowRate": 0,
-    "windowChecks": 75,
+    "windowChecks": 86,
     "windowAmendments": 0,
-    "windowCorrections": 2,
+    "windowCorrections": 3,
     "byDay": [
       {
         "date": "2026-12-12",
@@ -148,26 +148,33 @@
         "amendments": 0,
         "corrections": 0,
         "rate": 0
+      },
+      {
+        "date": "2026-12-26",
+        "checks": 11,
+        "amendments": 0,
+        "corrections": 1,
+        "rate": 0
       }
     ]
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-26T11:26:11.988Z",
+    "buildCheckedAt": "2026-12-26T17:17:31.793Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-26T09:18:16.941Z",
-    "manifestAgeHours": 2.13,
+    "manifestGeneratedAt": "2026-12-26T11:26:14.197Z",
+    "manifestAgeHours": 5.86,
     "staleFiles": [
       {
         "file": "tennis.json",
         "sourceLastUpdated": "2026-12-20T23:02:09.646Z",
-        "ageHours": 132.4
+        "ageHours": 138.26
       }
     ]
   },
   "participantStatus": {
-    "checkedAt": "2026-12-25T12:28:24.268Z",
-    "verifyAgeHours": 22.96,
+    "checkedAt": "2026-12-26T11:52:00Z",
+    "verifyAgeHours": 5.43,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -176,6 +183,6 @@
     "total": 9,
     "inSeason": 4,
     "breached": [],
-    "generatedAt": "2026-12-26T11:26:13.224Z"
+    "generatedAt": "2026-12-26T17:17:33.983Z"
   }
 }
