@@ -1,18 +1,16 @@
 {
-  "checkedAt": "2026-12-25T15:26:45Z",
+  "checkedAt": "2026-12-26T14:38:33Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "Match names render fully at 375/393px with no truncation or ellipsis — long fixtures (Fulham – Brighton & Hove Albion, Tottenham Hotspur – Bournemouth) wrap cleanly onto a second line instead of clipping.",
-    "Every event shows a Norwegian channel (Viaplay +1, TV 2 Play +1, TV 2 Direkte +1) — no foreign broadcasters (FOX/ESPN/Sky) seen on any row at any width.",
-    "Times are clearly formatted (13:30, 16:00, …); ski/alpine/hopp sublabels (FIS verdenscup alpint, Hopprenn HS137/HS142, NM-finalen håndball 2026) include venue detail and read correctly.",
-    "Club crests render as real logo images (Hull City, Newcastle, Coventry, Man Utd, Crystal Palace, etc.); non-football AI-research events (ski/alpine/hopp) use a plain snowflake glyph as a generic sport placeholder, not a broken-image box — correct, and those rows correctly carry the small ⓘ AI-research provenance icon. A Norwegian flag glyph renders correctly on the cross-country \"Sprint klassisk\" row.",
-    "No horizontal scroll or edge clipping at 375px (checked hardest) or 393px; single quiet column, generous spacing, day headings (SØNDAG 27. DESEMBER, etc.) and footer all intact and aligned.",
-    "Must-see accent dots appear on only a handful of marquee/evening fixtures per day, not on every row — sparing as designed.",
-    "At 375/393px the floating Assistent button (sparkle icon, no text at this width) rests over a mid-agenda row (e.g. Hull City – Liverpool, or Hoppprenn HS137 kvinner depending on scroll/capture position) — this is the DESIGN.md-sanctioned floating-button idiom (agenda/news scrolls under the button) and not a finding. Confirmed it never covers the last agenda row or the footer at any width captured.",
-    "At 900px the Assistent button shows its full '+ Assistent' label and sits in the empty margin beside the 640px column, overlapping nothing.",
-    "Footer shows a freshness note ('Dataene er ~3t gamle – oppdatering kan ha stoppet') and an AI-budsjett line at all widths — rendered correctly; a data-freshness signal for self-repair, not a visual-qa issue.",
-    "No cup/tournament fixtures were on the board this run (all football rows are Premier League), so the round-label rendering (e.g. \"Åttedelsfinale\") could not be assessed this time."
+    "All match names fully readable at every width, no truncation hiding key info (e.g. Norwegian clubs/fixtures all shown in full).",
+    "Every row shows a Norwegian channel (Viaplay, TV 2 Play, TV 2 Direkte, NRK, VG+ Sport) or honest '–'; no foreign broadcasters (FOX/ESPN/Sky) seen.",
+    "Round/competition labels render correctly for non-league events (e.g. 'NM-finalen håndball 2026', alpine/langrenn Verdenscup venues).",
+    "Flags/club crests render as small icons, no broken-image placeholders observed.",
+    "No horizontal scroll or clipped content at 375px (checked hardest per instructions); single quiet column maintained at all widths.",
+    "Must-see accent dots used sparingly, not on every row.",
+    "At 900px the floating 'Assistent' button overlaps the mid-agenda 'Hull City – Liverpool' row — this is the DESIGN.md-sanctioned floating-button idiom (variant D), not a finding; it does not occlude the last agenda row or the footer.",
+    "Header, day group headings, and footer (update timestamp, calendar/export links, budget line) all intact and aligned at every width."
   ]
 }
