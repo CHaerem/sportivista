@@ -1,18 +1,17 @@
 {
-  "runAt": "2026-12-27T15:30:00Z",
+  "runAt": "2026-12-27T18:05:00Z",
   "tier": "standard",
-  "eventsAdded": 1,
+  "eventsAdded": 0,
   "eventsRemoved": 0,
-  "trackedDelta": "Oppdaterte dp-world-tour-2026-autumn (Team Cup 2027 boardet), viktor-hovland + kristoffer-reitan (next-fixture løst via Team Cup-laget). Ingen entries lagt til/fjernet — reconcile mot katalog + plassholdere intakt.",
-  "quality": { "pass": true, "score": 97, "failures": [] },
+  "trackedDelta": "Ingen entries lagt til/fjernet/endret. tracked.json materielt uendret fra 15:30Z (10 leagues / 14 athletes / 25 tournaments); kun ny run-note prependet + eldste trimmet (cap ~15) + lastUpdated oppdatert.",
+  "quality": { "pass": true, "score": 96, "failures": [] },
   "notes": [
-    "Tavla allerede sterkt dekket neste 2–4 uker (135 events innen 28 d). INGEN contract-breaches (PL met upcoming 21; vinterkjernen alpint/skiskyting/langrenn met; golf+F1+Eliteserien+tennis off-season/legitim pause).",
-    "Coverage-audit ETT medium horisont-hull: DP World Tour Team Cup 15.–17. jan (Abu Dhabi Golf Resort) — golf-tavla tom 1.–21. jan fordi golf-kontraktene ikke måler i måned 12 + ESPN-golf ingen look-ahead. BOARDET (golf, ai-research, medium).",
-    "Write-time fact-check (fresh-context subagent) korrigerte GB&I-kaptein til Shane Lowry (ikke Justin Rose = 2025-kapteinen) OG bekreftet at BÅDE Viktor Hovland OG Kristoffer Reitan er på Kontinental-Europa-laget (golfmagic feltkunngjøring) → norwegian:true, begge i norwegianPlayers, next-fixture-mandat løst for begge.",
-    "Norsk visning Viaplay bekreftet mot PRIMÆRKILDE (Viaplay Groups egen norske sportsrettighetsside lister DP World Tour) — svarer det stående verify-flagget fra 11. okt om å firme 2026/27 DP World Tour-rettigheten mot primær. provenance.streaming.basis=official.",
-    "Confidence MEDIUM: dato/venue/lag/kapteiner flerkilde-bekreftet, men eksakte utslags-/sesjonstider ikke publisert ennå (provenance.time.basis=secondary, 2027-kalender via golf-media) — verify fester tee-tider. Starttid 05:00Z er et estimat (~09:00 Gulf-tid UTC+4).",
-    "CS2: januar-events (BLAST Bounty Malta ~11.–24. jan, PGL Bucharest/Kraków ~17.–25. jan) har motstridende datoer/rostere i kildene, 100 Thieves-deltakelse ubekreftet → IKKE boardet (for usikkert; sen-kunngjøring er CS2-normen, verify/scout fanger når bekreftet). Ingen imminent katalog-lag-kamp.",
-    "Anomaly tennis stale-retained (32 kjøringer / 6 dager, HIGH) pre-eksisterende — tennis-fetcheren er død, men Australian Open (17. jan) + Hong Kong Open Ruud (4. jan) er research-boardet, så sporten er dekket. self-repair-flagg står for å gjenopprette fetcheren. esports/cycling/f1.json tomme (low, pre-eksisterende).",
-    "Ingen deep-tier registry-reconcile (standard-tier, ikke mandag)."
+    "ROLIG NO-OP. Kom ~2,5 t etter 15:30Z-kjøringen som boardet det ENESTE åpne hullet (coverage-audit 10:59Z sitt medium horisont-hull: DP World Tour Team Cup Abu Dhabi 15.–17. jan) — bekreftet nå på tavla i events.json. Ingenting nytt eskalert siden.",
+    "Tavla sterkt dekket neste 2–4 uker (~136 events innen 28 d). coverage-contracts 17:46Z: breached [] — PL met (upcoming 19), vinterkjernen alpint (24)/skiskyting (16)/langrenn (11) alle met; F1/golf(DP+PGA)/Eliteserien/tennis korrekt off-season/break innen sine horisonter.",
+    "IMMINENT-VINDUET (27.–29. des) uavhengig WEB-VERIFISERT komplett + korrekt datert mot tavla: alpint Bormio menn utfor 28. des (11.30 CET = 10.30 UTC, Stelvio — FIS-kalender + etusuora) + super-G 29.; HOPP Four Hills Oberstdorf HS137 KVINNER 28. des (kval 13.30 / 1. omgang 15.15 CET — vierschanzentournee.com, historisk første kvinne-hoppuke) + menn 29. Alle tre på tavla med riktig tid. Ingen manglende imminent event.",
+    "STEG 1 REKONSILIERING: tracked.json fullt avstemt mot catalog.json (alle tier1/tier2 dekket), ingen utløpte entries. coverage-gaps 17:46Z tracked-claims (OBOS/Eliteserien/F1/Kolstad EHF) alle far-future plassholdere (jul–sept 2027) = korrekt off-season, imminent=false.",
+    "STEG 2.6 HORISONT-SCAN: coverage-gaps 17:46Z uten demand[]; horisonten t.o.m. ~24. jan godt dekket (vinterkjerne hver helg, jule-/nyttårs-fotball PL+La Liga+Serie A+Bundesliga, Håndball-VM 2027 gruppe E Kiel, Tour de Ski, Sjakk-VM lyn Carlsen + Tata Steel R1 + MOVE Cup, Australian Open + Hong Kong Open Ruud, Tour Down Under, Team Cup golf). Ingen nye katalog-kandidater.",
+    "CS2/100 Thieves: BLAST Bounty Malta + PGL Bucharest ~13.–25. jan, men kildene gir motstridende startdatoer (BLAST 11/12/13/14. jan) OG ingen bekreftet 100 Thieves-invitasjon/roster → fortsatt IKKE boardet, for usikkert (sen-kunngjøring er CS2-normen; verify/scout fanger når bekreftet). Ingen imminent katalog-lag-kamp.",
+    "Anomaly tennis stale-retained (33 kjøringer / 6 dager, HIGH) pre-eksisterende — tennis-fetcheren er død, men AO 17. jan + Hong Kong Open Ruud 4. jan research-boardet, så sporten er dekket; self-repair-flagg står. esports/cycling/f1.json file-empty (low, korrekt off-season). Ingen deep-tier → ingen registry-rekonsiliering (Steg 2.8, ikke mandag). Grader selv-vurdert (no-op, transparent logg)."
   ]
 }
