@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-26T14:38:33Z",
+  "checkedAt": "2026-12-27T15:01:03Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "All match names fully readable at every width, no truncation hiding key info (e.g. Norwegian clubs/fixtures all shown in full).",
-    "Every row shows a Norwegian channel (Viaplay, TV 2 Play, TV 2 Direkte, NRK, VG+ Sport) or honest '–'; no foreign broadcasters (FOX/ESPN/Sky) seen.",
-    "Round/competition labels render correctly for non-league events (e.g. 'NM-finalen håndball 2026', alpine/langrenn Verdenscup venues).",
-    "Flags/club crests render as small icons, no broken-image placeholders observed.",
-    "No horizontal scroll or clipped content at 375px (checked hardest per instructions); single quiet column maintained at all widths.",
-    "Must-see accent dots used sparingly, not on every row.",
-    "At 900px the floating 'Assistent' button overlaps the mid-agenda 'Hull City – Liverpool' row — this is the DESIGN.md-sanctioned floating-button idiom (variant D), not a finding; it does not occlude the last agenda row or the footer.",
-    "Header, day group headings, and footer (update timestamp, calendar/export links, budget line) all intact and aligned at every width."
+    "Match names fully readable at all three widths, no truncation observed (e.g. 'Tottenham Hotspur – Brighton & Hove Albion', 'Crystal Palace – Arsenal' render in full).",
+    "Every event shows a channel or source: Viaplay, TV 2 Play, NRK, chess.com — all Norwegian/relevant, no foreign broadcaster (FOX/ESPN/Sky) seen.",
+    "Times and day groupings (I DAG / I MORGEN / weekday headings) are clear and consistently aligned at all widths.",
+    "No horizontal scroll or clipped content at 375px — the narrowest width I checked hardest per the checklist.",
+    "Must-see accent dot is used sparingly (a handful of rows per day), not on every row.",
+    "At 900px the floating 'Assistent' button sits over a mid-agenda row (Rayo Vallecano – Atlético Madrid) — this is the sanctioned DESIGN.md floating-button idiom, not flagged. It does not occlude the last agenda/news row or the footer at any width checked.",
+    "Header (wordmark, date, theme toggle) and footer ('Dette dekker vi', 'Merker og kilder', copyright line) render intact at all widths.",
+    "Small flag/crest icons next to fixtures appear to render as colored marks rather than broken-image placeholders, but screenshot resolution makes this hard to confirm with full confidence — worth a closer look in a future pass if higher-res capture becomes available."
   ]
 }
