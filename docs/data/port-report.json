@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T11:35:53.132Z",
+  "generatedAt": "2026-12-27T17:46:41.061Z",
   "windowDays": 14,
   "ports": {
     "coverage": "yellow",
-    "amendRate": "green",
+    "amendRate": "red",
     "silentStops": "yellow",
     "participantStatus": "green",
     "contracts": "green"
@@ -27,7 +27,7 @@
       "medium": 1,
       "low": 0
     },
-    "oldestGapAgeDays": 0.03,
+    "oldestGapAgeDays": 0.28,
     "escalatable": 0,
     "catalogMatched": 1,
     "auditedAt": "2026-12-27T10:59:43Z",
@@ -35,21 +35,21 @@
       {
         "interest": "Golf — DP World Tour Team Cup (Abu Dhabi) 15.–17. jan 2027 fraværende; tavla har 0 golf før Hero Dubai Desert Classic / The American Express 21. jan",
         "severity": "medium",
-        "ageDays": 0.03,
+        "ageDays": 0.28,
         "recurrences": 0,
         "catalogMatched": true
       }
     ]
   },
   "amendRate": {
-    "nearTermRate": 0,
-    "nearTermChecked": 16,
-    "nearTermAmended": 0,
-    "verifyRunAt": "2026-12-26T11:52:00Z",
+    "nearTermRate": 0.5,
+    "nearTermChecked": 6,
+    "nearTermAmended": 3,
+    "verifyRunAt": "2026-12-27T11:58:34.873Z",
     "windowRate": 0,
-    "windowChecks": 80,
+    "windowChecks": 85,
     "windowAmendments": 0,
-    "windowCorrections": 3,
+    "windowCorrections": 6,
     "byDay": [
       {
         "date": "2026-12-13",
@@ -141,34 +141,43 @@
         "amendments": 0,
         "corrections": 1,
         "rate": 0
+      },
+      {
+        "date": "2026-12-27",
+        "checks": 5,
+        "amendments": 0,
+        "corrections": 3,
+        "rate": 0
       }
     ]
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-27T11:35:50.788Z",
+    "buildCheckedAt": "2026-12-27T17:46:38.054Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-27T09:42:36.716Z",
-    "manifestAgeHours": 1.89,
+    "manifestGeneratedAt": "2026-12-27T11:35:54.718Z",
+    "manifestAgeHours": 6.18,
     "staleFiles": [
       {
         "file": "tennis.json",
         "sourceLastUpdated": "2026-12-20T23:02:09.646Z",
-        "ageHours": 156.56
+        "ageHours": 162.74
       }
     ]
   },
   "participantStatus": {
-    "checkedAt": "2026-12-26T11:52:00Z",
-    "verifyAgeHours": 23.73,
-    "corrections": 0,
+    "checkedAt": "2026-12-27T11:58:34.873Z",
+    "verifyAgeHours": 5.8,
+    "corrections": 1,
     "unresolved": 0,
-    "signals": []
+    "signals": [
+      "Sjakk-VM hurtig (Istanbul, pågår 26.–28.12) allerede bekreftet 26.12; sjakk har ingen cut/eliminasjon midt i et rapid/blitz-mesterskap, så ingen WP-95-deltak…"
+    ]
   },
   "contracts": {
     "total": 9,
     "inSeason": 4,
     "breached": [],
-    "generatedAt": "2026-12-27T11:35:53.132Z"
+    "generatedAt": "2026-12-27T17:46:41.061Z"
   }
 }
