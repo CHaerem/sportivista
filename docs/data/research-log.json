@@ -1,24 +1,18 @@
 {
-	"runAt": "2026-12-27T05:50:00Z",
-	"eventsAdded": 0,
-	"eventsRemoved": 0,
-	"trackedDelta": "Ingen entries lagt til/fjernet/endret. Oppdatert kun lastUpdated + prepended kjøringsnote (trimmet notes til 15). 10 leagues / 14 athletes / 25 tournaments, fullt avstemt mot catalog.json, ingen utløpte entries.",
-	"quality": {
-		"pass": true,
-		"score": 90,
-		"failures": [
-			"INGEN harde feil. ROLIG NO-OP: ingen nye events skrevet, så ingen fresh-context grader-subagent spawnet (fail-open, kostnadsbevisst — ingenting nytt å gradere). Selv-vurdering mot research-rubric.md: validate-events 0 errors (137 events); tracked-schema + events-schema tester grønne (26 passed). Imminent-vinduet uavhengig web-verifisert (Bormio/Four Hills), coverage-critic-hullene bekreftet boardet, horisont-scan uten nye kandidater.",
-			"SOFT (carry-forward, verify/self-repair-remit, ikke research): (1) WP-246 landing-page channel-URL på 26 near-term events (kanalnavn riktig, lenke peker på tjeneste-forside) + WP-242 svakt kanalgrunnlag på 9 high-conf ai-research-events — verify fester deep per-event-URL + primærkilde-kanal. (2) tennis.json stale-retained 30 kjøringer (mekanisk high, men dekket av research — AO boardet). (3) håndball tier1 uten statisk fetcher/contract-floor (VM boardet, hviler på eskalering) — self-repair/improve."
-		],
-		"grader": "Inline selv-vurdering (ingen events skrevet → ingen spawnet grader, per fail-open/kostnadsbevisst praksis for no-op)."
-	},
-	"notes": [
-		"KJØRING 2026-12-27T05:50Z (standard-tier, 27. des morgen ~06:50 CET). ROLIG NO-OP — ingen nye/fjernede events. Kom ~6 t etter den grundige 23:50Z-kjøringen. Board fersk og uvanlig komplett gjennom hele januar-vinterprogrammet.",
-		"COVERAGE-CRITIC (26. des 10:35Z): 0 HIGH-severity gap → ingen eskalering. Dens to gap — ALPINT Kitzbühel/Hahnenkamm menn (MEDIUM) + LANGRENN Engadin (LOW), begge 22.–24. jan — var ALLEREDE boardet av 26. des-kjøringene. Bekreftet på tavla: Kitzbühel Super-G 22. (high) + Streif-utfor 23. (high) + slalåm 24. (high); Engadin miksstafett 22. + sprint fri 23. + 20 km fellesstart 24. (medium); + kvinne-alpint Kronplatz storslalåm 19. + Jasná storslalåm 23. / slalåm 24. Ingen nytt gap å fylle.",
-		"IMMINENT-VINDU (27.–29. des) UAVHENGIG WEB-VERIFISERT komplett: (1) ALPINT Bormio menn — utfor 28. + super-G 29. (bekreftet bormio.eu organisator-program + FIS 2026/27-kalender; starttider 11:30 CET ubekreftet, verify fester) + Dachstein West/Gosau kvinner storslalåm 28. + slalåm 29. (2) HOPP Four Hills Oberstdorf HS137 kvinner 28. + menn 29. (vierschanzentournee.com: 75. utgave, FØRSTE kvinne-Four-Hills, kvinner konkurrerer dagen før menn — tavla stemmer; åpningsseremoni 27. des). (3) HÅNDBALL NM-finaler m+k 28. des. (4) SJAKK FIDE-VM lynsjakk (Carlsen) 29. des. (5) FOTBALL PL 27./29. des (static). Ingen manglende imminent event.",
-		"HORISONT-SCAN (Steg 2.6): coverage-gaps.json uten demand[] (ingen coverage-request-issues). Horisonten t.o.m. ~24. jan er godt dekket på tvers av alle grener (Tour de Ski 1.–10. jan, Four Hills-halen, kombinert Klingenthal/Otepää, biathlon Pokljuka/Ruhpolding/Antholz, alpint Kranjska Gora/Adelboden/Wengen/Cortina/Kitzbühel + kvinner, hopp, håndball-VM Norges gruppe E, sjakk Tata Steel runde 1 + MOVE Cup, tennis Ruud Hong Kong + AO hovedtrekning, golf American Express + Hero Dubai, sykkel Tour Down Under WorldTour-åpning, fotball PL/La Liga/Serie A/Bundesliga). INGEN nye katalog-kandidater identifisert.",
-		"CS2/100 THIEVES: web-bekreftet fortsatt INGEN konkret januar-2027-fixture (post-PGL-Major-Singapore jule-lull; siste fixture 9z 26. nov forbi, aggregator-sider stale på juli/sept 2026-matcher). HLTV-RSS «Spirit benker zont1x» = rosterflytting, ikke event. Boardes når Liquipedia/HLTV viser en reell januar-match.",
-		"REKONSILIERING (Steg 1): tracked.json materielt uendret fra 23:50Z-kjøringen — 10 leagues / 14 athletes / 25 tournaments, ingen utløpte entries (sjekket mot 27. des), alle catalog tier1-grener + tier2 athletes/teams/tournaments har dekkende entry. Kun lastUpdated bumpet + kjøringsnote prepended (notes trimmet til 15). Ingen deep-tier (ordinær 4-timers) → ingen registry-rekonsiliering (Steg 2.8, kun ukentlig mandag-sweep).",
-		"STRUKTURELLE CARRY-FORWARD-FLAGG (self-repair/improve, utenfor research-remit): (1) håndball tier1 wholesale uten statisk fetcher/authority.json contract-floor — VM boardet, men hviler på gjentatt eskalering; (2) tennis-major-contract + ita.1/ger.1 i ESPN-fetcheren mangler (alle konkrete misser dekket av research); (3) tennis.json stale-retained 30 kjøringer / 6 dager (mekanisk high, dekket — AO boardet); (4) f1/esports/cycling.json file-empty = korrekt off-season (ingen recall-impact)."
-	]
+  "runAt": "2026-12-27T15:30:00Z",
+  "tier": "standard",
+  "eventsAdded": 1,
+  "eventsRemoved": 0,
+  "trackedDelta": "Oppdaterte dp-world-tour-2026-autumn (Team Cup 2027 boardet), viktor-hovland + kristoffer-reitan (next-fixture løst via Team Cup-laget). Ingen entries lagt til/fjernet — reconcile mot katalog + plassholdere intakt.",
+  "quality": { "pass": true, "score": 97, "failures": [] },
+  "notes": [
+    "Tavla allerede sterkt dekket neste 2–4 uker (135 events innen 28 d). INGEN contract-breaches (PL met upcoming 21; vinterkjernen alpint/skiskyting/langrenn met; golf+F1+Eliteserien+tennis off-season/legitim pause).",
+    "Coverage-audit ETT medium horisont-hull: DP World Tour Team Cup 15.–17. jan (Abu Dhabi Golf Resort) — golf-tavla tom 1.–21. jan fordi golf-kontraktene ikke måler i måned 12 + ESPN-golf ingen look-ahead. BOARDET (golf, ai-research, medium).",
+    "Write-time fact-check (fresh-context subagent) korrigerte GB&I-kaptein til Shane Lowry (ikke Justin Rose = 2025-kapteinen) OG bekreftet at BÅDE Viktor Hovland OG Kristoffer Reitan er på Kontinental-Europa-laget (golfmagic feltkunngjøring) → norwegian:true, begge i norwegianPlayers, next-fixture-mandat løst for begge.",
+    "Norsk visning Viaplay bekreftet mot PRIMÆRKILDE (Viaplay Groups egen norske sportsrettighetsside lister DP World Tour) — svarer det stående verify-flagget fra 11. okt om å firme 2026/27 DP World Tour-rettigheten mot primær. provenance.streaming.basis=official.",
+    "Confidence MEDIUM: dato/venue/lag/kapteiner flerkilde-bekreftet, men eksakte utslags-/sesjonstider ikke publisert ennå (provenance.time.basis=secondary, 2027-kalender via golf-media) — verify fester tee-tider. Starttid 05:00Z er et estimat (~09:00 Gulf-tid UTC+4).",
+    "CS2: januar-events (BLAST Bounty Malta ~11.–24. jan, PGL Bucharest/Kraków ~17.–25. jan) har motstridende datoer/rostere i kildene, 100 Thieves-deltakelse ubekreftet → IKKE boardet (for usikkert; sen-kunngjøring er CS2-normen, verify/scout fanger når bekreftet). Ingen imminent katalog-lag-kamp.",
+    "Anomaly tennis stale-retained (32 kjøringer / 6 dager, HIGH) pre-eksisterende — tennis-fetcheren er død, men Australian Open (17. jan) + Hong Kong Open Ruud (4. jan) er research-boardet, så sporten er dekket. self-repair-flagg står for å gjenopprette fetcheren. esports/cycling/f1.json tomme (low, pre-eksisterende).",
+    "Ingen deep-tier registry-reconcile (standard-tier, ikke mandag)."
+  ]
 }
