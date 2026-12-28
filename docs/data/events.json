@@ -54,42 +54,6 @@
     ]
   },
   {
-    "sport": "football",
-    "tournament": "Premier League",
-    "title": "Arsenal at Crystal Palace",
-    "time": "2026-12-27T19:00:00.000Z",
-    "endTime": null,
-    "venue": "Selhurst Park",
-    "meta": "Premier League",
-    "norwegian": false,
-    "streaming": [
-      {
-        "platform": "Viaplay",
-        "url": "https://www.tvkampen.com/kamp/crystal-palace-arsenal-1914880",
-        "urlKind": "deep"
-      },
-      {
-        "platform": "Eurosport Norge",
-        "url": "https://www.tvkampen.com/kamp/crystal-palace-arsenal-1914880",
-        "urlKind": "deep"
-      }
-    ],
-    "participants": [],
-    "norwegianPlayers": [],
-    "totalPlayers": null,
-    "link": null,
-    "status": null,
-    "featuredGroups": [],
-    "homeTeam": "Crystal Palace",
-    "awayTeam": "Arsenal",
-    "isFavorite": true,
-    "round": null,
-    "id": "d2873a76df77",
-    "homeTeamEntityId": "crystal-palace",
-    "awayTeamEntityId": "arsenal",
-    "summary": "Crystal Palace tar imot Arsenal i Premier League-runden 27. des.\n\nAvspark søndag 27. des. kl. 20.00 (norsk tid).\n\nNorsk visning: Viaplay (har alle PL-kamper eksklusivt i Norge). Verify låser eksakt deep-lenke nær kampdag."
-  },
-  {
     "sport": "alpine",
     "tournament": "FIS verdenscup alpint kvinner – Dachstein West/Gosau",
     "title": "Storslalåm kvinner",
@@ -1970,6 +1934,30 @@
   {
     "sport": "football",
     "tournament": "Serie A",
+    "title": "Sassuolo at Internazionale",
+    "time": "2027-01-03T11:30:00.000Z",
+    "endTime": null,
+    "venue": "San Siro",
+    "meta": "Serie A",
+    "norwegian": false,
+    "streaming": [],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Internazionale",
+    "awayTeam": "Sassuolo",
+    "isFavorite": false,
+    "round": null,
+    "id": "39887c616383",
+    "homeTeamEntityId": "internazionale",
+    "awayTeamEntityId": "sassuolo"
+  },
+  {
+    "sport": "football",
+    "tournament": "Serie A",
     "title": "Sassuolo at Inter",
     "time": "2027-01-03T11:30:00Z",
     "endTime": "2027-01-03T13:30:00Z",
@@ -2066,6 +2054,36 @@
     "id": "d763214d78ad"
   },
   {
+    "sport": "football",
+    "tournament": "La Liga",
+    "title": "Sevilla at Villarreal",
+    "time": "2027-01-03T13:00:00.000Z",
+    "endTime": null,
+    "venue": "Estadio de la Cerámica",
+    "meta": "La Liga",
+    "norwegian": false,
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Villarreal",
+    "awayTeam": "Sevilla",
+    "isFavorite": false,
+    "round": null,
+    "id": "43ec53096dc3",
+    "homeTeamEntityId": "villarreal",
+    "awayTeamEntityId": "sevilla"
+  },
+  {
     "sport": "ski jumping",
     "tournament": "FIS verdenscup hopp – Hoppuka (Innsbruck)",
     "title": "Hopprenn HS128 menn",
@@ -2155,239 +2173,284 @@
   },
   {
     "sport": "football",
-    "tournament": "Serie A",
-    "title": "Lecce at Como",
-    "time": "2027-01-03T14:00:00Z",
-    "endTime": "2027-01-03T16:00:00Z",
-    "homeTeam": "Como",
-    "awayTeam": "Lecce",
+    "tournament": "Premier League",
+    "title": "Newcastle United at Chelsea",
+    "time": "2027-01-03T14:00:00.000Z",
+    "endTime": null,
+    "venue": "Stamford Bridge",
+    "meta": "Premier League",
     "norwegian": false,
-    "norwegianPlayers": [],
     "streaming": [
       {
-        "platform": "VG+ Sport",
-        "url": "https://vgpluss.no/sport",
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
         "urlKind": "landing"
       }
     ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "lega-serie-a",
-        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
-      },
-      "streaming": {
-        "sourceId": "vg",
-        "url": "https://vgpluss.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
-      }
-    },
-    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Como mot Lecce.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
-    "id": "cdce34520b36",
     "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Chelsea",
+    "awayTeam": "Newcastle United",
+    "isFavorite": false,
+    "round": null,
+    "id": "4fe22b8a6843",
+    "homeTeamEntityId": "chelsea",
+    "awayTeamEntityId": "newcastle-united"
+  },
+  {
+    "sport": "football",
+    "tournament": "Serie A",
+    "title": "Lecce at Como",
+    "time": "2027-01-03T14:00:00.000Z",
+    "endTime": null,
+    "venue": "Giuseppe Sinigaglia",
+    "meta": "Serie A",
+    "norwegian": false,
+    "streaming": [],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Como",
+    "awayTeam": "Lecce",
+    "isFavorite": false,
+    "round": null,
+    "id": "6e606ae9aaef",
     "homeTeamEntityId": "como",
-    "awayTeamEntityId": "lecce"
+    "awayTeamEntityId": "lecce",
+    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Como mot Lecce.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp)."
   },
   {
     "sport": "football",
     "tournament": "Serie A",
     "title": "Atalanta at Udinese",
-    "time": "2027-01-03T14:00:00Z",
-    "endTime": "2027-01-03T16:00:00Z",
+    "time": "2027-01-03T14:00:00.000Z",
+    "endTime": null,
+    "venue": "Stadio Friuli",
+    "meta": "Serie A",
+    "norwegian": false,
+    "streaming": [],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
     "homeTeam": "Udinese",
     "awayTeam": "Atalanta",
-    "norwegian": false,
-    "norwegianPlayers": [],
-    "streaming": [
-      {
-        "platform": "VG+ Sport",
-        "url": "https://vgpluss.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "lega-serie-a",
-        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
-      },
-      "streaming": {
-        "sourceId": "vg",
-        "url": "https://vgpluss.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
-      }
-    },
-    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Udinese mot Atalanta.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
-    "id": "8fd218e2f2a6",
-    "participants": [],
+    "isFavorite": false,
+    "round": null,
+    "id": "a058c33b02d6",
     "homeTeamEntityId": "udinese",
-    "awayTeamEntityId": "atalanta"
+    "awayTeamEntityId": "atalanta",
+    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Udinese mot Atalanta.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp)."
   },
   {
     "sport": "football",
     "tournament": "La Liga",
+    "title": "Getafe at Real Madrid",
+    "time": "2027-01-03T15:15:00.000Z",
     "endTime": null,
+    "venue": "Santiago Bernabéu",
+    "meta": "La Liga",
     "norwegian": false,
-    "norwegianPlayers": [],
-    "participants": [],
     "streaming": [
       {
         "platform": "TV 2 Play",
-        "url": "https://play.tv2.no/sport/fotball",
+        "url": "https://play.tv2.no/sport",
         "urlKind": "landing"
       }
     ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-20T23:42:15.479Z",
-    "confidence": "high",
-    "title": "Getafe at Real Madrid",
-    "time": "2027-01-03T15:15:00Z",
-    "venue": "Santiago Bernabéu",
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
     "homeTeam": "Real Madrid",
     "awayTeam": "Getafe",
-    "evidence": [
-      "catalog.json#tier2.teams",
-      "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-getafe-cf-18",
-      "https://www.realmadrid.com/es-ES/futbol/partidos/entradas/real-madrid-getafe-03-01-2027"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "laliga",
-        "url": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-getafe-cf-18",
-        "basis": "primary",
-        "retrievedAt": "2026-12-20T23:42:15.479Z",
-        "note": "LaLigas offisielle kampside (Programado): søn. 3. jan 2027, avspark 16.15 CET (15.15 UTC), Santiago Bernabéu, Real Madrid hjemme. (LaLigas internasjonale kampside viser tid i UTC.)"
-      },
-      "streaming": {
-        "sourceId": "tv2",
-        "url": "https://play.tv2.no/sport/fotball",
-        "basis": "official",
-        "retrievedAt": "2026-12-20T23:42:15.479Z",
-        "note": "TV 2 (TV 2 Play) har de norske La Liga-rettighetene t.o.m. 2029/30 (authority.json football:la-liga). Eksakt lineær kanal (TV 2 Sport) ikke kunngjort ennå — verify fester deep-lenke nær kampdag."
-      }
-    },
-    "summary": "Real Madrid tar imot Getafe på Santiago Bernabéu i La Liga-runde 18 — ligaledernes åpning av 2027.\n\nAvspark søndag 3. jan. kl. 16.15 (norsk tid). Dato og tid bekreftet mot LaLigas offisielle kampside.\n\nNorsk visning: TV 2 Play (TV 2 har La Liga-rettighetene i Norge t.o.m. 2030). Eksakt kanal kunngjøres nærmere kampdag.",
-    "id": "e01051075939",
+    "isFavorite": true,
+    "round": null,
+    "id": "6f205ec9c02f",
     "homeTeamEntityId": "real-madrid",
-    "awayTeamEntityId": "getafe"
+    "awayTeamEntityId": "getafe",
+    "summary": "Real Madrid tar imot Getafe på Santiago Bernabéu i La Liga-runde 18 — ligaledernes åpning av 2027.\n\nAvspark søndag 3. jan. kl. 16.15 (norsk tid). Dato og tid bekreftet mot LaLigas offisielle kampside.\n\nNorsk visning: TV 2 Play (TV 2 har La Liga-rettighetene i Norge t.o.m. 2030). Eksakt kanal kunngjøres nærmere kampdag."
+  },
+  {
+    "sport": "football",
+    "tournament": "Premier League",
+    "title": "Tottenham Hotspur at Manchester City",
+    "time": "2027-01-03T16:30:00.000Z",
+    "endTime": null,
+    "venue": "Etihad Stadium",
+    "meta": "Premier League",
+    "norwegian": false,
+    "streaming": [
+      {
+        "platform": "Viaplay",
+        "url": "https://viaplay.no/no-no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Manchester City",
+    "awayTeam": "Tottenham Hotspur",
+    "isFavorite": true,
+    "round": null,
+    "id": "0320de462a6e",
+    "homeTeamEntityId": "manchester-city",
+    "awayTeamEntityId": "tottenham-hotspur"
   },
   {
     "sport": "football",
     "tournament": "Serie A",
     "title": "Napoli at Parma",
-    "time": "2027-01-03T17:00:00Z",
-    "endTime": "2027-01-03T19:00:00Z",
+    "time": "2027-01-03T17:00:00.000Z",
+    "endTime": null,
+    "venue": "Ennio Tardini",
+    "meta": "Serie A",
+    "norwegian": false,
+    "streaming": [],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
     "homeTeam": "Parma",
     "awayTeam": "Napoli",
+    "isFavorite": false,
+    "round": null,
+    "id": "8fa01d3bebba",
+    "homeTeamEntityId": "parma",
+    "awayTeamEntityId": "napoli",
+    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Parma mot Napoli.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp)."
+  },
+  {
+    "sport": "football",
+    "tournament": "La Liga",
+    "title": "Elche at Málaga",
+    "time": "2027-01-03T17:30:00.000Z",
+    "endTime": null,
+    "venue": "La Rosaleda",
+    "meta": "La Liga",
     "norwegian": false,
-    "norwegianPlayers": [],
     "streaming": [
       {
-        "platform": "VG+ Sport",
-        "url": "https://vgpluss.no/sport",
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
         "urlKind": "landing"
       }
     ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "lega-serie-a",
-        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
-      },
-      "streaming": {
-        "sourceId": "vg",
-        "url": "https://vgpluss.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
-      }
-    },
-    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Parma mot Napoli.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
-    "id": "81cc6084bb9f",
     "participants": [],
-    "homeTeamEntityId": "parma",
-    "awayTeamEntityId": "napoli"
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Málaga",
+    "awayTeam": "Elche",
+    "isFavorite": false,
+    "round": null,
+    "id": "27d86d4acfb7",
+    "homeTeamEntityId": "malaga",
+    "awayTeamEntityId": "elche"
+  },
+  {
+    "sport": "football",
+    "tournament": "La Liga",
+    "title": "Athletic Club at Racing Santander",
+    "time": "2027-01-03T17:30:00.000Z",
+    "endTime": null,
+    "venue": "El Sardineros",
+    "meta": "La Liga",
+    "norwegian": false,
+    "streaming": [
+      {
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
+        "urlKind": "landing"
+      }
+    ],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Racing Santander",
+    "awayTeam": "Athletic Club",
+    "isFavorite": false,
+    "round": null,
+    "id": "4cea499619d1",
+    "homeTeamEntityId": "racing-santander",
+    "awayTeamEntityId": "athletic-club"
   },
   {
     "sport": "football",
     "tournament": "Serie A",
     "title": "Juventus at Bologna",
-    "time": "2027-01-03T19:45:00Z",
-    "endTime": "2027-01-03T21:45:00Z",
+    "time": "2027-01-03T19:45:00.000Z",
+    "endTime": null,
+    "venue": "Renato Dall'Ara",
+    "meta": "Serie A",
+    "norwegian": false,
+    "streaming": [],
+    "participants": [],
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
     "homeTeam": "Bologna",
     "awayTeam": "Juventus",
+    "isFavorite": false,
+    "round": null,
+    "id": "21c9480baf5f",
+    "homeTeamEntityId": "bologna",
+    "awayTeamEntityId": "juventus",
+    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Bologna mot Juventus.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp)."
+  },
+  {
+    "sport": "football",
+    "tournament": "La Liga",
+    "title": "Deportivo at Celta Vigo",
+    "time": "2027-01-03T20:00:00.000Z",
+    "endTime": null,
+    "venue": "Balaidos",
+    "meta": "La Liga",
     "norwegian": false,
-    "norwegianPlayers": [],
     "streaming": [
       {
-        "platform": "VG+ Sport",
-        "url": "https://vgpluss.no/sport",
+        "platform": "TV 2 Play",
+        "url": "https://play.tv2.no/sport",
         "urlKind": "landing"
       }
     ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "lega-serie-a",
-        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
-      },
-      "streaming": {
-        "sourceId": "vg",
-        "url": "https://vgpluss.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
-      }
-    },
-    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Bologna mot Juventus.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
-    "id": "dfa379013165",
     "participants": [],
-    "homeTeamEntityId": "bologna",
-    "awayTeamEntityId": "juventus"
+    "norwegianPlayers": [],
+    "totalPlayers": null,
+    "link": null,
+    "status": null,
+    "featuredGroups": [],
+    "homeTeam": "Celta Vigo",
+    "awayTeam": "Deportivo",
+    "isFavorite": false,
+    "round": null,
+    "id": "5af849afbf50",
+    "homeTeamEntityId": "celta-vigo",
+    "awayTeamEntityId": "deportivo-la-coruna"
   },
   {
     "sport": "tennis",
