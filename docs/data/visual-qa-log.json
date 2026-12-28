@@ -1,16 +1,18 @@
 {
-  "checkedAt": "2026-12-27T15:01:03Z",
+  "checkedAt": "2026-12-28T18:26:34Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "Match names fully readable at all three widths, no truncation observed (e.g. 'Tottenham Hotspur – Brighton & Hove Albion', 'Crystal Palace – Arsenal' render in full).",
-    "Every event shows a channel or source: Viaplay, TV 2 Play, NRK, chess.com — all Norwegian/relevant, no foreign broadcaster (FOX/ESPN/Sky) seen.",
-    "Times and day groupings (I DAG / I MORGEN / weekday headings) are clear and consistently aligned at all widths.",
-    "No horizontal scroll or clipped content at 375px — the narrowest width I checked hardest per the checklist.",
-    "Must-see accent dot is used sparingly (a handful of rows per day), not on every row.",
-    "At 900px the floating 'Assistent' button sits over a mid-agenda row (Rayo Vallecano – Atlético Madrid) — this is the sanctioned DESIGN.md floating-button idiom, not flagged. It does not occlude the last agenda/news row or the footer at any width checked.",
-    "Header (wordmark, date, theme toggle) and footer ('Dette dekker vi', 'Merker og kilder', copyright line) render intact at all widths.",
-    "Small flag/crest icons next to fixtures appear to render as colored marks rather than broken-image placeholders, but screenshot resolution makes this hard to confirm with full confidence — worth a closer look in a future pass if higher-res capture becomes available."
+    "Match names readable in full at all widths, no truncation — long names like 'Tottenham Hotspur – Brighton & Hove Albion', 'Rayo Vallecano – Atlético Madrid', 'Nottingham Forest – Fulham' render completely.",
+    "Every event shows a channel: TV 2 Play, Viaplay, NRK, VG+ Sport, TV 2 Direkte — all Norwegian, no foreign broadcaster (FOX/ESPN/Sky) seen.",
+    "The per-entity avatar (small colored mark before the fixture name) renders as a solid-colour monogram/flag, not a broken-image icon or empty box — consistent with the entity-avatar.js design (logo/flag/monogram/sport-glyph fallback), not a bug.",
+    "Times are present and consistently formatted (fixed time column); day headings (I DAG / I MORGEN / ONSDAG 30. DESEMBER / etc.) are clear and aligned at all three widths.",
+    "No horizontal scroll or clipped content observed at 375px, the narrowest width checked.",
+    "Single quiet column, generous spacing; must-see accent dot used sparingly rather than on every row.",
+    "Multi-day event (Hong Kong Open, Casper Ruud, '4.–10. januar') shows the full date range rather than a single start date.",
+    "At 900px the floating 'Assistent' button sits over a mid-agenda row — the sanctioned DESIGN.md floating-button idiom (owner decision, WP-146 variant D) — and does not occlude the last agenda/news row or the footer.",
+    "Header (wordmark, date, theme toggle, Uke/Nyheter switch) and footer ('Dette dekker vi', athlete list, 'Marker og kilder', copyright) render intact at all widths.",
+    "'DIREKTE NÅ' live indicator (Bergen–Elverum håndball, TV 2 Direkte) renders correctly at 900px with the live dot."
   ]
 }
