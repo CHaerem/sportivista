@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T13:53:56.198Z",
+  "generatedAt": "2026-12-28T23:38:44.323Z",
   "windowDays": 14,
   "ports": {
     "coverage": "green",
     "amendRate": "red",
     "silentStops": "green",
-    "participantStatus": "green",
+    "participantStatus": "red",
     "contracts": "green"
   },
   "basis": {
@@ -34,22 +34,15 @@
     "gaps": []
   },
   "amendRate": {
-    "nearTermRate": 0.5,
-    "nearTermChecked": 6,
+    "nearTermRate": 0.43,
+    "nearTermChecked": 7,
     "nearTermAmended": 3,
-    "verifyRunAt": "2026-12-27T11:58:34.873Z",
+    "verifyRunAt": "2026-12-28T14:44:18Z",
     "windowRate": 0,
     "windowChecks": 76,
     "windowAmendments": 0,
-    "windowCorrections": 6,
+    "windowCorrections": 9,
     "byDay": [
-      {
-        "date": "2026-12-14",
-        "checks": 9,
-        "amendments": 0,
-        "corrections": 0,
-        "rate": 0
-      },
       {
         "date": "2026-12-16",
         "checks": 10,
@@ -133,30 +126,38 @@
         "amendments": 0,
         "corrections": 3,
         "rate": 0
+      },
+      {
+        "date": "2026-12-28",
+        "checks": 9,
+        "amendments": 0,
+        "corrections": 3,
+        "rate": 0
       }
     ]
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-28T13:53:54.202Z",
+    "buildCheckedAt": "2026-12-28T23:38:42.425Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-28T10:42:00.912Z",
-    "manifestAgeHours": 3.2,
+    "manifestGeneratedAt": "2026-12-28T13:53:57.227Z",
+    "manifestAgeHours": 9.75,
     "staleFiles": []
   },
   "participantStatus": {
-    "checkedAt": "2026-12-27T11:58:34.873Z",
-    "verifyAgeHours": 25.92,
+    "checkedAt": "2026-12-28T14:44:18Z",
+    "verifyAgeHours": 8.91,
     "corrections": 1,
-    "unresolved": 0,
+    "unresolved": 1,
     "signals": [
-      "Sjakk-VM hurtig (Istanbul, pågår 26.–28.12) allerede bekreftet 26.12; sjakk har ingen cut/eliminasjon midt i et rapid/blitz-mesterskap, så ingen WP-95-deltak…"
+      "Kranjska Gora slalåm menn 3.1 AMENDED: 08:30→09:00 UTC — 1. omg. 10.00 CET (fransk arrangørforhåndsomtale + konsistent med GS-herrene 2.1 som forrige kjøring…",
+      "Hong Kong Open (ATP 250) Ruud 4.1 CONFIRMED eksistens: hovedtrekning fra 4.1.2027, Ruud på provisorisk påmeldingsliste (tennis365 + tennistourcalendar + ATP-…"
     ]
   },
   "contracts": {
     "total": 9,
     "inSeason": 4,
     "breached": [],
-    "generatedAt": "2026-12-28T13:53:56.197Z"
+    "generatedAt": "2026-12-28T23:38:44.323Z"
   }
 }

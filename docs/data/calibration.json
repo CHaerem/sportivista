@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28T13:53:57.140Z",
+  "generatedAt": "2026-12-28T23:38:45.314Z",
   "windowDays": 180,
   "records": {
-    "used": 1001,
+    "used": 1010,
     "skipped": 18
   },
   "sources": {
@@ -1993,22 +1993,26 @@
       "reliability": null
     },
     "ran.joyn.de": {
-      "checks": 1,
-      "agreed": 1,
-      "corrections": 0,
+      "checks": 2,
+      "agreed": 2,
+      "corrections": 1,
       "bySport": {
         "football": {
+          "checks": 1,
+          "agreed": 1
+        },
+        "ski jumping": {
           "checks": 1,
           "agreed": 1
         }
       },
       "byField": {
         "time": {
-          "checks": 1,
-          "agreed": 1
+          "checks": 2,
+          "agreed": 2
         }
       },
-      "lastChecked": "2026-08-12T06:50:15Z",
+      "lastChecked": "2026-12-28T14:44:18Z",
       "reliability": null
     },
     "norgesfotball.com": {
@@ -4525,8 +4529,8 @@
       "reliability": null
     },
     "etusuora.com": {
-      "checks": 7,
-      "agreed": 7,
+      "checks": 9,
+      "agreed": 9,
       "corrections": 1,
       "bySport": {
         "ski jumping": {
@@ -4538,8 +4542,8 @@
           "agreed": 4
         },
         "biathlon": {
-          "checks": 1,
-          "agreed": 1
+          "checks": 3,
+          "agreed": 3
         },
         "cross-country": {
           "checks": 1,
@@ -4548,15 +4552,15 @@
       },
       "byField": {
         "time": {
-          "checks": 6,
-          "agreed": 6
+          "checks": 8,
+          "agreed": 8
         },
         "existence": {
           "checks": 1,
           "agreed": 1
         }
       },
-      "lastChecked": "2026-12-27T11:58:34.873Z",
+      "lastChecked": "2026-12-28T14:44:18Z",
       "reliability": 1
     },
     "techradar.com": {
@@ -4705,13 +4709,13 @@
       "reliability": 0.8
     },
     "proxcskiing.com": {
-      "checks": 3,
-      "agreed": 3,
+      "checks": 4,
+      "agreed": 4,
       "corrections": 0,
       "bySport": {
         "biathlon": {
-          "checks": 2,
-          "agreed": 2
+          "checks": 3,
+          "agreed": 3
         },
         "cross-country": {
           "checks": 1,
@@ -4722,9 +4726,13 @@
         "time": {
           "checks": 3,
           "agreed": 3
+        },
+        "existence": {
+          "checks": 1,
+          "agreed": 1
         }
       },
-      "lastChecked": "2026-12-26T11:52:00Z",
+      "lastChecked": "2026-12-28T14:44:18Z",
       "reliability": null
     },
     "norwegian-rights": {
@@ -4945,30 +4953,34 @@
       "reliability": null
     },
     "guide-ski.fr": {
-      "checks": 2,
-      "agreed": 2,
-      "corrections": 0,
+      "checks": 4,
+      "agreed": 4,
+      "corrections": 1,
       "bySport": {
         "biathlon": {
           "checks": 1,
           "agreed": 1
         },
         "cross-country": {
+          "checks": 2,
+          "agreed": 2
+        },
+        "alpine": {
           "checks": 1,
           "agreed": 1
         }
       },
       "byField": {
         "time": {
-          "checks": 1,
-          "agreed": 1
+          "checks": 2,
+          "agreed": 2
         },
         "existence": {
-          "checks": 1,
-          "agreed": 1
+          "checks": 2,
+          "agreed": 2
         }
       },
-      "lastChecked": "2026-12-26T11:52:00Z",
+      "lastChecked": "2026-12-28T14:44:18Z",
       "reliability": null
     },
     "flashscore.fr": {
@@ -5593,6 +5605,63 @@
         }
       },
       "lastChecked": "2026-12-26T11:52:00Z",
+      "reliability": null
+    },
+    "fantacalcio.it": {
+      "checks": 1,
+      "agreed": 1,
+      "corrections": 0,
+      "bySport": {
+        "football": {
+          "checks": 1,
+          "agreed": 1
+        }
+      },
+      "byField": {
+        "existence": {
+          "checks": 1,
+          "agreed": 1
+        }
+      },
+      "lastChecked": "2026-12-28T14:44:18Z",
+      "reliability": null
+    },
+    "inter.it": {
+      "checks": 1,
+      "agreed": 1,
+      "corrections": 1,
+      "bySport": {
+        "football": {
+          "checks": 1,
+          "agreed": 1
+        }
+      },
+      "byField": {
+        "time": {
+          "checks": 1,
+          "agreed": 1
+        }
+      },
+      "lastChecked": "2026-12-28T14:44:18Z",
+      "reliability": null
+    },
+    "tennistourcalendar.com": {
+      "checks": 1,
+      "agreed": 1,
+      "corrections": 0,
+      "bySport": {
+        "tennis": {
+          "checks": 1,
+          "agreed": 1
+        }
+      },
+      "byField": {
+        "existence": {
+          "checks": 1,
+          "agreed": 1
+        }
+      },
+      "lastChecked": "2026-12-28T14:44:18Z",
       "reliability": null
     }
   }
