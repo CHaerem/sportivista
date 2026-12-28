@@ -1969,60 +1969,6 @@
     "awayTeamEntityId": "sassuolo"
   },
   {
-    "sport": "football",
-    "tournament": "Serie A",
-    "title": "Sassuolo at Inter",
-    "time": "2027-01-03T11:30:00Z",
-    "endTime": "2027-01-03T13:30:00Z",
-    "homeTeam": "Inter",
-    "awayTeam": "Sassuolo",
-    "norwegian": false,
-    "norwegianPlayers": [],
-    "streaming": [
-      {
-        "platform": "VG+ Sport",
-        "url": "https://vgpluss.no/sport",
-        "urlKind": "landing"
-      }
-    ],
-    "source": "ai-research",
-    "researchedAt": "2026-12-21T18:05:00Z",
-    "confidence": "medium",
-    "evidence": [
-      "catalog.json#tier2.tournaments",
-      "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
-      "https://selectra.net/pay-tv/attualita/sport/partite-serie-a-17-giornata"
-    ],
-    "provenance": {
-      "time": {
-        "sourceId": "lega-serie-a",
-        "url": "https://www.inter.it/it/biglietti/intersassuolo",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-28T14:44:18Z",
-        "note": "Serie A giornata 17, Inter–Sassuolo på Giuseppe Meazza, søndag 3.1.2027 — dato + venue bekreftet. AVSPARKSTID IKKE LÅST av Lega Serie A: Inters egen billettside merker den «Data e ora da confermare», og kildene spriker (Fantacalcio 15.00, Inter billett 19.45, fichajes 20.00 CET). Board-verdien 12.30 CET har ingen kildedekning; beholdt provisorisk til Lega låser anticipi/posticipi for runden. verify re-firmer nærmere kampdag."
-      },
-      "streaming": {
-        "sourceId": "vg",
-        "url": "https://vgpluss.no/sport",
-        "basis": "secondary",
-        "retrievedAt": "2026-12-28T14:44:18Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted) — etablert prior, men IKKE re-bekreftet mot norsk TV-guide denne kjøringen (ingen norsk kilde fant kanalen for giornata 17). [verify per kamp]. norwegian-rights skill flagger dette som [verify]."
-      }
-    },
-    "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Inter mot Sassuolo.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
-    "id": "164480cab306",
-    "participants": [],
-    "homeTeamEntityId": "internazionale",
-    "awayTeamEntityId": "sassuolo",
-    "venue": "Giuseppe Meazza (San Siro), Milano",
-    "verifiedAt": "2026-12-28T14:44:18Z",
-    "verificationStatus": "amended",
-    "verificationSources": [
-      "https://www.fantacalcio.it/serie-a/calendario/17/2026-27/inter-sassuolo/18119",
-      "https://www.inter.it/it/biglietti/intersassuolo"
-    ]
-  },
-  {
     "sport": "cross-country",
     "tournament": "FIS verdenscup langrenn – Tour de Ski (Les Rousses)",
     "title": "15 km jaktstart fri (menn/kvinner)",
@@ -6356,5 +6302,57 @@
     "summary": "20 km fellesstart i fri teknikk (St. Moritz → Silvaplana-Surlej) avslutter Engadin-helgen.\n\nNorsk interesse via Johannes Høsflot Klæbo og det norske distanselaget.\n\nStarttid er et estimat (ikke publisert ennå); datoen og formatet er bekreftet. Norsk kanal er ikke bekreftet ennå (utlandsrundene i langrenn deles helg-for-helg i Norge) — verify fester den.",
     "participants": [],
     "id": "9ee9bd18486c"
+  },
+  {
+    "sport": "esports",
+    "tournament": "BLAST Bounty Season 1 2027",
+    "title": "100 Thieves i BLAST Bounty (Malta)",
+    "time": "2027-01-14T13:00:00Z",
+    "endTime": "2027-01-24T22:00:00Z",
+    "venue": "BLAST Arena Studios, Ta' Qali, Malta",
+    "norwegian": false,
+    "norwegianPlayers": [
+      {
+        "name": "Håvard Nygaard"
+      }
+    ],
+    "homeTeam": "100 Thieves",
+    "streaming": [
+      {
+        "platform": "Twitch (BLAST Premier)",
+        "url": "https://www.twitch.tv/blastpremier"
+      },
+      {
+        "platform": "BLAST.tv",
+        "url": "https://blast.tv"
+      }
+    ],
+    "source": "ai-research",
+    "researchedAt": "2026-12-28T14:50:00Z",
+    "confidence": "medium",
+    "evidence": [
+      "catalog.json#tier2.teams",
+      "https://blast.tv/cs/news/bounty-2027-details",
+      "https://insider-gaming.com/blast-bounty-season-1-2027-invites/",
+      "https://www.gambling.com/news/blast-reveals-12-invited-teams-for-bounty-2027-in-malta"
+    ],
+    "provenance": {
+      "time": {
+        "sourceId": "blast",
+        "url": "https://blast.tv/cs/news/bounty-2027-details",
+        "basis": "secondary",
+        "retrievedAt": "2026-12-28T14:50:00Z",
+        "note": "BLAST (arrangør) bekrefter på egen side event i Malta (BLAST Arena Studios, Ta' Qali) med 100 Thieves blant de 12 inviterte, men IKKE eksakte hovedturnerings-datoer. Vinduet 14.–24. jan 2027 (play-in 14.–19., sluttspill 21.–24., Bo5-finale 24. jan) konvergerer på tvers av esports-media (Insider Gaming, gambling.com, pley.gg/Liquipedia); enkelte kilder skriver 11./13. jan (inkluderer kvalik-perioden). Starttid på åpningsdagen er et ESTIMAT — eksakt 100T-kampprogram publiseres når seeding/bracket settes. verify fester nærmere."
+      },
+      "streaming": {
+        "sourceId": "twitch",
+        "url": "https://www.twitch.tv/blastpremier",
+        "basis": "official",
+        "retrievedAt": "2026-12-28T14:50:00Z",
+        "note": "CS2/BLAST er gratis på arrangørens egne kanaler: twitch.tv/blastpremier + blast.tv (+ YouTube @BLASTPremier). Offisiell 2027-sendeannonsering ikke publisert ennå; blastpremier er den etablerte kanalen fra forrige Bounty-utgave — verify re-bekrefter nærmere."
+      }
+    },
+    "summary": "100 Thieves (med rain / Håvard Nygaard) spiller BLAST Bounty Season 1 2027 — sesongåpningen i CS2 — på LAN i Malta (BLAST Arena Studios, Ta' Qali).\n\n16 lag i ny tre-trinns Bounty-format: play-in (fire dobbel-eliminasjonsgrupper) ~14.–19. jan, Last Chance Qualifier + sluttspill 21.–24. jan, Bo5-finale 24. jan. 100 Thieves er ett av 12 direkteinviterte lag (annonsert av BLAST 26. nov).\n\nEksakt kamptidspunkt for 100 Thieves publiseres når seeding/bracket settes; Liquipedia-fetcheren + verify fyller enkeltkampene da. Gratis stream på twitch.tv/blastpremier og blast.tv.",
+    "id": "b1a57b0c4e27"
   }
 ]
