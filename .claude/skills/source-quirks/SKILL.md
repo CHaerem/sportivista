@@ -82,3 +82,25 @@ rather than deleting it — the history is useful.
 - **Observed:** 2026-07 Tour de France window, 11 time checks (3 agreed) in
   `calibration.json`; corrections logged with no field disagreement on existence.
   **Evidence:** https://www.letour.fr/en/ · https://play.tv2.no/
+
+### Ski jumping World Cup / Four Hills — afternoon competition-round times (medium)
+- **Quirk:** a ski-jumping World Cup event has a **trial round (prøveomgang)** ~1.5 h
+  *before* the **competition round (konkurranseomgang)** — the one the user actually
+  watches. Schedule previews and provisional venue "cannon slots" tend to surface the
+  earlier trial/qualification time, so a naive estimate lands **1–2.5 h too early**.
+  For the Four Hills (Vierschanzentournee) men's events the competition round is
+  consistently **≈16:30 CET** (trial ~15:00 CET); the women's Four Hills events run the
+  **day before** the men's at the same venue, on the same afternoon pattern.
+- **Symptom on the board:** the event's `time` is an hour or two earlier than when the
+  jumping the user cares about actually starts — they'd tune in during warm-up/trials,
+  or `verify` quietly pushes the time later a day out (e.g. 2026-12-28 amended Innsbruck
+  Bergisel HS128 men from a provisional 14:00 CET to 16:30 CET, +2.5 h).
+- **Compensate:** for ski-jumping World Cup / Four Hills events, board the
+  **competition-round** start from the broadcaster's sendeskjema (ran.joyn for the
+  German legs; NRK / TV 2 Play / Viaplay for the Norwegian channel) or the official
+  **FIS start list**, NOT a provisional venue slot or the trial-round time. Men's Four
+  Hills main round ≈16:30 CET is the working prior until the FIS start list is published.
+- **Observed:** 2026-12-27 (Oberstdorf/Garmisch men's rounds) + 2026-12-28 (Innsbruck
+  Bergisel HS128 men, 14:00→16:30 CET amendment) — the afternoon estimate was
+  systematically ~1–2.5 h too early across both verify runs.
+  **Evidence:** https://www.vierschanzentournee.com/ · https://ran.joyn.de/ · https://www.fis-ski.com/
