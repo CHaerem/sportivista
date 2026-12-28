@@ -1827,7 +1827,7 @@
     "sport": "alpine",
     "tournament": "FIS verdenscup alpint – Kranjska Gora (Vitranc Cup)",
     "title": "Slalåm menn",
-    "time": "2027-01-03T08:30:00Z",
+    "time": "2027-01-03T09:00:00Z",
     "endTime": "2027-01-03T12:45:00Z",
     "venue": "Kranjska Gora, Slovenia",
     "norwegian": false,
@@ -1867,22 +1867,28 @@
     "provenance": {
       "time": {
         "sourceId": "fis",
-        "url": "https://www.slovenia.info/en/experiences/events/27955-vitranc-cup",
+        "url": "https://guide-ski.fr/tour-de-ski-les-rousses-2027/",
         "basis": "secondary",
-        "retrievedAt": "2026-12-17T07:10:00Z",
-        "note": "Dato/dag/venue flerkilde-bekreftet, men FIS har IKKE publisert de offisielle 2026/27-omgangstidene ennå — starttiden er venuets kanoniske slot (provisorisk), ikke FIS-låst. Ikke kopiert fra fjorårets. verify fester eksakt klokkeslett + ukedag mot FIS-startlista nærmere rennhelgen."
+        "retrievedAt": "2026-12-28T14:44:18Z",
+        "note": "Vitranc Cup slalåm menn 3.1.2027: 1. omg. 10.00 CET (09.00 UTC), 2. omg. 13.00 CET — konsistent med GS-herrene 2.1 (firmet 10.00 CET) + fransk arrangørforhåndsomtale. FIS offisiell startliste ennå ikke publisert; venue-kanonslot 09.30 CET var provisorisk."
       },
       "streaming": {
         "sourceId": "tv2",
         "url": "https://www.telenor.no/streamix/artikler/verdenscup-alpint-streamix/",
         "basis": "secondary",
-        "retrievedAt": "2026-12-17T07:10:00Z",
+        "retrievedAt": "2026-12-28T14:44:18Z",
         "note": "[verify per renn] Kranjska Gora står i TV 2 Plays verifiserte 2026/27 per-renn-tabell (norwegian-rights skill — telenor/streamix 22.10 + TV 2s sesongpressemelding). Eksakt TV 2-kanal/Play-slot settes nærmere; verify firmer."
       }
     },
     "summary": "Slalåm på Podkoren avslutter herrenes Vitranc Cup-helg i Kranjska Gora.\n\nHenrik Kristoffersen har vunnet her før; Timon Haugan og Atle Lie McGrath er med i norsk teknikk-tropp. Norsk sending: TV 2 Play (per-renn-rettighet, verify fester).\n\nStarttid foreløpig venuets kanoniske slalåm-slot (1. omgang ~09.30 CET) — FIS-tidene for 2026/27 ikke publisert ennå.",
     "participants": [],
-    "id": "92815539843d"
+    "id": "92815539843d",
+    "verifiedAt": "2026-12-28T14:44:18Z",
+    "verificationStatus": "amended",
+    "verificationSources": [
+      "https://guide-ski.fr/tour-de-ski-les-rousses-2027/",
+      "https://karlobag.eu/en/sports/fis-approval-for-the-2027-alpine-ski-world-cup-in-kranjska-gora-with-further-pre-t4qnj/"
+    ]
   },
   {
     "sport": "biathlon",
@@ -1916,9 +1922,10 @@
     "provenance": {
       "time": {
         "sourceId": "ibu",
-        "url": "https://www.biathlonworld.com/venue/POK",
+        "url": "https://etusuora.com/en/biathlon/world-cup/pokljuka",
         "basis": "secondary",
-        "retrievedAt": "2026-12-16T15:40:00Z"
+        "retrievedAt": "2026-12-28T14:44:18Z",
+        "note": "Pokljuka herrestafett (4x7,5 km) 3.1.2027 kl 11.35 CET = 10.35 UTC — stemte med board."
       },
       "streaming": {
         "sourceId": "nrk",
@@ -1929,7 +1936,13 @@
     },
     "summary": "Herrestafett på Pokljuka 3. januar — norsk medaljehåp.",
     "participants": [],
-    "id": "e837a966e040"
+    "id": "e837a966e040",
+    "verifiedAt": "2026-12-28T14:44:18Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://etusuora.com/en/biathlon/world-cup/pokljuka",
+      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/"
+    ]
   },
   {
     "sport": "football",
@@ -1983,24 +1996,31 @@
     "provenance": {
       "time": {
         "sourceId": "lega-serie-a",
-        "url": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19",
+        "url": "https://www.inter.it/it/biglietti/intersassuolo",
         "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A 2026/27 giornata 17. Kampoppsett + lør/søn-fordeling + avsparkstider UAVHENGIG fact-sjekket mot Lega Serie As anticipi/posticipi (giornata 13–19) via selectra/calciodangolo + klubbsider (juventus.com bekrefter Bologna–Juventus 20.45). legaseriea.it er bot-blokkert (307-loop) → provenance.time.basis=secondary. CET=UTC+1. En tidlig «alt søndag 15.00»-standard (TuttoMercatoWeb/TurismoRoma) var utdatert; det offisielle oppsettet flyttet Fiorentina–Lazio + Torino–Venezia (lør. 15.00) og Roma–Frosinone (lør. 18.00) til LØRDAG."
+        "retrievedAt": "2026-12-28T14:44:18Z",
+        "note": "Serie A giornata 17, Inter–Sassuolo på Giuseppe Meazza, søndag 3.1.2027 — dato + venue bekreftet. AVSPARKSTID IKKE LÅST av Lega Serie A: Inters egen billettside merker den «Data e ora da confermare», og kildene spriker (Fantacalcio 15.00, Inter billett 19.45, fichajes 20.00 CET). Board-verdien 12.30 CET har ingen kildedekning; beholdt provisorisk til Lega låser anticipi/posticipi for runden. verify re-firmer nærmere kampdag."
       },
       "streaming": {
         "sourceId": "vg",
         "url": "https://vgpluss.no/sport",
         "basis": "secondary",
-        "retrievedAt": "2026-12-21T18:05:00Z",
-        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted holder nordiske Serie A-rettigheter — TV4 i Sverige, VG+ i Norge; bekreftet i tidligere research-kjøringer mot VGs egen kunngjøring + tvkampen, «Paramount+»-treff = amerikansk rettighetshaver). NB: dagens uavhengige fact-check fant INGEN norsk kilde som re-bekreftet holderen → verify MÅ re-bekrefte kanal per kamp mot norsk TV-guide (coverage-audit nevnte alternativt TV 2 Play / Max)."
+        "retrievedAt": "2026-12-28T14:44:18Z",
+        "note": "Serie A i Norge 2026/27: VG+ Sport (Schibsted) — etablert prior, men IKKE re-bekreftet mot norsk TV-guide denne kjøringen (ingen norsk kilde fant kanalen for giornata 17). [verify per kamp]. norwegian-rights skill flagger dette som [verify]."
       }
     },
     "summary": "Serie A-kamp i giornata 17 (nyttårsrunden): Inter mot Sassuolo.\n\nSpilles søndag 3. januar 2027.\n\nNorsk visning: VG+ Sport (verify re-bekrefter kanal per kamp).",
     "id": "164480cab306",
     "participants": [],
     "homeTeamEntityId": "internazionale",
-    "awayTeamEntityId": "sassuolo"
+    "awayTeamEntityId": "sassuolo",
+    "venue": "Giuseppe Meazza (San Siro), Milano",
+    "verifiedAt": "2026-12-28T14:44:18Z",
+    "verificationStatus": "amended",
+    "verificationSources": [
+      "https://www.fantacalcio.it/serie-a/calendario/17/2026-27/inter-sassuolo/18119",
+      "https://www.inter.it/it/biglietti/intersassuolo"
+    ]
   },
   {
     "sport": "cross-country",
@@ -2038,9 +2058,10 @@
     "provenance": {
       "time": {
         "sourceId": "fis",
-        "url": "https://www.snowtrex.co.uk/magazine/event/cross-country-skiing-world-cup/",
+        "url": "https://guide-ski.fr/tour-de-ski-les-rousses-2027/",
         "basis": "secondary",
-        "retrievedAt": "2026-12-16T15:40:00Z"
+        "retrievedAt": "2026-12-28T14:44:18Z",
+        "note": "Tour de Ski Les Rousses 15 km jaktstart fri 3.1.2027: dato/format/venue bekreftet (siste Les Rousses-etappe). FIS har ikke publisert eksakt omgangstid; board-estimat 13.00 CET beholdt provisorisk."
       },
       "streaming": {
         "sourceId": "tv2",
@@ -2051,7 +2072,13 @@
     },
     "summary": "Siste Les Rousses-etappe: 15 km jaktstart i fri teknikk før Tour-en reiser videre til Tyskland.",
     "participants": [],
-    "id": "d763214d78ad"
+    "id": "d763214d78ad",
+    "verifiedAt": "2026-12-28T14:44:18Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://guide-ski.fr/tour-de-ski-les-rousses-2027/",
+      "https://dicodusport.fr/blog/?p=718165"
+    ]
   },
   {
     "sport": "football",
@@ -2087,7 +2114,7 @@
     "sport": "ski jumping",
     "tournament": "FIS verdenscup hopp – Hoppuka (Innsbruck)",
     "title": "Hopprenn HS128 menn",
-    "time": "2027-01-03T13:00:00Z",
+    "time": "2027-01-03T15:30:00Z",
     "endTime": "2027-01-03T15:00:00Z",
     "venue": "Bergiselschanze (HS128), Innsbruck, Østerrike",
     "norwegian": true,
@@ -2113,21 +2140,28 @@
     "provenance": {
       "time": {
         "sourceId": "fis",
-        "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup",
+        "url": "https://ran.joyn.de/sports/wintersport/skispringen/vierschanzentournee-in-innsbruck-live-im-free-tv-und-stream-alle-sendezeiten-ab-der-qualifikation-233241",
         "basis": "secondary",
-        "retrievedAt": "2026-12-16T15:40:00Z"
+        "retrievedAt": "2026-12-28T14:44:18Z",
+        "note": "Bergiselspringen menn 3.1.2027: konkurranseomgang 16.30 CET (15.30 UTC), prøveomgang 15.00. Board hadde provisorisk 14.00 CET — samme ettermiddags-mønster som Oberstdorf/Garmisch menn 16.30 CET. FIS har ikke publisert endelig startliste; sendeskjema (ran.joyn) er grunnlaget."
       },
       "streaming": {
         "sourceId": "tv2",
         "url": "https://play.tv2.no/sport",
         "basis": "secondary",
-        "retrievedAt": "2026-12-16T15:40:00Z"
+        "retrievedAt": "2026-12-28T14:44:18Z",
+        "note": "Hoppuka utenlandsk runde 2026/27: TV 2 Play / Viaplay deler FIS-verdenscupen (verify per renn) — norwegian-rights skill. Kanal per renn ikke låst."
       }
     },
     "summary": "Tredje Hoppuka-stopp i Bergisel-bakken i Innsbruck.",
     "participants": [],
     "norwegianPlayers": [],
-    "id": "529f9e3d4f78"
+    "id": "529f9e3d4f78",
+    "verifiedAt": "2026-12-28T14:44:18Z",
+    "verificationStatus": "amended",
+    "verificationSources": [
+      "https://ran.joyn.de/sports/wintersport/skispringen/vierschanzentournee-in-innsbruck-live-im-free-tv-und-stream-alle-sendezeiten-ab-der-qualifikation-233241"
+    ]
   },
   {
     "sport": "biathlon",
@@ -2155,9 +2189,10 @@
     "provenance": {
       "time": {
         "sourceId": "ibu",
-        "url": "https://www.biathlonworld.com/venue/POK",
+        "url": "https://etusuora.com/en/biathlon/world-cup/pokljuka",
         "basis": "secondary",
-        "retrievedAt": "2026-12-16T15:40:00Z"
+        "retrievedAt": "2026-12-28T14:44:18Z",
+        "note": "Pokljuka kvinnestafett (4x6 km) 3.1.2027 kl 14.15 CET = 13.15 UTC — stemte med board."
       },
       "streaming": {
         "sourceId": "nrk",
@@ -2169,7 +2204,13 @@
     "summary": "Kvinnestafett avslutter Pokljuka-helgen 3. januar.",
     "participants": [],
     "norwegianPlayers": [],
-    "id": "a91144d76b2b"
+    "id": "a91144d76b2b",
+    "verifiedAt": "2026-12-28T14:44:18Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://etusuora.com/en/biathlon/world-cup/pokljuka",
+      "https://www.proxcskiing.com/biathlon/biathlon-world-cup-calendar-for-the-2026-2027-winter-season/"
+    ]
   },
   {
     "sport": "football",
@@ -2477,20 +2518,28 @@
     "provenance": {
       "time": {
         "sourceId": "atp-tour",
-        "url": "https://tennistourcalendar.com/atp-hong-kong-open-entry-list/",
+        "url": "https://tennistourcalendar.com/atp-hong-kong-open-schedule/",
         "basis": "secondary",
-        "retrievedAt": "2026-12-16T15:40:00Z"
+        "retrievedAt": "2026-12-28T14:44:18Z",
+        "note": "Hong Kong Open (ATP 250, Victoria Park): hovedtrekning fra 4.1.2027 bekreftet mot ATP-kalender + turneringsplan. Ruud på påmeldingslista (provisorisk — tennis365/tennistourcalendar). Eksakt kamptid/order of play ikke publisert; 04.00 UTC (12.00 lokal Hongkong) er et provisorisk åpningsslot."
       },
       "streaming": {
         "sourceId": "atp-tour",
-        "url": "https://www.atptour.com/en/tournaments",
+        "url": "https://tennistourcalendar.com/atp-hong-kong-open-schedule/",
         "basis": "secondary",
-        "retrievedAt": "2026-12-16T15:40:00Z"
+        "retrievedAt": "2026-12-28T14:44:18Z",
+        "note": "Norsk kanal IKKE bekreftet: TV 2 Norges ATP-avtale gjaldt 2024–2026 og dekker trolig ikke 2027-sesongstarten. Ingen norsk kilde funnet. streaming bevisst tom med notat heller enn en gjetning (honest tomt)."
       }
     },
     "summary": "Casper Ruud åpner angivelig 2027-sesongen i Hong Kong Open (hovedtrekning fra 4. januar), hans første turnering med ny trener David Ferrer.\n\nHan står oppført med direkte inngang på den foreløpige deltakerlisten.",
     "participants": [],
-    "id": "96a57da134d3"
+    "id": "96a57da134d3",
+    "verifiedAt": "2026-12-28T14:44:18Z",
+    "verificationStatus": "confirmed",
+    "verificationSources": [
+      "https://tennistourcalendar.com/atp-hong-kong-open-schedule/",
+      "https://www.atptour.com/-/media/files/calendar-pdfs/2026/2027-atp-tour-calendar-14-january-2026.pdf"
+    ]
   },
   {
     "sport": "alpine",
