@@ -49,7 +49,7 @@ jobs:
           cp -r docs/* _site/
 
       - name: Assemble PR previews
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             // SECURITY: a PR's head-branch name (pr.head.ref) is attacker-controlled
