@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-28T18:26:34Z",
+  "checkedAt": "2026-12-29T00:00:00Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "Match names readable in full at all widths, no truncation — long names like 'Tottenham Hotspur – Brighton & Hove Albion', 'Rayo Vallecano – Atlético Madrid', 'Nottingham Forest – Fulham' render completely.",
-    "Every event shows a channel: TV 2 Play, Viaplay, NRK, VG+ Sport, TV 2 Direkte — all Norwegian, no foreign broadcaster (FOX/ESPN/Sky) seen.",
-    "The per-entity avatar (small colored mark before the fixture name) renders as a solid-colour monogram/flag, not a broken-image icon or empty box — consistent with the entity-avatar.js design (logo/flag/monogram/sport-glyph fallback), not a bug.",
-    "Times are present and consistently formatted (fixed time column); day headings (I DAG / I MORGEN / ONSDAG 30. DESEMBER / etc.) are clear and aligned at all three widths.",
-    "No horizontal scroll or clipped content observed at 375px, the narrowest width checked.",
-    "Single quiet column, generous spacing; must-see accent dot used sparingly rather than on every row.",
-    "Multi-day event (Hong Kong Open, Casper Ruud, '4.–10. januar') shows the full date range rather than a single start date.",
-    "At 900px the floating 'Assistent' button sits over a mid-agenda row — the sanctioned DESIGN.md floating-button idiom (owner decision, WP-146 variant D) — and does not occlude the last agenda/news row or the footer.",
-    "Header (wordmark, date, theme toggle, Uke/Nyheter switch) and footer ('Dette dekker vi', athlete list, 'Marker og kilder', copyright) render intact at all widths.",
-    "'DIREKTE NÅ' live indicator (Bergen–Elverum håndball, TV 2 Direkte) renders correctly at 900px with the live dot."
+    "Match names readable in full at all widths, no truncation — long names like 'Tottenham Hotspur – Brighton & Hove Albion', 'Rayo Vallecano – Atlético Madrid' and 'Brighton & Hove Albion – Manchester United' wrap onto a second line cleanly instead of being cut off.",
+    "Every event shows a channel, and all are Norwegian: Viaplay, TV 2 Play, NRK — no FOX/ESPN/Sky seen. The 'chess.com' line on the live Carlsen blitz event is the genuine streaming venue (no Norwegian broadcaster carries it), not a rights error.",
+    "'+1' badges after a channel name (e.g. 'Viaplay +1', 'TV 2 Play +1') are a real 'additional streaming option' indicator (streaming.length > 1 in detail.js), confirmed in code — not a stray artifact.",
+    "Team crests (Hull City, Tottenham, Everton, etc.) render as real club badges, not broken-image icons or empty boxes, at all three widths.",
+    "Times present and consistently formatted in a fixed-width time column; round/competition labels ('FIS verdenscup hopp – Hoppuka (Oberstdorf)', 'Premier League') show under each fixture.",
+    "No horizontal scroll or clipped content at 375px, the narrowest width checked — the full-page captures show clean wrapping edge to edge.",
+    "Single quiet column, generous spacing between rows; the must-see accent dot appears on only a few rows (e.g. 21:15 Everton–Manchester City), not on every event.",
+    "Header (wordmark, date, theme toggle — confirmed via a close crop to be the intended ◐ glyph, not a rendering glitch), 'Uke/Nyheter' switch, and footer ('Dette dekker vi', 'Neste opp' athlete list, 'Merker og kilder', AI-budsjett line) all render intact at every width.",
+    "The floating 'Assistent' button (bottom-trailing, sparkles icon) sits over a mid-agenda row at 393px and 900px — the sanctioned DESIGN.md floating-button idiom (owner decision, WP-146 variant D). Verified by scrolling to the bottom of the page at 393px: the button sits in blank space below the footer and does not cover the last agenda row, 'Dette dekker vi', or the footer text.",
+    "'DIREKTE NÅ' live section (Magnus Carlsen blitz on chess.com, Hopprenn HS137 on TV 2 Play) renders correctly with the green live marker at all widths."
   ]
 }
