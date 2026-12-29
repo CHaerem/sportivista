@@ -1,16 +1,15 @@
 {
-  "runAt": "2026-12-28T14:44:18Z",
-  "checked": 7,
-  "confirmed": 4,
-  "amended": 3,
+  "runAt": "2026-12-29T13:47:07Z",
+  "checked": 4,
+  "confirmed": 3,
+  "amended": 1,
   "removed": 0,
   "notes": [
-    "Innsbruck Bergiselspringen HS128 menn 3.1 AMENDED: 13:00→15:30 UTC — ran.joyn sendeskjema: konkurranseomgang 16.30 CET (prøveomgang 15.00). Board hadde provisorisk 14.00 CET. Samme ettermiddags-mønster for Hoppuka-herrene (16.30 CET) som forrige kjøring fant for Oberstdorf/Garmisch; estimatet var 2,5 t for tidlig.",
-    "Kranjska Gora slalåm menn 3.1 AMENDED: 08:30→09:00 UTC — 1. omg. 10.00 CET (fransk arrangørforhåndsomtale + konsistent med GS-herrene 2.1 som forrige kjøring firmet til 10.00 CET). Venue-kanonslot 09.30 CET var provisorisk; FIS offisiell startliste ennå ikke publisert.",
-    "Inter–Sassuolo (Serie A giornata 17) 3.1 AMENDED: venue fylt (Giuseppe Meazza/San Siro). Avsparkstid IKKE låst av Lega — Inters egen billettside merker den «Data e ora da confermare», kildene spriker 15.00–20.45 CET. Board-verdi 12.30 CET har ingen dekning; beholdt provisorisk (ingen gjetning) til Lega låser runden. Norsk kanal VG+ Sport [verify] — ikke re-bekreftet mot norsk TV-guide denne kjøringen.",
-    "Pokljuka herrestafett 3.1 CONFIRMED 10:35 UTC (11.35 CET) + kvinnestafett 13:15 UTC (14.15 CET) mot etusuora/proxcskiing — stemte med board. Kanal NRK (Pokljuka → NRK per norwegian-rights) bekreftet.",
-    "Tour de Ski Les Rousses 15 km jaktstart 3.1 CONFIRMED dato/format/venue (siste Les Rousses-etappe før Tour-en reiser videre); eksakt FIS-starttid ennå ikke publisert, board-estimat 13.00 CET beholdt provisorisk med provenance-notat.",
-    "Hong Kong Open (ATP 250) Ruud 4.1 CONFIRMED eksistens: hovedtrekning fra 4.1.2027, Ruud på provisorisk påmeldingsliste (tennis365 + tennistourcalendar + ATP-kalender). streaming BEVISST tom med notat — norsk kanal ikke bekreftet (TV 2s ATP-avtale gjaldt 2024–2026, dekker trolig ikke 2027-sesongstarten). Honest tomt slår en gjetning.",
-    "Ingen events fjernet. Mønsterbekreftelse: Hoppuka-herrenes konkurranseomgang ligger konsekvent 16.30 CET; de nye kvinne-/herre-helgenes board-estimater er systematisk 1–2,5 t for tidlige for ettermiddagsrennene — kjent kvirk fra forrige kjøring, gjelder fortsatt."
+    "Board was in good shape — 15 of 17 in-window AI-research events were already verified 26–28 Dec. Focused on the two unverified events, one data bug, and the in-progress chess event.",
+    "AMENDED — Hopprenn HS128 menn (Bergisel, 3.1.2027): endTime was 2027-01-03T15:00:00Z, BEFORE the start time 15:30Z (a leftover from an earlier time-amendment that bumped the start to 16.30 CET but never moved endTime). Fixed endTime to 17:00Z (~1.5h race, same as other men's competitions). Time itself (16.30 CET = 15.30 UTC) re-confirmed against ran.joyn send-schedule.",
+    "CONFIRMED — Nattstorslalåm kvinner (Flachau, 4.1.2027, was unverified): date/format/venue multi-source confirmed (Salzburg24 + Snow Space). Organizer gives 1st run 17.45 CET = 16.45 UTC (2nd run 20.45) — matches the board's 16:45Z estimate, so firmed to basis:official. Streaming left [] honestly: Flachau (Austria) is an overseas alpine WC race on the TV 2 Play/Viaplay per-race split, but Flachau is not yet in either broadcaster's verified 2026/27 per-race table and no Norwegian allocation is published — NOT NRK. verify fills nearer the race.",
+    "CONFIRMED — 15 km fellesstart klassisk Oberstdorf (Tour de Ski, 5.1.2027, was unverified, conf low): date/format/venue confirmed (allsportdb + SVT Tour de Ski guide + FIS calendar). FIS has NOT published the exact run time — board 11:00 UTC kept as an honest estimate, confidence stays low. TV 2 Play/Viaplay streaming consistent with the overseas cross-country split.",
+    "CONFIRMED — Sjakk-VM lynsjakk Carlsen (Istanbul, in-progress today): FIDE/ChessBase confirm play starts 14.00 local (GMT+3) all days = 11.00 UTC, blitz 29.–30.12 (rapid 26.–28.). Carlsen confirmed defending both titles (top blitz seed, 2867). Time + participation match the board.",
+    "No events removed — nothing was found to be bogus/non-existent. No cancellations/postponements detected in the window."
   ]
 }
