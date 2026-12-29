@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T13:18:06.681Z",
+  "generatedAt": "2026-12-29T21:03:41.839Z",
   "windowDays": 14,
   "ports": {
     "coverage": "green",
-    "amendRate": "red",
+    "amendRate": "yellow",
     "silentStops": "green",
-    "participantStatus": "red",
+    "participantStatus": "green",
     "contracts": "green"
   },
   "basis": {
@@ -34,12 +34,12 @@
     "gaps": []
   },
   "amendRate": {
-    "nearTermRate": 0.43,
-    "nearTermChecked": 7,
-    "nearTermAmended": 3,
-    "verifyRunAt": "2026-12-28T14:44:18Z",
+    "nearTermRate": 0.25,
+    "nearTermChecked": 4,
+    "nearTermAmended": 1,
+    "verifyRunAt": "2026-12-29T13:47:07Z",
     "windowRate": 0,
-    "windowChecks": 76,
+    "windowChecks": 83,
     "windowAmendments": 0,
     "windowCorrections": 9,
     "byDay": [
@@ -133,31 +133,35 @@
         "amendments": 0,
         "corrections": 3,
         "rate": 0
+      },
+      {
+        "date": "2026-12-29",
+        "checks": 7,
+        "amendments": 0,
+        "corrections": 0,
+        "rate": 0
       }
     ]
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-29T13:18:04.849Z",
+    "buildCheckedAt": "2026-12-29T21:03:37.825Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-29T04:06:02.654Z",
-    "manifestAgeHours": 9.2,
+    "manifestGeneratedAt": "2026-12-29T13:18:08.319Z",
+    "manifestAgeHours": 7.76,
     "staleFiles": []
   },
   "participantStatus": {
-    "checkedAt": "2026-12-28T14:44:18Z",
-    "verifyAgeHours": 22.56,
-    "corrections": 1,
-    "unresolved": 1,
-    "signals": [
-      "Kranjska Gora slalåm menn 3.1 AMENDED: 08:30→09:00 UTC — 1. omg. 10.00 CET (fransk arrangørforhåndsomtale + konsistent med GS-herrene 2.1 som forrige kjøring…",
-      "Hong Kong Open (ATP 250) Ruud 4.1 CONFIRMED eksistens: hovedtrekning fra 4.1.2027, Ruud på provisorisk påmeldingsliste (tennis365 + tennistourcalendar + ATP-…"
-    ]
+    "checkedAt": "2026-12-29T13:47:07Z",
+    "verifyAgeHours": 7.28,
+    "corrections": 0,
+    "unresolved": 0,
+    "signals": []
   },
   "contracts": {
     "total": 9,
     "inSeason": 4,
     "breached": [],
-    "generatedAt": "2026-12-29T13:18:06.681Z"
+    "generatedAt": "2026-12-29T21:03:41.838Z"
   }
 }
