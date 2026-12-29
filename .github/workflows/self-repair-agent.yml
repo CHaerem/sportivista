@@ -32,7 +32,7 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-node@v5
         with:
-          node-version: "22"
+          node-version: "26"
       - run: npm ci
       - id: usage
         run: node scripts/usage-gate.js optional
