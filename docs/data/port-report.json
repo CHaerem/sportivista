@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T10:09:57.812Z",
+  "generatedAt": "2026-12-30T12:32:23.496Z",
   "windowDays": 14,
   "ports": {
-    "coverage": "green",
+    "coverage": "red",
     "amendRate": "yellow",
     "silentStops": "green",
     "participantStatus": "green",
@@ -21,17 +21,25 @@
     "coverageContracts": true
   },
   "coverage": {
-    "openGaps": 0,
+    "openGaps": 1,
     "bySeverity": {
-      "high": 0,
+      "high": 1,
       "medium": 0,
       "low": 0
     },
-    "oldestGapAgeDays": null,
+    "oldestGapAgeDays": 0.01,
     "escalatable": 0,
-    "catalogMatched": 0,
-    "auditedAt": "2026-12-29T12:02:01Z",
-    "gaps": []
+    "catalogMatched": 1,
+    "auditedAt": "2026-12-30T12:15:00Z",
+    "gaps": [
+      {
+        "interest": "Håndball — Women's EHF Champions League 2026/27 (gruppespillet gjenopptas, Nora Mørk / Team Esbjerg)",
+        "severity": "high",
+        "ageDays": 0.01,
+        "recurrences": 0,
+        "catalogMatched": true
+      }
+    ]
   },
   "amendRate": {
     "nearTermRate": 0.25,
@@ -145,15 +153,15 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-30T10:09:55.666Z",
+    "buildCheckedAt": "2026-12-30T12:32:20.521Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-30T02:22:06.856Z",
-    "manifestAgeHours": 7.8,
+    "manifestGeneratedAt": "2026-12-30T10:09:58.621Z",
+    "manifestAgeHours": 2.37,
     "staleFiles": []
   },
   "participantStatus": {
     "checkedAt": "2026-12-29T13:47:07Z",
-    "verifyAgeHours": 20.38,
+    "verifyAgeHours": 22.75,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -162,6 +170,6 @@
     "total": 9,
     "inSeason": 4,
     "breached": [],
-    "generatedAt": "2026-12-30T10:09:57.811Z"
+    "generatedAt": "2026-12-30T12:32:23.495Z"
   }
 }
