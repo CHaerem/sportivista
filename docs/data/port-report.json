@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T12:32:23.496Z",
+  "generatedAt": "2026-12-30T20:02:03.134Z",
   "windowDays": 14,
   "ports": {
     "coverage": "red",
-    "amendRate": "yellow",
+    "amendRate": "green",
     "silentStops": "green",
     "participantStatus": "green",
     "contracts": "green"
@@ -27,7 +27,7 @@
       "medium": 0,
       "low": 0
     },
-    "oldestGapAgeDays": 0.01,
+    "oldestGapAgeDays": 0.32,
     "escalatable": 0,
     "catalogMatched": 1,
     "auditedAt": "2026-12-30T12:15:00Z",
@@ -35,29 +35,22 @@
       {
         "interest": "Håndball — Women's EHF Champions League 2026/27 (gruppespillet gjenopptas, Nora Mørk / Team Esbjerg)",
         "severity": "high",
-        "ageDays": 0.01,
+        "ageDays": 0.32,
         "recurrences": 0,
         "catalogMatched": true
       }
     ]
   },
   "amendRate": {
-    "nearTermRate": 0.25,
-    "nearTermChecked": 4,
+    "nearTermRate": 0.06,
+    "nearTermChecked": 16,
     "nearTermAmended": 1,
-    "verifyRunAt": "2026-12-29T13:47:07Z",
+    "verifyRunAt": "2026-12-30T13:02:00Z",
     "windowRate": 0,
-    "windowChecks": 79,
+    "windowChecks": 81,
     "windowAmendments": 0,
-    "windowCorrections": 9,
+    "windowCorrections": 10,
     "byDay": [
-      {
-        "date": "2026-12-16",
-        "checks": 6,
-        "amendments": 0,
-        "corrections": 0,
-        "rate": 0
-      },
       {
         "date": "2026-12-17",
         "checks": 6,
@@ -148,20 +141,27 @@
         "amendments": 0,
         "corrections": 0,
         "rate": 0
+      },
+      {
+        "date": "2026-12-30",
+        "checks": 8,
+        "amendments": 0,
+        "corrections": 1,
+        "rate": 0
       }
     ]
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-30T12:32:20.521Z",
+    "buildCheckedAt": "2026-12-30T20:02:00.973Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-30T10:09:58.621Z",
-    "manifestAgeHours": 2.37,
+    "manifestGeneratedAt": "2026-12-30T12:32:25.124Z",
+    "manifestAgeHours": 7.49,
     "staleFiles": []
   },
   "participantStatus": {
-    "checkedAt": "2026-12-29T13:47:07Z",
-    "verifyAgeHours": 22.75,
+    "checkedAt": "2026-12-30T13:02:00Z",
+    "verifyAgeHours": 7,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
@@ -170,6 +170,6 @@
     "total": 9,
     "inSeason": 4,
     "breached": [],
-    "generatedAt": "2026-12-30T12:32:23.495Z"
+    "generatedAt": "2026-12-30T20:02:03.133Z"
   }
 }
