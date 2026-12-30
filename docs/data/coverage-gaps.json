@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-30T02:22:06.710Z",
-  "gapCount": 7,
+  "generatedAt": "2026-12-30T10:09:58.481Z",
+  "gapCount": 8,
   "anomalyCount": 3,
   "gaps": [
+    {
+      "kind": "entity",
+      "entity": "Uno-X",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Holder noe skjult for sjefen i julen: – Det kan jeg ikke si til Thor",
+      "link": "https://www.tv2.no/a/19549144",
+      "feed": "tv2-sport",
+      "matchCount": 1,
+      "detectedAt": "2026-12-30T10:09:57.980Z"
+    },
     {
       "kind": "entity",
       "entity": "Astralis",
@@ -12,18 +23,18 @@
       "link": "https://www.hltv.org/news/46327/dawy-departs-inner-circle",
       "feed": "hltv",
       "matchCount": 1,
-      "detectedAt": "2026-12-30T02:22:05.854Z"
+      "detectedAt": "2026-12-30T10:09:57.980Z"
     },
     {
       "kind": "entity",
       "entity": "Formula 1",
       "type": "missing",
       "imminent": false,
-      "headline": "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026",
-      "link": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=uk",
+      "headline": "Red Bull details what caused Verstappen's mysterious issue in 2026",
+      "link": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=uk",
       "feed": "autosport-f1",
-      "matchCount": 1,
-      "detectedAt": "2026-12-30T02:22:05.854Z"
+      "matchCount": 2,
+      "detectedAt": "2026-12-30T10:09:57.980Z"
     },
     {
       "kind": "tracked-claim",
@@ -35,7 +46,7 @@
       "claimedDate": "2027-07-17T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "obos-ligaen-2026",
-      "detectedAt": "2026-12-30T02:22:06.543Z"
+      "detectedAt": "2026-12-30T10:09:58.361Z"
     },
     {
       "kind": "tracked-claim",
@@ -47,7 +58,7 @@
       "claimedDate": "2027-07-19T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "eliteserien-2026",
-      "detectedAt": "2026-12-30T02:22:06.543Z"
+      "detectedAt": "2026-12-30T10:09:58.361Z"
     },
     {
       "kind": "tracked-claim",
@@ -59,7 +70,7 @@
       "claimedDate": "2027-07-25T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "f1-world-championship-2026",
-      "detectedAt": "2026-12-30T02:22:06.543Z"
+      "detectedAt": "2026-12-30T10:09:58.361Z"
     },
     {
       "kind": "tracked-claim",
@@ -71,7 +82,7 @@
       "claimedDate": "2027-09-09T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "kolstad-ehf-champions-league-2026-27",
-      "detectedAt": "2026-12-30T02:22:06.543Z"
+      "detectedAt": "2026-12-30T10:09:58.361Z"
     },
     {
       "kind": "tracked-claim",
@@ -83,7 +94,7 @@
       "claimedDate": "2027-01-02T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "ehf-champions-league-women-2026-27",
-      "detectedAt": "2026-12-30T02:22:06.543Z"
+      "detectedAt": "2026-12-30T10:09:58.361Z"
     }
   ],
   "anomalies": [
@@ -92,21 +103,21 @@
       "issue": "file-empty",
       "detail": "docs/data/f1.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-30T02:22:06.571Z"
+      "detectedAt": "2026-12-30T10:09:58.382Z"
     },
     {
       "sport": "esports",
       "issue": "file-empty",
       "detail": "docs/data/esports.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-30T02:22:06.571Z"
+      "detectedAt": "2026-12-30T10:09:58.382Z"
     },
     {
       "sport": "cycling",
       "issue": "file-empty",
       "detail": "docs/data/cycling.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-30T02:22:06.571Z"
+      "detectedAt": "2026-12-30T10:09:58.382Z"
     }
   ],
   "note": "Recall-biased mechanical detection — the coverage-critic and research agents triage these and cross-check the web. gaps: entity/sport in the news but missing or not imminent on the board (kind entity/sport), or a tracked.json reason that claims an upcoming event the board lacks (kind tracked-claim, RSS-independent). anomalies: a fetcher's own data looks unreliable — including `stale-retained`, a fetcher frozen on retainLastGood retention, which is reported even when the board looks covered. demand: distinct entities users publicly asked us to cover (open coverage-request issues), anonymous name+sport only — the research agent prioritises these when widening the catalog. kind contract-breach (WP-243): a wholesale-covered competition's pre-agreed coverage contract is broken (in season, fewer upcoming events than promised) — always high severity, treat as top priority and fill from the named authority."
