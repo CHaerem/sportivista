@@ -1,5 +1,14 @@
 [
   {
+    "runAt": "2026-12-31T20:30:00.000Z",
+    "verdict": "escalate",
+    "reason": "Two NEW escalation-worthy signals detected. RSS (40 items, latest ~20:23 UTC Dec 31): (1) Tour de Ski schedule CHANGE: FIS shifted opening sprint start THREE HOURS EARLIER due to weather alert (Aftenposten & TV2, Dec 31 10:27-10:44 UTC)—concrete time change to upcoming tracked event, HIGH priority winter sports event. (2) Mathieu van der Poel Jan 1 cyclo-cross: CyclingNews reports van der Poel added surprise New Year's Day appearance at X2O Trophy in Baal (Dec 31 11:26 UTC)—new event announcement for tracked athlete/sport. Research agent should verify exact new Tour de Ski start time and update board accordingly; verify van der Poel Jan 1 details. Coverage gaps (6 gaps, 3 anomalies): entity gaps (Carlsen, Formula 1) imminent=false. Tracked-claims far-future (OBOS-ligaen Jul 17 2027, Eliteserien Jul 19 2027, F1 Championship Jul 25 2027). F1/chess/cycling.json empty (LOW severity, pre-existing). Escalation cap today (Dec 31 UTC): 0/2 before this run.",
+    "signals": [
+      "Tour de Ski schedule CHANGE: FIS moved opening sprint start 3 hours earlier due to weather (Aftenposten/TV2 Dec 31 10:27-10:44 UTC)",
+      "Mathieu van der Poel Jan 1 cyclo-cross: X2O Trophy in Baal (CyclingNews Dec 31 11:26 UTC)"
+    ]
+  },
+  {
     "runAt": "2026-12-31T01:30:00.000Z",
     "verdict": "quiet",
     "reason": "No NEW escalation-worthy signals. RSS (11 items, latest ~19:43 UTC Dec 30): all past match results & analysis (Aston Villa v Liverpool, Manchester United v Sunderland, Fulham v Arsenal live/final score, Aaron Ramsey Bristol City appointment, Santos goalkeeper tragic death, Leeds analysis, World Cup female referees, Match of the Day history, sports photos retrospective—all finalized past results, personnel/organizational changes, retrospectives; no schedule/time/venue CHANGES to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 match hints). Coverage gaps (4 gaps, 3 anomalies): Spirit entity gap (imminent=true, but just entity mention in headline, same pre-existing pattern). OBOS-ligaen/Eliteserien/F1 tracked-claims all far-future (Jul–Aug 2027), imminent=false. F1/esports/cycling.json empty (LOW severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Dec 31 UTC): 0/2 before this run.",
