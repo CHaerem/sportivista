@@ -1,8 +1,41 @@
 {
-  "generatedAt": "2026-12-31T12:52:40.460Z",
-  "gapCount": 3,
+  "generatedAt": "2026-12-31T20:24:12.115Z",
+  "gapCount": 6,
   "anomalyCount": 3,
   "gaps": [
+    {
+      "kind": "entity",
+      "entity": "Magnus Carlsen",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
+      "feed": "chessbase",
+      "matchCount": 1,
+      "detectedAt": "2026-12-31T20:24:11.472Z"
+    },
+    {
+      "kind": "entity",
+      "entity": "Carlsen",
+      "type": "missing",
+      "imminent": false,
+      "headline": "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row",
+      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
+      "feed": "chessbase",
+      "matchCount": 1,
+      "detectedAt": "2026-12-31T20:24:11.472Z"
+    },
+    {
+      "kind": "entity",
+      "entity": "Formula 1",
+      "type": "missing",
+      "imminent": false,
+      "headline": "How Red Bull made major strides with its F1 engine without ADUO upgrades",
+      "link": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=uk",
+      "feed": "autosport-f1",
+      "matchCount": 1,
+      "detectedAt": "2026-12-31T20:24:11.472Z"
+    },
     {
       "kind": "tracked-claim",
       "entity": "OBOS-ligaen 2026 (Lyn Oslo)",
@@ -13,7 +46,7 @@
       "claimedDate": "2027-07-17T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "obos-ligaen-2026",
-      "detectedAt": "2026-12-31T12:52:40.243Z"
+      "detectedAt": "2026-12-31T20:24:11.990Z"
     },
     {
       "kind": "tracked-claim",
@@ -25,7 +58,7 @@
       "claimedDate": "2027-07-19T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "eliteserien-2026",
-      "detectedAt": "2026-12-31T12:52:40.243Z"
+      "detectedAt": "2026-12-31T20:24:11.990Z"
     },
     {
       "kind": "tracked-claim",
@@ -37,7 +70,7 @@
       "claimedDate": "2027-07-25T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "f1-world-championship-2026",
-      "detectedAt": "2026-12-31T12:52:40.243Z"
+      "detectedAt": "2026-12-31T20:24:11.990Z"
     }
   ],
   "anomalies": [
@@ -46,21 +79,21 @@
       "issue": "file-empty",
       "detail": "docs/data/f1.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-31T12:52:40.280Z"
+      "detectedAt": "2026-12-31T20:24:12.013Z"
     },
     {
-      "sport": "esports",
+      "sport": "chess",
       "issue": "file-empty",
-      "detail": "docs/data/esports.json has no events and none on the board — source may be down or changed",
+      "detail": "docs/data/chess.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-31T12:52:40.280Z"
+      "detectedAt": "2026-12-31T20:24:12.013Z"
     },
     {
       "sport": "cycling",
       "issue": "file-empty",
       "detail": "docs/data/cycling.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2026-12-31T12:52:40.280Z"
+      "detectedAt": "2026-12-31T20:24:12.013Z"
     }
   ],
   "note": "Recall-biased mechanical detection — the coverage-critic and research agents triage these and cross-check the web. gaps: entity/sport in the news but missing or not imminent on the board (kind entity/sport), or a tracked.json reason that claims an upcoming event the board lacks (kind tracked-claim, RSS-independent). anomalies: a fetcher's own data looks unreliable — including `stale-retained`, a fetcher frozen on retainLastGood retention, which is reported even when the board looks covered. demand: distinct entities users publicly asked us to cover (open coverage-request issues), anonymous name+sport only — the research agent prioritises these when widening the catalog. kind contract-breach (WP-243): a wholesale-covered competition's pre-agreed coverage contract is broken (in season, fewer upcoming events than promised) — always high severity, treat as top priority and fill from the named authority."
