@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T20:24:11.301Z",
+  "generatedAt": "2027-01-01T01:47:36.070Z",
   "windowDays": 14,
   "ports": {
     "coverage": "yellow",
     "amendRate": "green",
-    "silentStops": "yellow",
+    "silentStops": "green",
     "participantStatus": "green",
-    "contracts": "green"
+    "contracts": "yellow"
   },
   "basis": {
     "coverageAudit": true,
@@ -27,7 +27,7 @@
       "medium": 1,
       "low": 0
     },
-    "oldestGapAgeDays": 0.42,
+    "oldestGapAgeDays": 0.64,
     "escalatable": 0,
     "catalogMatched": 1,
     "auditedAt": "2026-12-31T10:25:00Z",
@@ -35,7 +35,7 @@
       {
         "interest": "Golf — PGA Tour 2027 sesongstart / The Sentry (Viktor Hovland, tier2-fulgt)",
         "severity": "medium",
-        "ageDays": 0.42,
+        "ageDays": 0.64,
         "recurrences": 0,
         "catalogMatched": true
       }
@@ -153,29 +153,31 @@
   },
   "silentStops": {
     "buildOk": true,
-    "buildCheckedAt": "2026-12-31T20:24:09.033Z",
+    "buildCheckedAt": "2027-01-01T01:47:33.484Z",
     "buildAgeHours": 0,
-    "manifestGeneratedAt": "2026-12-31T12:52:40.652Z",
-    "manifestAgeHours": 7.53,
-    "staleFiles": [
-      {
-        "file": "tracked.json",
-        "sourceLastUpdated": "2026-12-30T16:30:00Z",
-        "ageHours": 27.9
-      }
-    ]
+    "manifestGeneratedAt": "2026-12-31T20:24:12.258Z",
+    "manifestAgeHours": 5.39,
+    "staleFiles": []
   },
   "participantStatus": {
     "checkedAt": "2026-12-31T13:21:28.437Z",
-    "verifyAgeHours": 7.05,
+    "verifyAgeHours": 12.44,
     "corrections": 0,
     "unresolved": 0,
     "signals": []
   },
   "contracts": {
     "total": 9,
-    "inSeason": 4,
-    "breached": [],
-    "generatedAt": "2026-12-31T20:24:11.301Z"
+    "inSeason": 7,
+    "breached": [
+      {
+        "id": "golf:dp-world-tour",
+        "name": "DP World Tour",
+        "upcoming": 0,
+        "minUpcoming": 1,
+        "horizonDays": 14
+      }
+    ],
+    "generatedAt": "2027-01-01T01:47:36.070Z"
   }
 }

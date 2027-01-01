@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:24:11.301Z",
+  "generatedAt": "2027-01-01T01:47:36.070Z",
   "contracts": [
     {
       "id": "alpine:world-cup",
@@ -118,7 +118,7 @@
       ],
       "note": "Ukentlige runder (10 kamper) august–mai; 14 d + min 6 tåler cuphelger. breaks TILFØYD (improve, 09.11.2026): en FIFA-landslagspause tåles IKKE av min 6 — under en pause spiller PL ikke, upcoming faller til 0, og ingen minUpcoming > 0 kan oppfylles. months (hele måneder) kan ikke fange en midt-i-måneden-pause (novembervinduet 09.–17.11 ligger inni måned 11). breaks modellerer den dokumenterte årsaken (FIFAs landslagskalender 2026/27: 21.09–06.10, 09.–17.11 2026, 22.–30.03 2027) → status «break», aldri brudd, i disse vinduene. Juni-vinduet utelatt (PL off-season).",
       "inSeason": true,
-      "upcoming": 19,
+      "upcoming": 20,
       "status": "met"
     },
     {
@@ -142,9 +142,9 @@
         11
       ],
       "note": "Tilnærmet ukentlige turneringer januar–november; min 1 innen 14 d.",
-      "inSeason": false,
+      "inSeason": true,
       "upcoming": 0,
-      "status": "off-season"
+      "status": "breached"
     },
     {
       "id": "golf:pga-tour",
@@ -167,9 +167,9 @@
         11
       ],
       "note": "Tilnærmet ukentlige turneringer januar–november (FedExCup + høstserien); min 1 innen 21 d. Horisonten er 21 (ikke 14 som DP World Tour) fordi PGA Tour har ÉN legitim ~2,5-ukers sesongpause mellom TOUR Championship (~30. aug) og FedExCup Fall-åpningen (2026: Biltmore Championship 17.–20. sep, etter at Procore falt bort) — med 14 d fyrte kontrakten et falskt brudd hver kjøring gjennom hele det vinduet mens golf-dekningen faktisk var komplett (Biltmore boardet). 21 d tåler pausen; resten av sesongen er ukentlig så løftet er uendret i praksis.",
-      "inSeason": false,
+      "inSeason": true,
       "upcoming": 1,
-      "status": "off-season"
+      "status": "met"
     },
     {
       "id": "tennis:tour",
@@ -192,11 +192,13 @@
         11
       ],
       "note": "ATP/WTA-touren går januar–november; min 1 turnering innen 14 d (touren dekkes via majors + navn, tier2). breaks TILFØYD (improve, 23.11.2026): den regulære touren TAR SLUTT med sesongfinalene midt i november, men months (hele kalendermåneder) holder hele november in-season → den døde novemberhalen etter finalene fyrte et falskt HIGH-brudd (upcoming 0) hver kjøring, selv om dekningen er korrekt og komplett (ingenting å boarde). Akkurat som PGA-pausen (21 d horisont) og FIFA-breakene (Eliteserien/PL): en dokumentert legitim pause months ikke kan fange. 2026: WTA Finals (Riyadh) avsluttet 14.11, ATP Finals (Torino) 22.11 (Alcaraz vant, bekreftet i RSS) → neste reelle tour-event ~sent des (United Cup/Brisbane/AO-opptakt); desember er allerede off-season (utenfor months). Davis Cup Finals (lagtennis, 24.–29.11) er tier2, ikke den regulære touren, og hadde uansett ingen norsk deltakelse. breaks modellerer finale-halen → status «break», aldri brudd. 2027-vinduet er en forward-projeksjon (ATP Finals Torino ~medio nov 2027); juster når 2027-kalenderen festes.",
-      "inSeason": false,
+      "inSeason": true,
       "upcoming": 1,
-      "status": "off-season"
+      "status": "met"
     }
   ],
-  "breached": [],
+  "breached": [
+    "golf:dp-world-tour"
+  ],
   "note": "WP-243: dekningskontrakten per konkurranse — mekanisk måling av løftet i authority.json (contract-blokkene) mot tavla. Brudd triageres av coverage-critic/research via coverage-gaps.json; contracts-porten i port-report.json ruller dommen inn i G2-målingen."
 }
