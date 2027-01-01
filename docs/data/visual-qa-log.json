@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-31T00:00:00Z",
+  "checkedAt": "2027-01-01T00:00:00Z",
   "widths": [375, 393, 900],
   "verdict": "pass",
   "findings": [],
   "notes": [
-    "Match names readable in full at all three widths — no truncation; long fixtures like 'Brighton & Hove Albion – Manchester United', 'Rayo Vallecano – Atlético Madrid', and 'Racing Santander – Athletic Club' render completely, not cut off mid-name.",
-    "Every event shows a channel and every observed channel is Norwegian: TV 2 Play (incl. a '+1' multi-channel indicator on at least one row), Viaplay, NRK — no FOX/ESPN/Sky. Spot-checked the DOM for the '15 km jaktstart fri' row directly (a string that looked ambiguous in the compressed screenshot resolved to 'TV 2 Play+1', not a foreign broadcaster).",
-    "Round/competition labels show under fixtures as expected ('FIS verdenscup langrenn – Tour de Ski (Les Rousses)', 'FIS verdenscup hopp – Garmisch-Partenkirchen (Neujahrsspringen)', 'Premier League', 'La Liga', 'Serie A', 'Coppa Italia').",
-    "National flags (e.g. 🇳🇴 on Norwegian-relevant rows) and sport icons render correctly next to each row at all three widths — no broken-image icons or empty boxes observed.",
-    "No horizontal scroll or clipped content at 375px (narrowest checked) — the full-page captures wrap cleanly edge to edge; nothing clipped at the screen edge.",
-    "Single quiet column, day-grouped agenda ('I dag', 'I morgen', 'Lørdag 2. januar', …), generous spacing — calm and scannable, not a cluttered grid. Must-see accent dot appears sparingly, not on every row.",
-    "Header (wordmark, date 'TORSDAG 31. DESEMBER', theme toggle), the 'Uke/Nyheter' switch, and the footer ('Ser du ikke det du leter etter?', 'Neste opp' list with Nora Mark/Håvard Nygaard/100 Thieves/Sander Sagosen/Viktor Hovland, credits) all render intact at every width.",
-    "Floating 'Assistent' button (bottom-trailing, sparkles icon) sits over a mid-agenda row ('Sprint menn') in the 375/393/900 full-page captures — the sanctioned DESIGN.md floating-button idiom (owner decision, WP-146 variant D), not a finding. The last agenda row and footer/'Neste opp' list at the true bottom of the page remain fully visible and unobstructed by the button at all three widths.",
-    "Could not fully verify sub-pixel/retina text crispness from the compressed full-page captures, but no layout, overflow, truncation, or broadcaster-correctness defects were visible at any of the three widths."
+    "Match/event names readable in full at all three widths — no truncation. Longer fixtures and labels ('Hopprenn HS142 menn (Neujahrsspringen)', 'FIS verdenscup langrenn – Tour de Ski (Les Rousses)') wrap onto multiple lines cleanly instead of being cut off.",
+    "Every event shows a channel and every observed channel is Norwegian: TV 2 Play (with '+1' multi-channel indicators), Viaplay, NRK — no FOX/ESPN/Sky. Verified at pixel-level in a targeted 375px and 900px viewport capture (not just the compressed full-page shot), e.g. 'Leeds United – Everton · Premier League · Viaplay +1' and 'Sprint menn · IBU verdenscup skiskyting – Pokljuka · NRK'.",
+    "Round/competition labels render under fixtures as expected ('FIS verdenscup hopp – Hoppuka (Garmisch-Partenkirchen, nyttårsrenn)', 'FIS verdenscup alpint – Kranjska Gora (Vitranc Cup)', Premier League/La Liga/Serie A names for football rows).",
+    "National flags (🇳🇴 on Norwegian rows) and club crests (Leeds United, Cagliari) render as real icons, not broken-image boxes, at all three widths.",
+    "No horizontal scroll or clipped content at 375px (the narrowest, hardest-breaking width) — full-page captures wrap edge to edge with consistent margins; the 375/393/900 screenshot pixel widths match 2x the requested viewport width exactly, consistent with no overflow.",
+    "Single quiet column, day-grouped agenda ('I dag', 'I morgen', 'Søndag 3. januar', …), generous spacing — calm and scannable, not a cluttered grid. Must-see accent dot appears only on a minority of rows (e.g. the Tour de Ski and biathlon sprint rows), not on every event.",
+    "Header (wordmark, date 'FREDAG 1. JANUAR', theme toggle), 'Kveldsbriefen' editorial headline, the 'Uka/Nyheter' switch, 'Direkte nå' live banner, and the footer ('Neste opp': Nora Mørk, Håvard Nygaard, 100 Thieves, Sander Sagosen, Viktor Hovland) all render intact at every width.",
+    "Floating 'Assistent' button (bottom-trailing, sparkles icon) sits over a mid-agenda row in all three full-page captures and over the visible viewport's last-loaded row in the initial 375/900 viewport shots — the sanctioned DESIGN.md floating-button idiom (owner decision, WP-146 variant D), not a finding. The true last agenda row and the footer/'Neste opp' list at the bottom of each full-page capture remain fully visible and unobstructed by the button at all three widths.",
+    "Light (system default) theme checked per the standard three-width script; dark/true-black theme not captured this run (not required by the checklist's three-shot procedure)."
   ]
 }
