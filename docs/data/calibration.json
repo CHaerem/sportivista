@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T13:24:25.682Z",
+  "generatedAt": "2027-01-01T21:09:06.790Z",
   "windowDays": 180,
   "records": {
-    "used": 1008,
+    "used": 1022,
     "skipped": 37
   },
   "sources": {
@@ -1871,8 +1871,8 @@
       "reliability": null
     },
     "ran.joyn.de": {
-      "checks": 3,
-      "agreed": 3,
+      "checks": 4,
+      "agreed": 4,
       "corrections": 1,
       "bySport": {
         "football": {
@@ -1880,17 +1880,17 @@
           "agreed": 1
         },
         "ski jumping": {
-          "checks": 2,
-          "agreed": 2
-        }
-      },
-      "byField": {
-        "time": {
           "checks": 3,
           "agreed": 3
         }
       },
-      "lastChecked": "2026-12-29T13:47:07Z",
+      "byField": {
+        "time": {
+          "checks": 4,
+          "agreed": 4
+        }
+      },
+      "lastChecked": "2027-01-01T13:52:00Z",
       "reliability": null
     },
     "norgesfotball.com": {
@@ -4319,22 +4319,26 @@
       "reliability": 1
     },
     "oasport.it": {
-      "checks": 5,
-      "agreed": 5,
-      "corrections": 0,
+      "checks": 10,
+      "agreed": 10,
+      "corrections": 4,
       "bySport": {
         "alpine": {
+          "checks": 5,
+          "agreed": 5
+        },
+        "cross-country": {
           "checks": 5,
           "agreed": 5
         }
       },
       "byField": {
         "time": {
-          "checks": 5,
-          "agreed": 5
+          "checks": 10,
+          "agreed": 10
         }
       },
-      "lastChecked": "2026-11-13T13:16:24Z",
+      "lastChecked": "2027-01-01T13:52:00Z",
       "reliability": 1
     },
     "totalchess.com": {
@@ -5589,22 +5593,26 @@
       "reliability": null
     },
     "salzburg24.at": {
-      "checks": 2,
-      "agreed": 2,
-      "corrections": 1,
+      "checks": 4,
+      "agreed": 4,
+      "corrections": 2,
       "bySport": {
         "alpine": {
-          "checks": 2,
-          "agreed": 2
+          "checks": 4,
+          "agreed": 4
         }
       },
       "byField": {
         "time": {
-          "checks": 2,
-          "agreed": 2
+          "checks": 3,
+          "agreed": 3
+        },
+        "streaming": {
+          "checks": 1,
+          "agreed": 1
         }
       },
-      "lastChecked": "2026-12-30T13:02:00Z",
+      "lastChecked": "2027-01-01T13:52:00Z",
       "reliability": null
     },
     "snow-space.com": {
@@ -5627,8 +5635,8 @@
       "reliability": null
     },
     "allsportdb.com": {
-      "checks": 3,
-      "agreed": 3,
+      "checks": 4,
+      "agreed": 4,
       "corrections": 0,
       "bySport": {
         "cross-country": {
@@ -5636,8 +5644,8 @@
           "agreed": 2
         },
         "ski jumping": {
-          "checks": 1,
-          "agreed": 1
+          "checks": 2,
+          "agreed": 2
         }
       },
       "byField": {
@@ -5646,11 +5654,76 @@
           "agreed": 1
         },
         "time": {
+          "checks": 3,
+          "agreed": 3
+        }
+      },
+      "lastChecked": "2027-01-01T13:52:00Z",
+      "reliability": null
+    },
+    "tt.com": {
+      "checks": 1,
+      "agreed": 1,
+      "corrections": 0,
+      "bySport": {
+        "ski jumping": {
+          "checks": 1,
+          "agreed": 1
+        }
+      },
+      "byField": {
+        "time": {
+          "checks": 1,
+          "agreed": 1
+        }
+      },
+      "lastChecked": "2027-01-01T13:52:00Z",
+      "reliability": null
+    },
+    "leinetal24.de": {
+      "checks": 2,
+      "agreed": 2,
+      "corrections": 0,
+      "bySport": {
+        "ski jumping": {
+          "checks": 1,
+          "agreed": 1
+        },
+        "biathlon": {
+          "checks": 1,
+          "agreed": 1
+        }
+      },
+      "byField": {
+        "time": {
           "checks": 2,
           "agreed": 2
         }
       },
-      "lastChecked": "2026-12-31T13:21:11.351Z",
+      "lastChecked": "2027-01-01T13:52:00Z",
+      "reliability": null
+    },
+    "stuttgarter-zeitung.de": {
+      "checks": 2,
+      "agreed": 2,
+      "corrections": 0,
+      "bySport": {
+        "biathlon": {
+          "checks": 2,
+          "agreed": 2
+        }
+      },
+      "byField": {
+        "time": {
+          "checks": 1,
+          "agreed": 1
+        },
+        "streaming": {
+          "checks": 1,
+          "agreed": 1
+        }
+      },
+      "lastChecked": "2027-01-01T13:52:00Z",
       "reliability": null
     }
   }
