@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:32:02.176Z",
+  "generatedAt": "2027-01-01T13:24:25.619Z",
   "gapCount": 8,
   "anomalyCount": 3,
   "gaps": [
@@ -8,22 +8,22 @@
       "entity": "Magnus Carlsen",
       "type": "missing",
       "imminent": false,
-      "headline": "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row",
-      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
-      "feed": "chessbase",
+      "headline": "Magnus Carlsen skal bli far igjen",
+      "link": "https://www.tv2.no/a/19576260",
+      "feed": "tv2-sport",
       "matchCount": 1,
-      "detectedAt": "2027-01-01T10:32:01.442Z"
+      "detectedAt": "2027-01-01T13:24:23.341Z"
     },
     {
       "kind": "entity",
       "entity": "Carlsen",
       "type": "missing",
       "imminent": false,
-      "headline": "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row",
-      "link": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
-      "feed": "chessbase",
+      "headline": "Magnus Carlsen skal bli far igjen",
+      "link": "https://www.tv2.no/a/19576260",
+      "feed": "tv2-sport",
       "matchCount": 1,
-      "detectedAt": "2027-01-01T10:32:01.442Z"
+      "detectedAt": "2027-01-01T13:24:23.341Z"
     },
     {
       "kind": "entity",
@@ -34,7 +34,7 @@
       "link": "https://www.tv2.no/a/19575970",
       "feed": "tv2-sport",
       "matchCount": 1,
-      "detectedAt": "2027-01-01T10:32:01.442Z"
+      "detectedAt": "2027-01-01T13:24:23.341Z"
     },
     {
       "kind": "entity",
@@ -45,7 +45,7 @@
       "link": "https://www.tv2.no/a/19575970",
       "feed": "tv2-sport",
       "matchCount": 1,
-      "detectedAt": "2027-01-01T10:32:01.442Z"
+      "detectedAt": "2027-01-01T13:24:23.341Z"
     },
     {
       "kind": "entity",
@@ -55,8 +55,8 @@
       "headline": "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari",
       "link": "https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-F1&amp;utm_term=News&amp;utm_content=uk",
       "feed": "autosport-f1",
-      "matchCount": 2,
-      "detectedAt": "2027-01-01T10:32:01.442Z"
+      "matchCount": 1,
+      "detectedAt": "2027-01-01T13:24:23.341Z"
     },
     {
       "kind": "entity",
@@ -67,7 +67,7 @@
       "link": "https://en.chessbase.com/post/astana-host-2030-fide-chess-olympiad",
       "feed": "chessbase",
       "matchCount": 1,
-      "detectedAt": "2027-01-01T10:32:01.442Z"
+      "detectedAt": "2027-01-01T13:24:23.341Z"
     },
     {
       "kind": "tracked-claim",
@@ -79,7 +79,7 @@
       "claimedDate": "2027-07-17T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "obos-ligaen-2026",
-      "detectedAt": "2027-01-01T10:32:02.014Z"
+      "detectedAt": "2027-01-01T13:24:24.050Z"
     },
     {
       "kind": "tracked-claim",
@@ -91,7 +91,7 @@
       "claimedDate": "2027-07-19T00:00:00.000Z",
       "reason": "tracked.json asserts board coverage for this interest, but no matching event is on the board",
       "trackedId": "eliteserien-2026",
-      "detectedAt": "2027-01-01T10:32:02.014Z"
+      "detectedAt": "2027-01-01T13:24:24.050Z"
     }
   ],
   "anomalies": [
@@ -100,21 +100,21 @@
       "issue": "file-empty",
       "detail": "docs/data/f1.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2027-01-01T10:32:02.040Z"
+      "detectedAt": "2027-01-01T13:24:24.081Z"
     },
     {
       "sport": "chess",
       "issue": "file-empty",
       "detail": "docs/data/chess.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2027-01-01T10:32:02.040Z"
+      "detectedAt": "2027-01-01T13:24:24.081Z"
     },
     {
       "sport": "cycling",
       "issue": "file-empty",
       "detail": "docs/data/cycling.json has no events and none on the board — source may be down or changed",
       "severity": "low",
-      "detectedAt": "2027-01-01T10:32:02.040Z"
+      "detectedAt": "2027-01-01T13:24:24.081Z"
     }
   ],
   "note": "Recall-biased mechanical detection — the coverage-critic and research agents triage these and cross-check the web. gaps: entity/sport in the news but missing or not imminent on the board (kind entity/sport), or a tracked.json reason that claims an upcoming event the board lacks (kind tracked-claim, RSS-independent). anomalies: a fetcher's own data looks unreliable — including `stale-retained`, a fetcher frozen on retainLastGood retention, which is reported even when the board looks covered. demand: distinct entities users publicly asked us to cover (open coverage-request issues), anonymous name+sport only — the research agent prioritises these when widening the catalog. kind contract-breach (WP-243): a wholesale-covered competition's pre-agreed coverage contract is broken (in season, fewer upcoming events than promised) — always high severity, treat as top priority and fill from the named authority."
