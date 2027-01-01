@@ -1,70 +1,19 @@
 {
-  "generatedAt": "2027-01-01T02:21:50.607Z",
+  "generatedAt": "2027-01-01T10:32:02.240Z",
   "windowDays": 180,
   "records": {
-    "used": 1014,
-    "skipped": 31
+    "used": 1008,
+    "skipped": 37
   },
   "sources": {
-    "kommunikasjon.ntb.no": {
-      "checks": 23,
-      "agreed": 22,
-      "corrections": 2,
-      "bySport": {
-        "football": {
-          "checks": 3,
-          "agreed": 2
-        },
-        "tennis": {
-          "checks": 2,
-          "agreed": 2
-        },
-        "alpine": {
-          "checks": 5,
-          "agreed": 5
-        },
-        "ski jumping": {
-          "checks": 3,
-          "agreed": 3
-        },
-        "cross-country": {
-          "checks": 1,
-          "agreed": 1
-        },
-        "biathlon": {
-          "checks": 2,
-          "agreed": 2
-        },
-        "handball": {
-          "checks": 7,
-          "agreed": 7
-        }
-      },
-      "byField": {
-        "streaming": {
-          "checks": 17,
-          "agreed": 16
-        },
-        "time": {
-          "checks": 5,
-          "agreed": 5
-        },
-        "existence": {
-          "checks": 1,
-          "agreed": 1
-        }
-      },
-      "lastChecked": "2026-12-20T11:02:01.367Z",
-      "reliability": 0.96
-    },
     "nrk.no": {
-      "checks": 31,
-      "agreed": 29,
+      "checks": 30,
+      "agreed": 28,
       "corrections": 7,
       "bySport": {
         "football": {
-          "checks": 7,
-          "agreed": 5
+          "checks": 6,
+          "agreed": 4
         },
         "athletics": {
           "checks": 4,
@@ -97,8 +46,8 @@
       },
       "byField": {
         "streaming": {
-          "checks": 20,
-          "agreed": 19
+          "checks": 19,
+          "agreed": 18
         },
         "existence": {
           "checks": 5,
@@ -110,56 +59,18 @@
         }
       },
       "lastChecked": "2026-11-19T14:35:00Z",
-      "reliability": 0.94
+      "reliability": 0.93
     },
-    "sjakknm2026.no": {
-      "checks": 1,
-      "agreed": 0,
-      "corrections": 0,
-      "bySport": {
-        "chess": {
-          "checks": 1,
-          "agreed": 0
-        }
-      },
-      "byField": {
-        "streaming": {
-          "checks": 1,
-          "agreed": 0
-        }
-      },
-      "lastChecked": "2026-07-05T08:27:09.000Z",
-      "reliability": null
-    },
-    "bergensjakk.no": {
-      "checks": 1,
-      "agreed": 1,
-      "corrections": 0,
-      "bySport": {
-        "chess": {
-          "checks": 1,
-          "agreed": 1
-        }
-      },
-      "byField": {
-        "existence": {
-          "checks": 1,
-          "agreed": 1
-        }
-      },
-      "lastChecked": "2026-07-05T08:27:09.000Z",
-      "reliability": null
-    },
-    "media.wbdsports.com": {
-      "checks": 3,
-      "agreed": 2,
+    "nettavisen.no": {
+      "checks": 6,
+      "agreed": 5,
       "corrections": 1,
       "bySport": {
-        "tennis": {
-          "checks": 1,
-          "agreed": 0
+        "football": {
+          "checks": 4,
+          "agreed": 3
         },
-        "cycling": {
+        "athletics": {
           "checks": 2,
           "agreed": 2
         }
@@ -168,23 +79,27 @@
         "streaming": {
           "checks": 3,
           "agreed": 2
+        },
+        "existence": {
+          "checks": 3,
+          "agreed": 3
         }
       },
-      "lastChecked": "2026-09-15T10:15:58.215Z",
-      "reliability": null
+      "lastChecked": "2026-08-15T05:52:03Z",
+      "reliability": 0.83
     },
     "en.wikipedia.org": {
-      "checks": 38,
-      "agreed": 38,
+      "checks": 37,
+      "agreed": 37,
       "corrections": 4,
       "bySport": {
-        "cycling": {
-          "checks": 15,
-          "agreed": 15
-        },
         "tennis": {
           "checks": 5,
           "agreed": 5
+        },
+        "cycling": {
+          "checks": 14,
+          "agreed": 14
         },
         "football": {
           "checks": 2,
@@ -213,8 +128,8 @@
       },
       "byField": {
         "existence": {
-          "checks": 18,
-          "agreed": 18
+          "checks": 17,
+          "agreed": 17
         },
         "time": {
           "checks": 18,
@@ -227,33 +142,6 @@
       },
       "lastChecked": "2026-12-19T10:56:56.091Z",
       "reliability": 1
-    },
-    "nettavisen.no": {
-      "checks": 6,
-      "agreed": 5,
-      "corrections": 1,
-      "bySport": {
-        "football": {
-          "checks": 4,
-          "agreed": 3
-        },
-        "athletics": {
-          "checks": 2,
-          "agreed": 2
-        }
-      },
-      "byField": {
-        "streaming": {
-          "checks": 3,
-          "agreed": 2
-        },
-        "existence": {
-          "checks": 3,
-          "agreed": 3
-        }
-      },
-      "lastChecked": "2026-08-15T05:52:03Z",
-      "reliability": 0.83
     },
     "swissopengstaad.ch": {
       "checks": 1,
@@ -514,6 +402,57 @@
         }
       },
       "lastChecked": "2026-12-26T11:52:00Z",
+      "reliability": 1
+    },
+    "kommunikasjon.ntb.no": {
+      "checks": 22,
+      "agreed": 22,
+      "corrections": 2,
+      "bySport": {
+        "football": {
+          "checks": 2,
+          "agreed": 2
+        },
+        "tennis": {
+          "checks": 2,
+          "agreed": 2
+        },
+        "alpine": {
+          "checks": 5,
+          "agreed": 5
+        },
+        "ski jumping": {
+          "checks": 3,
+          "agreed": 3
+        },
+        "cross-country": {
+          "checks": 1,
+          "agreed": 1
+        },
+        "biathlon": {
+          "checks": 2,
+          "agreed": 2
+        },
+        "handball": {
+          "checks": 7,
+          "agreed": 7
+        }
+      },
+      "byField": {
+        "streaming": {
+          "checks": 16,
+          "agreed": 16
+        },
+        "time": {
+          "checks": 5,
+          "agreed": 5
+        },
+        "existence": {
+          "checks": 1,
+          "agreed": 1
+        }
+      },
+      "lastChecked": "2026-12-20T11:02:01.367Z",
       "reliability": 1
     },
     "tennisnerd.net": {
@@ -2715,6 +2654,25 @@
         }
       },
       "lastChecked": "2026-09-01T10:30:00Z",
+      "reliability": null
+    },
+    "media.wbdsports.com": {
+      "checks": 2,
+      "agreed": 2,
+      "corrections": 1,
+      "bySport": {
+        "cycling": {
+          "checks": 2,
+          "agreed": 2
+        }
+      },
+      "byField": {
+        "streaming": {
+          "checks": 2,
+          "agreed": 2
+        }
+      },
+      "lastChecked": "2026-09-15T10:15:58.215Z",
       "reliability": null
     },
     "mychess.events": {
