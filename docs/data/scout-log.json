@@ -1,5 +1,11 @@
 [
   {
+    "runAt": "2027-01-01T13:30:00.000Z",
+    "verdict": "quiet",
+    "reason": "No NEW escalation-worthy signals. RSS (31 items, latest ~13:00 UTC Jan 1): cross-country ski past results (Les Rousses Jan 1 Klæbo/Fosnæs wins—finalized events, no schedule change); chess World Blitz wrap-up (past), Chess Olympiad 2030 (far-future); football Premier League preview/transfer gossip/contract disputes (no schedule/time/venue changes to upcoming tracked events, no broadcaster announcements affecting upcoming events, no 100 Thieves/rain CS2 hints); F1 Verstappen analysis (historical, no schedule announcement); Bodø/Glimt player transfer (no schedule impact); Magnus Carlsen personal news (no schedule impact). Coverage gaps (8 gaps, 3 anomalies, Jan 1 13:24 UTC): entity gaps all imminent=false (Magnus Carlsen fatherhood, Bodø/Glimt transfer, Formula 1 historical, Chess Olympiad 2030). Tracked-claim gaps all far-future imminent=false (OBOS-ligaen Jul 17 2027, Eliteserien Jul 19 2027, F1 Championship Jul 25 2027). Anomalies: F1/chess/cycling.json empty (LOW severity, pre-existing). No NEW concrete schedule/time/venue/streaming/broadcaster signal. Escalation cap today (Jan 1 UTC): 1/2 before this run (DP World Tour at 01:50).",
+    "signals": []
+  },
+  {
     "runAt": "2027-01-01T01:50:00.000Z",
     "verdict": "escalate",
     "reason": "HIGH-severity contract-breach gap detected: DP World Tour (golf) coverage contract broken. Coverage-gaps reports 0 of ≥1 expected in-season events within 14 days. RFC detail: 'Dekningskontrakt brutt: 0 av minst 1 ventede events innen 14 dager for DP World Tour (i sesong). Gå til den navngitte autoriteten (european-tour) og fyll tavla.' RSS quiet (36 items: Premier League preview, transfer gossip, past results, far-future Chess Olympiad 2030). Escalation cap today (Jan 1 UTC): 0/2 before this run.",
