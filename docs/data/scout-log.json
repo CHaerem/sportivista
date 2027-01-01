@@ -1,5 +1,13 @@
 [
   {
+    "runAt": "2027-01-01T01:50:00.000Z",
+    "verdict": "escalate",
+    "reason": "HIGH-severity contract-breach gap detected: DP World Tour (golf) coverage contract broken. Coverage-gaps reports 0 of ≥1 expected in-season events within 14 days. RFC detail: 'Dekningskontrakt brutt: 0 av minst 1 ventede events innen 14 dager for DP World Tour (i sesong). Gå til den navngitte autoriteten (european-tour) og fyll tavla.' RSS quiet (36 items: Premier League preview, transfer gossip, past results, far-future Chess Olympiad 2030). Escalation cap today (Jan 1 UTC): 0/2 before this run.",
+    "signals": [
+      "DP World Tour contract-breach: in-season coverage contract broken, 0 upcoming events in 14-day window, HIGH severity, IMMINENT"
+    ]
+  },
+  {
     "runAt": "2026-12-31T20:30:00.000Z",
     "verdict": "escalate",
     "reason": "Two NEW escalation-worthy signals detected. RSS (40 items, latest ~20:23 UTC Dec 31): (1) Tour de Ski schedule CHANGE: FIS shifted opening sprint start THREE HOURS EARLIER due to weather alert (Aftenposten & TV2, Dec 31 10:27-10:44 UTC)—concrete time change to upcoming tracked event, HIGH priority winter sports event. (2) Mathieu van der Poel Jan 1 cyclo-cross: CyclingNews reports van der Poel added surprise New Year's Day appearance at X2O Trophy in Baal (Dec 31 11:26 UTC)—new event announcement for tracked athlete/sport. Research agent should verify exact new Tour de Ski start time and update board accordingly; verify van der Poel Jan 1 details. Coverage gaps (6 gaps, 3 anomalies): entity gaps (Carlsen, Formula 1) imminent=false. Tracked-claims far-future (OBOS-ligaen Jul 17 2027, Eliteserien Jul 19 2027, F1 Championship Jul 25 2027). F1/chess/cycling.json empty (LOW severity, pre-existing). Escalation cap today (Dec 31 UTC): 0/2 before this run.",
