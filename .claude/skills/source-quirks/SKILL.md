@@ -104,3 +104,25 @@ rather than deleting it — the history is useful.
   Bergisel HS128 men, 14:00→16:30 CET amendment) — the afternoon estimate was
   systematically ~1–2.5 h too early across both verify runs.
   **Evidence:** https://www.vierschanzentournee.com/ · https://ran.joyn.de/ · https://www.fis-ski.com/
+
+### bundesliga.com (English `/en/` site) — kickoff times shown in GMT/UK, not CET (high)
+- **Quirk:** the DFL's own `bundesliga.com/en/...` matchday pages render kickoff times
+  in **GMT/UK local time**, NOT in German local (CET/CEST) despite being the organizer's
+  site. The numbers land **exactly 1 h below** the real German kickoff in winter (GMT =
+  CET−1) and **2 h below** in summer (BST = CEST−2). The page states no time zone, so a
+  naive lift treats the displayed number as CET and stores the event **1 (winter) / 2
+  (summer) hours too early**. A quick tell: the canonical Bundesliga slots are Fri
+  **20:30**, Sat **15:30 / 18:30**, Sun **15:30 / 17:30** CET — if `/en/` shows 19:30,
+  14:30/17:30, 14:30/16:30, it is showing GMT.
+- **Symptom on the board:** every Bundesliga event in a matchday is 1 h early (winter);
+  when ESPN's `ger.1` static feed later arrives with the correct UTC time, the same game
+  appears twice at two times (e.g. 2027-01-08 Dortmund–Mainz: ai-research 18:30 UTC vs
+  static 19:30 UTC — static was right).
+- **Compensate:** treat `bundesliga.com/en` numbers as **GMT/UTC in winter** (so they ARE
+  the UTC time directly, Nov–Mar) and **BST in summer** (subtract 1 from the number for
+  UTC). Cross-confirm the real CET kickoff against a German source (ran.joyn.de,
+  kicker.de) or the canonical slot list before storing. Provenance `time` stays `primary`
+  (it IS the organizer) but the conversion, not the raw number, is the fact.
+- **Observed:** 2027-01-02 (Bundesliga Spieltag 15, 8–10 Jan 2027 — the whole matchday
+  boarded 1 h early on 2026-12-24; Dortmund–Mainz confirmed 20:30 CET = 19:30 UTC by
+  ran.joyn.de, exposing the GMT render). **Evidence:** https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/15 · https://ran.joyn.de/
